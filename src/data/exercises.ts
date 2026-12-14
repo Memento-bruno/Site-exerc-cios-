@@ -13,6 +13,7 @@ export const EXERCISES: Exercise[] = [
     name: 'Gato-vaca',
     category: 'mobilidade',
     equipment: ['sem-equipamento'],
+    condo: 'Chão (área livre)',
     muscles: ['Coluna torácica', 'Lombar', 'Core'],
     steps: [
       'Fique de quatro, mãos sob os ombros e joelhos sob o quadril.',
@@ -34,6 +35,7 @@ export const EXERCISES: Exercise[] = [
     name: 'Alongamento do flexor do quadril (meio ajoelhado)',
     category: 'mobilidade',
     equipment: ['sem-equipamento'],
+    condo: 'Chão (área livre)',
     muscles: ['Flexores do quadril', 'Quadríceps'],
     steps: [
       'Ajoelhe com um joelho no chão e o outro pé à frente, formando 90°.',
@@ -55,6 +57,7 @@ export const EXERCISES: Exercise[] = [
     name: 'Rotação torácica deitado (open book)',
     category: 'mobilidade',
     equipment: ['sem-equipamento'],
+    condo: 'Chão (área livre)',
     muscles: ['Coluna torácica', 'Peitoral', 'Escápulas'],
     steps: [
       'Deite de lado com joelhos dobrados a 90° e braços estendidos à frente, mãos juntas.',
@@ -76,6 +79,7 @@ export const EXERCISES: Exercise[] = [
     name: 'Wall slide (deslizar na parede)',
     category: 'mobilidade',
     equipment: ['sem-equipamento'],
+    condo: 'Qualquer parede livre',
     muscles: ['Escápulas', 'Trapézio inferior', 'Ombros'],
     steps: [
       'Encoste costas, cabeça e braços na parede, cotovelos a 90° (posição de "W").',
@@ -97,6 +101,7 @@ export const EXERCISES: Exercise[] = [
     name: 'Chin tuck (retração do queixo)',
     category: 'mobilidade',
     equipment: ['sem-equipamento'],
+    condo: 'Qualquer lugar',
     muscles: ['Flexores profundos do pescoço'],
     steps: [
       'Sentado ou em pé, olhe para a frente.',
@@ -114,6 +119,7 @@ export const EXERCISES: Exercise[] = [
     name: 'Alongamento de posterior com faixa (deitado)',
     category: 'mobilidade',
     equipment: ['sem-equipamento'],
+    condo: 'Chão, com uma toalha no lugar da faixa',
     muscles: ['Isquiotibiais', 'Panturrilha'],
     steps: [
       'Deite de costas, passe uma faixa ou toalha na sola de um pé.',
@@ -134,6 +140,7 @@ export const EXERCISES: Exercise[] = [
     name: 'Alongamento de peito na porta',
     category: 'mobilidade',
     equipment: ['sem-equipamento'],
+    condo: 'Batente da porta ou espaldar',
     muscles: ['Peitoral', 'Ombros'],
     steps: [
       'Apoie os antebraços no batente da porta, cotovelos na altura dos ombros.',
@@ -151,6 +158,7 @@ export const EXERCISES: Exercise[] = [
     name: 'Respiração diafragmática',
     category: 'respiracao',
     equipment: ['sem-equipamento'],
+    condo: 'Chão (área livre)',
     muscles: ['Diafragma', 'Core profundo'],
     steps: [
       'Deite de costas com joelhos dobrados, uma mão no peito e outra na barriga.',
@@ -171,6 +179,7 @@ export const EXERCISES: Exercise[] = [
     name: 'Leg press',
     category: 'forca',
     equipment: ['academia'],
+    condo: 'Leg press 45°',
     muscles: ['Quadríceps', 'Glúteos', 'Isquiotibiais'],
     steps: [
       'Sente e apoie os pés na plataforma na largura do quadril, joelhos alinhados com os pés.',
@@ -196,6 +205,7 @@ export const EXERCISES: Exercise[] = [
     name: 'Sentar e levantar do banco',
     category: 'forca',
     equipment: ['academia', 'casa'],
+    condo: 'Banco reto',
     muscles: ['Quadríceps', 'Glúteos'],
     steps: [
       'Fique em pé de costas para um banco ou cadeira, pés na largura do quadril.',
@@ -213,6 +223,7 @@ export const EXERCISES: Exercise[] = [
     name: 'Agachamento goblet',
     category: 'forca',
     equipment: ['academia', 'casa'],
+    condo: 'Halteres',
     muscles: ['Quadríceps', 'Glúteos', 'Core'],
     steps: [
       'Segure um halter na vertical junto ao peito, cotovelos para baixo.',
@@ -236,6 +247,7 @@ export const EXERCISES: Exercise[] = [
     name: 'Agachamento com barra',
     category: 'forca',
     equipment: ['academia'],
+    condo: 'Rack ou gaiola de agachamento + barra olímpica e anilhas',
     muscles: ['Quadríceps', 'Glúteos', 'Core'],
     steps: [
       'Barra apoiada nas costas (trapézio), pés na largura dos ombros.',
@@ -260,6 +272,7 @@ export const EXERCISES: Exercise[] = [
     name: 'Ponte de glúteo',
     category: 'forca',
     equipment: ['sem-equipamento'],
+    condo: 'Chão (área livre)',
     muscles: ['Glúteos', 'Isquiotibiais', 'Core'],
     steps: [
       'Deite de costas, joelhos dobrados, pés no chão na largura do quadril.',
@@ -277,6 +290,7 @@ export const EXERCISES: Exercise[] = [
     name: 'Ponte de glúteo com halter',
     category: 'forca',
     equipment: ['academia', 'casa'],
+    condo: 'Halteres, no chão',
     muscles: ['Glúteos', 'Isquiotibiais'],
     steps: [
       'Igual à ponte de glúteo, com um halter apoiado sobre o quadril (segure com as mãos).',
@@ -294,6 +308,7 @@ export const EXERCISES: Exercise[] = [
     name: 'Hip thrust no banco',
     category: 'forca',
     equipment: ['academia'],
+    condo: 'Banco reto + halter ou barra olímpica com anilhas',
     muscles: ['Glúteos', 'Isquiotibiais'],
     steps: [
       'Apoie as escápulas na beirada do banco, pés no chão, halter ou barra sobre o quadril.',
@@ -309,12 +324,13 @@ export const EXERCISES: Exercise[] = [
   },
   {
     id: 'terra-romeno',
-    name: 'Terra romeno (bastão ou halteres)',
+    name: 'Terra romeno (barra curta ou halteres)',
     category: 'forca',
     equipment: ['academia', 'casa'],
+    condo: 'Barra reta curta (no lugar do bastão) ou halteres',
     muscles: ['Isquiotibiais', 'Glúteos', 'Lombar'],
     steps: [
-      'Em pé, pés na largura do quadril, halteres (ou bastão) na frente das coxas.',
+      'Em pé, pés na largura do quadril, halteres (ou a barra reta curta) na frente das coxas.',
       'Leve o quadril para trás deslizando o peso rente às pernas, joelhos levemente dobrados.',
       'Desça até sentir alongar a posterior, com a coluna neutra.',
       'Suba apertando os glúteos.',
@@ -325,7 +341,7 @@ export const EXERCISES: Exercise[] = [
       'Afastar o peso do corpo',
     ],
     cautions: [
-      'Posterior direita: comece LEVE (bastão ou 4–6 kg) e com amplitude curta. Progrida só sem dor no dia seguinte.',
+      'Posterior direita: comece LEVE (barra curta sem anilhas ou halteres de 4–6 kg) e com amplitude curta. Progrida só sem dor no dia seguinte.',
       'Lombar: pare a descida antes de perder a curva neutra.',
     ],
     substitutes: ['ponte-gluteo-halter', 'terra-romeno-unilateral'],
@@ -338,6 +354,7 @@ export const EXERCISES: Exercise[] = [
     name: 'Terra romeno unilateral',
     category: 'forca',
     equipment: ['academia', 'casa'],
+    condo: 'Halteres',
     muscles: ['Isquiotibiais', 'Glúteos', 'Equilíbrio'],
     steps: [
       'Em pé sobre uma perna, halter leve na mão oposta.',
@@ -356,6 +373,7 @@ export const EXERCISES: Exercise[] = [
     name: 'Step-up em degrau',
     category: 'forca',
     equipment: ['academia', 'casa'],
+    condo: 'Degrau da escada do prédio (≈ 20 cm); 30–40 cm só com um banco dessa altura',
     muscles: ['Quadríceps', 'Glúteos'],
     steps: [
       'Coloque um pé inteiro no degrau (20 cm na Fase 1, 30–40 cm depois).',
@@ -378,6 +396,7 @@ export const EXERCISES: Exercise[] = [
     name: 'Afundo reverso',
     category: 'forca',
     equipment: ['academia', 'casa', 'sem-equipamento'],
+    condo: 'Halteres ou só o peso do corpo',
     muscles: ['Quadríceps', 'Glúteos'],
     steps: [
       'Em pé, dê um passo para trás e desça o joelho de trás em direção ao chão.',
@@ -400,6 +419,7 @@ export const EXERCISES: Exercise[] = [
     name: 'Elevação de panturrilha em degrau',
     category: 'forca',
     equipment: ['academia', 'casa'],
+    condo: 'Ponta dos pés sobre uma anilha ou degrau da escada; ou a panturrilha sentado',
     muscles: ['Panturrilhas'],
     steps: [
       'Ponta dos pés no degrau, calcanhares para fora, segurando em algo.',
@@ -418,6 +438,7 @@ export const EXERCISES: Exercise[] = [
     name: 'Saltos baixos em step',
     category: 'forca',
     equipment: ['academia'],
+    condo: 'Só se houver uma caixa baixa e estável (20–30 cm); senão, pule este',
     muscles: ['Glúteos', 'Quadríceps', 'Panturrilhas'],
     steps: [
       'Fique diante de um step baixo (20–30 cm).',
@@ -437,6 +458,7 @@ export const EXERCISES: Exercise[] = [
     name: 'Remada na máquina ou cabo (sentado)',
     category: 'forca',
     equipment: ['academia'],
+    condo: 'Remada baixa (ou puxador e remada conjugados)',
     muscles: ['Dorsais', 'Romboides', 'Bíceps'],
     steps: [
       'Sente com o tronco ereto, peito aberto, braços estendidos segurando o pegador.',
@@ -458,6 +480,7 @@ export const EXERCISES: Exercise[] = [
     name: 'Remada com elástico',
     category: 'forca',
     equipment: ['casa', 'sem-equipamento'],
+    condo: 'Não há elástico no condomínio: use a Remada baixa',
     muscles: ['Dorsais', 'Romboides'],
     steps: [
       'Prenda o elástico à frente na altura do peito (ou pise nele sentado).',
@@ -465,7 +488,7 @@ export const EXERCISES: Exercise[] = [
       'Volte devagar.',
     ],
     commonMistakes: ['Encolher os ombros', 'Elástico frouxo no início'],
-    cautions: ['Versão para o treino mini de quarta.'],
+    cautions: ['Versão para fazer em casa, se tiver elástico. No condomínio, use a remada baixa.'],
     substitutes: ['remada-maquina', 'remada-halter-banco'],
     media: { svgKeyframes: 'remada-elastico' },
     videoSearchUrl: yt('remada com elástico exercício'),
@@ -475,6 +498,7 @@ export const EXERCISES: Exercise[] = [
     name: 'Remada unilateral com halter no banco',
     category: 'forca',
     equipment: ['academia', 'casa'],
+    condo: 'Halter + banco reto',
     muscles: ['Dorsais', 'Romboides', 'Bíceps'],
     steps: [
       'Apoie joelho e mão no banco, coluna neutra, halter na outra mão.',
@@ -493,6 +517,7 @@ export const EXERCISES: Exercise[] = [
     name: 'Puxada no pulley',
     category: 'forca',
     equipment: ['academia'],
+    condo: 'Puxador alto',
     muscles: ['Dorsais', 'Bíceps', 'Escápulas'],
     steps: [
       'Sente, trave as coxas, pegada um pouco mais aberta que os ombros.',
@@ -513,6 +538,7 @@ export const EXERCISES: Exercise[] = [
     name: 'Flexão inclinada (banco ou parede)',
     category: 'forca',
     equipment: ['academia', 'casa', 'sem-equipamento'],
+    condo: 'Banco reto ou barra do Smith na altura do quadril',
     muscles: ['Peitoral', 'Tríceps', 'Ombros', 'Core'],
     steps: [
       'Mãos no banco (ou parede), um pouco mais abertas que os ombros, corpo reto.',
@@ -530,6 +556,7 @@ export const EXERCISES: Exercise[] = [
     name: 'Supino com halteres',
     category: 'forca',
     equipment: ['academia'],
+    condo: 'Halteres + banco reto (ou suporte de supino)',
     muscles: ['Peitoral', 'Tríceps', 'Ombros'],
     steps: [
       'Deitado no banco, halteres acima do peito, pés firmes no chão.',
@@ -552,6 +579,7 @@ export const EXERCISES: Exercise[] = [
     name: 'Desenvolvimento com halteres (sentado)',
     category: 'forca',
     equipment: ['academia'],
+    condo: 'Halteres + banco regulável com encosto',
     muscles: ['Ombros', 'Tríceps', 'Trapézio'],
     steps: [
       'Sentado com encosto, halteres na altura das orelhas, palmas à frente.',
@@ -572,6 +600,7 @@ export const EXERCISES: Exercise[] = [
     name: 'Dead bug',
     category: 'forca',
     equipment: ['sem-equipamento'],
+    condo: 'Chão (área livre)',
     muscles: ['Core profundo', 'Abdômen'],
     steps: [
       'Deite de costas, braços para o teto, quadris e joelhos a 90°.',
@@ -590,6 +619,7 @@ export const EXERCISES: Exercise[] = [
     name: 'Bird dog',
     category: 'forca',
     equipment: ['sem-equipamento'],
+    condo: 'Chão (área livre)',
     muscles: ['Core', 'Lombar', 'Glúteos'],
     steps: [
       'De quatro, mãos sob os ombros e joelhos sob o quadril.',
@@ -607,6 +637,7 @@ export const EXERCISES: Exercise[] = [
     name: 'Prancha',
     category: 'forca',
     equipment: ['sem-equipamento'],
+    condo: 'Chão (área livre)',
     muscles: ['Core', 'Ombros', 'Glúteos'],
     steps: [
       'Antebraços no chão, cotovelos sob os ombros, corpo em linha reta.',
@@ -624,6 +655,7 @@ export const EXERCISES: Exercise[] = [
     name: 'Prancha lateral',
     category: 'forca',
     equipment: ['sem-equipamento'],
+    condo: 'Chão (área livre)',
     muscles: ['Oblíquos', 'Quadrado lombar', 'Glúteo médio'],
     steps: [
       'Deite de lado, cotovelo sob o ombro, pés empilhados ou joelhos no chão (mais fácil).',
@@ -641,6 +673,7 @@ export const EXERCISES: Exercise[] = [
     name: 'Pallof press',
     category: 'forca',
     equipment: ['academia'],
+    condo: 'Crossover ou polia única regulável, na altura do peito',
     muscles: ['Core', 'Oblíquos'],
     steps: [
       'De lado para o cabo na altura do peito, segure o pegador com as duas mãos junto ao peito.',
@@ -659,6 +692,7 @@ export const EXERCISES: Exercise[] = [
     name: 'Farmer carry (caminhada com halteres)',
     category: 'forca',
     equipment: ['academia'],
+    condo: 'Halteres',
     muscles: ['Antebraços', 'Trapézio', 'Core', 'Postura'],
     steps: [
       'Segure um halter pesado em cada mão, ombros para trás e para baixo.',
@@ -679,6 +713,7 @@ export const EXERCISES: Exercise[] = [
     name: 'Bike ergométrica leve',
     category: 'corrida',
     equipment: ['bike'],
+    condo: 'Em casa, ou bicicleta ergométrica ou horizontal do condomínio',
     muscles: ['Pernas', 'Coração e pulmões'],
     steps: [
       'Ajuste o banco: joelho levemente dobrado (25–30°) com o pedal embaixo.',
@@ -699,6 +734,7 @@ export const EXERCISES: Exercise[] = [
     name: 'Caminhada rápida',
     category: 'corrida',
     equipment: ['esteira', 'sem-equipamento'],
+    condo: 'Esteira',
     muscles: ['Pernas', 'Coração e pulmões'],
     steps: [
       'Ritmo em que você fala frases curtas, mas não canta (≈ 6 km/h).',
@@ -716,6 +752,7 @@ export const EXERCISES: Exercise[] = [
     name: 'Corrida (trote)',
     category: 'corrida',
     equipment: ['esteira', 'sem-equipamento'],
+    condo: 'Esteira',
     muscles: ['Pernas', 'Coração e pulmões'],
     steps: [
       'Trote leve (7,5–8 km/h) em que dá para falar frases.',
@@ -740,6 +777,7 @@ export const EXERCISES: Exercise[] = [
     name: 'Tiros na esteira',
     category: 'corrida',
     equipment: ['esteira'],
+    condo: 'Esteira',
     muscles: ['Pernas', 'Coração e pulmões'],
     steps: [
       'Trote 10 minutos antes.',
@@ -760,6 +798,7 @@ export const EXERCISES: Exercise[] = [
     name: 'Drible parado',
     category: 'basquete',
     equipment: ['bola'],
+    condo: 'Quadra de basquete + sua bola',
     muscles: ['Coordenação', 'Antebraços'],
     steps: [
       'Joelhos levemente dobrados, olhar à frente (não para a bola).',
@@ -777,6 +816,7 @@ export const EXERCISES: Exercise[] = [
     name: 'Arremesso de perto (1–3 m)',
     category: 'basquete',
     equipment: ['bola'],
+    condo: 'Quadra de basquete + sua bola',
     muscles: ['Coordenação', 'Ombros', 'Pernas'],
     steps: [
       'Pés na largura dos ombros, bola na mão de arremesso, a outra de guia ao lado.',
@@ -794,6 +834,7 @@ export const EXERCISES: Exercise[] = [
     name: 'Drible andando (duas mãos)',
     category: 'basquete',
     equipment: ['bola'],
+    condo: 'Quadra de basquete + sua bola',
     muscles: ['Coordenação'],
     steps: [
       'Caminhe quicando a bola ao lado do corpo, cabeça erguida.',
@@ -810,6 +851,7 @@ export const EXERCISES: Exercise[] = [
     name: 'Bandeja andando (dois lados)',
     category: 'basquete',
     equipment: ['bola'],
+    condo: 'Quadra de basquete + sua bola',
     muscles: ['Coordenação', 'Pernas'],
     steps: [
       'Da direita: passo com o pé direito, passo com o esquerdo, suba o joelho direito e solte a bola na tabela.',
@@ -826,6 +868,7 @@ export const EXERCISES: Exercise[] = [
     name: 'Crossover',
     category: 'basquete',
     equipment: ['bola'],
+    condo: 'Quadra de basquete + sua bola',
     muscles: ['Coordenação'],
     steps: [
       'Drible baixo e passe a bola de uma mão à outra pela frente do corpo.',
@@ -842,6 +885,7 @@ export const EXERCISES: Exercise[] = [
     name: 'Arremessos em 5 posições',
     category: 'basquete',
     equipment: ['bola'],
+    condo: 'Quadra de basquete + sua bola',
     muscles: ['Coordenação', 'Ombros'],
     steps: [
       'Arremesse de 5 pontos ao redor do garrafão (dois cantos, duas diagonais, frente).',
@@ -858,6 +902,7 @@ export const EXERCISES: Exercise[] = [
     name: 'Bandeja em trote',
     category: 'basquete',
     equipment: ['bola'],
+    condo: 'Quadra de basquete + sua bola',
     muscles: ['Coordenação', 'Pernas'],
     steps: ['Igual à bandeja andando, agora em trote leve, com salto pequeno.'],
     commonMistakes: ['Saltar para a frente em vez de para cima'],
@@ -871,6 +916,7 @@ export const EXERCISES: Exercise[] = [
     name: 'Arremesso em movimento',
     category: 'basquete',
     equipment: ['bola'],
+    condo: 'Quadra de basquete + sua bola',
     muscles: ['Coordenação'],
     steps: ['Drible, pare em dois tempos e arremesse. Alterne lados e distâncias.'],
     commonMistakes: ['Parar desequilibrado'],
@@ -884,6 +930,7 @@ export const EXERCISES: Exercise[] = [
     name: 'Jogo de "21"',
     category: 'basquete',
     equipment: ['bola'],
+    condo: 'Quadra de basquete + sua bola',
     muscles: ['Coordenação', 'Condicionamento'],
     steps: [
       'Arremesso de fora vale 2, bandeja do rebote vale 1. Primeiro a 21 vence.',
@@ -900,6 +947,7 @@ export const EXERCISES: Exercise[] = [
     name: '1 contra 1 leve',
     category: 'basquete',
     equipment: ['bola'],
+    condo: 'Quadra de basquete + sua bola',
     muscles: ['Condicionamento', 'Coordenação'],
     steps: ['Jogo leve até 5 pontos, sem contato forte.'],
     commonMistakes: [],
@@ -913,6 +961,7 @@ export const EXERCISES: Exercise[] = [
     name: 'Rachão',
     category: 'basquete',
     equipment: ['bola'],
+    condo: 'Quadra de basquete + sua bola',
     muscles: ['Condicionamento'],
     steps: ['Jogo recreativo. Entre devagar e saia antes de ficar exausto.'],
     commonMistakes: [],

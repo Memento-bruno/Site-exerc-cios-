@@ -55,6 +55,7 @@ describe('plano de 24 semanas', () => {
     for (const e of EXERCISES) {
       expect(e.media.datasetFolder || e.media.svgKeyframes, `mídia de ${e.id}`).toBeTruthy();
       for (const s of e.substitutes) expect(EXERCISE_MAP[s], `${e.id} → ${s}`).toBeDefined();
+      expect(e.condo, `onde fazer ${e.id} no condomínio`).toBeTruthy();
       expect(e.videoSearchUrl).toMatch(/^https:\/\/www\.youtube\.com\/results/);
     }
   });

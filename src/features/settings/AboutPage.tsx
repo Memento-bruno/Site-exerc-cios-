@@ -6,7 +6,7 @@ export function AboutPage() {
       <h1 className="text-2xl font-bold">Sobre</h1>
       <section className="card p-4 text-sm text-slate-700 dark:text-slate-200">
         <p>
-          <strong>Rumo aos 5 km</strong> é um app pessoal de treino de 24 semanas: correr 5 km em
+          <strong>Fullsterkur</strong> é um app pessoal de treino de 24 semanas: correr 5 km em
           menos de 30 minutos, ganhar força, melhorar a postura e reduzir dores.
         </p>
         <p className="mt-2">
