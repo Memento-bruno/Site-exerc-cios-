@@ -3,7 +3,7 @@ B="#2F6BFF"; D="#1A3E9E"; W="#FFFFFF"; K="#0A0B0D"
 CX=100
 L_TH,L_SH=40,36; L_UA,L_FA=28,27
 HIP_DX,ANK_DX,ANK_Y=14,40,222
-SH_DX=35
+SH_DX=38
 def ik(ax,ay,bx,by,l1,l2,sign):
     dx,dy=bx-ax,by-ay; d=min(math.hypot(dx,dy),l1+l2-0.01)
     a=math.acos(max(-1,min(1,(l1*l1+d*d-l2*l2)/(2*l1*d))))
@@ -13,7 +13,7 @@ def sm(x): x=max(0,min(1,x)); return x*x*(3-2*x)
 def outback(x):
     x=max(0,min(1,x)); c=1.4; return 1+(c+1)*(x-1)**3+c*(x-1)**2
 def lerp(a,b,t): return a+(b-a)*t
-KEYS=[(0.00,186,0.68,195,-6),(0.10,186,0.68,195,-6),(0.36,176,0.86,158,8),(0.58,152,1.0,108,15),(0.68,162,1.0,120,15),(0.86,152,1.0,24,15),(1.0,152,1.0,24,15)]
+KEYS=[(0.00,186,0.68,191,-8),(0.10,186,0.68,191,-8),(0.36,176,0.86,156,8),(0.58,152,1.0,108,17),(0.68,162,1.0,120,17),(0.86,152,1.0,22,17),(1.0,152,1.0,22,17)]
 def pose(t):
     t=max(0,min(1,t))
     for i in range(len(KEYS)-1):
@@ -29,7 +29,7 @@ def pose(t):
         hx=CX+s*HIP_DX; ax=CX+s*ANK_DX
         kx,ky=ik(hx,hip,ax,ANK_Y,L_TH,L_SH,-s)
         P['hip'+side]=(hx,hip); P['knee'+side]=(kx,ky); P['ank'+side]=(ax,ANK_Y)
-        shx=CX+s*SH_DX; hand=(CX+s*23, sy+grip)
+        shx=CX+s*SH_DX; hand=(CX+s*26, sy+grip)
         e1=ik(shx,sh,hand[0],hand[1],L_UA,L_FA,s); e2=ik(shx,sh,hand[0],hand[1],L_UA,L_FA,-s)
         ex,ey=e1 if (e1[0]-CX)*s>=(e2[0]-CX)*s else e2
         P['sh'+side]=(shx,sh); P['elb'+side]=(ex,ey); P['hand'+side]=hand
@@ -43,20 +43,21 @@ def seg_tf(a,b):
 def seg_attr(a,b):
     ang=math.degrees(math.atan2(b[1]-a[1],b[0]-a[0]))
     return f'translate({a[0]:.1f} {a[1]:.1f}) rotate({ang:.1f})'
-TORSO=("M-12 -74 L12 -74 L34 -66 L39 -58 L34 -36 L28 -14 L30 0 L30 12 L8 22 L0 14 L-8 22 L-30 12 L-30 0 L-28 -14 L-34 -36 L-39 -58 L-34 -66 Z")
+TORSO=("M-10 -80 L10 -80 L38 -68 L43 -58 L36 -36 L28 -14 L30 0 L30 12 L8 22 L0 14 L-8 22 L-30 12 L-30 0 L-28 -14 L-36 -36 L-43 -58 L-38 -68 Z")
 def parts(fig=W,stone=B,shade=D,line=K,glint=W,uid='a',detail=True):
     """returns dict name-> (svg inner drawn at origin)"""
     p={}
-    p['thigh']=limb(L_TH,15,11.5,fig); p['shin']=limb(L_SH,11.5,7.5,fig)
-    p['ua']=limb(L_UA,14,9.5,fig); p['fa']=limb(L_FA,9.5,7,fig)+f'<circle cx="{L_FA+2}" r="8" fill="{fig}"></circle>'
-    cuts=(f'<path d="M-22 -40 L-6 -34 L0 -38 L6 -34 L22 -40" fill="none" stroke="{line}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>' if detail else '')
+    p['thigh']=limb(L_TH,15,12.5,fig); p['shin']=limb(L_SH,12.5,8,fig)
+    p['ua']=limb(L_UA,16.5,10.5,fig); p['fa']=limb(L_FA,10.5,7.5,fig)+f'<circle cx="{L_FA+2}" r="8" fill="{fig}"></circle>'
+    cuts=(f'<path d="M-26 -42 L-7 -35 L0 -40 L7 -35 L26 -42" fill="none" stroke="{line}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>' if detail else '')
     p['torso']=(f'<path d="{TORSO}" fill="{fig}"></path>'
        f'{cuts}<polygon fill="{stone}" points="-28,-14 28,-14 30,0 -30,0"></polygon>'
        +(f'<rect x="-6" y="-12" width="12" height="10" rx="1" fill="none" stroke="{line}" stroke-width="2.4"></rect>' if detail else ''))
-    p['head']=f'<path d="M0 -32 C9 -32 12 -26 12 -19 L11 -13 L6 -4 L0 0 L-6 -4 L-11 -13 L-12 -19 C-12 -26 -9 -32 0 -32 Z" fill="{fig}" stroke="{line}" stroke-width="{2.5 if detail else 0}"></path>'
-    p['stone']=(f'<circle r="27" fill="{stone}" stroke="{line}" stroke-width="4"></circle>'
-       f'<clipPath id="sc{uid}"><circle r="27"></circle></clipPath><g clip-path="url(#sc{uid})"><circle cx="12" cy="11" r="27" fill="{shade}"></circle><circle r="20.5" fill="{stone}"></circle></g>'
-       f'<path d="M-17 -8 A19 19 0 0 1 -4 -19" fill="none" stroke="{glint}" stroke-width="4" stroke-linecap="round"></path>')
+    p['head']=f'<path d="M0 -34 C9 -34 12 -28 12 -21 L12 -13 L7 -2 L0 6 L-7 -2 L-12 -13 L-12 -21 C-12 -28 -9 -34 0 -34 Z" fill="{fig}" stroke="{line}" stroke-width="{2.5 if detail else 0}"></path>'
+    p['stone']=(f'<circle r="31" fill="{stone}" stroke="{line}" stroke-width="4"></circle>'
+       f'<clipPath id="sc{uid}"><circle r="31"></circle></clipPath><g clip-path="url(#sc{uid})"><circle cx="13" cy="12" r="31" fill="{shade}"></circle><circle r="24" fill="{stone}"></circle>'
+       +(f'<path d="M-6 -31 L-2 -18 L-9 -8 L-4 2 M-2 -18 L7 -12" fill="none" stroke="{shade}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>' if detail else '')+f'</g>'
+       f'<path d="M-21 -9 A23 23 0 0 1 -6 -22" fill="none" stroke="{glint}" stroke-width="4" stroke-linecap="round"></path>')
     p['foot']=lambda s: f'<path d="M{-8*s} -6 L{16*s} -2 Q{22*s} 0 {22*s} 6 L{22*s} 10 L{-10*s} 10 Z" fill="{fig}"></path>'
     return p
 ORDER=['thighl','thighr','shinl','shinr','torso','head','ual','uar','stone','fal','far']

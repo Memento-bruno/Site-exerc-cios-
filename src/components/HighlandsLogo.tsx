@@ -48,6 +48,15 @@ export function HighlandsLogo({
         <path d="M56 18 L42 14" />
         <path d="M144 18 L158 14" />
       </g>
+      <circle
+        className="hl-rg-shock"
+        cx="100"
+        cy="22"
+        r="34"
+        fill="none"
+        stroke="#FFFFFF"
+        strokeWidth="3"
+      />
       <g transform="translate(60 222)">
         <path d="M8 -6 L-16 -2 Q-22 0 -22 6 L-22 10 L10 10 Z" fill="#FFFFFF" />
       </g>
@@ -56,31 +65,31 @@ export function HighlandsLogo({
       </g>
       <g className="hl-rg-thighl" transform="translate(86.0 152.0) rotate(120.5)">
         <circle r="15" fill="#FFFFFF" />
-        <circle cx="40" r="11.5" fill="#FFFFFF" />
-        <polygon fill="#FFFFFF" points="0,-15 40,-11.5 40,11.5 0,15" />
+        <circle cx="40" r="12.5" fill="#FFFFFF" />
+        <polygon fill="#FFFFFF" points="0,-15 40,-12.5 40,12.5 0,15" />
       </g>
       <g className="hl-rg-thighr" transform="translate(114.0 152.0) rotate(59.5)">
         <circle r="15" fill="#FFFFFF" />
-        <circle cx="40" r="11.5" fill="#FFFFFF" />
-        <polygon fill="#FFFFFF" points="0,-15 40,-11.5 40,11.5 0,15" />
+        <circle cx="40" r="12.5" fill="#FFFFFF" />
+        <polygon fill="#FFFFFF" points="0,-15 40,-12.5 40,12.5 0,15" />
       </g>
       <g className="hl-rg-shinl" transform="translate(65.7 186.4) rotate(99.1)">
-        <circle r="11.5" fill="#FFFFFF" />
-        <circle cx="36" r="7.5" fill="#FFFFFF" />
-        <polygon fill="#FFFFFF" points="0,-11.5 36,-7.5 36,7.5 0,11.5" />
+        <circle r="12.5" fill="#FFFFFF" />
+        <circle cx="36" r="8" fill="#FFFFFF" />
+        <polygon fill="#FFFFFF" points="0,-12.5 36,-8 36,8 0,12.5" />
       </g>
       <g className="hl-rg-shinr" transform="translate(134.3 186.4) rotate(80.9)">
-        <circle r="11.5" fill="#FFFFFF" />
-        <circle cx="36" r="7.5" fill="#FFFFFF" />
-        <polygon fill="#FFFFFF" points="0,-11.5 36,-7.5 36,7.5 0,11.5" />
+        <circle r="12.5" fill="#FFFFFF" />
+        <circle cx="36" r="8" fill="#FFFFFF" />
+        <polygon fill="#FFFFFF" points="0,-12.5 36,-8 36,8 0,12.5" />
       </g>
       <g className="hl-rg-torso" transform="translate(100 152.0) scale(1 1.000)">
         <path
-          d="M-12 -74 L12 -74 L34 -66 L39 -58 L34 -36 L28 -14 L30 0 L30 12 L8 22 L0 14 L-8 22 L-30 12 L-30 0 L-28 -14 L-34 -36 L-39 -58 L-34 -66 Z"
+          d="M-10 -80 L10 -80 L38 -68 L43 -58 L36 -36 L28 -14 L30 0 L30 12 L8 22 L0 14 L-8 22 L-30 12 L-30 0 L-28 -14 L-36 -36 L-43 -58 L-38 -68 Z"
           fill="#FFFFFF"
         />
         <path
-          d="M-22 -40 L-6 -34 L0 -38 L6 -34 L22 -40"
+          d="M-26 -42 L-7 -35 L0 -40 L7 -35 L26 -42"
           fill="none"
           stroke="#0A0B0D"
           strokeWidth="3"
@@ -101,49 +110,57 @@ export function HighlandsLogo({
       </g>
       <g className="hl-rg-head" transform="translate(100 92.0)">
         <path
-          d="M0 -32 C9 -32 12 -26 12 -19 L11 -13 L6 -4 L0 0 L-6 -4 L-11 -13 L-12 -19 C-12 -26 -9 -32 0 -32 Z"
+          d="M0 -34 C9 -34 12 -28 12 -21 L12 -13 L7 -2 L0 6 L-7 -2 L-12 -13 L-12 -21 C-12 -28 -9 -34 0 -34 Z"
           fill="#FFFFFF"
           stroke="#0A0B0D"
           strokeWidth="2.5"
         />
       </g>
-      <g className="hl-rg-ual" transform="translate(65.0 92.0) rotate(-86.0)">
-        <circle r="14" fill="#FFFFFF" />
-        <circle cx="28" r="9.5" fill="#FFFFFF" />
-        <polygon fill="#FFFFFF" points="0,-14 28,-9.5 28,9.5 0,14" />
+      <g className="hl-rg-ual" transform="translate(62.0 92.0) rotate(-86.0)">
+        <circle r="16.5" fill="#FFFFFF" />
+        <circle cx="28" r="10.5" fill="#FFFFFF" />
+        <polygon fill="#FFFFFF" points="0,-16.5 28,-10.5 28,10.5 0,16.5" />
       </g>
-      <g className="hl-rg-uar" transform="translate(135.0 92.0) rotate(-94.0)">
-        <circle r="14" fill="#FFFFFF" />
-        <circle cx="28" r="9.5" fill="#FFFFFF" />
-        <polygon fill="#FFFFFF" points="0,-14 28,-9.5 28,9.5 0,14" />
+      <g className="hl-rg-uar" transform="translate(138.0 92.0) rotate(-94.0)">
+        <circle r="16.5" fill="#FFFFFF" />
+        <circle cx="28" r="10.5" fill="#FFFFFF" />
+        <polygon fill="#FFFFFF" points="0,-16.5 28,-10.5 28,10.5 0,16.5" />
       </g>
-      <g className="hl-rg-stone" transform="translate(100 24.0)">
-        <circle r="27" fill="#2F6BFF" stroke="#0A0B0D" strokeWidth="4" />
+      <g className="hl-rg-stone" transform="translate(100 22.0)">
+        <circle r="31" fill="#2F6BFF" stroke="#0A0B0D" strokeWidth="4" />
         <clipPath id="hl-stone-clip">
-          <circle r="27" />
+          <circle r="31" />
         </clipPath>
         <g clipPath="url(#hl-stone-clip)">
-          <circle cx="12" cy="11" r="27" fill="#1A3E9E" />
-          <circle r="20.5" fill="#2F6BFF" />
+          <circle cx="13" cy="12" r="31" fill="#1A3E9E" />
+          <circle r="24" fill="#2F6BFF" />
+          <path
+            d="M-6 -31 L-2 -18 L-9 -8 L-4 2 M-2 -18 L7 -12"
+            fill="none"
+            stroke="#1A3E9E"
+            strokeWidth="2.2"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          />
         </g>
         <path
-          d="M-17 -8 A19 19 0 0 1 -4 -19"
+          d="M-21 -9 A23 23 0 0 1 -6 -22"
           fill="none"
           stroke="#FFFFFF"
           strokeWidth="4"
           strokeLinecap="round"
         />
       </g>
-      <g className="hl-rg-fal" transform="translate(67.0 64.1) rotate(-68.2)">
-        <circle r="9.5" fill="#FFFFFF" />
-        <circle cx="27" r="7" fill="#FFFFFF" />
-        <polygon fill="#FFFFFF" points="0,-9.5 27,-7 27,7 0,9.5" />
+      <g className="hl-rg-fal" transform="translate(64.0 64.1) rotate(-68.2)">
+        <circle r="10.5" fill="#FFFFFF" />
+        <circle cx="27" r="7.5" fill="#FFFFFF" />
+        <polygon fill="#FFFFFF" points="0,-10.5 27,-7.5 27,7.5 0,10.5" />
         <circle cx="29" r="8" fill="#FFFFFF" />
       </g>
-      <g className="hl-rg-far" transform="translate(133.0 64.1) rotate(-111.8)">
-        <circle r="9.5" fill="#FFFFFF" />
-        <circle cx="27" r="7" fill="#FFFFFF" />
-        <polygon fill="#FFFFFF" points="0,-9.5 27,-7 27,7 0,9.5" />
+      <g className="hl-rg-far" transform="translate(136.0 64.1) rotate(-111.8)">
+        <circle r="10.5" fill="#FFFFFF" />
+        <circle cx="27" r="7.5" fill="#FFFFFF" />
+        <polygon fill="#FFFFFF" points="0,-10.5 27,-7.5 27,7.5 0,10.5" />
         <circle cx="29" r="8" fill="#FFFFFF" />
       </g>
     </svg>
