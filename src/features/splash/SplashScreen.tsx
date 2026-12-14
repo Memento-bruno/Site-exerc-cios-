@@ -35,7 +35,7 @@ export function SplashScreen({ onEnter }: Props) {
         aria-label="Highlands. Toque para abrir o app"
         onClick={() => setLeaving(true)}
       >
-        <HighlandsLogo animated size="min(44vw, 13rem)" className="hl-splash__logo" />
+        <HighlandsLogo animated size="min(64vw, 18rem)" className="hl-splash__logo" />
         <span className="hl-splash__wordmark" aria-hidden="true">
           HIGHLANDS
         </span>
