@@ -4,6 +4,16 @@ export type Category = 'forca' | 'mobilidade' | 'corrida' | 'basquete' | 'respir
 
 export type Equipment = 'academia' | 'casa' | 'bike' | 'esteira' | 'bola' | 'sem-equipamento';
 
+/** Rótulos exibidos. "academia" é a academia do condomínio. */
+export const EQUIPMENT_LABELS: Record<Equipment, string> = {
+  academia: 'Condomínio',
+  casa: 'Casa',
+  bike: 'Bike',
+  esteira: 'Esteira',
+  bola: 'Bola',
+  'sem-equipamento': 'Sem equipamento',
+};
+
 export type PainRegion =
   'posterior-direita' | 'lombar' | 'escapulas' | 'costela' | 'pescoco' | 'punhos' | 'joelho';
 
@@ -31,6 +41,8 @@ export interface Exercise {
   name: string;
   category: Category;
   equipment: Equipment[];
+  /** Aparelho exato da academia do condomínio (ou onde fazer). Ver condo-gym.ts. */
+  condo?: string;
   muscles: string[];
   steps: string[];
   commonMistakes: string[];

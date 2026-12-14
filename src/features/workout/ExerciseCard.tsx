@@ -65,6 +65,9 @@ export function ExerciseCard({ index, refSpec, log, onChange, onSetDone }: Props
             {refSpec.optional ? ' · opcional' : ''}
           </p>
           {refSpec.note && <p className="text-xs text-slate-500">{refSpec.note}</p>}
+          {exercise.condo && (
+            <p className="text-xs text-slate-500">No condomínio: {exercise.condo}</p>
+          )}
           {log.replacedId && (
             <p className="text-xs text-brand-600 dark:text-brand-400">Substitui: {original.name}</p>
           )}

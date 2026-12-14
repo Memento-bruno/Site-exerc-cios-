@@ -1,6 +1,6 @@
 # Cobertura de mídia dos exercícios
 
-Gerado por `npm run media-report` em 2026-11-09.
+Gerado por `npm run media-report` em 2026-12-14.
 
 - Fotos do dataset (free-exercise-db, domínio público): **31**
 - Animação SVG (boneco): **18**
@@ -26,7 +26,7 @@ Para usar um vídeo seu, coloque `demo.mp4` (ou `demo.webm`) em `public/media/ex
 | Ponte de glúteo | `ponte-gluteo` | forca | dataset (Butt_Lift_Bridge) |
 | Ponte de glúteo com halter | `ponte-gluteo-halter` | forca | dataset (Barbell_Glute_Bridge) |
 | Hip thrust no banco | `hip-thrust-banco` | forca | dataset (Barbell_Hip_Thrust) |
-| Terra romeno (bastão ou halteres) | `terra-romeno` | forca | dataset (Stiff-Legged_Dumbbell_Deadlift) |
+| Terra romeno (barra curta ou halteres) | `terra-romeno` | forca | dataset (Stiff-Legged_Dumbbell_Deadlift) |
 | Terra romeno unilateral | `terra-romeno-unilateral` | forca | SVG (terra-romeno-unilateral) |
 | Step-up em degrau | `step-up` | forca | dataset (Dumbbell_Step_Ups) |
 | Afundo reverso | `afundo-reverso` | forca | dataset (Dumbbell_Rear_Lunge) |
