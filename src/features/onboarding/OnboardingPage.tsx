@@ -55,7 +55,7 @@ function OnboardingForm({ initial }: { initial: Settings }) {
           <Icon name="run" className="size-7" />
         </span>
         <div>
-          <h1 className="text-2xl font-bold">Rumo aos 5 km</h1>
+          <h1 className="text-2xl font-bold">Fullsterkur</h1>
           <p className="text-sm text-slate-500">24 semanas, um passo por dia.</p>
         </div>
       </div>
