@@ -117,3 +117,95 @@ body {
 .badge {
   @apply inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-semibold;
 }
+
+/* ---------- Tela de início Highlands ---------- */
+.hl-splash {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: #0b2e6b;
+  color: #ffffff;
+  animation: hl-fade-in 400ms ease-out both;
+  transition: opacity 350ms ease-in;
+}
+.hl-splash--leaving {
+  opacity: 0;
+}
+.hl-splash__button {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.75rem;
+  padding: calc(2rem + var(--safe-top)) 1.5rem calc(2rem + var(--safe-bottom));
+  background: transparent;
+  color: inherit;
+  border: 0;
+  cursor: pointer;
+}
+.hl-splash__button:focus-visible {
+  /* O botão ocupa a tela toda e recebe foco ao abrir: sem moldura. */
+  outline: none;
+}
+.hl-splash__wordmark {
+  font-weight: 900;
+  font-size: clamp(1.25rem, 6vw, 2rem);
+  letter-spacing: 0.32em;
+  padding-left: 0.32em;
+  animation: hl-rise 700ms 500ms ease-out both;
+}
+.hl-splash__hint {
+  margin-top: 2rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #c9d8f2;
+  animation:
+    hl-rise 600ms 1100ms ease-out both,
+    hl-pulse 2.4s 1.8s ease-in-out infinite;
+}
+@keyframes hl-fade-in {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes hl-rise {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+}
+@keyframes hl-pulse {
+  50% {
+    opacity: 0.45;
+  }
+}
+
+/* Runa: colunas caem, barra (azul-claro) trava o símbolo */
+.hl-runa-col {
+  transform-box: fill-box;
+  animation: hl-runa-drop 700ms cubic-bezier(0.3, 1.4, 0.5, 1) both;
+}
+.hl-runa-col--late {
+  animation-delay: 150ms;
+}
+.hl-runa-bar {
+  fill: #7fb2ff;
+  transform-box: fill-box;
+  animation: hl-runa-slide 450ms 650ms ease-out both;
+}
+@keyframes hl-runa-drop {
+  from {
+    transform: translateY(-60px);
+    opacity: 0;
+  }
+}
+@keyframes hl-runa-slide {
+  from {
+    transform: translateX(-30px);
+    opacity: 0;
+  }
+}
