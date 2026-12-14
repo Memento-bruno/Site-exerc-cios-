@@ -2,6 +2,7 @@ import { Link, useNavigate, useParams } from 'react-router-dom';
 import { ExerciseAnimation } from '@/components/ExerciseAnimation';
 import { Icon } from '@/components/Icon';
 import { EXERCISE_MAP } from '@/data/exercises';
+import { EQUIPMENT_LABELS } from '@/data/types';
 import { useAllSessions } from '@/db/hooks';
 import { mediaSourceFor } from '@/lib/media';
 
@@ -57,10 +58,15 @@ export function ExercisePage() {
         <span className="badge bg-slate-100 capitalize dark:bg-slate-800">{ex.category}</span>
         {ex.equipment.map((e) => (
           <span key={e} className="badge bg-slate-100 dark:bg-slate-800">
-            {e.replace('-', ' ')}
+            {EQUIPMENT_LABELS[e]}
           </span>
         ))}
       </div>
+      {ex.condo && (
+        <p className="text-sm text-slate-600 dark:text-slate-300">
+          <span className="font-semibold">No condomínio:</span> {ex.condo}
+        </p>
+      )}
 
       {ex.cautions.length > 0 && (
         <section className="rounded-xl bg-amber-50 p-4 text-sm text-amber-900 dark:bg-amber-950/40 dark:text-amber-100">

@@ -3,7 +3,8 @@ import { Link, useSearchParams } from 'react-router-dom';
 import { ExerciseAnimation } from '@/components/ExerciseAnimation';
 import { Icon } from '@/components/Icon';
 import { EXERCISES } from '@/data/exercises';
-import type { Category, Equipment } from '@/data/types';
+import { CONDO_GYM } from '@/data/condo-gym';
+import { EQUIPMENT_LABELS, type Category, type Equipment } from '@/data/types';
 
 const CATEGORIES: { id: Category | 'todos'; label: string }[] = [
   { id: 'todos', label: 'Todos' },
@@ -15,12 +16,10 @@ const CATEGORIES: { id: Category | 'todos'; label: string }[] = [
 ];
 const EQUIPMENT: { id: Equipment | 'todos'; label: string }[] = [
   { id: 'todos', label: 'Qualquer lugar' },
-  { id: 'academia', label: 'Academia' },
-  { id: 'casa', label: 'Casa' },
-  { id: 'bike', label: 'Bike' },
-  { id: 'esteira', label: 'Esteira' },
-  { id: 'bola', label: 'Bola' },
-  { id: 'sem-equipamento', label: 'Sem equipamento' },
+  ...(Object.keys(EQUIPMENT_LABELS) as Equipment[]).map((id) => ({
+    id,
+    label: EQUIPMENT_LABELS[id],
+  })),
 ];
 
 function normalize(s: string) {
@@ -93,6 +92,17 @@ export function LibraryPage() {
           </button>
         ))}
       </div>
+      <details className="card p-3 text-sm">
+        <summary className="cursor-pointer font-semibold">Equipamentos do condomínio</summary>
+        <div className="mt-2 space-y-2">
+          {CONDO_GYM.map((g) => (
+            <div key={g.title}>
+              <p className="text-xs font-bold uppercase text-slate-500">{g.title}</p>
+              <p className="text-slate-700 dark:text-slate-200">{g.items.join(' · ')}</p>
+            </div>
+          ))}
+        </div>
+      </details>
       <p className="text-xs text-slate-500">{list.length} exercícios</p>
       <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2">
         {list.map((e) => (
