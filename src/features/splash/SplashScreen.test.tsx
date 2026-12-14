@@ -8,7 +8,7 @@ describe('SplashScreen', () => {
     const onEnter = vi.fn();
     render(<SplashScreen onEnter={onEnter} />);
 
-    expect(screen.getByRole('img', { name: 'Highlands' })).toBeInTheDocument();
+    expect(screen.getByRole('img', { name: 'Fullsterkur' })).toBeInTheDocument();
     const button = screen.getByRole('button', { name: /toque para abrir o app/i });
     expect(button).toHaveFocus();
 

@@ -13,7 +13,7 @@ export function TopBar() {
         <span className="grid size-8 place-items-center rounded-lg bg-brand-500 text-white">
           <Icon name="run" className="size-5" />
         </span>
-        <span>Rumo aos 5 km</span>
+        <span>Fullsterkur</span>
       </Link>
       <Link
         to={onSettings ? '/' : '/config'}

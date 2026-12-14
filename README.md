@@ -1,4 +1,4 @@
-# Rumo aos 5 km
+# Fullsterkur
 
 Web app de treino pessoal em português do Brasil: um plano de **24 semanas** para correr **5 km em menos de 30 minutos**, ganhar músculo, melhorar a postura, liberar os movimentos, reduzir as dores e chegar aos 77 kg.
 

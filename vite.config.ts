@@ -13,8 +13,8 @@ export default defineConfig({
       registerType: 'prompt',
       includeAssets: ['icons/*.svg', 'icons/*.png'],
       manifest: {
-        name: 'Rumo aos 5 km',
-        short_name: 'Rumo 5 km',
+        name: 'Fullsterkur',
+        short_name: 'Fullsterkur',
         description:
           'Plano de 24 semanas: correr 5 km em menos de 30 min, ganhar força e reduzir dores.',
         lang: 'pt-BR',
