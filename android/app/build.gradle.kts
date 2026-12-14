@@ -13,11 +13,26 @@ android {
         // Health Connect exige Android 9 (API 28) ou superior.
         minSdk = 28
         targetSdk = 35
-        versionCode = 1
-        versionName = "0.1.0"
+        // Cada build do CI ganha um número maior, para o Android aceitar a atualização.
+        versionCode = (System.getenv("GITHUB_RUN_NUMBER")?.toIntOrNull() ?: 1) + 1
+        versionName = "0.2.0"
+    }
+
+    // Chave fixa e pública só para os APKs de teste: com ela, cada versão nova
+    // instala por cima da anterior sem precisar desinstalar.
+    signingConfigs {
+        create("teste") {
+            storeFile = file("teste.keystore")
+            storePassword = "fullsterkur-teste"
+            keyAlias = "fullsterkur"
+            keyPassword = "fullsterkur-teste"
+        }
     }
 
     buildTypes {
+        debug {
+            signingConfig = signingConfigs.getByName("teste")
+        }
         release {
             isMinifyEnabled = false
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
@@ -47,6 +62,7 @@ dependencies {
     implementation(libs.androidx.ui.tooling.preview)
     implementation(libs.androidx.material3)
     implementation(libs.androidx.material.icons.extended)
+    implementation(libs.health.connect)
     debugImplementation(libs.androidx.ui.tooling)
 
     testImplementation(libs.junit)

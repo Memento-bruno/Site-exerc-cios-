@@ -1,5 +1,6 @@
 package br.com.rumoaos5km.ui.settings
 
+import android.content.Intent
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
@@ -23,6 +24,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
+import androidx.health.connect.client.HealthConnectClient
 import br.com.rumoaos5km.ui.components.Section
 import br.com.rumoaos5km.ui.components.SectionRow
 
@@ -41,9 +43,16 @@ fun SettingsScreen() {
         Text("Configurações", style = MaterialTheme.typography.headlineMedium, fontWeight = FontWeight.Bold)
 
         Section("Conexões") {
-            SectionRow(Icons.Filled.Favorite, "Health Connect", "Não conectado · próxima etapa")
-            SectionRow(Icons.Filled.Watch, "Samsung Galaxy Ring", "Passos, calorias, sono e frequência cardíaca via Samsung Health")
-            SectionRow(Icons.Filled.MonitorWeight, "Balança", "Peso e gordura corporal via Samsung Health")
+            SectionRow(
+                Icons.Filled.Favorite, "Health Connect", "Ver e mudar o que o app pode ler",
+                onClick = {
+                    runCatching {
+                        context.startActivity(Intent(HealthConnectClient.ACTION_HEALTH_CONNECT_SETTINGS))
+                    }
+                },
+            )
+            SectionRow(Icons.Filled.Watch, "Samsung Galaxy Ring", "Passos, calorias, sono, frequência cardíaca e oxigênio via Samsung Health")
+            SectionRow(Icons.Filled.MonitorWeight, "Mi Body Composition Scale 2", "Leitura direta pelo Bluetooth · próxima etapa")
         }
 
         Section("Metas do dia") {
@@ -57,11 +66,11 @@ fun SettingsScreen() {
 
         Section("Preferências") {
             SectionRow(Icons.Filled.Notifications, "Lembretes", "Mobilidade, sono e pesagem")
-            SectionRow(Icons.Filled.DarkMode, "Tema", "Segue o sistema")
+            SectionRow(Icons.Filled.DarkMode, "Tema", "Preto, azul e branco")
         }
 
         Section("Sobre") {
-            SectionRow(Icons.Filled.Info, "Rumo aos 5 km", "Versão $version")
+            SectionRow(Icons.Filled.Info, "Fullsterkur", "Versão $version")
         }
     }
 }
