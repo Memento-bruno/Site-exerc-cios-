@@ -18,9 +18,15 @@ import androidx.health.connect.client.records.SleepSessionRecord
 import androidx.health.connect.client.records.StepsRecord
 import androidx.health.connect.client.records.TotalCaloriesBurnedRecord
 import androidx.health.connect.client.records.WeightRecord
+import androidx.health.connect.client.records.metadata.Device
+import androidx.health.connect.client.records.metadata.Metadata
 import androidx.health.connect.client.request.AggregateRequest
 import androidx.health.connect.client.request.ReadRecordsRequest
 import androidx.health.connect.client.time.TimeRangeFilter
+import androidx.health.connect.client.units.Mass
+import androidx.health.connect.client.units.Percentage
+import androidx.health.connect.client.units.Power
+import br.com.rumoaos5km.data.scale.Composition
 import java.time.Instant
 import java.time.LocalDate
 import java.time.ZoneId
@@ -55,6 +61,16 @@ class HealthConnectRepository(private val context: Context) : HealthRepository {
 
         /** Permissões de leitura pedidas ao usuário (as mesmas declaradas no manifesto). */
         val readPermissions: Set<String> = recordTypes.map { HealthPermission.getReadPermission(it) }.toSet()
+
+        /** Permissões de escrita, para salvar as pesagens lidas da balança pelo Bluetooth. */
+        val writePermissions: Set<String> = listOf(
+            WeightRecord::class,
+            BodyFatRecord::class,
+            LeanBodyMassRecord::class,
+            BoneMassRecord::class,
+            BodyWaterMassRecord::class,
+            BasalMetabolicRateRecord::class,
+        ).map { HealthPermission.getWritePermission(it) }.toSet()
 
         fun sdkStatus(context: Context): HealthStatus =
             when (HealthConnectClient.getSdkStatus(context, PROVIDER)) {
@@ -134,6 +150,34 @@ class HealthConnectRepository(private val context: Context) : HealthRepository {
             ringSources = sources,
             fetchedAt = now,
         )
+    }
+
+    suspend fun hasWritePermissions(): Boolean =
+        runCatching { client.permissionController.getGrantedPermissions().containsAll(writePermissions) }.getOrDefault(false)
+
+    /**
+     * Salva uma pesagem no Health Connect (e daí no Samsung Health).
+     * `id` vem do relógio da balança: a mesma pesagem salva duas vezes só é atualizada.
+     */
+    suspend fun saveWeighing(time: Instant, kg: Double, comp: Composition?, id: String) {
+        val offset = zone.rules.getOffset(time)
+        val device = Device(type = Device.TYPE_SCALE, manufacturer = "Xiaomi", model = "Mi Body Composition Scale 2")
+        fun meta(kind: String) = Metadata.autoRecorded(device = device, clientRecordId = "miscale2-$kind-$id")
+        val records = mutableListOf<Record>(
+            WeightRecord(time = time, zoneOffset = offset, weight = Mass.kilograms(kg), metadata = meta("peso")),
+        )
+        if (comp != null) {
+            records += BodyFatRecord(time = time, zoneOffset = offset, percentage = Percentage(comp.bodyFatPct), metadata = meta("gordura"))
+            records += LeanBodyMassRecord(time = time, zoneOffset = offset, mass = Mass.kilograms(comp.leanKg), metadata = meta("magra"))
+            records += BoneMassRecord(time = time, zoneOffset = offset, mass = Mass.kilograms(comp.boneKg), metadata = meta("ossos"))
+            records += BodyWaterMassRecord(
+                time = time, zoneOffset = offset, mass = Mass.kilograms(comp.waterPct / 100 * kg), metadata = meta("agua"),
+            )
+            records += BasalMetabolicRateRecord(
+                time = time, zoneOffset = offset, basalMetabolicRate = Power.kilocaloriesPerDay(comp.bmrKcal), metadata = meta("tmb"),
+            )
+        }
+        client.insertRecords(records)
     }
 
     private suspend fun readLastNight(today: LocalDate, now: Instant): SleepNight? {

@@ -157,7 +157,7 @@ object Format {
         "com.huami.watch.hmwatchmanager" -> "Zepp"
         "com.mi.health" -> "Mi Fitness"
         "com.google.android.apps.fitness" -> "Google Fit"
-        "br.com.rumoaos5km" -> "Fullsterkur"
+        "br.com.rumoaos5km" -> "Balança (Bluetooth)"
         else -> packageName
     }
 }

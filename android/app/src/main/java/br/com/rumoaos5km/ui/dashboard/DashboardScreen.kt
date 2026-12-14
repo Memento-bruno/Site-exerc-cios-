@@ -69,6 +69,7 @@ import br.com.rumoaos5km.data.health.HealthStatus
 import br.com.rumoaos5km.data.health.HealthSummary
 import br.com.rumoaos5km.data.health.SleepNight
 import br.com.rumoaos5km.data.health.WeightPoint
+import br.com.rumoaos5km.data.scale.LastWeighingStore
 import br.com.rumoaos5km.ui.components.StatCard
 import br.com.rumoaos5km.ui.theme.Burned
 import br.com.rumoaos5km.ui.theme.Heart
@@ -96,6 +97,7 @@ private data class DashboardState(
 @Composable
 fun DashboardScreen(
     onOpenExercises: () -> Unit,
+    onWeigh: () -> Unit = {},
     repository: HealthRepository? = null,
 ) {
     val context = LocalContext.current
@@ -171,7 +173,13 @@ fun DashboardScreen(
 
         // ── Balança ──────────────────────────────────────────────
         SectionTitle(Icons.Filled.MonitorWeight, "Balança · Mi Body Composition Scale 2", s.body?.let { b -> bodyLine(b) })
-        BodyCard(s.body, s.weightHistory)
+        val extras = remember(s.body) { LastWeighingStore(context).load() }
+        BodyCard(s.body, s.weightHistory, extras?.takeIf { e -> s.body?.time?.toEpochMilli() == e.timeMillis })
+        Button(onClick = onWeigh, modifier = Modifier.fillMaxWidth()) {
+            Icon(Icons.Filled.MonitorWeight, contentDescription = null, modifier = Modifier.size(18.dp))
+            Spacer(Modifier.width(8.dp))
+            Text("Pesar agora")
+        }
 
         Card(
             onClick = onOpenExercises,
@@ -292,7 +300,7 @@ private fun SleepCard(sleep: SleepNight?) {
 }
 
 @Composable
-private fun BodyCard(body: BodyReading?, history: List<WeightPoint>) {
+private fun BodyCard(body: BodyReading?, history: List<WeightPoint>, extras: LastWeighingStore.Extras?) {
     Card(
         modifier = Modifier.fillMaxWidth(),
         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainer),
@@ -301,8 +309,8 @@ private fun BodyCard(body: BodyReading?, history: List<WeightPoint>) {
             if (body == null) {
                 Text("—", style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Bold)
                 Text(
-                    "Nenhuma pesagem no Health Connect nos últimos 30 dias. " +
-                        "A leitura direta da balança pelo Bluetooth chega na próxima versão.",
+                    "Nenhuma pesagem nos últimos 30 dias. Toque em Pesar agora e suba na balança: " +
+                        "o app lê a Mi Body Composition Scale 2 pelo Bluetooth e guarda no Health Connect.",
                     style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )
                 return@Column
@@ -321,10 +329,12 @@ private fun BodyCard(body: BodyReading?, history: List<WeightPoint>) {
 
             val items = listOfNotNull(
                 body.bodyFatPct?.let { "Gordura" to "${Format.oneDecimal(it)}%" },
-                body.leanKg?.let { "Massa magra" to "${Format.oneDecimal(it)} kg" },
+                extras?.let { "Músculo" to "${Format.oneDecimal(it.muscleKg)} kg" },
+                body.leanKg?.takeIf { extras == null }?.let { "Massa magra" to "${Format.oneDecimal(it)} kg" },
                 body.waterKg?.let { "Água" to "${Format.oneDecimal(it)} kg" },
                 body.boneKg?.let { "Ossos" to "${Format.oneDecimal(it)} kg" },
                 body.bmrKcal?.let { "Metabolismo basal" to "${Format.int(it.toLong())} kcal" },
+                extras?.let { "Gordura visceral" to Format.oneDecimal(it.visceralFat) },
             )
             items.chunked(2).forEach { row ->
                 Row(Modifier.fillMaxWidth()) {

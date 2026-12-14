@@ -26,6 +26,7 @@ import androidx.navigation.compose.rememberNavController
 import br.com.rumoaos5km.ui.dashboard.DashboardScreen
 import br.com.rumoaos5km.ui.exercises.ExercisesScreen
 import br.com.rumoaos5km.ui.settings.SettingsScreen
+import br.com.rumoaos5km.ui.weigh.WeighScreen
 
 /** As 3 telas principais, na ordem da barra inferior. */
 enum class Tab(val route: String, val label: String, val icon: ImageVector, val selectedIcon: ImageVector) {
@@ -67,7 +68,16 @@ fun RumoApp() {
             modifier = Modifier.padding(padding),
         ) {
             composable(Tab.Dashboard.route) {
-                DashboardScreen(onOpenExercises = { nav.navigate(Tab.Exercicios.route) })
+                DashboardScreen(
+                    onOpenExercises = { nav.navigate(Tab.Exercicios.route) },
+                    onWeigh = { nav.navigate("pesar") },
+                )
+            }
+            composable("pesar") {
+                WeighScreen(
+                    onBack = { nav.popBackStack() },
+                    onOpenSettings = { nav.navigate(Tab.Configuracoes.route) },
+                )
             }
             composable(Tab.Exercicios.route) { ExercisesScreen() }
             composable(Tab.Configuracoes.route) { SettingsScreen() }
