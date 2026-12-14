@@ -156,15 +156,6 @@ body {
   padding-left: 0.22em;
   animation: hl-rise 600ms 2900ms ease-out both;
 }
-.hl-splash__brand {
-  margin-top: -0.75rem;
-  font-size: 0.8125rem;
-  font-weight: 700;
-  letter-spacing: 0.4em;
-  padding-left: 0.4em;
-  color: #6f9bff;
-  animation: hl-rise 600ms 3200ms ease-out both;
-}
 .hl-splash__hint {
   margin-top: 2rem;
   font-size: 0.875rem;
@@ -173,7 +164,7 @@ body {
   text-transform: uppercase;
   color: #a3aab5;
   animation:
-    hl-rise 600ms 3700ms ease-out both,
+    hl-rise 600ms 3500ms ease-out both,
     hl-pulse 2.4s 4.2s ease-in-out infinite;
 }
 @keyframes hl-fade-in {

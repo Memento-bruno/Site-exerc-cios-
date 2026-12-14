@@ -9,7 +9,7 @@ interface Props {
 const LEAVE_MS = 350;
 
 /**
- * Tela de início com o logo animado do Fullsterkur, da marca Highlands.
+ * Tela de início com o logo animado do Fullsterkur.
  * Um toque, clique, Enter ou Espaço abre o app.
  */
 export function SplashScreen({ onEnter }: Props) {
@@ -32,7 +32,7 @@ export function SplashScreen({ onEnter }: Props) {
         ref={buttonRef}
         type="button"
         className="hl-splash__button"
-        aria-label="Fullsterkur, da Highlands. Toque para abrir o app"
+        aria-label="Fullsterkur. Toque para abrir o app"
         onClick={() => setLeaving(true)}
       >
         <HighlandsLogo
@@ -43,9 +43,6 @@ export function SplashScreen({ onEnter }: Props) {
         />
         <span className="hl-splash__wordmark" aria-hidden="true">
           FULLSTERKUR
-        </span>
-        <span className="hl-splash__brand" aria-hidden="true">
-          HIGHLANDS
         </span>
         <span className="hl-splash__hint" aria-hidden="true">
           Toque para começar
