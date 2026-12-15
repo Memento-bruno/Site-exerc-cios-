@@ -23,6 +23,7 @@ import androidx.compose.ui.graphics.PathEffect
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.drawscope.clipRect
+import androidx.compose.ui.graphics.drawscope.rotate
 import androidx.compose.ui.text.TextMeasurer
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.drawText
@@ -84,8 +85,8 @@ fun RingGauge(
     }
 }
 
-private inline fun androidx.compose.ui.graphics.drawscope.DrawScope.rotateArc(deg: Float, block: androidx.compose.ui.graphics.drawscope.DrawScope.() -> Unit) {
-    androidx.compose.ui.graphics.drawscope.rotate(deg, center) { block() }
+private fun androidx.compose.ui.graphics.drawscope.DrawScope.rotateArc(deg: Float, block: androidx.compose.ui.graphics.drawscope.DrawScope.() -> Unit) {
+    rotate(deg, center) { block() }
 }
 
 /** Meia-lua com faixas coloridas e um ponteiro (estresse, prontidão). Valor de 0 a 100. */
