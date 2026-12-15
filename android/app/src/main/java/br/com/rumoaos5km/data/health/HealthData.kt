@@ -1,109 +1,13 @@
 package br.com.rumoaos5km.data.health
 
-import java.time.Duration
 import java.time.Instant
 import java.time.LocalDate
 import java.time.ZoneId
 
-/** O que o Galaxy Ring mandou hoje (Samsung Health → Health Connect). `null` = sem dado. */
-data class RingToday(
-    val steps: Long? = null,
-    /** Calorias gastas em atividade (kcal). */
-    val activeKcal: Double? = null,
-    /** Calorias totais do dia, incluindo metabolismo basal (kcal). */
-    val totalKcal: Double? = null,
-    val restingHeartRate: Long? = null,
-    val heartRateMin: Long? = null,
-    val heartRateMax: Long? = null,
-    /** Última saturação de oxigênio medida (%). */
-    val spo2: Double? = null,
-    /** Última variabilidade da frequência cardíaca (RMSSD, ms). */
-    val hrvMs: Double? = null,
-)
-
-/** Fases do sono, na mesma divisão que o Samsung Health mostra. */
-enum class SleepStage { Acordado, Leve, Profundo, Rem, Dormindo, Desconhecido }
-
-data class SleepSegment(val start: Instant, val end: Instant, val stage: SleepStage) {
-    val minutes: Long get() = Duration.between(start, end).toMinutes()
-}
-
-data class SleepNight(
-    val start: Instant,
-    val end: Instant,
-    /** Minutos dormindo de fato (sem os períodos acordado). */
-    val asleepMinutes: Long,
-    val awakeMinutes: Long,
-    val lightMinutes: Long,
-    val deepMinutes: Long,
-    val remMinutes: Long,
-)
-
-/** Uma pesagem com a composição corporal, quando a fonte tiver. */
-data class BodyReading(
-    val time: Instant,
-    val kg: Double,
-    val bodyFatPct: Double? = null,
-    /** Massa magra (tudo que não é gordura), kg. */
-    val leanKg: Double? = null,
-    val waterKg: Double? = null,
-    val boneKg: Double? = null,
-    val bmrKcal: Double? = null,
-    /** De onde veio: "Samsung Health", "Balança (Bluetooth)"... */
-    val source: String? = null,
-)
-
 data class WeightPoint(val date: LocalDate, val kg: Double)
-
-data class HealthSummary(
-    val ring: RingToday = RingToday(),
-    val sleep: SleepNight? = null,
-    val body: BodyReading? = null,
-    /** Um ponto por dia, últimos 30 dias, do mais antigo ao mais novo. */
-    val weightHistory: List<WeightPoint> = emptyList(),
-    val ringSources: Set<String> = emptySet(),
-    val fetchedAt: Instant = Instant.now(),
-)
-
-enum class HealthStatus {
-    /** Health Connect não existe neste aparelho. */
-    Indisponivel,
-    /** Health Connect precisa ser instalado ou atualizado pela Play Store. */
-    PrecisaInstalar,
-    /** Instalado, mas o app ainda não tem permissão de leitura. */
-    SemPermissao,
-    Conectado,
-}
-
-/** Fonte dos dados de saúde. */
-interface HealthRepository {
-    suspend fun status(): HealthStatus
-    suspend fun readSummary(): HealthSummary
-}
-
-/** Fonte vazia, usada nas prévias e nos testes. */
-class NotConnectedHealthRepository : HealthRepository {
-    override suspend fun status() = HealthStatus.SemPermissao
-    override suspend fun readSummary() = HealthSummary()
-}
 
 /** Contas puras sobre os dados, sem Android, para poder testar. */
 object HealthMath {
-    /** Junta as fases de uma sessão de sono. Sem fases, conta a sessão inteira como sono. */
-    fun summarizeSleep(start: Instant, end: Instant, segments: List<SleepSegment>): SleepNight {
-        if (segments.isEmpty()) {
-            val total = Duration.between(start, end).toMinutes()
-            return SleepNight(start, end, total, 0, 0, 0, 0)
-        }
-        fun sum(vararg stages: SleepStage) = segments.filter { it.stage in stages }.sumOf { it.minutes }
-        val awake = sum(SleepStage.Acordado)
-        val light = sum(SleepStage.Leve)
-        val deep = sum(SleepStage.Profundo)
-        val rem = sum(SleepStage.Rem)
-        val asleep = segments.filter { it.stage != SleepStage.Acordado }.sumOf { it.minutes }
-        return SleepNight(start, end, asleep, awake, light, deep, rem)
-    }
-
     /** Uma pesagem por dia (a última de cada dia), em ordem de data. */
     fun dailyWeights(readings: List<Pair<Instant, Double>>, zone: ZoneId): List<WeightPoint> =
         readings.sortedBy { it.first }
@@ -114,10 +18,36 @@ object HealthMath {
     /** Variação entre a primeira e a última pesagem da lista (kg), ou null com menos de 2 pontos. */
     fun weightDelta(points: List<WeightPoint>): Double? =
         if (points.size < 2) null else points.last().kg - points.first().kg
+}
 
-    /** Início da janela da "noite passada": 18 h do dia anterior. */
-    fun lastNightWindowStart(today: LocalDate, zone: ZoneId): Instant =
-        today.minusDays(1).atTime(18, 0).atZone(zone).toInstant()
+/** Faixas de composição corporal para mostrar onde o valor cai (baixo, saudável, alto...). */
+object BodyRanges {
+    data class Range(val from: Double, val to: Double, val label: String, val level: Int)
+
+    fun bmi() = listOf(
+        Range(14.0, 18.5, "Baixo", 1), Range(18.5, 25.0, "Saudável", 3),
+        Range(25.0, 30.0, "Sobrepeso", 1), Range(30.0, 40.0, "Obesidade", 0),
+    )
+
+    fun fat(male: Boolean, age: Int): List<Range> = when {
+        male && age < 40 -> listOf(Range(3.0, 8.0, "Baixo", 1), Range(8.0, 20.0, "Saudável", 3), Range(20.0, 25.0, "Alto", 1), Range(25.0, 40.0, "Muito alto", 0))
+        male && age < 60 -> listOf(Range(3.0, 11.0, "Baixo", 1), Range(11.0, 22.0, "Saudável", 3), Range(22.0, 28.0, "Alto", 1), Range(28.0, 40.0, "Muito alto", 0))
+        male -> listOf(Range(3.0, 13.0, "Baixo", 1), Range(13.0, 25.0, "Saudável", 3), Range(25.0, 30.0, "Alto", 1), Range(30.0, 40.0, "Muito alto", 0))
+        age < 40 -> listOf(Range(10.0, 21.0, "Baixo", 1), Range(21.0, 33.0, "Saudável", 3), Range(33.0, 39.0, "Alto", 1), Range(39.0, 50.0, "Muito alto", 0))
+        age < 60 -> listOf(Range(10.0, 23.0, "Baixo", 1), Range(23.0, 34.0, "Saudável", 3), Range(34.0, 40.0, "Alto", 1), Range(40.0, 50.0, "Muito alto", 0))
+        else -> listOf(Range(10.0, 24.0, "Baixo", 1), Range(24.0, 36.0, "Saudável", 3), Range(36.0, 42.0, "Alto", 1), Range(42.0, 50.0, "Muito alto", 0))
+    }
+
+    fun visceral() = listOf(Range(1.0, 10.0, "Normal", 3), Range(10.0, 15.0, "Alto", 1), Range(15.0, 25.0, "Muito alto", 0))
+
+    fun water(male: Boolean) = if (male) {
+        listOf(Range(40.0, 50.0, "Baixo", 1), Range(50.0, 65.0, "Saudável", 3), Range(65.0, 75.0, "Alto", 2))
+    } else {
+        listOf(Range(35.0, 45.0, "Baixo", 1), Range(45.0, 60.0, "Saudável", 3), Range(60.0, 70.0, "Alto", 2))
+    }
+
+    fun of(value: Double, ranges: List<Range>): Range =
+        ranges.firstOrNull { value >= it.from && value < it.to } ?: if (value < ranges.first().from) ranges.first() else ranges.last()
 }
 
 object Format {
@@ -137,27 +67,5 @@ object Format {
             x > 0 -> "+$v"
             else -> "−$v"
         }
-    }
-
-    /** 450 → "7 h 30"; 420 → "7 h"; 45 → "45 min". */
-    fun sleep(minutes: Long): String {
-        val h = minutes / 60
-        val m = minutes % 60
-        return when {
-            h == 0L -> "$m min"
-            m == 0L -> "$h h"
-            else -> "$h h ${m.toString().padStart(2, '0')}"
-        }
-    }
-
-    /** Nome legível de quem gravou o dado no Health Connect. */
-    fun sourceName(packageName: String): String = when (packageName) {
-        "com.sec.android.app.shealth" -> "Samsung Health"
-        "com.xiaomi.hm.health" -> "Zepp Life"
-        "com.huami.watch.hmwatchmanager" -> "Zepp"
-        "com.mi.health" -> "Mi Fitness"
-        "com.google.android.apps.fitness" -> "Google Fit"
-        "br.com.rumoaos5km" -> "Balança (Bluetooth)"
-        else -> packageName
     }
 }

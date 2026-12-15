@@ -4,6 +4,7 @@ import android.Manifest
 import android.annotation.SuppressLint
 import android.bluetooth.BluetoothManager
 import android.bluetooth.le.ScanCallback
+import android.bluetooth.le.ScanFilter
 import android.bluetooth.le.ScanResult
 import android.bluetooth.le.ScanSettings
 import android.content.Context
@@ -45,8 +46,10 @@ object ScaleScanner {
                 close(IllegalStateException("Falha no Bluetooth ($errorCode)"))
             }
         }
-        val settings = ScanSettings.Builder().setScanMode(ScanSettings.SCAN_MODE_LOW_LATENCY).build()
-        scanner.startScan(null, settings, callback)
+        // Só entrega anúncios da balança (serviço 0x181B); o resto, como o anel, é ignorado pelo próprio chip.
+        val filters = listOf(ScanFilter.Builder().setServiceData(uuid, ByteArray(0), ByteArray(0)).build())
+        val settings = ScanSettings.Builder().setScanMode(ScanSettings.SCAN_MODE_BALANCED).build()
+        scanner.startScan(filters, settings, callback)
         awaitClose { runCatching { scanner.stopScan(callback) } }
     }
 }

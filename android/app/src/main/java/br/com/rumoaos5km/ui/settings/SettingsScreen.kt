@@ -1,6 +1,5 @@
 package br.com.rumoaos5km.ui.settings
 
-import android.content.Intent
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -15,6 +14,7 @@ import androidx.compose.ui.text.input.KeyboardType
 import br.com.rumoaos5km.data.scale.ProfileStore
 import br.com.rumoaos5km.data.scale.Sex
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
@@ -35,7 +35,6 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
-import androidx.health.connect.client.HealthConnectClient
 import br.com.rumoaos5km.ui.components.Section
 import br.com.rumoaos5km.ui.components.SectionRow
 
@@ -55,21 +54,14 @@ fun SettingsScreen() {
 
         Section("Conexões") {
             SectionRow(
-                Icons.Filled.Favorite, "Health Connect", "Ver e mudar o que o app pode ler",
-                onClick = {
-                    runCatching {
-                        context.startActivity(Intent(HealthConnectClient.ACTION_HEALTH_CONNECT_SETTINGS))
-                    }
-                },
+                Icons.Filled.MonitorWeight, "Mi Body Composition Scale 2",
+                "Lida pelo Bluetooth só na tela Pesar agora. As pesagens ficam guardadas no celular.",
             )
-            SectionRow(Icons.Filled.Watch, "Samsung Galaxy Ring", "Passos, calorias, sono, frequência cardíaca e oxigênio via Samsung Health")
-            SectionRow(Icons.Filled.MonitorWeight, "Mi Body Composition Scale 2", "Leitura direta pelo Bluetooth · próxima etapa")
         }
 
         ProfileSection()
 
         Section("Metas do dia") {
-            SectionRow(Icons.AutoMirrored.Filled.DirectionsWalk, "Passos", "A definir")
             SectionRow(Icons.Filled.LocalFireDepartment, "Calorias consumidas", "A definir")
         }
 
@@ -140,3 +132,4 @@ private fun ProfileSection() {
         }
     }
 }
+
