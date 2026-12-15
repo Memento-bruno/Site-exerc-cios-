@@ -37,7 +37,16 @@ data class SleepNight(
     val lightMinutes: Long,
     val deepMinutes: Long,
     val remMinutes: Long,
-)
+    /** Fases ao longo da noite, para o hipnograma. Vazio se a fonte não mandou fases. */
+    val segments: List<SleepSegment> = emptyList(),
+) {
+    val inBedMinutes: Long get() = Duration.between(start, end).toMinutes()
+}
+
+data class HrSample(val time: Instant, val bpm: Long)
+
+/** Um valor por dia, para os gráficos da semana. */
+data class DayValue(val date: LocalDate, val value: Double)
 
 /** Uma pesagem com a composição corporal, quando a fonte tiver. */
 data class BodyReading(
@@ -62,7 +71,25 @@ data class HealthSummary(
     /** Um ponto por dia, últimos 30 dias, do mais antigo ao mais novo. */
     val weightHistory: List<WeightPoint> = emptyList(),
     val ringSources: Set<String> = emptySet(),
+    /** Batimentos de hoje (do início do dia até agora), em ordem. */
+    val hrToday: List<HrSample> = emptyList(),
+    /** Batimentos durante a noite passada, para achar a FC de repouso quando a fonte não manda. */
+    val hrNight: List<HrSample> = emptyList(),
+    val steps7: List<DayValue> = emptyList(),
+    val hrv7: List<DayValue> = emptyList(),
+    /** FC de repouso por dia (ou a mínima do dia, se a fonte não manda repouso). */
+    val rhr7: List<DayValue> = emptyList(),
+    val respiratoryRate: Double? = null,
     val fetchedAt: Instant = Instant.now(),
+)
+
+/** O que cada tipo de dado tem no Health Connect nas últimas 48 h (tela de diagnóstico). */
+data class DiagnosticRow(
+    val label: String,
+    val records: Int,
+    val latest: Instant?,
+    val sources: Set<String>,
+    val error: String? = null,
 )
 
 enum class HealthStatus {
@@ -79,6 +106,7 @@ enum class HealthStatus {
 interface HealthRepository {
     suspend fun status(): HealthStatus
     suspend fun readSummary(): HealthSummary
+    suspend fun diagnostics(): List<DiagnosticRow> = emptyList()
 }
 
 /** Fonte vazia, usada nas prévias e nos testes. */
@@ -93,7 +121,7 @@ object HealthMath {
     fun summarizeSleep(start: Instant, end: Instant, segments: List<SleepSegment>): SleepNight {
         if (segments.isEmpty()) {
             val total = Duration.between(start, end).toMinutes()
-            return SleepNight(start, end, total, 0, 0, 0, 0)
+            return SleepNight(start, end, total, 0, 0, 0, 0, emptyList())
         }
         fun sum(vararg stages: SleepStage) = segments.filter { it.stage in stages }.sumOf { it.minutes }
         val awake = sum(SleepStage.Acordado)
@@ -101,7 +129,7 @@ object HealthMath {
         val deep = sum(SleepStage.Profundo)
         val rem = sum(SleepStage.Rem)
         val asleep = segments.filter { it.stage != SleepStage.Acordado }.sumOf { it.minutes }
-        return SleepNight(start, end, asleep, awake, light, deep, rem)
+        return SleepNight(start, end, asleep, awake, light, deep, rem, segments.sortedBy { it.start })
     }
 
     /** Uma pesagem por dia (a última de cada dia), em ordem de data. */

@@ -15,6 +15,7 @@ import androidx.compose.ui.text.input.KeyboardType
 import br.com.rumoaos5km.data.scale.ProfileStore
 import br.com.rumoaos5km.data.scale.Sex
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
@@ -41,7 +42,7 @@ import br.com.rumoaos5km.ui.components.SectionRow
 
 /** Tela 3: conexões, metas, foto do prato e preferências. */
 @Composable
-fun SettingsScreen() {
+fun SettingsScreen(onOpenDiagnostics: () -> Unit = {}) {
     val context = LocalContext.current
     val version = runCatching {
         context.packageManager.getPackageInfo(context.packageName, 0).versionName
@@ -62,14 +63,17 @@ fun SettingsScreen() {
                     }
                 },
             )
-            SectionRow(Icons.Filled.Watch, "Samsung Galaxy Ring", "Passos, calorias, sono, frequência cardíaca e oxigênio via Samsung Health")
+            SectionRow(
+                Icons.Filled.Watch, "Samsung Galaxy Ring", "Diagnóstico: ver o que o anel mandou nas últimas 48 h",
+                onClick = onOpenDiagnostics,
+            )
             SectionRow(Icons.Filled.MonitorWeight, "Mi Body Composition Scale 2", "Leitura direta pelo Bluetooth · próxima etapa")
         }
 
         ProfileSection()
 
         Section("Metas do dia") {
-            SectionRow(Icons.AutoMirrored.Filled.DirectionsWalk, "Passos", "A definir")
+            StepsGoalRow()
             SectionRow(Icons.Filled.LocalFireDepartment, "Calorias consumidas", "A definir")
         }
 
@@ -138,5 +142,25 @@ private fun ProfileSection() {
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
         }
+    }
+}
+
+@Composable
+private fun StepsGoalRow() {
+    val context = LocalContext.current
+    val store = remember { ProfileStore(context) }
+    var goal by remember { mutableStateOf(store.stepsGoal.toString()) }
+    Row(Modifier.padding(16.dp), verticalAlignment = androidx.compose.ui.Alignment.CenterVertically) {
+        OutlinedTextField(
+            value = goal,
+            onValueChange = { v ->
+                goal = v.filter(Char::isDigit).take(5)
+                goal.toIntOrNull()?.takeIf { it in 1000..50000 }?.let { store.stepsGoal = it }
+            },
+            label = { Text("Meta de passos por dia") },
+            singleLine = true,
+            keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number),
+            modifier = Modifier.fillMaxWidth(),
+        )
     }
 }

@@ -13,6 +13,7 @@ import androidx.health.connect.client.records.HeartRateVariabilityRmssdRecord
 import androidx.health.connect.client.records.LeanBodyMassRecord
 import androidx.health.connect.client.records.OxygenSaturationRecord
 import androidx.health.connect.client.records.Record
+import androidx.health.connect.client.records.RespiratoryRateRecord
 import androidx.health.connect.client.records.RestingHeartRateRecord
 import androidx.health.connect.client.records.SleepSessionRecord
 import androidx.health.connect.client.records.StepsRecord
@@ -20,6 +21,7 @@ import androidx.health.connect.client.records.TotalCaloriesBurnedRecord
 import androidx.health.connect.client.records.WeightRecord
 import androidx.health.connect.client.records.metadata.Device
 import androidx.health.connect.client.records.metadata.Metadata
+import androidx.health.connect.client.request.AggregateGroupByPeriodRequest
 import androidx.health.connect.client.request.AggregateRequest
 import androidx.health.connect.client.request.ReadRecordsRequest
 import androidx.health.connect.client.time.TimeRangeFilter
@@ -29,6 +31,7 @@ import androidx.health.connect.client.units.Power
 import br.com.rumoaos5km.data.scale.Composition
 import java.time.Instant
 import java.time.LocalDate
+import java.time.Period
 import java.time.ZoneId
 import java.time.temporal.ChronoUnit
 import kotlin.reflect.KClass
@@ -57,6 +60,7 @@ class HealthConnectRepository(private val context: Context) : HealthRepository {
             BoneMassRecord::class,
             BodyWaterMassRecord::class,
             BasalMetabolicRateRecord::class,
+            RespiratoryRateRecord::class,
         )
 
         /** Permissões de leitura pedidas ao usuário (as mesmas declaradas no manifesto). */
@@ -142,15 +146,154 @@ class HealthConnectRepository(private val context: Context) : HealthRepository {
             hrvMs = hrv,
         )
 
+        val sleep = readLastNight(today, now)
+        val nightStart = HealthMath.lastNightWindowStart(today, zone)
+        val hrAll = readHeartRate(nightStart, now)
+        val hrToday = hrAll.filter { it.time >= startOfDay }
+        val hrNight = sleep?.let { n -> hrAll.filter { it.time >= n.start && it.time <= n.end } }.orEmpty()
+        val weekStart = today.minusDays(6)
+        val steps7 = readDailySteps(weekStart, today)
+        val hrv7 = readDailyHrv(weekStart, now)
+        val rhr7 = readDailyResting(weekStart, today, now)
+        val respiratory = latest<RespiratoryRateRecord>(lastDay)?.rate
+
         return HealthSummary(
             ring = ring,
-            sleep = readLastNight(today, now),
+            sleep = sleep,
             body = readBody(monthRange),
-            weightHistory = readWeightHistory(monthRange),
+            weightHistory = readWeightHistory(TimeRangeFilter.between(now.minus(90, ChronoUnit.DAYS), now)),
             ringSources = sources,
+            hrToday = hrToday,
+            hrNight = hrNight,
+            steps7 = steps7,
+            hrv7 = hrv7,
+            rhr7 = rhr7,
+            respiratoryRate = respiratory,
             fetchedAt = now,
         )
     }
+
+    /** Todas as leituras de batimento no intervalo (o anel grava várias por hora). */
+    private suspend fun readHeartRate(from: Instant, to: Instant): List<HrSample> {
+        val out = mutableListOf<HrSample>()
+        var token: String? = null
+        var pages = 0
+        do {
+            val resp = safe {
+                client.readRecords(
+                    ReadRecordsRequest(HeartRateRecord::class, TimeRangeFilter.between(from, to), pageSize = 1000, pageToken = token),
+                )
+            } ?: break
+            resp.records.forEach { r -> r.samples.forEach { out += HrSample(it.time, it.beatsPerMinute) } }
+            token = resp.pageToken
+            pages++
+        } while (token != null && pages < 10)
+        return out.sortedBy { it.time }
+    }
+
+    private suspend fun readDailySteps(from: LocalDate, to: LocalDate): List<DayValue> {
+        val groups = safe {
+            client.aggregateGroupByPeriod(
+                AggregateGroupByPeriodRequest(
+                    metrics = setOf(StepsRecord.COUNT_TOTAL),
+                    timeRangeFilter = TimeRangeFilter.between(from.atStartOfDay(), to.plusDays(1).atStartOfDay()),
+                    timeRangeSlicer = Period.ofDays(1),
+                ),
+            )
+        }.orEmpty()
+        val byDay = groups.associate { it.startTime.toLocalDate() to (it.result[StepsRecord.COUNT_TOTAL] ?: 0L).toDouble() }
+        return generateSequence(from) { it.plusDays(1) }.takeWhile { !it.isAfter(to) }
+            .map { DayValue(it, byDay[it] ?: 0.0) }.toList()
+    }
+
+    private suspend fun readDailyHrv(from: LocalDate, now: Instant): List<DayValue> {
+        val records = safe {
+            client.readRecords(
+                ReadRecordsRequest(
+                    HeartRateVariabilityRmssdRecord::class,
+                    TimeRangeFilter.between(from.atStartOfDay(zone).toInstant(), now),
+                    pageSize = 1000,
+                ),
+            ).records
+        }.orEmpty()
+        return records.groupBy { it.time.atZone(zone).toLocalDate() }
+            .map { (d, list) -> DayValue(d, list.map { it.heartRateVariabilityMillis }.average()) }
+            .sortedBy { it.date }
+    }
+
+    private suspend fun readDailyResting(from: LocalDate, to: LocalDate, now: Instant): List<DayValue> {
+        val records = safe {
+            client.readRecords(
+                ReadRecordsRequest(
+                    RestingHeartRateRecord::class,
+                    TimeRangeFilter.between(from.atStartOfDay(zone).toInstant(), now),
+                    pageSize = 500,
+                ),
+            ).records
+        }.orEmpty()
+        if (records.isNotEmpty()) {
+            return records.groupBy { it.time.atZone(zone).toLocalDate() }
+                .map { (d, list) -> DayValue(d, list.map { it.beatsPerMinute.toDouble() }.average()) }
+                .sortedBy { it.date }
+        }
+        // Sem repouso gravado: usa a FC mínima de cada dia.
+        val groups = safe {
+            client.aggregateGroupByPeriod(
+                AggregateGroupByPeriodRequest(
+                    metrics = setOf(HeartRateRecord.BPM_MIN),
+                    timeRangeFilter = TimeRangeFilter.between(from.atStartOfDay(), to.plusDays(1).atStartOfDay()),
+                    timeRangeSlicer = Period.ofDays(1),
+                ),
+            )
+        }.orEmpty()
+        return groups.mapNotNull { g -> g.result[HeartRateRecord.BPM_MIN]?.let { DayValue(g.startTime.toLocalDate(), it.toDouble()) } }
+    }
+
+    override suspend fun diagnostics(): List<DiagnosticRow> {
+        val now = Instant.now()
+        val range = TimeRangeFilter.between(now.minus(48, ChronoUnit.HOURS), now)
+        val labels = linkedMapOf<KClass<out Record>, String>(
+            StepsRecord::class to "Passos",
+            HeartRateRecord::class to "Frequência cardíaca",
+            RestingHeartRateRecord::class to "FC de repouso",
+            HeartRateVariabilityRmssdRecord::class to "VFC (RMSSD)",
+            SleepSessionRecord::class to "Sono",
+            OxygenSaturationRecord::class to "Oxigênio (SpO₂)",
+            RespiratoryRateRecord::class to "Respiração",
+            TotalCaloriesBurnedRecord::class to "Calorias totais",
+            ActiveCaloriesBurnedRecord::class to "Calorias ativas",
+            WeightRecord::class to "Peso",
+            BodyFatRecord::class to "Gordura corporal",
+        )
+        return labels.map { (type, label) ->
+            try {
+                val recs = client.readRecords(ReadRecordsRequest(type, range, pageSize = 1000)).records
+                DiagnosticRow(
+                    label = label,
+                    records = recs.size,
+                    latest = recs.maxOfOrNull { recordTime(it) },
+                    sources = recs.map { Format.sourceName(it.metadata.dataOrigin.packageName) }.toSet(),
+                )
+            } catch (e: kotlinx.coroutines.CancellationException) {
+                throw e
+            } catch (e: SecurityException) {
+                DiagnosticRow(label, 0, null, emptySet(), "sem permissão")
+            } catch (e: Exception) {
+                DiagnosticRow(label, 0, null, emptySet(), e.message ?: "erro")
+            }
+        }
+    }
+
+    private fun recordTime(r: Record): Instant = when (r) {
+        is androidx.health.connect.client.records.InstantaneousRecord -> r.time
+        is androidx.health.connect.client.records.IntervalRecord -> r.endTime
+        else -> Instant.EPOCH
+    }
+    }
+
+    /** Permissões de leitura que ainda faltam (ex.: tipos novos que o app passou a ler). */
+    suspend fun missingReadPermissions(): Set<String> =
+        runCatching { readPermissions - client.permissionController.getGrantedPermissions() }.getOrDefault(emptySet())
 
     suspend fun hasWritePermissions(): Boolean =
         runCatching { client.permissionController.getGrantedPermissions().containsAll(writePermissions) }.getOrDefault(false)
