@@ -49,7 +49,9 @@ import br.com.rumoaos5km.data.scale.ProfileStore
 import br.com.rumoaos5km.data.scale.ScaleFrame
 import br.com.rumoaos5km.data.scale.ScaleScanner
 import kotlinx.coroutines.delay
+import kotlinx.coroutines.withTimeoutOrNull
 import kotlinx.coroutines.flow.catch
+import kotlinx.coroutines.flow.takeWhile
 import java.time.Instant
 import java.time.format.DateTimeFormatter
 
@@ -115,7 +117,10 @@ fun WeighScreen(onBack: () -> Unit, onOpenSettings: () -> Unit) {
         }
         error = null
         var stableSince: Long? = null
+        // Escuta no máximo 2 minutos; depois para e pede um toque para tentar de novo.
+        val stopped = withTimeoutOrNull(120_000) {
         ScaleScanner.frames(context)
+            .takeWhile { result == null } // pesagem pronta: para de escutar
             .catch { error = it.message }
             .collect { f ->
                 if (result != null) return@collect
@@ -135,6 +140,10 @@ fun WeighScreen(onBack: () -> Unit, onOpenSettings: () -> Unit) {
                     result = Result(f, comp, Instant.now())
                 }
             }
+        }
+        if (stopped == null && result == null) {
+            error = "Parei de procurar a balança depois de 2 minutos para poupar bateria. Suba nela e toque em Tentar de novo."
+        }
     }
 
     LaunchedEffect(result, retrySave) {

@@ -45,6 +45,7 @@ import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.produceState
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
@@ -137,8 +138,14 @@ fun DashboardScreen(
         PermissionController.createRequestPermissionResultContract(),
     ) { reload++ }
 
+    // Relê ao voltar para o app, no máximo a cada 5 minutos (o botão Atualizar relê na hora).
+    var lastAutoReload by remember { mutableStateOf(0L) }
     LifecycleResumeEffect(Unit) {
-        reload++
+        val now = System.currentTimeMillis()
+        if (now - lastAutoReload > 5 * 60_000) {
+            lastAutoReload = now
+            reload++
+        }
         onPauseOrDispose { }
     }
 
