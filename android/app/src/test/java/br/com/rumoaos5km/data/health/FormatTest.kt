@@ -5,14 +5,6 @@ import org.junit.Test
 
 class FormatTest {
     @Test
-    fun sono() {
-        assertEquals("7 h 30", Format.sleep(450))
-        assertEquals("7 h 05", Format.sleep(425))
-        assertEquals("7 h", Format.sleep(420))
-        assertEquals("45 min", Format.sleep(45))
-    }
-
-    @Test
     fun variacaoComSinal() {
         assertEquals("+0,4", Format.signedOneDecimal(0.42))
         assertEquals("−1,3", Format.signedOneDecimal(-1.26))
@@ -20,14 +12,15 @@ class FormatTest {
     }
 
     @Test
-    fun nomeDaFonte() {
-        assertEquals("Samsung Health", Format.sourceName("com.sec.android.app.shealth"))
-        assertEquals("com.outro.app", Format.sourceName("com.outro.app"))
-    }
-
-    @Test
     fun numerosEmPortugues() {
         assertEquals("8.432", Format.int(8432))
         assertEquals("82,4", Format.oneDecimal(82.36))
+    }
+
+    @Test
+    fun faixas() {
+        assertEquals("Saudável", BodyRanges.of(22.0, BodyRanges.bmi()).label)
+        assertEquals("Alto", BodyRanges.of(22.0, BodyRanges.fat(male = true, age = 35)).label)
+        assertEquals("Normal", BodyRanges.of(6.0, BodyRanges.visceral()).label)
     }
 }

@@ -39,12 +39,11 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.core.content.ContextCompat
-import androidx.health.connect.client.PermissionController
 import br.com.rumoaos5km.data.health.Format
-import br.com.rumoaos5km.data.health.HealthConnectRepository
 import br.com.rumoaos5km.data.scale.BodyCompositionCalc
 import br.com.rumoaos5km.data.scale.Composition
-import br.com.rumoaos5km.data.scale.LastWeighingStore
+import br.com.rumoaos5km.data.scale.Weighing
+import br.com.rumoaos5km.data.scale.WeighingStore
 import br.com.rumoaos5km.data.scale.ProfileStore
 import br.com.rumoaos5km.data.scale.ScaleFrame
 import br.com.rumoaos5km.data.scale.ScaleScanner
@@ -62,17 +61,15 @@ private sealed interface SaveState {
     data object Idle : SaveState
     data object Saving : SaveState
     data object Saved : SaveState
-    data object NeedsPermission : SaveState
     data class Failed(val message: String) : SaveState
 }
 
-/** Tela "Pesar agora": escuta a Mi Body Composition Scale 2 e salva no Health Connect. */
+/** Tela "Pesar agora": escuta a Mi Body Composition Scale 2 e guarda a pesagem no app. */
 @Composable
 fun WeighScreen(onBack: () -> Unit, onOpenSettings: () -> Unit) {
     val context = LocalContext.current
     val profile = remember { ProfileStore(context).profile() }
-    val repo = remember { HealthConnectRepository(context.applicationContext) }
-    val lastStore = remember { LastWeighingStore(context) }
+    val store = remember { WeighingStore(context.applicationContext) }
 
     fun hasBtPermission() = ScaleScanner.permissions.all {
         ContextCompat.checkSelfPermission(context, it) == PackageManager.PERMISSION_GRANTED
@@ -88,16 +85,10 @@ fun WeighScreen(onBack: () -> Unit, onOpenSettings: () -> Unit) {
     var error by remember { mutableStateOf<String?>(null) }
     var save by remember { mutableStateOf<SaveState>(SaveState.Idle) }
 
-    suspend fun doSave(r: Result) {
-        if (!repo.hasWritePermissions()) {
-            save = SaveState.NeedsPermission
-            return
-        }
-        save = SaveState.Saving
+    fun doSave(r: Result) {
         save = try {
             val id = (r.frame.measuredAt ?: r.at).toString()
-            repo.saveWeighing(r.at, r.frame.kg, r.composition, id)
-            r.composition?.let { lastStore.save(r.at.toEpochMilli(), it) }
+            store.save(Weighing(r.at, r.frame.kg, id, r.frame.impedance, r.composition))
             SaveState.Saved
         } catch (e: Exception) {
             SaveState.Failed(e.message ?: "erro desconhecido")
@@ -105,9 +96,6 @@ fun WeighScreen(onBack: () -> Unit, onOpenSettings: () -> Unit) {
     }
 
     var retrySave by remember { mutableIntStateOf(0) }
-    val hcLauncher = rememberLauncherForActivityResult(PermissionController.createRequestPermissionResultContract()) {
-        retrySave++
-    }
 
     LaunchedEffect(btGranted, attempt) {
         if (!btGranted) return@LaunchedEffect
@@ -207,9 +195,7 @@ fun WeighScreen(onBack: () -> Unit, onOpenSettings: () -> Unit) {
                 }
             }
 
-            else -> ResultCard(result!!, save, onPermission = {
-                hcLauncher.launch(HealthConnectRepository.writePermissions)
-            }, onRetry = { retrySave++ }, onAgain = {
+            else -> ResultCard(result!!, save, onRetry = { retrySave++ }, onAgain = {
                 result = null; live = null; save = SaveState.Idle; attempt++
             })
         }
@@ -231,7 +217,7 @@ private fun InfoCard(title: String, text: String, action: String, onAction: () -
 }
 
 @Composable
-private fun ResultCard(r: Result, save: SaveState, onPermission: () -> Unit, onRetry: () -> Unit, onAgain: () -> Unit) {
+private fun ResultCard(r: Result, save: SaveState, onRetry: () -> Unit, onAgain: () -> Unit) {
     Card(
         Modifier.fillMaxWidth(),
         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainer),
@@ -276,16 +262,9 @@ private fun ResultCard(r: Result, save: SaveState, onPermission: () -> Unit, onR
             when (save) {
                 SaveState.Saved -> Row(verticalAlignment = Alignment.CenterVertically) {
                     Icon(Icons.Filled.CheckCircle, contentDescription = null, tint = MaterialTheme.colorScheme.primary)
-                    Text("  Salvo no Health Connect e no Samsung Health")
+                    Text("  Pesagem guardada no app")
                 }
                 SaveState.Saving -> Text("Salvando…")
-                SaveState.NeedsPermission -> Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                    Text("Para guardar a pesagem, permita que o app grave peso e composição no Health Connect.")
-                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                        Button(onClick = onPermission) { Text("Permitir") }
-                        OutlinedButton(onClick = onRetry) { Text("Salvar") }
-                    }
-                }
                 is SaveState.Failed -> Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
                     Text("Não salvou: ${save.message}")
                     OutlinedButton(onClick = onRetry) { Text("Tentar de novo") }

@@ -24,7 +24,6 @@ import androidx.navigation.compose.composable
 import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import br.com.rumoaos5km.ui.dashboard.DashboardScreen
-import br.com.rumoaos5km.ui.diagnostics.DiagnosticsScreen
 import br.com.rumoaos5km.ui.exercises.ExercisesScreen
 import br.com.rumoaos5km.ui.settings.SettingsScreen
 import br.com.rumoaos5km.ui.weigh.WeighScreen
@@ -81,8 +80,7 @@ fun RumoApp() {
                 )
             }
             composable(Tab.Exercicios.route) { ExercisesScreen() }
-            composable(Tab.Configuracoes.route) { SettingsScreen(onOpenDiagnostics = { nav.navigate("diagnostico") }) }
-            composable("diagnostico") { DiagnosticsScreen(onBack = { nav.popBackStack() }) }
+            composable(Tab.Configuracoes.route) { SettingsScreen() }
         }
     }
 }

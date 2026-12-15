@@ -1,6 +1,5 @@
 package br.com.rumoaos5km.ui.settings
 
-import android.content.Intent
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -36,13 +35,12 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
-import androidx.health.connect.client.HealthConnectClient
 import br.com.rumoaos5km.ui.components.Section
 import br.com.rumoaos5km.ui.components.SectionRow
 
 /** Tela 3: conexões, metas, foto do prato e preferências. */
 @Composable
-fun SettingsScreen(onOpenDiagnostics: () -> Unit = {}) {
+fun SettingsScreen() {
     val context = LocalContext.current
     val version = runCatching {
         context.packageManager.getPackageInfo(context.packageName, 0).versionName
@@ -56,24 +54,14 @@ fun SettingsScreen(onOpenDiagnostics: () -> Unit = {}) {
 
         Section("Conexões") {
             SectionRow(
-                Icons.Filled.Favorite, "Health Connect", "Ver e mudar o que o app pode ler",
-                onClick = {
-                    runCatching {
-                        context.startActivity(Intent(HealthConnectClient.ACTION_HEALTH_CONNECT_SETTINGS))
-                    }
-                },
+                Icons.Filled.MonitorWeight, "Mi Body Composition Scale 2",
+                "Lida pelo Bluetooth só na tela Pesar agora. As pesagens ficam guardadas no celular.",
             )
-            SectionRow(
-                Icons.Filled.Watch, "Samsung Galaxy Ring", "Diagnóstico: ver o que o anel mandou nas últimas 48 h",
-                onClick = onOpenDiagnostics,
-            )
-            SectionRow(Icons.Filled.MonitorWeight, "Mi Body Composition Scale 2", "Leitura direta pelo Bluetooth · próxima etapa")
         }
 
         ProfileSection()
 
         Section("Metas do dia") {
-            StepsGoalRow()
             SectionRow(Icons.Filled.LocalFireDepartment, "Calorias consumidas", "A definir")
         }
 
@@ -145,22 +133,3 @@ private fun ProfileSection() {
     }
 }
 
-@Composable
-private fun StepsGoalRow() {
-    val context = LocalContext.current
-    val store = remember { ProfileStore(context) }
-    var goal by remember { mutableStateOf(store.stepsGoal.toString()) }
-    Row(Modifier.padding(16.dp), verticalAlignment = androidx.compose.ui.Alignment.CenterVertically) {
-        OutlinedTextField(
-            value = goal,
-            onValueChange = { v ->
-                goal = v.filter(Char::isDigit).take(5)
-                goal.toIntOrNull()?.takeIf { it in 1000..50000 }?.let { store.stepsGoal = it }
-            },
-            label = { Text("Meta de passos por dia") },
-            singleLine = true,
-            keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number),
-            modifier = Modifier.fillMaxWidth(),
-        )
-    }
-}
