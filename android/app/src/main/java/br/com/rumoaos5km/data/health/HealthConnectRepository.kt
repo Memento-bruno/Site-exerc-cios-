@@ -285,10 +285,18 @@ class HealthConnectRepository(private val context: Context) : HealthRepository {
     }
 
     private fun recordTime(r: Record): Instant = when (r) {
-        is androidx.health.connect.client.records.InstantaneousRecord -> r.time
-        is androidx.health.connect.client.records.IntervalRecord -> r.endTime
+        is StepsRecord -> r.endTime
+        is HeartRateRecord -> r.endTime
+        is SleepSessionRecord -> r.endTime
+        is TotalCaloriesBurnedRecord -> r.endTime
+        is ActiveCaloriesBurnedRecord -> r.endTime
+        is RestingHeartRateRecord -> r.time
+        is HeartRateVariabilityRmssdRecord -> r.time
+        is OxygenSaturationRecord -> r.time
+        is RespiratoryRateRecord -> r.time
+        is WeightRecord -> r.time
+        is BodyFatRecord -> r.time
         else -> Instant.EPOCH
-    }
     }
 
     /** Permissões de leitura que ainda faltam (ex.: tipos novos que o app passou a ler). */
