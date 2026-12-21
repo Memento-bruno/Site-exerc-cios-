@@ -3,6 +3,13 @@
 
     <!-- Vibrar no fim do descanso. -->
     <uses-permission android:name="android.permission.VIBRATE" />
+    <!-- Notificação do descanso (contagem na tela bloqueada). Pedida no 1º treino; negar não impede o treino. -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <!-- Alarme exato do fim do descanso: USE_EXACT_ALARM (API 33+, concedida a timers); SCHEDULE_EXACT_ALARM até a API 32. -->
+    <uses-permission android:name="android.permission.USE_EXACT_ALARM" />
+    <uses-permission
+        android:name="android.permission.SCHEDULE_EXACT_ALARM"
+        android:maxSdkVersion="32" />
 
     <application
         android:allowBackup="true"
@@ -20,6 +27,11 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
+        <!-- Fim do descanso (AlarmManager): posta a notificação com vibração. -->
+        <receiver
+            android:name=".notify.RestAlarmReceiver"
+            android:exported="false" />
 
         <!-- Compartilhar a imagem do relatório e o backup com outros apps. -->
         <provider
