@@ -2,6 +2,12 @@
 
 package br.com.rumoaos5km.ui.library
 
+import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.animation.expandVertically
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.shrinkVertically
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -28,7 +34,9 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Add
 import androidx.compose.material.icons.filled.Air
+import androidx.compose.material.icons.automirrored.filled.Notes
 import androidx.compose.material.icons.filled.Delete
+import androidx.compose.material.icons.filled.KeyboardArrowDown
 import androidx.compose.material.icons.filled.Lightbulb
 import androidx.compose.material.icons.filled.SearchOff
 import androidx.compose.material.icons.filled.WarningAmber
@@ -53,8 +61,10 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.rotate
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.style.TextOverflow
@@ -69,6 +79,8 @@ import br.com.rumoaos5km.data.model.Workout
 import br.com.rumoaos5km.data.model.WorkoutSession
 import br.com.rumoaos5km.data.store.AppRepository
 import br.com.rumoaos5km.domain.Stats
+import br.com.rumoaos5km.motion.library.MotionLibrary
+import br.com.rumoaos5km.ui.motion.ExerciseAnimation
 import br.com.rumoaos5km.ui.components.ConfirmDialog
 import br.com.rumoaos5km.ui.components.EmptyState
 import br.com.rumoaos5km.ui.components.PrimaryButton
@@ -100,9 +112,9 @@ import java.time.ZoneId
 import java.time.format.DateTimeFormatter
 import java.util.Locale
 
-private enum class DetailTab(val label: String) { COMO("Como fazer"), DICAS("Dicas"), HISTORICO("Histórico") }
+private enum class DetailTab(val label: String) { DICAS("Dicas"), HISTORICO("Histórico") }
 
-/** Detalhe do exercício: como fazer, músculos, variações e histórico. */
+/** Detalhe do exercício: animação do movimento, instruções, músculos, variações e histórico. */
 @Composable
 fun ExerciseDetailScreen(exerciseId: String, onBack: () -> Unit, onOpenExercise: (id: String) -> Unit) {
     val customs by AppRepository.customExercises.collectAsStateWithLifecycle()
@@ -147,12 +159,14 @@ private fun ExerciseDetailContent(ex: Exercise, onBack: () -> Unit, onOpenExerci
     // Só aparecem as abas que têm conteúdo (o histórico sempre aparece, com o vazio explicado).
     val tabs = remember(ex.id) {
         buildList {
-            if (ex.steps.isNotEmpty() || breathing.isNotEmpty()) add(DetailTab.COMO)
             if (otherTips.isNotEmpty() || ex.mistakes.isNotEmpty()) add(DetailTab.DICAS)
             add(DetailTab.HISTORICO)
         }
     }
     var tabIndex by rememberSaveable(ex.id) { mutableIntStateOf(0) }
+    var showInstructions by rememberSaveable(ex.id) { mutableStateOf(false) }
+    val hasMotion = remember(ex.id) { MotionLibrary.has(ex.id) }
+    val hasInstructions = ex.steps.isNotEmpty() || breathing.isNotEmpty()
     val tab = tabs.getOrElse(tabIndex) { tabs.first() }
 
     var confirmDelete by remember { mutableStateOf(false) }
@@ -184,16 +198,25 @@ private fun ExerciseDetailContent(ex: Exercise, onBack: () -> Unit, onOpenExerci
                     .weight(1f)
                     .verticalScroll(rememberScrollState()),
             ) {
-                // Mapa muscular em destaque.
-                Box(
-                    Modifier
-                        .padding(horizontal = Spacing.screen)
-                        .fillMaxWidth()
-                        .clip(MaterialTheme.shapes.large)
-                        .background(CardBg)
-                        .padding(vertical = Spacing.md, horizontal = Spacing.sm),
-                ) {
-                    MuscleMap(intensity, Modifier.fillMaxWidth().height(300.dp), showLegend = true)
+                // Animação do movimento em destaque (sem animação: mapa muscular).
+                ExerciseAnimation(ex, Modifier.padding(horizontal = Spacing.screen))
+
+                // Instruções em texto, fechadas por padrão.
+                if (hasInstructions) {
+                    InstructionsToggle(
+                        expanded = showInstructions,
+                        onToggle = { showInstructions = !showInstructions },
+                        modifier = Modifier.padding(horizontal = Spacing.screen, vertical = Spacing.sm),
+                    )
+                    AnimatedVisibility(
+                        visible = showInstructions,
+                        enter = expandVertically() + fadeIn(),
+                        exit = shrinkVertically() + fadeOut(),
+                    ) {
+                        Column(Modifier.padding(horizontal = Spacing.screen).padding(bottom = Spacing.sm)) {
+                            HowTo(ex.steps, breathing)
+                        }
+                    }
                 }
 
                 // Etiquetas: categoria, nível, mecânica.
@@ -232,9 +255,23 @@ private fun ExerciseDetailContent(ex: Exercise, onBack: () -> Unit, onOpenExerci
 
                 Column(Modifier.padding(horizontal = Spacing.screen)) {
                     when (tab) {
-                        DetailTab.COMO -> HowTo(ex.steps, breathing)
                         DetailTab.DICAS -> Tips(otherTips, ex.mistakes)
                         DetailTab.HISTORICO -> HistoryPanel(ex, history)
+                    }
+                }
+
+                // O mapa muscular continua na tela quando a animação ocupa o topo.
+                if (hasMotion) {
+                    BlockTitle("Mapa muscular")
+                    Box(
+                        Modifier
+                            .padding(horizontal = Spacing.screen)
+                            .fillMaxWidth()
+                            .clip(MaterialTheme.shapes.large)
+                            .background(CardBg)
+                            .padding(vertical = Spacing.md, horizontal = Spacing.sm),
+                    ) {
+                        MuscleMap(intensity, Modifier.fillMaxWidth().height(300.dp), showLegend = true)
                     }
                 }
 
@@ -324,6 +361,39 @@ private fun InfoBlock(title: String, visible: Boolean, content: @Composable () -
             horizontalArrangement = Arrangement.spacedBy(Spacing.sm),
             verticalArrangement = Arrangement.spacedBy(Spacing.xs),
         ) { content() }
+    }
+}
+
+@Composable
+private fun InstructionsToggle(expanded: Boolean, onToggle: () -> Unit, modifier: Modifier = Modifier) {
+    val rotation by animateFloatAsState(if (expanded) 180f else 0f, label = "chevron")
+    Row(
+        modifier
+            .fillMaxWidth()
+            .heightIn(min = 48.dp)
+            .clip(MaterialTheme.shapes.medium)
+            .background(CardBg)
+            .clickable(
+                onClickLabel = if (expanded) "Fechar instruções" else "Abrir instruções",
+                role = Role.Button,
+                onClick = onToggle,
+            )
+            .padding(horizontal = Spacing.md, vertical = Spacing.sm),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Icon(Icons.AutoMirrored.Filled.Notes, contentDescription = null, tint = PowderBlue, modifier = Modifier.size(20.dp))
+        Text(
+            if (expanded) "Ocultar instruções em texto" else "Ver instruções em texto",
+            style = MaterialTheme.typography.titleSmall,
+            color = TextPrimary,
+            modifier = Modifier.padding(start = Spacing.sm).weight(1f),
+        )
+        Icon(
+            Icons.Filled.KeyboardArrowDown,
+            contentDescription = null,
+            tint = TextSecondary,
+            modifier = Modifier.rotate(rotation),
+        )
     }
 }
 
