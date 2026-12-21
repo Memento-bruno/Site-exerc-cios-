@@ -1,9 +1,3 @@
-agachamento-box-barra
-hack-squat-reverso
-leg-press-45-pes-altos
-afundo-reverso-halteres
-afundo-reverso-barra
-afundo-cruzado-halteres
 levantamento-terra-convencional
 levantamento-terra-sumo
 levantamento-terra-deficit
@@ -51,11 +45,7 @@ abducao-quadril-polia
 abducao-quadril-mini-band-sentado
 panturrilha-em-pe-maquina
 panturrilha-sentado-maquina
-panturrilha-leg-press-45
-panturrilha-leg-press-horizontal
-panturrilha-smith
 panturrilha-unilateral-halter
-panturrilha-hack
 panturrilha-sentado-halter
 elevacao-tibial-halter
 terra-romeno-barra-hexagonal

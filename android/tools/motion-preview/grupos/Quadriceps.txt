@@ -40,3 +40,13 @@ cadeira-adutora
 aducao-quadril-polia
 prancha-copenhagen
 agachamento-sumo-smith
+agachamento-box-barra
+hack-squat-reverso
+leg-press-45-pes-altos
+afundo-reverso-halteres
+afundo-reverso-barra
+afundo-cruzado-halteres
+panturrilha-leg-press-45
+panturrilha-leg-press-horizontal
+panturrilha-smith
+panturrilha-hack
