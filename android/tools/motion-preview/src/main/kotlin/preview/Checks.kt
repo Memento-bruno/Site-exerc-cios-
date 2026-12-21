@@ -26,6 +26,8 @@ object Checks {
             val t = m.duration * i / n
             val (pose, _) = m.sample(t)
             val sk = Rig.solve(pose)
+            if (Mannequin.parts(sk).any { p -> listOf(p.shape.center.x, p.shape.center.y, p.shape.center.z).any { it.isNaN() } })
+                out += "NaN no esqueleto (o quadro some) em t≈${"%.1f".format(t)}s"
             // Partes abaixo do chão.
             for (p in Mannequin.parts(sk)) {
                 val e = p.shape

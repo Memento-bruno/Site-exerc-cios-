@@ -112,6 +112,7 @@ private fun MuscleMapCard(exercise: Exercise, modifier: Modifier) {
 private fun MotionPlayer(exercise: Exercise, motion: Motion, modifier: Modifier) {
     val views = remember(motion) { motion.views().ifEmpty { listOf(motion.view) } }
     val bounds = remember(motion) { MotionRenderer.bounds(motion) }
+    val onlySide = remember(motion, exercise.unilateral) { if (exercise.unilateral) MotionRenderer.workingSide(motion) else null }
     val primary = remember(exercise.id) { exercise.primary.toSet() }
     val secondary = remember(exercise.id) { exercise.secondary.toSet() }
 
@@ -175,7 +176,7 @@ private fun MotionPlayer(exercise: Exercise, motion: Motion, modifier: Modifier)
             ) {
                 val cam = Camera(yaw + drag.value, pitch)
                 val fit = MotionRenderer.fit(bounds, cam, size.width, size.height)
-                val ops = MotionRenderer.frame(motion, time, cam, fit, primary, secondary, density = density)
+                val ops = MotionRenderer.frame(motion, time, cam, fit, primary, secondary, density = density, onlySide = onlySide)
                 drawOps(ops, clipPath, outlinePath, polyPath)
             }
 

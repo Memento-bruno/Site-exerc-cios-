@@ -175,10 +175,10 @@ object Gear {
         val out = mutableListOf<Shape>()
         val seatC = seat + r.apply(v(0, -0.04, 0.12))
         out += Box(seatC, r, v(0.15f, 0.04f, 0.2f), Palette.PAD)
-        val dir = r.apply(Rot.x(-angle).apply(v(0, 0, -1))) // sobe para trás
+        val dir = r.apply(Rot.x(angle).apply(v(0, 0, -1))) // sobe para trás
         val back0 = seat + r.apply(v(0, -0.02, -0.06))
         val backC = back0 + dir * (backLen / 2)
-        out += Box(backC, r * Rot.x(-angle), v(0.14f, 0.04f, backLen / 2), Palette.PAD)
+        out += Box(backC, r * Rot.x(angle), v(0.14f, 0.04f, backLen / 2), Palette.PAD)
         out += Box(v(seatC.x, seatC.y / 2 - 0.02f, seatC.z), r, v(0.04f, seatC.y / 2 - 0.02f, 0.04f), Palette.FRAME)
         val backEnd = back0 + dir * (backLen * 0.75f)
         if (backEnd.y > 0.1f) out += Rod(v(backEnd.x, 0, backEnd.z), backEnd - r.apply(v(0, 0.05, 0)), 0.025f, Palette.FRAME)

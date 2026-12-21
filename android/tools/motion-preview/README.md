@@ -122,3 +122,15 @@ Cores em `Palette` (FRAME, PAD, METAL, PLATE...).
 5. Unilaterais: anime o lado direito trabalhando (ou alterne, se o texto diz para alternar).
 6. Variações devem diferir de forma visível (pegada aberta/fechada, inclinação do banco, pés altos).
 7. Rode `checar` do grupo sem problemas e olhe TODAS as folhas antes de entregar.
+
+## Armadilhas conhecidas (relatos das equipes)
+
+- Perna em `fk` com a coxa para a frente (sentado, deitado de costas com joelho dobrado): passe
+  `bendTo = V3.DOWN`; o padrão (trás) fica paralelo à coxa e a canela vai para o lugar errado.
+- Pé apoiado com a canela inclinada: passe `end` horizontal (ex.: `V3.FWD`), senão a ponta afunda.
+- `pitch` da bacia gira as pernas em `fk` junto; o `fk` dos braços segue o tronco.
+- Alvos de `ik` andam em linha reta e a raiz também: em rotações grandes ou transições perto do chão,
+  ponha poses-chave intermediárias.
+- Paredes, portas e encostos grandes: use cor com alfa ou moldura (`Rod`/`Cable`) para não esconder o boneco.
+- Unilaterais: o app acende só os músculos do lado que mais se move (`MotionRenderer.workingSide`).
+- O motor não gira o antebraço (pronada × supinada); diferencie variações pela pegada/largura/amplitude.

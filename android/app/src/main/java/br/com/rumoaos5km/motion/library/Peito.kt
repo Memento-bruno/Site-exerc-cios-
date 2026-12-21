@@ -487,9 +487,7 @@ object Peito : MotionGroup {
             .both(leg = foot(0.26, root.z + 0.55f, pole = v(0.3, 1, 0.6)))
     }
 
-    // Obs.: Gear.inclineBench desenha o encosto descendo quando o ângulo é positivo (sinal invertido no motor);
-    // passamos o ângulo negativo para o encosto subir atrás do atleta.
-    private fun inclineBench(angle: Float = INCLINE) = Gear.inclineBench(v(0, 0.45, 0), angle = -angle, backLen = 0.9f)
+    private fun inclineBench(angle: Float = INCLINE) = Gear.inclineBench(v(0, 0.45, 0), angle = angle, backLen = 0.9f)
 
     private val DECLINE_ROOT = v(0, 0.75, 0.3)
 

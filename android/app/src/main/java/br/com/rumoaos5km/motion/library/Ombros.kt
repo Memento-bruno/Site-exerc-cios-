@@ -114,11 +114,8 @@ object Ombros : MotionGroup {
     /** Direção do mundo escrita no referencial do tórax da pose (para Fk de braço). */
     private fun chestLocal(p: Pose, w: V3): V3 = Rig.solve(p).chestRot.inverseApply(w).norm()
 
-    /**
-     * Banco inclinado. Contorna um erro do Gear.inclineBench: com ângulo positivo o encosto dele desce
-     * para trás (para dentro do chão); com o sinal trocado ele sobe para trás como deveria.
-     */
-    private fun bench(seat: V3, angle: Float, backLen: Float = 0.85f): StaticProp = Gear.inclineBench(seat, -angle, backLen)
+    /** Banco inclinado (encosto sobe para trás com [angle] graus). */
+    private fun bench(seat: V3, angle: Float, backLen: Float = 0.85f): StaticProp = Gear.inclineBench(seat, angle, backLen)
 
     /** Estação de polia: dois montantes laterais (não escondem o atleta) e a roldana em [anchor]. */
     private fun cableStation(anchor: V3, half: Float = 0.26f, sideways: Boolean = false): StaticProp {

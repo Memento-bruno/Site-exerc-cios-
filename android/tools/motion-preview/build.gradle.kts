@@ -12,7 +12,7 @@ sourceSets {
         kotlin {
             srcDir("src/main/kotlin")
             srcDir("../../app/src/main/java")
-            include("**/motion/**", "**/data/catalog/Catalog.kt", "*.kt", "**/preview/**")
+            include("br/com/rumoaos5km/motion/**", "**/data/catalog/Catalog.kt", "*.kt", "**/preview/**")
         }
     }
 }

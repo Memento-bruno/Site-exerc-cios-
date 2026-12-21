@@ -40,7 +40,7 @@ import javax.imageio.metadata.IIOMetadataNode
  *   gradle -q run --args="faltando"                                          -> lista exercícios sem animação
  */
 
-class Ex(val id: String, val name: String, val primary: Set<Muscle>, val secondary: Set<Muscle>)
+class Ex(val id: String, val name: String, val primary: Set<Muscle>, val secondary: Set<Muscle>, val unilateral: Boolean = false)
 
 fun loadExercises(): Map<String, Ex> {
     val dir = File("../../app/src/main/assets/exercicios")
@@ -50,7 +50,7 @@ fun loadExercises(): Map<String, Ex> {
         for (i in 0 until arr.length()) {
             val o = arr.getJSONObject(i)
             fun ms(k: String) = (0 until o.getJSONArray(k).length()).map { Muscle.valueOf(o.getJSONArray(k).getString(it)) }.toSet()
-            out[o.getString("id")] = Ex(o.getString("id"), o.getString("name"), ms("primary"), ms("secondary"))
+            out[o.getString("id")] = Ex(o.getString("id"), o.getString("name"), ms("primary"), ms("secondary"), o.optBoolean("unilateral"))
         }
     }
     return out
@@ -88,6 +88,38 @@ fun main(args: Array<String>) {
             gif(ex, m, view, f, size = args.getOrElse(3) { "360" }.toInt())
             println(f.path)
         }
+        "mosaico" -> {
+            // Revisão rápida: cada exercício na câmera inicial em 3 instantes; 30 por página.
+            val ids = args.drop(1).flatMap { a ->
+                if (a.startsWith("grupo:")) MotionLibrary.idsOfGroup(a.removePrefix("grupo:")) else listOf(a)
+            }.ifEmpty { exs.keys.filter { MotionLibrary.has(it) } }
+            val cell = 170; val per = 30; val cols = 5
+            ids.chunked(per).forEachIndexed { page, chunk ->
+                val rows = (chunk.size + cols - 1) / cols
+                val img = BufferedImage(cols * cell * 3, rows * (cell + 16), BufferedImage.TYPE_INT_RGB)
+                val g = img.createGraphics()
+                g.color = Color(Palette.BG); g.fillRect(0, 0, img.width, img.height)
+                g.setRenderingHint(RenderingHints.KEY_ANTIALIASING, RenderingHints.VALUE_ANTIALIAS_ON)
+                chunk.forEachIndexed { i, id ->
+                    val ex = exs.getValue(id); val m = MotionLibrary.get(id)!!
+                    val cam = Camera(m.view.yaw + m.yawOffset, m.view.pitch)
+                    val fit = MotionRenderer.fit(MotionRenderer.bounds(m), cam, cell.toFloat(), cell.toFloat())
+                    val side = if (ex.unilateral) MotionRenderer.workingSide(m) else null
+                    val x0 = (i % cols) * cell * 3; val y0 = (i / cols) * (cell + 16)
+                    for (k in 0 until 3) {
+                        val sub = g.create(x0 + k * cell, y0 + 16, cell, cell) as Graphics2D
+                        draw(sub, MotionRenderer.frame(m, m.duration * (k * 2 + 1) / 6, cam, fit, ex.primary, ex.secondary, onlySide = side))
+                        sub.dispose()
+                    }
+                    g.color = Color.WHITE; g.font = Font(Font.SANS_SERIF, Font.BOLD, 11)
+                    g.drawString("${ex.name} [${m.view.label}]", x0 + 3, y0 + 12)
+                    g.color = Color(255, 255, 255, 50); g.drawRect(x0, y0, cell * 3 - 1, cell + 15)
+                }
+                g.dispose()
+                val f = File(outDir, "mosaico-${"%02d".format(page + 1)}.png")
+                ImageIO.write(img, "png", f); println(f.path)
+            }
+        }
         "checar" -> {
             val ids = args.drop(1).flatMap { a ->
                 if (a.startsWith("grupo:")) MotionLibrary.idsOfGroup(a.removePrefix("grupo:")) else listOf(a)
@@ -118,12 +150,13 @@ fun sheet(ex: Ex, m: Motion, cell: Int = 240, cols: Int = 6): BufferedImage {
     g.color = Color.WHITE; g.font = Font(Font.SANS_SERIF, Font.BOLD, 16)
     g.drawString("${ex.name}  (${ex.id})  ${"%.1f".format(m.duration)} s  — câmera inicial: ${m.view.label}", 8, 22)
     val bounds = MotionRenderer.bounds(m)
+    val side = if (ex.unilateral) MotionRenderer.workingSide(m) else null
     views.forEachIndexed { r, view ->
         val cam = Camera(view.yaw + m.yawOffset, view.pitch)
         val fit = MotionRenderer.fit(bounds, cam, cell.toFloat(), cell.toFloat())
         for (c in 0 until cols) {
             val t = m.duration * c / cols
-            val ops = MotionRenderer.frame(m, t, cam, fit, ex.primary, ex.secondary)
+            val ops = MotionRenderer.frame(m, t, cam, fit, ex.primary, ex.secondary, onlySide = side)
             val sub = g.create(c * cell, head + r * cell, cell, cell) as Graphics2D
             draw(sub, ops)
             sub.color = Color(255, 255, 255, 140); sub.font = Font(Font.SANS_SERIF, Font.PLAIN, 11)
@@ -149,7 +182,7 @@ fun gif(ex: Ex, m: Motion, view: View, f: File, size: Int = 360, fps: Int = 20) 
         val g = img.createGraphics()
         g.color = Color(Palette.BG); g.fillRect(0, 0, size, size)
         g.setRenderingHint(RenderingHints.KEY_ANTIALIASING, RenderingHints.VALUE_ANTIALIAS_ON)
-        draw(g, MotionRenderer.frame(m, i.toFloat() / fps, cam, fit, ex.primary, ex.secondary))
+        draw(g, MotionRenderer.frame(m, i.toFloat() / fps, cam, fit, ex.primary, ex.secondary, onlySide = if (ex.unilateral) MotionRenderer.workingSide(m) else null))
         g.dispose()
         val type = ImageTypeSpecifier.createFromRenderedImage(img)
         val meta = writer.getDefaultImageMetadata(type, null)

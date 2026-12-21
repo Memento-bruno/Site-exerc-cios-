@@ -103,6 +103,8 @@ object MotionRenderer {
         secondary: Set<Muscle>,
         density: Float = 1f,
         floor: Boolean = true,
+        /** Exercício unilateral: acende só os músculos deste lado (ver [workingSide]). */
+        onlySide: Side? = null,
     ): List<DrawOp> {
         val (pose, effort) = motion.sample(time)
         val sk = Rig.solve(pose)
@@ -131,7 +133,8 @@ object MotionRenderer {
         for (part in parts) {
             val oval = ellipseOp(part.shape, cam, ::proj, part.shape.color, darken = 0.22f * depthShade(cam.depth(part.shape.center)), outline = OUTLINE)
             partOval[part.name to part.side] = oval
-            val patches = musclePatches(part, primary, secondary, effort, cam, ::proj, oval)
+            val patches = if (onlySide != null && part.side != null && part.side != onlySide) emptyList()
+                else musclePatches(part, primary, secondary, effort, cam, ::proj, oval, onlySide)
             val faceOps = if (part.name == "head") listOfNotNull(faceOp(part, cam, ::proj, oval)) else emptyList()
             items += Item(cam.depth(part.shape.center)) { listOf(oval) + patches + faceOps }
         }
@@ -163,6 +166,33 @@ object MotionRenderer {
         items.sortBy { it.depth }
         for (it in items) ops += it.emit()
         return ops
+    }
+
+    /**
+     * Lado que trabalha num exercício unilateral: o lado cujos membros se movem claramente mais.
+     * null quando os dois lados se movem parecido (alternados, bilaterais).
+     */
+    fun workingSide(motion: Motion, samples: Int = 24): Side? {
+        val moved = HashMap<Side, Float>()
+        var prev: Skeleton? = null
+        for (i in 0..samples) {
+            val sk = Rig.solve(motion.sample(motion.duration * i / samples).first)
+            prev?.let { p ->
+                for (s in Side.entries) {
+                    val d = (sk.arm(s).tip - p.arm(s).tip).len() + (sk.leg(s).end - p.leg(s).end).len() +
+                        (sk.arm(s).mid - p.arm(s).mid).len() + (sk.leg(s).mid - p.leg(s).mid).len()
+                    moved[s] = (moved[s] ?: 0f) + d
+                }
+            }
+            prev = sk
+        }
+        val l = moved[Side.L] ?: 0f
+        val r = moved[Side.R] ?: 0f
+        return when {
+            l > r * 1.6f && l > 0.05f -> Side.L
+            r > l * 1.6f && r > 0.05f -> Side.R
+            else -> null
+        }
     }
 
     // ------------------------------------------------------------ Chão e sombra
@@ -237,6 +267,7 @@ object MotionRenderer {
         cam: Camera,
         proj: (V3) -> Triple<Float, Float, Float>,
         parentOval: OvalOp,
+        onlySide: Side? = null,
     ): List<DrawOp> {
         val out = ArrayList<DrawOp>()
         fun add(m: Muscle, isPrimary: Boolean) {
@@ -244,6 +275,7 @@ object MotionRenderer {
                 if (patch.part != part.name) continue
                 val sides: List<Float> = when {
                     part.side != null -> listOf(-part.side.sign) // nos membros, x local positivo = medial no lado esquerdo
+                    patch.bilateral && onlySide != null -> listOf(onlySide.sign)
                     patch.bilateral -> listOf(1f, -1f)
                     else -> listOf(1f)
                 }
