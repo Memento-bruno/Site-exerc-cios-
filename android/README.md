@@ -1,17 +1,20 @@
-# Rumo aos 5 km — app Android (Kotlin)
+# Fullsterkur — app Android (Kotlin)
 
-App nativo em Kotlin + Jetpack Compose. Três telas na barra inferior:
-
-1. **Dashboard** — passos, calorias gastas e consumidas, peso, sono e FC de repouso do dia.
-2. **Exercícios** — treino do dia e atalhos (plano, biblioteca, corrida, progresso, hábitos).
-3. **Configurações** — conexões (Health Connect, Galaxy Ring, balança), metas, chave da IA e preferências.
+App nativo em Kotlin + Jetpack Compose: montar treinos com liberdade total e aprender a
+execução certa de cada exercício. Biblioteca grande (academia, calistenia, alongamento,
+mobilidade e cardio) com animação 3D de cada movimento, construtor de treinos, treino ao
+vivo com descanso e sugestão de séries, calendário dos dias treinados, estimativa de
+calorias e relatório no fim do treino.
 
 ## Como baixar o APK
 
-Cada push que mexe em `android/` roda o workflow **Android APK** no GitHub Actions.
-Abra a execução mais recente em *Actions → Android APK* e baixe o artefato
-`rumo-aos-5km-debug-apk` (um .zip com o .apk). No celular, permita instalar
-apps de fontes desconhecidas para o navegador ou gerenciador de arquivos.
+Cada push que mexe em `android/` roda o workflow **Android APK** no GitHub Actions e
+atualiza o APK de teste neste link fixo:
+https://github.com/Memento-bruno/Site-exerc-cios-/releases/download/teste/fullsterkur.apk
+
+O APK também fica como artefato `fullsterkur-debug-apk` (um .zip com o .apk) em
+*Actions → Android APK*. No celular, permita instalar apps de fontes desconhecidas para o
+navegador ou gerenciador de arquivos.
 
 ## Rodar localmente
 
@@ -23,10 +26,7 @@ cd android
 ./gradlew testDebugUnitTest    # testes de unidade
 ```
 
-## Roteiro
-
-- [x] Esqueleto das 3 telas e APK pelo GitHub Actions
-- [ ] Health Connect: Galaxy Ring (passos, calorias, sono, FC) e balança (peso)
-- [ ] Foto do prato com estimativa de calorias
-- [ ] Widgets na tela inicial (passos e calorias do dia)
-- [ ] Portar o plano de 24 semanas do app web (`src/data/plan.ts`)
+> O identificador do app é `br.com.fullsterkur`. O pacote Kotlin (`namespace`) continua
+> `br.com.rumoaos5km` só por organização do código; ele não aparece para quem usa o app.
+> Até 21/12/2026 o identificador era `br.com.rumoaos5km`: o APK novo instala como outro app.
+> Para levar os dados, use *Perfil → Salvar backup* no app antigo e *Importar backup* no novo.

@@ -9,7 +9,7 @@ android {
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "br.com.rumoaos5km"
+        applicationId = "br.com.fullsterkur"
         minSdk = 28
         targetSdk = 35
         // Cada build do CI ganha um número maior, para o Android aceitar a atualização.
