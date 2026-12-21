@@ -26,15 +26,15 @@ import br.com.rumoaos5km.ui.theme.BrandBlue
 import br.com.rumoaos5km.ui.theme.CardHighest
 import br.com.rumoaos5km.ui.theme.Danger
 import br.com.rumoaos5km.ui.theme.Dimens
-import br.com.rumoaos5km.ui.theme.Outline
+import br.com.rumoaos5km.ui.theme.OutlineColor
 import br.com.rumoaos5km.ui.theme.PillShape
 import br.com.rumoaos5km.ui.theme.Spacing
 import br.com.rumoaos5km.ui.theme.TextPrimary
 import br.com.rumoaos5km.ui.theme.TextTertiary
 
 /**
- * Botão da ação principal (azul da marca, pílula, 56 dp; `hero = true` deixa com 64 dp).
- * `destructive = true` pinta de vermelho. Dá um toque tátil leve ao clicar.
+ * Botão da ação principal (Powder Blue com texto Raven Black — 14,3:1 —, pílula, 56 dp; `hero = true` deixa com 64 dp).
+ * `destructive = true` pinta de vermelho (Danger, texto preto 6,0:1). Dá um toque tátil forte ao clicar.
  */
 @Composable
 fun PrimaryButton(
@@ -85,7 +85,7 @@ fun SecondaryButton(
         modifier = modifier.heightIn(min = if (hero) Dimens.buttonHero else Dimens.button),
         enabled = enabled,
         shape = PillShape,
-        border = BorderStroke(Dimens.stroke, if (enabled) Outline else Outline.copy(alpha = 0.5f)),
+        border = BorderStroke(Dimens.stroke, if (enabled) OutlineColor else OutlineColor.copy(alpha = 0.5f)),
         colors = ButtonDefaults.outlinedButtonColors(
             containerColor = Color.Transparent,
             contentColor = contentColor,

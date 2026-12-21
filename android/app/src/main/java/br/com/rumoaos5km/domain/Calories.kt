@@ -49,4 +49,21 @@ object Calories {
         val kcal = timedKcal + restMet * kg * otherSec / 3600.0
         return if (session.entries.all { e -> e.sets.none { it.done } }) 0.0 else kcal
     }
+
+    /**
+     * Faixa para mostrar na tela (a estimativa por MET erra uns ±15%): de −12% a +12%,
+     * arredondada de 10 em 10. Ex.: 312 → 270..350.
+     */
+    fun range(kcal: Double): IntRange {
+        if (!kcal.isFinite() || kcal <= 0.0) return 0..0
+        val lo = (Math.floor(kcal * 0.88 / 10.0) * 10).toInt()
+        val hi = (Math.ceil(kcal * 1.12 / 10.0) * 10).toInt()
+        return lo..hi
+    }
+
+    /** "270–350 kcal" (ou "—" sem séries feitas). Sempre apresente como estimativa. */
+    fun formatRange(kcal: Double): String {
+        val r = range(kcal)
+        return if (r.last <= 0) "—" else "${r.first}–${r.last} kcal"
+    }
 }

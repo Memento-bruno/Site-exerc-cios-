@@ -36,6 +36,7 @@ import br.com.rumoaos5km.ui.theme.Success
 import br.com.rumoaos5km.ui.theme.TextPrimary
 import br.com.rumoaos5km.ui.theme.TextSecondary
 import br.com.rumoaos5km.ui.theme.Warning
+import br.com.rumoaos5km.ui.theme.legibleAccent
 
 /**
  * Pílula de filtro/seleção (36 dp visíveis, 48 dp de toque quando clicável).
@@ -53,7 +54,7 @@ fun Pill(
 ) {
     val bg by animateColorAsState(if (selected) color.copy(alpha = 0.18f) else CardHigh, label = "pillBg")
     val border by animateColorAsState(if (selected) color else Color.Transparent, label = "pillBorder")
-    val fg = if (selected) color else TextPrimary
+    val fg = if (selected) legibleAccent(color) else TextPrimary
     val base = if (onClick != null) modifier.minimumInteractiveComponentSize() else modifier
     Row(
         modifier = base
@@ -81,6 +82,7 @@ fun Tag(
     color: Color = TextSecondary,
     icon: ImageVector? = null,
 ) {
+    val fg = legibleAccent(color)
     Row(
         modifier = modifier
             .clip(MaterialTheme.shapes.extraSmall)
@@ -89,8 +91,8 @@ fun Tag(
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(Spacing.xs),
     ) {
-        if (icon != null) Icon(icon, contentDescription = null, tint = color, modifier = Modifier.size(14.dp))
-        Text(text, style = MaterialTheme.typography.labelMedium, color = color, maxLines = 1, overflow = TextOverflow.Ellipsis)
+        if (icon != null) Icon(icon, contentDescription = null, tint = fg, modifier = Modifier.size(14.dp))
+        Text(text, style = MaterialTheme.typography.labelMedium, color = fg, maxLines = 1, overflow = TextOverflow.Ellipsis)
     }
 }
 

@@ -1,8 +1,11 @@
 package br.com.rumoaos5km.data.store
 
 import android.content.Context
+import br.com.rumoaos5km.data.catalog.Exercise
 import br.com.rumoaos5km.data.catalog.ExerciseCatalog
 import br.com.rumoaos5km.data.model.LoggedSet
+import br.com.rumoaos5km.data.model.PlannedSet
+import br.com.rumoaos5km.data.model.SetType
 import br.com.rumoaos5km.data.model.SessionEntry
 import br.com.rumoaos5km.data.model.UserProfile
 import br.com.rumoaos5km.data.model.Workout
@@ -49,6 +52,10 @@ object AppRepository {
     private val _rest = MutableStateFlow(RestState())
     val rest: StateFlow<RestState> = _rest.asStateFlow()
 
+    private val _customExercises = MutableStateFlow<List<Exercise>>(emptyList())
+    /** Exercícios criados pela pessoa (também entram em ExerciseCatalog.all / byId / search). */
+    val customExercises: StateFlow<List<Exercise>> = _customExercises.asStateFlow()
+
     private var initialized = false
 
     @Synchronized
@@ -56,10 +63,13 @@ object AppRepository {
         if (initialized) return
         ExerciseCatalog.init(context)
         dir = File(context.filesDir, "dados").apply { mkdirs() }
-        _workouts.value = readArray("treinos.json").map { Json.workout(it) }.sortedByDescending { it.updatedAt }
-        _sessions.value = readArray("sessoes.json").map { Json.session(it) }.sortedByDescending { it.start }
+        // Um item corrompido é pulado, não derruba o app na abertura.
+        _workouts.value = Json.safeList(readArray("treinos.json")) { Json.workout(it) }.sortedByDescending { it.updatedAt }
+        _sessions.value = Json.safeList(readArray("sessoes.json")) { Json.session(it) }.sortedByDescending { it.start }
         _active.value = readObject("em-andamento.json")?.let { runCatching { Json.session(it) }.getOrNull() }
-        _profile.value = readObject("perfil.json")?.let { Json.profile(it) } ?: UserProfile()
+        _profile.value = readObject("perfil.json")?.let { runCatching { Json.profile(it) }.getOrNull() } ?: UserProfile()
+        _customExercises.value = Json.safeList(readArray("exercicios-proprios.json")) { ExerciseCatalog.fromJson(it) }
+        ExerciseCatalog.setCustom(_customExercises.value)
         initialized = true
     }
 
@@ -89,6 +99,23 @@ object AppRepository {
         return copy
     }
 
+    // ---------------- Exercícios próprios ----------------
+
+    /** Cria ou atualiza um exercício próprio. Use um id como `"proprio-" + newId()`. */
+    fun saveCustomExercise(e: Exercise) {
+        val x = e.copy(custom = true)
+        _customExercises.value = listOf(x) + _customExercises.value.filterNot { it.id == x.id }
+        ExerciseCatalog.setCustom(_customExercises.value)
+        persistCustom()
+    }
+
+    /** Apaga um exercício próprio. Treinos e histórico que o citam continuam (a tela mostra "Exercício removido"). */
+    fun deleteCustomExercise(id: String) {
+        _customExercises.value = _customExercises.value.filterNot { it.id == id }
+        ExerciseCatalog.setCustom(_customExercises.value)
+        persistCustom()
+    }
+
     // ---------------- Sessão em andamento ----------------
 
     /** Começa um treino a partir de um modelo salvo, ou vazio (treino livre) se `workout == null`. */
@@ -99,14 +126,15 @@ object AppRepository {
             start = Instant.now(),
             bodyWeightKg = _profile.value.weightKg,
             entries = workout?.items?.map { item ->
-                val last = lastSetsFor(item.exerciseId)
+                val last = lastSetsFor(item.exerciseId).orEmpty()
                 SessionEntry(
                     exerciseId = item.exerciseId,
                     restSec = item.restSec,
                     notes = item.notes,
                     supersetGroup = item.supersetGroup,
+                    planned = item.sets,
                     sets = item.sets.mapIndexed { i, p ->
-                        val prev = last?.getOrNull(i)
+                        val prev = previousFor(item.sets, i, last)
                         LoggedSet(
                             type = p.type,
                             reps = p.reps ?: prev?.reps,
@@ -124,6 +152,18 @@ object AppRepository {
         return s
     }
 
+    /**
+     * A série da última vez que corresponde à série planejada `i`: a k-ésima de aquecimento casa com a
+     * k-ésima de aquecimento, e a k-ésima de trabalho com a k-ésima de trabalho (assim um aquecimento
+     * novo não desalinha as cargas).
+     */
+    fun previousFor(planned: List<PlannedSet>, i: Int, last: List<LoggedSet>): LoggedSet? {
+        val p = planned.getOrNull(i) ?: return null
+        val warm = p.type == SetType.AQUECIMENTO
+        val k = planned.take(i).count { (it.type == SetType.AQUECIMENTO) == warm }
+        return last.filter { (it.type == SetType.AQUECIMENTO) == warm }.getOrNull(k)
+    }
+
     /** Altera o treino em andamento. Ignorado se não houver treino ativo. */
     fun updateActive(transform: (WorkoutSession) -> WorkoutSession) {
         val cur = _active.value ?: return
@@ -131,11 +171,17 @@ object AppRepository {
         persistActive()
     }
 
-    /** Termina o treino: calcula calorias, guarda no histórico e devolve a sessão salva. */
-    fun finishActive(notes: String = "", feeling: Int? = null): WorkoutSession? {
+    /**
+     * Termina o treino: calcula calorias, guarda no histórico e devolve a sessão salva.
+     * Devolve null (e descarta o treino) se nenhuma série foi marcada como feita, para não sujar o
+     * calendário. [endAt] permite corrigir o fim de um treino esquecido aberto (ver [suggestedEnd]).
+     */
+    fun finishActive(notes: String = "", feeling: Int? = null, endAt: Instant? = null): WorkoutSession? {
         val cur = _active.value ?: return null
+        if (cur.entries.none { e -> e.sets.any { it.done } }) { discardActive(); return null }
+        val end = (endAt ?: Instant.now()).let { if (it.isBefore(cur.start)) cur.start else it }
         val ended = cur.copy(
-            end = Instant.now(),
+            end = end,
             notes = notes.ifBlank { cur.notes },
             feeling = feeling ?: cur.feeling,
             // Séries não marcadas como feitas não entram no histórico.
@@ -147,6 +193,16 @@ object AppRepository {
         _rest.value = RestState()
         persistSessions(); persistActive()
         return withKcal
+    }
+
+    /**
+     * Fim provável do treino ativo: se a última série feita foi há mais de 30 min, sugere essa hora + 5 min
+     * (a pessoa esqueceu o treino aberto e as calorias explodiriam). Senão, agora.
+     */
+    fun suggestedEnd(now: Instant = Instant.now()): Instant {
+        val cur = _active.value ?: return now
+        val last = cur.entries.flatMap { it.sets }.mapNotNull { it.completedAt }.maxOrNull() ?: return now
+        return if (last.plusSeconds(30L * 60).isBefore(now)) last.plusSeconds(5L * 60) else now
     }
 
     fun discardActive() {
@@ -214,13 +270,25 @@ object AppRepository {
         put("workouts", JSONArray().also { a -> _workouts.value.forEach { a.put(Json.workout(it)) } })
         put("sessions", JSONArray().also { a -> _sessions.value.forEach { a.put(Json.session(it)) } })
         put("profile", Json.profile(_profile.value))
+        put("exercises", JSONArray().also { a -> _customExercises.value.forEach { a.put(ExerciseCatalog.toJson(it)) } })
     }.toString(2)
 
-    /** Junta um backup aos dados atuais (mesmo id = substitui). Devolve (treinos, sessões) importados. */
+    /**
+     * Junta um backup aos dados atuais (mesmo id = substitui). Devolve (treinos, sessões) importados.
+     * Lança exceção se o texto não for um backup: chame dentro de `runCatching` e mostre o erro.
+     */
     fun importAll(text: String): Pair<Int, Int> {
         val o = JSONObject(text)
-        val ws = Json.objects(o.optJSONArray("workouts")).map { Json.workout(it) }
-        val ss = Json.objects(o.optJSONArray("sessions")).map { Json.session(it) }
+        require(o.has("workouts") || o.has("sessions")) { "Este arquivo não é um backup do Fullsterkur." }
+        val ws = Json.safeList(Json.objects(o.optJSONArray("workouts"))) { Json.workout(it) }
+        val ss = Json.safeList(Json.objects(o.optJSONArray("sessions"))) { Json.session(it) }
+        val xs = Json.safeList(Json.objects(o.optJSONArray("exercises"))) { ExerciseCatalog.fromJson(it) }
+        if (xs.isNotEmpty()) {
+            val xIds = xs.map { it.id }.toSet()
+            _customExercises.value = xs.map { it.copy(custom = true) } + _customExercises.value.filterNot { it.id in xIds }
+            ExerciseCatalog.setCustom(_customExercises.value)
+            persistCustom()
+        }
         val wIds = ws.map { it.id }.toSet()
         val sIds = ss.map { it.id }.toSet()
         _workouts.value = (ws + _workouts.value.filterNot { it.id in wIds }).sortedByDescending { it.updatedAt }
@@ -242,19 +310,27 @@ object AppRepository {
         write("sessoes.json", text)
     }
 
+    private fun persistCustom() {
+        val text = JSONArray().also { a -> _customExercises.value.forEach { a.put(ExerciseCatalog.toJson(it)) } }.toString()
+        write("exercicios-proprios.json", text)
+    }
+
     private fun persistActive() {
         val s = _active.value
-        if (s == null) io.execute { File(dir, "em-andamento.json").delete() }
+        if (s == null) { if (::dir.isInitialized) io.execute { File(dir, "em-andamento.json").delete() } }
         else write("em-andamento.json", Json.session(s).toString())
     }
 
     private fun write(name: String, text: String) {
         if (!::dir.isInitialized) return
         io.execute {
-            val tmp = File(dir, "$name.tmp")
-            tmp.writeText(text)
-            if (!tmp.renameTo(File(dir, name))) {
-                File(dir, name).writeText(text); tmp.delete()
+            // Uma falha de disco não pode matar a thread de escrita nem o app.
+            runCatching {
+                val tmp = File(dir, "$name.tmp")
+                tmp.writeText(text)
+                if (!tmp.renameTo(File(dir, name))) {
+                    File(dir, name).writeText(text); tmp.delete()
+                }
             }
         }
     }

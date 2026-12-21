@@ -8,6 +8,7 @@ import androidx.compose.material3.darkColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.lerp
+import androidx.compose.ui.graphics.luminance
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
@@ -49,8 +50,14 @@ val BrandBlueDark = MidnightNavy
 val BrandBlueLight = SoftBlue
 /** Acento de apoio (dados secundários). */
 val Ice = SoftBlue
-/** Destaque: calorias, recordes, "ao vivo". Use com moderação. */
+/**
+ * Destaque: calorias, recordes, "ao vivo". Use com moderação.
+ * Poppy Red puro dá só 4,2:1 sobre o preto (3,8:1 sobre Card): serve para preenchimentos, ícones
+ * grandes e números ≥ 24 sp. Para TEXTO/ÍCONE pequeno use [EmberText] (ou [legibleAccent]).
+ */
 val Ember = PoppyRed
+/** Poppy Red clareado para texto e ícones pequenos: 7,8:1 no preto, 7,0:1 em Card, 4,7:1 em pílula selecionada. */
+val EmberText = Color(0xFFFF7A7F)
 /** Série concluída / sucesso. */
 val Success = Color(0xFF5FD39A)
 /** Aviso (descanso acabando, série de aquecimento). */
@@ -61,7 +68,7 @@ val Danger = Color(0xFFFF4B52)
 /** Superfícies, do mais fundo ao mais alto (preto puxando para o Midnight Navy). */
 val SurfaceLowest = Color(0xFF060606)
 val SurfaceLow = Color(0xFF0F1418)
-val Card = Color(0xFF121A21)
+val CardBg = Color(0xFF121A21)
 val CardHigh = Color(0xFF19242D)
 val CardHighest = Color(0xFF22313C)
 
@@ -71,7 +78,7 @@ val TextSecondary = Color(0xFFB9B3A8)
 val TextTertiary = Color(0xFF8E8A82)
 
 /** Linhas e bordas (decorativas, nunca texto). */
-val Outline = Color(0xFF2F3F4B)
+val OutlineColor = Color(0xFF2F3F4B)
 val OutlineSoft = Color(0xFF1C272F)
 
 private val Scheme = darkColorScheme(
@@ -85,7 +92,8 @@ private val Scheme = darkColorScheme(
     secondaryContainer = Color(0xFF0E3A55),
     onSecondaryContainer = SoftBlue,
     tertiary = PoppyRed,
-    onTertiary = PalePine,
+    // Pale Pine sobre Poppy dá 4,1:1 (reprova AA em texto normal); branco puro dá 4,7:1.
+    onTertiary = Color.White,
     tertiaryContainer = Color(0xFF4A0B0E),
     onTertiaryContainer = Color(0xFFFFD9D6),
     background = RavenBlack,
@@ -101,14 +109,14 @@ private val Scheme = darkColorScheme(
     onError = RavenBlack,
     errorContainer = Color(0xFF4A0B0E),
     onErrorContainer = Color(0xFFFFD9D6),
-    outline = Outline,
+    outline = OutlineColor,
     outlineVariant = OutlineSoft,
     scrim = Color.Black,
     surfaceBright = CardHighest,
     surfaceDim = RavenBlack,
     surfaceContainerLowest = SurfaceLowest,
     surfaceContainerLow = SurfaceLow,
-    surfaceContainer = Card,
+    surfaceContainer = CardBg,
     surfaceContainerHigh = CardHigh,
     surfaceContainerHighest = CardHighest,
 )
@@ -239,7 +247,7 @@ fun categoryColor(category: Category): Color = when (category) {
     Category.CALISTENIA -> PalePine
     Category.ALONGAMENTO -> Color(0xFFC9B6E4) // lavanda
     Category.MOBILIDADE -> Color(0xFF9AD1B8) // sálvia
-    Category.CARDIO -> Color(0xFFFF6B70) // vermelho claro (Poppy legível)
+    Category.CARDIO -> Color(0xFFF59AB8) // rosa (vermelho fica reservado para destaques)
     Category.PLIOMETRIA -> Color(0xFFE8C27A) // areia
     Category.FUNCIONAL -> Color(0xFFF28B66) // coral
 }
@@ -256,6 +264,25 @@ val WorkoutColors: List<Color> = listOf(
     Color(0xFFC9B6E4),      // 7 lavanda
 )
 
+/**
+ * Cor legível para texto/ícone pequeno pintado com um acento: troca Poppy Red por [EmberText];
+ * as outras cores da paleta já passam AA sobre o fundo e os cards.
+ */
+fun legibleAccent(color: Color): Color = if (color == PoppyRed) EmberText else color
+
+/**
+ * Cor do texto/ícone sobre um PREENCHIMENTO sólido (botão, dia do calendário, selo):
+ * claro → Raven Black; Poppy Red e vermelhos médios → branco; escuro (Midnight Navy etc.) → Pale Pine.
+ */
+fun onFill(fill: Color): Color {
+    val l = fill.luminance()
+    return when {
+        l >= 0.19f -> RavenBlack
+        l >= 0.10f -> Color.White
+        else -> PalePine
+    }
+}
+
 /** Cor do treino pelo índice salvo (qualquer Int é aceito; usa o resto da divisão). */
 fun workoutColor(index: Int): Color = WorkoutColors[Math.floorMod(index, WorkoutColors.size)]
 
@@ -270,7 +297,8 @@ fun muscleHeat(intensity: Float): Color {
     val t = intensity.coerceIn(0f, 1f)
     if (t <= 0f) return MuscleIdle
     return when {
-        t < 0.6f -> lerp(Color(0xFF0E4A6E), PowderBlue, t / 0.6f)
+        // Começa em azul aço #3A86B3 (3,4:1 contra MuscleIdle) para até o músculo pouco usado se destacar.
+        t < 0.6f -> lerp(Color(0xFF3A86B3), PowderBlue, t / 0.6f)
         else -> lerp(PowderBlue, PoppyRed, (t - 0.6f) / 0.4f)
     }
 }

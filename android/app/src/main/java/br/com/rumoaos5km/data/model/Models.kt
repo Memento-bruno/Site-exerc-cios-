@@ -1,5 +1,6 @@
 package br.com.rumoaos5km.data.model
 
+import br.com.rumoaos5km.data.catalog.Equipment
 import java.time.Instant
 import java.time.LocalDate
 import java.util.UUID
@@ -69,6 +70,11 @@ data class SessionEntry(
     val restSec: Int,
     val notes: String = "",
     val supersetGroup: Int? = null,
+    /**
+     * Séries planejadas do treino de origem (com a faixa de repetições `reps..repsMax`), copiadas ao
+     * começar. Use em `Progression.suggest(planned = entry.planned.getOrNull(i))`. Vazio no treino livre.
+     */
+    val planned: List<PlannedSet> = emptyList(),
 )
 
 /** Um treino realizado (ou em andamento, enquanto `end == null`). */
@@ -111,6 +117,8 @@ data class UserProfile(
     val keepScreenOn: Boolean = true,
     /** Meta de treinos por semana. */
     val weeklyGoal: Int = 3,
+    /** Equipamentos da "minha academia". Vazio = tudo disponível (não filtra). */
+    val availableEquipment: Set<Equipment> = emptySet(),
 ) {
     fun age(today: LocalDate = LocalDate.now()): Int? = birthYear?.let { today.year - it }
 }

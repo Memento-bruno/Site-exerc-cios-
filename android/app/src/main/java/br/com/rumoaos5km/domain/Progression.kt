@@ -15,6 +15,13 @@ data class Suggestion(val reps: Int?, val weightKg: Double?, val seconds: Int?, 
  * em `stepKg` e volta para o início da faixa.
  */
 object Progression {
+    /**
+     * Sugestão para a série de trabalho número [setIndex] (contando só séries de trabalho, sem
+     * aquecimento) a partir das séries da última vez ([lastTime], ex.: `AppRepository.lastSetsFor`).
+     * Drop sets e aquecimentos da última vez são ignorados na conta.
+     * Se a última vez foi muito abaixo da faixa (2+ reps a menos que o mínimo), sugere baixar a carga;
+     * se a pessoa marcou RPE 10 (falha) ao bater o topo, mantém a carga em vez de subir.
+     */
     fun suggest(
         exercise: Exercise,
         planned: PlannedSet?,
@@ -24,13 +31,14 @@ object Progression {
     ): Suggestion {
         val repsMin = planned?.reps ?: exercise.defaultReps ?: 10
         val repsMax = planned?.repsMax ?: repsMin
-        val work = lastTime?.filter { it.done && it.type != SetType.AQUECIMENTO }.orEmpty()
+        val work = lastTime?.filter { it.done && (it.type == SetType.NORMAL || it.type == SetType.FALHA) }.orEmpty()
         val prev = work.getOrNull(setIndex) ?: work.lastOrNull()
 
         when (exercise.tracking) {
             Tracking.TEMPO, Tracking.DISTANCIA_TEMPO -> {
-                val base = prev?.seconds ?: planned?.seconds ?: exercise.defaultSeconds ?: 30
-                val hitAll = work.isNotEmpty() && work.all { (it.seconds ?: 0) >= base }
+                val target = planned?.seconds ?: exercise.defaultSeconds ?: 30
+                val base = prev?.seconds ?: target
+                val hitAll = work.isNotEmpty() && work.all { (it.seconds ?: 0) >= target }
                 return if (hitAll && exercise.tracking == Tracking.TEMPO)
                     Suggestion(null, null, base + 5, "Você sustentou ${base}s em todas. Tente +5s.")
                 else Suggestion(null, null, base, if (prev == null) "Tempo sugerido para começar." else "Repita o tempo da última vez.")
@@ -47,7 +55,14 @@ object Progression {
                     return Suggestion(repsMin, planned?.weightKg, null, "Primeira vez: escolha uma carga que deixe 2 repetições na reserva.")
                 }
                 val hitTop = work.isNotEmpty() && work.all { (it.reps ?: 0) >= repsMax }
-                return if (hitTop) {
+                val maxedOut = work.any { (it.rpe ?: 0) >= 10 }
+                val wayBelow = (prev.reps ?: repsMin) <= repsMin - 2
+                return if (hitTop && maxedOut) {
+                    Suggestion(repsMax, kg, null, "Bateu $repsMax no limite (RPE 10). Mantenha ${Stats.formatKg(kg)} kg mais uma vez.")
+                } else if (wayBelow && kg > stepKg) {
+                    val lower = kg - stepKg
+                    Suggestion(repsMin, lower, null, "Ficou abaixo de $repsMin repetições. Baixe para ${Stats.formatKg(lower)} kg.")
+                } else if (hitTop) {
                     val next = kg + stepKg
                     Suggestion(repsMin, next, null, "Bateu $repsMax repetições em todas. Suba para ${Stats.formatKg(next)} kg.")
                 } else {

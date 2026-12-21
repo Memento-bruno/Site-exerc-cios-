@@ -1,5 +1,6 @@
 package br.com.rumoaos5km.data.store
 
+import br.com.rumoaos5km.data.catalog.Equipment
 import br.com.rumoaos5km.data.catalog.optDoubleOrNull
 import br.com.rumoaos5km.data.catalog.optIntOrNull
 import br.com.rumoaos5km.data.catalog.optStringOrNull
@@ -55,7 +56,7 @@ object Json {
     private fun planned(s: PlannedSet) = JSONObject().apply {
         put("type", s.type.name)
         s.reps?.let { put("reps", it) }; s.repsMax?.let { put("repsMax", it) }
-        s.weightKg?.let { put("kg", it) }; s.seconds?.let { put("sec", it) }; s.distanceM?.let { put("m", it) }
+        s.weightKg?.takeIf { it.isFinite() }?.let { put("kg", it) }; s.seconds?.let { put("sec", it) }; s.distanceM?.let { put("m", it) }
     }
 
     private fun planned(o: JSONObject) = PlannedSet(
@@ -67,7 +68,7 @@ object Json {
     fun session(s: WorkoutSession) = JSONObject().apply {
         put("id", s.id); s.workoutId?.let { put("workoutId", it) }; put("name", s.name)
         put("start", s.start.toEpochMilli()); s.end?.let { put("end", it.toEpochMilli()) }
-        put("kcal", s.kcal); s.bodyWeightKg?.let { put("bw", it) }; put("notes", s.notes)
+        put("kcal", if (s.kcal.isFinite()) s.kcal else 0.0); s.bodyWeightKg?.takeIf { it.isFinite() }?.let { put("bw", it) }; put("notes", s.notes)
         s.feeling?.let { put("feeling", it) }
         put("entries", JSONArray().also { a -> s.entries.forEach { a.put(entry(it)) } })
     }
@@ -89,17 +90,19 @@ object Json {
         put("id", e.id); put("ex", e.exerciseId); put("rest", e.restSec); put("notes", e.notes)
         e.supersetGroup?.let { put("ss", it) }
         put("sets", JSONArray().also { a -> e.sets.forEach { a.put(logged(it)) } })
+        if (e.planned.isNotEmpty()) put("plan", JSONArray().also { a -> e.planned.forEach { a.put(planned(it)) } })
     }
 
     private fun entry(o: JSONObject) = SessionEntry(
         id = o.getString("id"), exerciseId = o.getString("ex"), restSec = o.optInt("rest", 90),
         notes = o.optString("notes", ""), supersetGroup = o.optIntOrNull("ss"),
         sets = objects(o.optJSONArray("sets")).map { logged(it) },
+        planned = objects(o.optJSONArray("plan")).map { planned(it) },
     )
 
     private fun logged(s: LoggedSet) = JSONObject().apply {
         put("type", s.type.name); put("done", s.done)
-        s.reps?.let { put("reps", it) }; s.weightKg?.let { put("kg", it) }; s.seconds?.let { put("sec", it) }
+        s.reps?.let { put("reps", it) }; s.weightKg?.takeIf { it.isFinite() }?.let { put("kg", it) }; s.seconds?.let { put("sec", it) }
         s.distanceM?.let { put("m", it) }; s.rpe?.let { put("rpe", it) }
         s.completedAt?.let { put("at", it.toEpochMilli()) }
     }
@@ -113,10 +116,11 @@ object Json {
 
     // ---------- Perfil ----------
     fun profile(p: UserProfile) = JSONObject().apply {
-        put("name", p.name); p.weightKg?.let { put("kg", it) }; p.heightCm?.let { put("cm", it) }
+        put("name", p.name); p.weightKg?.takeIf { it.isFinite() }?.let { put("kg", it) }; p.heightCm?.let { put("cm", it) }
         p.birthYear?.let { put("born", it) }; p.sex?.let { put("sex", it.name) }
-        put("rest", p.defaultRestSec); put("step", p.weightStepKg); put("vibrate", p.restAlertVibrate)
+        put("rest", p.defaultRestSec); put("step", if (p.weightStepKg.isFinite()) p.weightStepKg else 2.5); put("vibrate", p.restAlertVibrate)
         put("sound", p.restAlertSound); put("screenOn", p.keepScreenOn); put("weeklyGoal", p.weeklyGoal)
+        put("equipment", JSONArray(p.availableEquipment.map { it.name }.sorted()))
     }
 
     fun profile(o: JSONObject) = UserProfile(
@@ -131,11 +135,19 @@ object Json {
         restAlertSound = o.optBoolean("sound", true),
         keepScreenOn = o.optBoolean("screenOn", true),
         weeklyGoal = o.optInt("weeklyGoal", 3),
+        availableEquipment = o.optJSONArray("equipment")?.let { a ->
+            (0 until a.length()).mapNotNull { i -> runCatching { Equipment.valueOf(a.getString(i)) }.getOrNull() }.toSet()
+        } ?: emptySet(),
     )
 
     private fun setType(o: JSONObject) =
         runCatching { SetType.valueOf(o.optString("type", "NORMAL")) }.getOrDefault(SetType.NORMAL)
 
+    /** Os objetos de um array JSON (o que não for objeto é pulado). */
     fun objects(a: JSONArray?): List<JSONObject> =
-        if (a == null) emptyList() else (0 until a.length()).map { a.getJSONObject(it) }
+        if (a == null) emptyList() else (0 until a.length()).mapNotNull { a.optJSONObject(it) }
+
+    /** Converte cada objeto e pula os que estiverem corrompidos, em vez de derrubar o app. */
+    fun <T> safeList(list: List<JSONObject>, f: (JSONObject) -> T): List<T> =
+        list.mapNotNull { runCatching { f(it) }.getOrNull() }
 }

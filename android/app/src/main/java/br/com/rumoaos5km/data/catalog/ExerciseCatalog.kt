@@ -5,7 +5,13 @@ import org.json.JSONArray
 import org.json.JSONObject
 import java.text.Normalizer
 
-/** Filtros da biblioteca. Listas vazias não filtram. */
+/**
+ * Filtros da biblioteca. Conjuntos vazios não filtram.
+ *
+ * - [equipment]: "usa algum destes" (filtro da biblioteca: tocar em "Halteres" mostra exercícios com halter).
+ * - [available]: "só o que dá para fazer com isto" (minha academia): todo equipamento do exercício precisa
+ *   estar no conjunto; peso corporal sempre conta como disponível.
+ */
 data class ExerciseFilter(
     val query: String = "",
     val categories: Set<Category> = emptySet(),
@@ -13,31 +19,52 @@ data class ExerciseFilter(
     val muscles: Set<Muscle> = emptySet(),
     val equipment: Set<Equipment> = emptySet(),
     val levels: Set<Level> = emptySet(),
+    val available: Set<Equipment> = emptySet(),
 )
 
 /**
- * Biblioteca de exercícios, lida uma vez dos JSON em `assets/exercicios/`.
+ * Biblioteca de exercícios, lida uma vez dos JSON em `assets/exercicios/`, mais os exercícios
+ * criados pela pessoa ([setCustom], chamado pelo AppRepository).
  * Chame [init] no início do app (MainActivity) antes de usar [all].
  */
 object ExerciseCatalog {
+    @Volatile
+    private var builtIn: List<Exercise> = emptyList()
+    @Volatile
+    private var custom: List<Exercise> = emptyList()
     @Volatile
     private var items: List<Exercise> = emptyList()
     @Volatile
     private var index: Map<String, Exercise> = emptyMap()
 
+    /** Todos os exercícios (da biblioteca e próprios), em ordem alfabética. */
     val all: List<Exercise> get() = items
 
     @Synchronized
     fun init(context: Context) {
-        if (items.isNotEmpty()) return
+        if (builtIn.isNotEmpty()) return
         val am = context.assets
         val files = am.list("exercicios").orEmpty().filter { it.endsWith(".json") }.sorted()
-        val list = files.flatMap { name ->
+        builtIn = files.flatMap { name ->
             val text = am.open("exercicios/$name").bufferedReader(Charsets.UTF_8).use { it.readText() }
-            parse(text)
+            runCatching { parse(text) }.getOrDefault(emptyList())
         }
+        rebuild()
+    }
+
+    /** Troca a lista de exercícios próprios (ids que colidem com a biblioteca são ignorados). */
+    @Synchronized
+    fun setCustom(list: List<Exercise>) {
+        val builtInIds = builtIn.map { it.id }.toSet()
+        custom = list.filter { it.id !in builtInIds }.map { it.copy(custom = true) }
+        rebuild()
+    }
+
+    private fun rebuild() {
+        val list = builtIn + custom
         items = list.sortedBy { normalize(it.name) }
         index = list.associateBy { it.id }
+        synchronized(searchCache) { searchCache.clear() }
     }
 
     fun byId(id: String): Exercise? = index[id]
@@ -49,26 +76,55 @@ object ExerciseCatalog {
         return items.filter { it.id != id && (it.id == root || it.variationOf == root) }
     }
 
-    /** Exercícios parecidos para substituir: mesmo músculo principal, ordenados por semelhança. */
-    fun alternativesFor(id: String, limit: Int = 12): List<Exercise> {
+    /**
+     * Exercícios parecidos para substituir ("aparelho ocupado"): mesmo músculo principal, ordenados por
+     * semelhança. Musculação, calistenia e funcional se substituem entre si (puxada ↔ barra fixa).
+     * Com [available] não vazio, só sugere o que dá para fazer com esse equipamento.
+     */
+    fun alternativesFor(id: String, limit: Int = 12, available: Set<Equipment> = emptySet()): List<Exercise> {
         val ex = index[id] ?: return emptyList()
         val main = ex.primary.toSet()
+        val cats = if (ex.category in STRENGTH) STRENGTH else setOf(ex.category)
         return items.asSequence()
-            .filter { it.id != id && it.category == ex.category && it.primary.any { m -> m in main } }
-            .sortedByDescending { it.primary.count { m -> m in main } * 2 + it.secondary.count { m -> m in ex.secondary } }
+            .filter { it.id != id && it.category in cats && it.primary.any { m -> m in main } }
+            .filter { available.isEmpty() || canDoWith(it, available) }
+            .sortedByDescending {
+                it.primary.count { m -> m in main } * 4 +
+                    it.secondary.count { m -> m in ex.secondary } +
+                    (if (it.category == ex.category) 2 else 0) +
+                    (if (it.mechanic == ex.mechanic) 1 else 0)
+            }
             .take(limit)
             .toList()
     }
 
+    private val STRENGTH = setOf(Category.MUSCULACAO, Category.CALISTENIA, Category.FUNCIONAL)
+
+    /** true se todo equipamento do exercício está em [available] (peso corporal sempre conta). */
+    fun canDoWith(e: Exercise, available: Set<Equipment>): Boolean =
+        e.equipment.all { it in available || it == Equipment.PESO_CORPORAL }
+
+    /** Busca com filtros. Com texto, quem tem o termo no começo do nome vem primeiro. */
     fun search(filter: ExerciseFilter): List<Exercise> {
-        val terms = normalize(filter.query).split(' ').filter { it.isNotBlank() }
-        return items.filter { e ->
+        val q = normalize(filter.query).trim()
+        val terms = q.split(' ').filter { it.isNotBlank() }
+        val found = items.filter { e ->
             (filter.categories.isEmpty() || e.category in filter.categories) &&
                 (filter.levels.isEmpty() || e.level in filter.levels) &&
                 (filter.groups.isEmpty() || e.primary.any { it.group in filter.groups }) &&
                 (filter.muscles.isEmpty() || (e.primary + e.secondary).any { it in filter.muscles }) &&
-                (filter.equipment.isEmpty() || e.equipment.all { it in filter.equipment || it == Equipment.PESO_CORPORAL }) &&
+                (filter.equipment.isEmpty() || e.equipment.any { it in filter.equipment }) &&
+                (filter.available.isEmpty() || canDoWith(e, filter.available)) &&
                 (terms.isEmpty() || terms.all { t -> searchText(e).contains(t) })
+        }
+        if (terms.isEmpty()) return found
+        return found.sortedBy { e ->
+            val n = normalize(e.name)
+            when {
+                n.startsWith(q) -> 0
+                terms.all { n.contains(it) } -> 1
+                else -> 2
+            }
         }
     }
 
@@ -77,8 +133,12 @@ object ExerciseCatalog {
     private fun searchText(e: Exercise): String = synchronized(searchCache) {
         searchCache.getOrPut(e.id) {
             normalize(
-                listOf(e.name, e.aliases.joinToString(" "), e.primary.joinToString(" ") { it.label },
-                    e.equipment.joinToString(" ") { it.label }, e.category.label).joinToString(" "),
+                listOf(
+                    e.name, e.aliases.joinToString(" "),
+                    e.primary.joinToString(" ") { it.label + " " + it.group.label },
+                    e.secondary.joinToString(" ") { it.label },
+                    e.equipment.joinToString(" ") { it.label }, e.category.label,
+                ).joinToString(" "),
             )
         }
     }
@@ -87,22 +147,26 @@ object ExerciseCatalog {
     fun normalize(s: String): String =
         Normalizer.normalize(s.lowercase(), Normalizer.Form.NFD).replace(Regex("\\p{M}+"), "")
 
+    /** Lê uma lista JSON de exercícios; itens inválidos são pulados. */
     fun parse(text: String): List<Exercise> {
         val arr = JSONArray(text)
-        return (0 until arr.length()).mapNotNull { i -> runCatching { fromJson(arr.getJSONObject(i)) }.getOrNull() }
+        return (0 until arr.length()).mapNotNull { i ->
+            arr.optJSONObject(i)?.let { o -> runCatching { fromJson(o) }.getOrNull() }
+        }
     }
 
-    private fun fromJson(o: JSONObject): Exercise = Exercise(
+    /** Um exercício a partir do JSON (mesmo formato dos assets e dos exercícios próprios). */
+    fun fromJson(o: JSONObject): Exercise = Exercise(
         id = o.getString("id"),
         name = o.getString("name"),
         category = Category.valueOf(o.getString("category")),
         primary = enums(o, "primary") { Muscle.valueOf(it) },
         secondary = enums(o, "secondary") { Muscle.valueOf(it) },
         equipment = enums(o, "equipment") { Equipment.valueOf(it) },
-        level = Level.valueOf(o.getString("level")),
-        mechanic = o.optStringOrNull("mechanic")?.let { Mechanic.valueOf(it) },
+        level = runCatching { Level.valueOf(o.getString("level")) }.getOrDefault(Level.INICIANTE),
+        mechanic = o.optStringOrNull("mechanic")?.let { runCatching { Mechanic.valueOf(it) }.getOrNull() },
         tracking = Tracking.valueOf(o.getString("tracking")),
-        met = o.getDouble("met"),
+        met = o.optDouble("met", 3.5).takeIf { !it.isNaN() && it > 0 } ?: 3.5,
         unilateral = o.optBoolean("unilateral", false),
         steps = strings(o, "steps"),
         tips = strings(o, "tips"),
@@ -113,7 +177,23 @@ object ExerciseCatalog {
         defaultReps = o.optIntOrNull("defaultReps"),
         defaultSeconds = o.optIntOrNull("defaultSeconds"),
         defaultRestSec = o.optInt("defaultRestSec", 90),
+        custom = o.optBoolean("custom", false),
     )
+
+    /** O inverso de [fromJson], usado para salvar exercícios próprios. */
+    fun toJson(e: Exercise): JSONObject = JSONObject().apply {
+        put("id", e.id); put("name", e.name); put("category", e.category.name)
+        put("primary", JSONArray(e.primary.map { it.name }))
+        put("secondary", JSONArray(e.secondary.map { it.name }))
+        put("equipment", JSONArray(e.equipment.map { it.name }))
+        put("level", e.level.name); e.mechanic?.let { put("mechanic", it.name) }
+        put("tracking", e.tracking.name); put("met", if (e.met.isFinite() && e.met > 0) e.met else 3.5); put("unilateral", e.unilateral)
+        put("steps", JSONArray(e.steps)); put("tips", JSONArray(e.tips)); put("mistakes", JSONArray(e.mistakes))
+        put("aliases", JSONArray(e.aliases)); e.variationOf?.let { put("variationOf", it) }
+        put("defaultSets", e.defaultSets); e.defaultReps?.let { put("defaultReps", it) }
+        e.defaultSeconds?.let { put("defaultSeconds", it) }; put("defaultRestSec", e.defaultRestSec)
+        put("custom", e.custom)
+    }
 
     private fun <T> enums(o: JSONObject, key: String, f: (String) -> T): List<T> {
         val a = o.optJSONArray(key) ?: return emptyList()
@@ -122,7 +202,7 @@ object ExerciseCatalog {
 
     private fun strings(o: JSONObject, key: String): List<String> {
         val a = o.optJSONArray(key) ?: return emptyList()
-        return (0 until a.length()).map { a.getString(it) }
+        return (0 until a.length()).map { a.optString(it, "") }.filter { it.isNotEmpty() }
     }
 }
 
@@ -133,4 +213,4 @@ internal fun JSONObject.optIntOrNull(key: String): Int? =
     if (has(key) && !isNull(key)) getInt(key) else null
 
 internal fun JSONObject.optDoubleOrNull(key: String): Double? =
-    if (has(key) && !isNull(key)) getDouble(key) else null
+    if (has(key) && !isNull(key)) getDouble(key).takeIf { !it.isNaN() && !it.isInfinite() } else null

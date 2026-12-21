@@ -21,6 +21,7 @@ import androidx.compose.ui.unit.dp
 import br.com.rumoaos5km.ui.theme.BrandBlueLight
 import br.com.rumoaos5km.ui.theme.NumberStyles
 import br.com.rumoaos5km.ui.theme.Spacing
+import br.com.rumoaos5km.ui.theme.legibleAccent
 
 /**
  * Bloco de número: rótulo em caixa alta, número grande tabular e unidade (ex.: "CALORIAS · 412 kcal").
@@ -37,15 +38,16 @@ fun StatTile(
     hint: String? = null,
     onClick: (() -> Unit)? = null,
 ) {
+    val accentFg = legibleAccent(accent)
     val colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainer)
     val body: @Composable () -> Unit = {
         Column(Modifier.padding(Spacing.md)) {
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                if (icon != null) Icon(icon, contentDescription = null, tint = accent, modifier = Modifier.size(18.dp))
+                if (icon != null) Icon(icon, contentDescription = null, tint = accentFg, modifier = Modifier.size(18.dp))
                 Text(
                     label.uppercase(),
                     style = MaterialTheme.typography.labelSmall,
-                    color = accent,
+                    color = accentFg,
                     maxLines = 1,
                     overflow = TextOverflow.Ellipsis,
                 )

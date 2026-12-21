@@ -203,4 +203,6 @@ data class Exercise(
     val defaultReps: Int?,
     val defaultSeconds: Int?,
     val defaultRestSec: Int,
+    /** true = criado pela pessoa (fica em `exercicios-proprios.json`, pode ser editado e apagado). */
+    val custom: Boolean = false,
 )
