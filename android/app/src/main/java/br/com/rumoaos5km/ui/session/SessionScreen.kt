@@ -49,6 +49,7 @@ import androidx.compose.material.icons.filled.KeyboardArrowDown
 import androidx.compose.material.icons.filled.MoreVert
 import androidx.compose.material.icons.filled.Pause
 import androidx.compose.material.icons.filled.PlayArrow
+import androidx.compose.material.icons.filled.PlayCircle
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material.icons.filled.SkipNext
 import androidx.compose.material.icons.filled.SwapHoriz
@@ -108,6 +109,7 @@ import androidx.compose.ui.unit.sp
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import br.com.rumoaos5km.data.catalog.Exercise
 import br.com.rumoaos5km.data.catalog.ExerciseCatalog
 import br.com.rumoaos5km.data.catalog.Tracking
 import br.com.rumoaos5km.data.model.LoggedSet
@@ -126,6 +128,8 @@ import br.com.rumoaos5km.domain.SetRef
 import br.com.rumoaos5km.domain.Stats
 import br.com.rumoaos5km.domain.Suggestion
 import br.com.rumoaos5km.notify.RestAlarm
+import br.com.rumoaos5km.motion.library.MotionLibrary
+import br.com.rumoaos5km.ui.motion.ExerciseAnimation
 import br.com.rumoaos5km.ui.components.ConfirmDialog
 import br.com.rumoaos5km.ui.components.EmptyState
 import br.com.rumoaos5km.ui.components.NumberStepper
@@ -974,6 +978,12 @@ private fun EntryCard(
     val inSuperset = block.last > block.first
     val container = if (current) MidnightNavy else CardBg
     var menu by remember { mutableStateOf(false) }
+    var showMotion by remember { mutableStateOf(false) }
+    val hasMotion = remember(entry.exerciseId) { MotionLibrary.has(entry.exerciseId) }
+
+    if (showMotion && ex != null) {
+        MotionSheet(ex, onDismiss = { showMotion = false })
+    }
 
     Row(
         Modifier
@@ -1011,6 +1021,11 @@ private fun EntryCard(
                         }
                         ex?.primary?.take(2)?.forEach { Tag(it.label, color = TextSecondary) }
                         if (entry.restSec > 0) Tag("Descanso ${SessionFlow.clock(entry.restSec.toLong())}", color = TextSecondary)
+                    }
+                }
+                if (ex != null && hasMotion) {
+                    IconButton(onClick = { showMotion = true }) {
+                        Icon(Icons.Filled.PlayCircle, contentDescription = "Ver o movimento", tint = BrandBlueLight)
                     }
                 }
                 Box {
@@ -1106,6 +1121,23 @@ private fun EntryCard(
                 Spacer(Modifier.width(Spacing.xs))
                 Text("Adicionar série", color = BrandBlueLight)
             }
+        }
+    }
+}
+
+/** Animação do exercício por cima do treino, sem sair da sessão. */
+@Composable
+private fun MotionSheet(ex: Exercise, onDismiss: () -> Unit) {
+    val sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)
+    ModalBottomSheet(onDismissRequest = onDismiss, sheetState = sheetState, containerColor = CardBg) {
+        Column(Modifier.padding(horizontal = Spacing.screen).padding(bottom = Spacing.lg)) {
+            Text(
+                ex.name,
+                style = MaterialTheme.typography.titleLarge,
+                color = TextPrimary,
+                modifier = Modifier.padding(bottom = Spacing.md).semantics { heading() },
+            )
+            ExerciseAnimation(ex)
         }
     }
 }
