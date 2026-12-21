@@ -24,7 +24,8 @@ import br.com.rumoaos5km.data.catalog.Category
  * Paleta definida pelo Bruno (21/12/2026):
  * - Raven Black #0B0B0B (primária: fundo)
  * - Powder Blue #B9E2F5 (secundária: ação principal, seleção, timer; texto preto sobre ela)
- * - Pale Pine #FDEFD6 (terciária: brancos e texto)
+ * - Branco #FFFFFF (texto principal e brancos; o creme não combina com fundos claros)
+ * - Pale Pine #FDEFD6 (terciária: acento quente creme, ex. categoria calistenia; nunca texto corrido)
  * - Soft Blue #B6DFED (leve: texto/ícone azul, dados de apoio)
  * - Midnight Navy #002941 (pesada: recipientes, cartões em destaque)
  * - Poppy Red #E41C24 (destaques: recordes, calorias, ao vivo)
@@ -35,6 +36,8 @@ import br.com.rumoaos5km.data.catalog.Category
 val RavenBlack = Color(0xFF0B0B0B)
 val PowderBlue = Color(0xFFB9E2F5)
 val PalePine = Color(0xFFFDEFD6)
+/** Branco puro (pedido do Bruno em 21/12): texto principal e texto sobre fundos claros. */
+val PureWhite = Color(0xFFFFFFFF)
 val SoftBlue = Color(0xFFB6DFED)
 val MidnightNavy = Color(0xFF002941)
 val PoppyRed = Color(0xFFE41C24)
@@ -73,9 +76,9 @@ val CardHigh = Color(0xFF19242D)
 val CardHighest = Color(0xFF22313C)
 
 /** Texto. */
-val TextPrimary = PalePine
-val TextSecondary = Color(0xFFB9B3A8)
-val TextTertiary = Color(0xFF8E8A82)
+val TextPrimary = PureWhite
+val TextSecondary = Color(0xFFB4BCC4)
+val TextTertiary = Color(0xFF8A939C)
 
 /** Linhas e bordas (decorativas, nunca texto). */
 val OutlineColor = Color(0xFF2F3F4B)
@@ -103,7 +106,7 @@ private val Scheme = darkColorScheme(
     surfaceVariant = CardHigh,
     onSurfaceVariant = TextSecondary,
     surfaceTint = PowderBlue,
-    inverseSurface = PalePine,
+    inverseSurface = PureWhite,
     inverseOnSurface = RavenBlack,
     error = Danger,
     onError = RavenBlack,
@@ -272,14 +275,14 @@ fun legibleAccent(color: Color): Color = if (color == PoppyRed) EmberText else c
 
 /**
  * Cor do texto/ícone sobre um PREENCHIMENTO sólido (botão, dia do calendário, selo):
- * claro → Raven Black; Poppy Red e vermelhos médios → branco; escuro (Midnight Navy etc.) → Pale Pine.
+ * claro → Raven Black; Poppy Red e vermelhos médios → branco; escuro (Midnight Navy etc.) → branco.
  */
 fun onFill(fill: Color): Color {
     val l = fill.luminance()
     return when {
         l >= 0.19f -> RavenBlack
         l >= 0.10f -> Color.White
-        else -> PalePine
+        else -> PureWhite
     }
 }
 
