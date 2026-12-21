@@ -62,9 +62,19 @@ import br.com.rumoaos5km.ui.theme.OutlineColor
 import br.com.rumoaos5km.ui.theme.Spacing
 import br.com.rumoaos5km.ui.theme.TextSecondary
 
-/** Seletor de exercícios em tela cheia (multisseleção), usado pelo construtor e pelo treino ao vivo. */
+/**
+ * Seletor de exercícios em tela cheia, usado pelo construtor e pelo treino ao vivo.
+ * Padrão: multisseleção (devolve os ids na ordem do toque).
+ * [singleSelect] = true (modo "Trocar"): o toque devolve na hora `onDone(listOf(id))`, sem rodapé.
+ */
 @Composable
-fun ExercisePicker(onDone: (ids: List<String>) -> Unit, onCancel: () -> Unit, title: String = "Adicionar exercícios") {
+fun ExercisePicker(
+    onDone: (ids: List<String>) -> Unit,
+    onCancel: () -> Unit,
+    title: String = "Adicionar exercícios",
+    singleSelect: Boolean = false,
+) {
+    val shownTitle = if (singleSelect && title == "Adicionar exercícios") "Trocar exercício" else title
     val profile by AppRepository.profile.collectAsStateWithLifecycle()
     val customs by AppRepository.customExercises.collectAsStateWithLifecycle()
     val state = rememberLibraryFilterState()
@@ -95,14 +105,14 @@ fun ExercisePicker(onDone: (ids: List<String>) -> Unit, onCancel: () -> Unit, ti
                 }
                 Column(Modifier.weight(1f).padding(horizontal = Spacing.xs)) {
                     Text(
-                        title,
+                        shownTitle,
                         style = MaterialTheme.typography.titleLarge,
                         maxLines = 1,
                         overflow = TextOverflow.Ellipsis,
                         modifier = Modifier.semantics { heading() },
                     )
                     Text(
-                        selectedLabel(selected.size),
+                        if (singleSelect) "Toque para escolher" else selectedLabel(selected.size),
                         style = MaterialTheme.typography.bodySmall,
                         color = TextSecondary,
                     )
@@ -145,41 +155,50 @@ fun ExercisePicker(onDone: (ids: List<String>) -> Unit, onCancel: () -> Unit, ti
                         contentPadding = PaddingValues(bottom = Spacing.md),
                     ) {
                         items(results, key = { it.id }, contentType = { "exercicio" }) { ex ->
-                            val order = selected.indexOf(ex.id)
-                            val isSelected = order >= 0
-                            ExerciseRow(
-                                exercise = ex,
-                                selected = isSelected,
-                                onClick = { if (isSelected) selected.remove(ex.id) else selected.add(ex.id) },
-                                modifier = Modifier.semantics {
-                                    stateDescription = if (isSelected) "Selecionado, ${order + 1}º" else "Não selecionado"
-                                },
-                                trailing = { SelectionMark(if (isSelected) order + 1 else null) },
-                            )
+                            if (singleSelect) {
+                                ExerciseRow(
+                                    exercise = ex,
+                                    onClick = { onDone(listOf(ex.id)) },
+                                )
+                            } else {
+                                val order = selected.indexOf(ex.id)
+                                val isSelected = order >= 0
+                                ExerciseRow(
+                                    exercise = ex,
+                                    selected = isSelected,
+                                    onClick = { if (isSelected) selected.remove(ex.id) else selected.add(ex.id) },
+                                    modifier = Modifier.semantics {
+                                        stateDescription = if (isSelected) "Selecionado, ${order + 1}º" else "Não selecionado"
+                                    },
+                                    trailing = { SelectionMark(if (isSelected) order + 1 else null) },
+                                )
+                            }
                         }
                     }
                 }
             }
 
-            HorizontalDivider(color = OutlineColor)
-            Row(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .padding(horizontal = Spacing.screen, vertical = Spacing.md),
-                verticalAlignment = Alignment.CenterVertically,
-            ) {
-                if (selected.isNotEmpty()) {
-                    TextButton(onClick = { selected.clear() }) {
-                        Text("Limpar", color = BrandBlueLight, style = MaterialTheme.typography.labelLarge)
+            if (!singleSelect) {
+                HorizontalDivider(color = OutlineColor)
+                Row(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(horizontal = Spacing.screen, vertical = Spacing.md),
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    if (selected.isNotEmpty()) {
+                        TextButton(onClick = { selected.clear() }) {
+                            Text("Limpar", color = BrandBlueLight, style = MaterialTheme.typography.labelLarge)
+                        }
                     }
+                    PrimaryButton(
+                        text = if (selected.isEmpty()) "Adicionar" else "Adicionar ${selected.size}",
+                        onClick = { onDone(selected.toList()) },
+                        enabled = selected.isNotEmpty(),
+                        icon = Icons.Filled.Check,
+                        modifier = Modifier.weight(1f).padding(start = Spacing.sm),
+                    )
                 }
-                PrimaryButton(
-                    text = if (selected.isEmpty()) "Adicionar" else "Adicionar ${selected.size}",
-                    onClick = { onDone(selected.toList()) },
-                    enabled = selected.isNotEmpty(),
-                    icon = Icons.Filled.Check,
-                    modifier = Modifier.weight(1f).padding(start = Spacing.sm),
-                )
             }
         }
     }
@@ -198,7 +217,8 @@ fun ExercisePicker(onDone: (ids: List<String>) -> Unit, onCancel: () -> Unit, ti
             onDismiss = { showCreate = false },
             onCreated = { id ->
                 showCreate = false
-                if (id !in selected) selected.add(id)
+                if (singleSelect) onDone(listOf(id))
+                else if (id !in selected) selected.add(id)
             },
         )
     }

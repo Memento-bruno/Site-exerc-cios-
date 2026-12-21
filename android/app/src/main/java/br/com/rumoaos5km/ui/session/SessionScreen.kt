@@ -15,6 +15,7 @@ import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.combinedClickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -46,9 +47,12 @@ import androidx.compose.material.icons.filled.Delete
 import androidx.compose.material.icons.filled.EmojiEvents
 import androidx.compose.material.icons.filled.KeyboardArrowDown
 import androidx.compose.material.icons.filled.MoreVert
+import androidx.compose.material.icons.filled.Pause
+import androidx.compose.material.icons.filled.PlayArrow
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material.icons.filled.SkipNext
 import androidx.compose.material.icons.filled.SwapHoriz
+import androidx.compose.material.icons.filled.Timer
 import androidx.compose.material.icons.outlined.Edit
 import androidx.compose.material.icons.outlined.Info
 import androidx.compose.material.icons.outlined.Lightbulb
@@ -184,6 +188,9 @@ fun SessionScreen(onMinimize: () -> Unit, onFinished: (sessionId: String) -> Uni
     var showSessionNotes by rememberSaveable { mutableStateOf(false) }
     var closing by remember { mutableStateOf(false) }
     var dismissedSuggestions by remember { mutableStateOf(setOf<String>()) }
+    // true = o editor foi aberto por "Concluir" com valores vazios: salvar também marca a série feita.
+    var editingCompletes by remember { mutableStateOf(false) }
+    val setTimer by SetTimerStore.timer.collectAsStateWithLifecycle()
 
     // Back do sistema = minimizar (o treino continua). Com o seletor aberto, fecha o seletor.
     BackHandler(enabled = picker == null) { onMinimize() }
@@ -200,18 +207,148 @@ fun SessionScreen(onMinimize: () -> Unit, onFinished: (sessionId: String) -> Uni
     // Ao abrir a tela, o aviso "Descanso acabou" já cumpriu o papel.
     LaunchedEffect(Unit) { RestAlarm.clearEnd(context) }
 
-    // Fim do descanso com o app aberto: o próprio app vibra e cancela o alarme (sem notificação duplicada).
+    /** Aviso de fim (descanso ou cronômetro) com o app na tela: háptico + vibração e som conforme o Perfil. */
+    fun alertEnd() {
+        RestAlarm.cancel(context)
+        haptic.performHapticFeedback(HapticFeedbackType.LongPress)
+        val p = AppRepository.profile.value
+        if (p.restAlertVibrate) RestAlarm.vibrate(context)
+        if (p.restAlertSound) RestAlarm.playSound(context)
+    }
+
+    fun isResumed() = lifecycleOwner.lifecycle.currentState.isAtLeast(Lifecycle.State.RESUMED)
+
+    fun complete(ref: SetRef, done: Boolean) {
+        val cur = AppRepository.active.value ?: return
+        if (ref.entry !in cur.entries.indices) return
+        val updated = SessionFlow.setDone(cur.entries, ref, done)
+        AppRepository.updateActive { it.copy(entries = updated) }
+        if (!done) return
+        haptic.performHapticFeedback(HapticFeedbackType.LongPress)
+        lastDone = ref
+        // Com o cronômetro de outra série correndo, não começa descanso (o alarme é o do cronômetro).
+        if (SetTimerStore.timer.value != null) return
+        // Uma série nova encerra o descanso anterior; o novo só começa no fim da rodada do bi-set.
+        val secs = SessionFlow.restAfter(updated, ref)
+        if (secs > 0) {
+            AppRepository.startRest(secs, updated[ref.entry].id)
+            val ends = AppRepository.rest.value.endsAt
+            val nextText = describeRef(updated, SessionFlow.nextPending(updated, ref))?.let { "Próxima: $it" }
+            if (ends != null) RestAlarm.schedule(context, ends, "Descanso · ${exerciseName(updated[ref.entry].exerciseId)}", nextText)
+        } else if (AppRepository.rest.value.endsAt != null) {
+            AppRepository.skipRest()
+            RestAlarm.cancel(context)
+        }
+    }
+
+    fun adjustRest(delta: Int) {
+        AppRepository.addRest(delta)
+        val ends = AppRepository.rest.value.endsAt
+        if (ends == null) {
+            RestAlarm.cancel(context)
+        } else {
+            val cur = AppRepository.active.value?.entries.orEmpty()
+            val nextText = describeRef(cur, SessionFlow.nextPending(cur, lastDone))?.let { "Próxima: $it" }
+            val entryName = AppRepository.rest.value.entryId?.let { id -> cur.firstOrNull { it.id == id } }?.let { exerciseName(it.exerciseId) }
+            RestAlarm.schedule(context, ends, entryName?.let { "Descanso · $it" } ?: "Descanso", nextText)
+        }
+    }
+
+    fun skipRest() {
+        AppRepository.skipRest()
+        RestAlarm.cancel(context)
+    }
+
+    // ---- Cronômetro das séries por tempo ----
+
+    /** Agenda o aviso do fim do cronômetro (tela bloqueada / app minimizado). */
+    fun scheduleTimerAlarm(t: SetTimer) {
+        val ends = t.endsAt ?: return
+        val cur = AppRepository.active.value?.entries.orEmpty()
+        val name = cur.firstOrNull { it.id == t.entryId }?.let { exerciseName(it.exerciseId) } ?: "Série por tempo"
+        RestAlarm.schedule(
+            context, ends,
+            title = "$name · série ${t.setIndex + 1}",
+            next = "Toque para voltar ao treino",
+            endTitle = "Tempo concluído",
+            endText = "$name · série ${t.setIndex + 1} feita",
+        )
+    }
+
+    /** Termina o cronômetro: grava o tempo real em `seconds` e marca a série como feita. */
+    fun finishTimer(t: SetTimer, seconds: Int) {
+        SetTimerStore.clear()
+        RestAlarm.cancel(context)
+        val cur = AppRepository.active.value ?: return
+        val i = cur.entries.indexOfFirst { it.id == t.entryId }
+        if (i < 0 || t.setIndex !in cur.entries[i].sets.indices) return
+        val ref = SetRef(i, t.setIndex)
+        AppRepository.updateActive { s ->
+            s.copy(entries = SessionFlow.updateSet(s.entries, ref) { it.copy(seconds = seconds.coerceAtLeast(1)) })
+        }
+        complete(ref, true)
+    }
+
+    /** ▶ numa série por tempo: começa o cronômetro (ou pausa/continua, se já é o dessa série). */
+    fun startTimer(ref: SetRef) {
+        val cur = AppRepository.active.value ?: return
+        val e = cur.entries.getOrNull(ref.entry) ?: return
+        val secs = e.sets.getOrNull(ref.set)?.seconds ?: return
+        if (secs <= 0) return
+        val existing = SetTimerStore.timer.value
+        if (existing != null && existing.entryId == e.id && existing.setIndex == ref.set) {
+            if (existing.running) { SetTimerStore.pause(); RestAlarm.cancel(context) }
+            else { SetTimerStore.resume(); SetTimerStore.timer.value?.let { scheduleTimerAlarm(it) } }
+            return
+        }
+        // Começar a série encerra o descanso.
+        AppRepository.skipRest()
+        RestAlarm.cancel(context)
+        RestAlarm.clearEnd(context)
+        haptic.performHapticFeedback(HapticFeedbackType.LongPress)
+        SetTimerStore.start(e.id, ref.set, secs)
+        SetTimerStore.timer.value?.let { scheduleTimerAlarm(it) }
+    }
+
+    fun pauseOrResumeTimer() {
+        val t = SetTimerStore.timer.value ?: return
+        if (t.running) {
+            SetTimerStore.pause()
+            RestAlarm.cancel(context)
+        } else {
+            SetTimerStore.resume()
+            SetTimerStore.timer.value?.let { scheduleTimerAlarm(it) }
+        }
+    }
+
+    fun cancelTimer() {
+        SetTimerStore.clear()
+        RestAlarm.cancel(context)
+    }
+
+    // Fim do descanso com o app aberto: o próprio app avisa e cancela o alarme (sem notificação duplicada).
     LaunchedEffect(rest.endsAt) {
         val end = rest.endsAt ?: return@LaunchedEffect
         val wait = Duration.between(Instant.now(), end).toMillis() - 250L
         if (wait > 0) delay(wait)
         if (AppRepository.rest.value.endsAt != end) return@LaunchedEffect
-        if (lifecycleOwner.lifecycle.currentState.isAtLeast(Lifecycle.State.RESUMED)) {
-            RestAlarm.cancel(context)
-            haptic.performHapticFeedback(HapticFeedbackType.LongPress)
-            if (AppRepository.profile.value.restAlertVibrate) RestAlarm.vibrate(context)
-        }
+        // Descanso que já tinha acabado (ex.: a pessoa reabriu o treino depois): o alarme já avisou;
+        // só limpa, sem vibrar de novo.
+        val late = Duration.between(end, Instant.now()).toMillis() > 1_500L
+        if (!late && isResumed()) alertEnd()
         AppRepository.skipRest()
+    }
+
+    // Fim do cronômetro da série por tempo: avisa (se na tela e na hora) e marca a série feita.
+    LaunchedEffect(setTimer) {
+        val t = setTimer ?: return@LaunchedEffect
+        val end = t.endsAt ?: return@LaunchedEffect
+        val wait = Duration.between(Instant.now(), end).toMillis()
+        if (wait > 0) delay(wait)
+        if (SetTimerStore.timer.value != t) return@LaunchedEffect
+        val late = Duration.between(end, Instant.now()).toMillis() > 1_500L
+        if (!late && isResumed()) alertEnd()
+        finishTimer(t, t.totalSec)
     }
 
     val session = active
@@ -245,6 +382,7 @@ fun SessionScreen(onMinimize: () -> Unit, onFinished: (sessionId: String) -> Uni
             },
             onCancel = { picker = null },
             title = if (pick == PICK_ADD) "Adicionar exercícios" else "Trocar exercício",
+            singleSelect = pick != PICK_ADD,
         )
         return
     }
@@ -282,45 +420,6 @@ fun SessionScreen(onMinimize: () -> Unit, onFinished: (sessionId: String) -> Uni
         if (currentEntry != null && currentEntry in entries.indices) {
             runCatching { listState.animateScrollToItem(currentEntry) }
         }
-    }
-
-    fun complete(ref: SetRef, done: Boolean) {
-        val cur = AppRepository.active.value ?: return
-        if (ref.entry !in cur.entries.indices) return
-        val updated = SessionFlow.setDone(cur.entries, ref, done)
-        AppRepository.updateActive { it.copy(entries = updated) }
-        if (!done) return
-        haptic.performHapticFeedback(HapticFeedbackType.LongPress)
-        lastDone = ref
-        // Uma série nova encerra o descanso anterior; o novo só começa no fim da rodada do bi-set.
-        val secs = SessionFlow.restAfter(updated, ref)
-        if (secs > 0) {
-            AppRepository.startRest(secs, updated[ref.entry].id)
-            val ends = AppRepository.rest.value.endsAt
-            val nextText = describeRef(updated, SessionFlow.nextPending(updated, ref))?.let { "Próxima: $it" }
-            if (ends != null) RestAlarm.schedule(context, ends, "Descanso · ${exerciseName(updated[ref.entry].exerciseId)}", nextText)
-        } else if (AppRepository.rest.value.endsAt != null) {
-            AppRepository.skipRest()
-            RestAlarm.cancel(context)
-        }
-    }
-
-    fun adjustRest(delta: Int) {
-        AppRepository.addRest(delta)
-        val ends = AppRepository.rest.value.endsAt
-        if (ends == null) {
-            RestAlarm.cancel(context)
-        } else {
-            val cur = AppRepository.active.value?.entries.orEmpty()
-            val nextText = describeRef(cur, SessionFlow.nextPending(cur, lastDone))?.let { "Próxima: $it" }
-            val entryName = AppRepository.rest.value.entryId?.let { id -> cur.firstOrNull { it.id == id } }?.let { exerciseName(it.exerciseId) }
-            RestAlarm.schedule(context, ends, entryName?.let { "Descanso · $it" } ?: "Descanso", nextText)
-        }
-    }
-
-    fun skipRest() {
-        AppRepository.skipRest()
-        RestAlarm.cancel(context)
     }
 
     Column(
@@ -401,8 +500,22 @@ fun SessionScreen(onMinimize: () -> Unit, onFinished: (sessionId: String) -> Uni
                                 dismissedSuggestions = dismissedSuggestions + sugKey
                             },
                             onDismissSuggestion = { dismissedSuggestions = dismissedSuggestions + sugKey },
-                            onToggle = { setIdx, done -> complete(SetRef(index, setIdx), done) },
-                            onEditSet = { setIdx -> editing = SetRef(index, setIdx) },
+                            timer = setTimer?.takeIf { it.entryId == entry.id },
+                            onToggle = { setIdx, done ->
+                                val s = entry.sets.getOrNull(setIdx)
+                                if (done && s != null && missingRequired(s, trackingOf(entry.exerciseId))) {
+                                    // Sem kg/reps/tempo: abre o editor; salvar já conclui a série.
+                                    editingCompletes = true
+                                    editing = SetRef(index, setIdx)
+                                } else {
+                                    complete(SetRef(index, setIdx), done)
+                                }
+                            },
+                            onStartTimer = { setIdx -> startTimer(SetRef(index, setIdx)) },
+                            onEditSet = { setIdx ->
+                                editingCompletes = false
+                                editing = SetRef(index, setIdx)
+                            },
                             onAddSet = {
                                 haptic.performHapticFeedback(HapticFeedbackType.TextHandleMove)
                                 AppRepository.updateActive { cur ->
@@ -430,8 +543,18 @@ fun SessionScreen(onMinimize: () -> Unit, onFinished: (sessionId: String) -> Uni
 
         // Rodapé fixo: descanso grande ou "Concluir série" / "Finalizar treino".
         val restEnds = rest.endsAt
+        val timerNow = setTimer
         Column(Modifier.fillMaxWidth().background(Black)) {
-            if (restEnds != null) {
+            if (timerNow != null) {
+                val timerEntry = entries.firstOrNull { it.id == timerNow.entryId }
+                SetTimerPanel(
+                    timer = timerNow,
+                    title = timerEntry?.let { "${exerciseName(it.exerciseId)} · série ${timerNow.setIndex + 1}" } ?: "Série por tempo",
+                    onPauseResume = { pauseOrResumeTimer() },
+                    onFinishNow = { finishTimer(timerNow, timerNow.elapsedSec()) },
+                    onCancel = { cancelTimer() },
+                )
+            } else if (restEnds != null) {
                 RestPanel(
                     rest = rest,
                     nextText = describeRef(entries, next),
@@ -452,10 +575,29 @@ fun SessionScreen(onMinimize: () -> Unit, onFinished: (sessionId: String) -> Uni
                             modifier = Modifier.padding(bottom = Spacing.sm),
                         )
                     }
-                    if (next != null) {
+                    val nextEntry = next?.let { entries.getOrNull(it.entry) }
+                    val nextSet = next?.let { nextEntry?.sets?.getOrNull(it.set) }
+                    val nextTracking = nextEntry?.let { trackingOf(it.exerciseId) } ?: Tracking.REPS_PESO
+                    val nextSecs = nextSet?.seconds?.takeIf { isTimed(nextTracking) && it > 0 }
+                    if (next != null && nextSecs != null) {
+                        PrimaryButton(
+                            text = "Iniciar ${SessionFlow.clock(nextSecs.toLong())}",
+                            onClick = { startTimer(next) },
+                            icon = Icons.Filled.PlayArrow,
+                            hero = true,
+                            modifier = Modifier.fillMaxWidth(),
+                        )
+                    } else if (next != null) {
                         PrimaryButton(
                             text = "Concluir série",
-                            onClick = { complete(next, true) },
+                            onClick = {
+                                if (nextSet != null && missingRequired(nextSet, nextTracking)) {
+                                    editingCompletes = true
+                                    editing = next
+                                } else {
+                                    complete(next, true)
+                                }
+                            },
                             icon = Icons.Filled.Check,
                             hero = true,
                             modifier = Modifier.fillMaxWidth(),
@@ -488,15 +630,23 @@ fun SessionScreen(onMinimize: () -> Unit, onFinished: (sessionId: String) -> Uni
                 setIndex = edit.set,
                 set = set,
                 stepKg = profile.weightStepKg,
-                onDismiss = { editing = null },
+                saveLabel = if (editingCompletes && !set.done) "Salvar e concluir" else "Salvar",
+                onDismiss = { editing = null; editingCompletes = false },
                 onSave = { updated ->
                     AppRepository.updateActive { cur ->
                         val i = cur.entries.indexOfFirst { it.id == entry.id }
                         if (i < 0) cur else cur.copy(entries = SessionFlow.updateSet(cur.entries, SetRef(i, edit.set)) { updated })
                     }
+                    val completeNow = editingCompletes && !set.done
                     editing = null
+                    editingCompletes = false
+                    if (completeNow) {
+                        val i = AppRepository.active.value?.entries?.indexOfFirst { it.id == entry.id } ?: -1
+                        if (i >= 0) complete(SetRef(i, edit.set), true)
+                    }
                 },
                 onRemove = {
+                    if (setTimer?.entryId == entry.id) cancelTimer()
                     AppRepository.updateActive { cur ->
                         val i = cur.entries.indexOfFirst { it.id == entry.id }
                         if (i < 0) cur else cur.copy(entries = SessionFlow.removeSet(cur.entries, SetRef(i, edit.set)))
@@ -574,6 +724,7 @@ fun SessionScreen(onMinimize: () -> Unit, onFinished: (sessionId: String) -> Uni
             destructive = true,
             icon = Icons.Filled.Delete,
             onConfirm = {
+                if (setTimer?.entryId == removeId) cancelTimer()
                 AppRepository.updateActive { cur -> cur.copy(entries = cur.entries.filterNot { it.id == removeId }) }
                 lastDone = null
             },
@@ -590,6 +741,7 @@ fun SessionScreen(onMinimize: () -> Unit, onFinished: (sessionId: String) -> Uni
             icon = Icons.Filled.Delete,
             onConfirm = {
                 closing = true
+                SetTimerStore.clear()
                 RestAlarm.cancel(context)
                 RestAlarm.clearEnd(context)
                 AppRepository.discardActive()
@@ -608,6 +760,7 @@ fun SessionScreen(onMinimize: () -> Unit, onFinished: (sessionId: String) -> Uni
             onConfirm = { feeling, notes, endAt ->
                 showFinish = false
                 closing = true
+                SetTimerStore.clear()
                 RestAlarm.cancel(context)
                 RestAlarm.clearEnd(context)
                 haptic.performHapticFeedback(HapticFeedbackType.LongPress)
@@ -629,7 +782,7 @@ private fun addExercises(ids: List<String>, profile: UserProfile) {
     if (ids.isEmpty()) return
     val newEntries = ids.map { id ->
         val ex = ExerciseCatalog.byId(id)
-        val restSec = ex?.defaultRestSec?.takeIf { it > 0 } ?: profile.defaultRestSec
+        val restSec = ex?.let { br.com.rumoaos5km.ui.builder.BuilderLogic.initialRestSec(it, profile.defaultRestSec) } ?: profile.defaultRestSec
         SessionFlow.newEntry(
             exerciseId = id,
             planned = ex?.let { Progression.defaultSets(it) }.orEmpty(),
@@ -646,6 +799,18 @@ private fun swapExercise(entryId: String, newExerciseId: String) {
         if (i < 0) cur
         else cur.copy(entries = SessionFlow.swapExercise(cur.entries, i, newExerciseId, AppRepository.lastSetsFor(newExerciseId)) { newId() })
     }
+}
+
+/** Séries registradas por tempo (prancha, alongamento, cardio) ganham cronômetro. */
+private fun isTimed(tracking: Tracking): Boolean = tracking == Tracking.TEMPO || tracking == Tracking.DISTANCIA_TEMPO
+
+/** true se falta o valor principal da série (concluir assim gravaria uma série vazia). */
+private fun missingRequired(set: LoggedSet, tracking: Tracking): Boolean = when (tracking) {
+    Tracking.REPS_PESO -> set.reps == null || set.weightKg == null
+    Tracking.REPS -> set.reps == null
+    Tracking.TEMPO -> set.seconds == null
+    Tracking.DISTANCIA_TEMPO -> set.seconds == null && set.distanceM == null
+    else -> false
 }
 
 /** Sugestão de progressão para a série [setIndex] (só séries de trabalho), ou null se nada mudaria. */
@@ -792,7 +957,9 @@ private fun EntryCard(
     suggestion: Suggestion?,
     onApplySuggestion: (Suggestion) -> Unit,
     onDismissSuggestion: () -> Unit,
+    timer: SetTimer?,
     onToggle: (setIndex: Int, done: Boolean) -> Unit,
+    onStartTimer: (setIndex: Int) -> Unit,
     onEditSet: (setIndex: Int) -> Unit,
     onAddSet: () -> Unit,
     onHowTo: () -> Unit,
@@ -924,7 +1091,10 @@ private fun EntryCard(
                     set = set,
                     tracking = tracking,
                     previous = SessionFlow.previousFor(entry, i, last),
+                    timed = isTimed(tracking) && (set.seconds ?: 0) > 0,
+                    timerHere = timer?.setIndex == i,
                     onToggle = { onToggle(i, !set.done) },
+                    onStartTimer = { onStartTimer(i) },
                     onEdit = { onEditSet(i) },
                 )
             }
@@ -988,7 +1158,10 @@ private fun SetRow(
     set: LoggedSet,
     tracking: Tracking,
     previous: LoggedSet?,
+    timed: Boolean,
+    timerHere: Boolean,
     onToggle: () -> Unit,
+    onStartTimer: () -> Unit,
     onEdit: () -> Unit,
 ) {
     val rowBg by animateColorAsState(if (set.done) Success.copy(alpha = 0.15f) else Color.Transparent, label = "linhaSerie")
@@ -1045,22 +1218,49 @@ private fun SetRow(
                 )
             }
         }
-        Box(
+        // Série por tempo pendente: ▶ inicia o cronômetro; segurar marca como feita sem cronômetro.
+        val playMode = timed && !set.done
+        val checkModifier = if (playMode) {
             Modifier
-                .size(CheckSize)
-                .clip(MaterialTheme.shapes.medium)
-                .background(checkBg)
+                .combinedClickable(
+                    role = Role.Button,
+                    onClickLabel = if (timerHere) "Pausar ou continuar o cronômetro" else "Iniciar cronômetro",
+                    onLongClickLabel = "Marcar como feita sem cronômetro",
+                    onLongClick = onToggle,
+                    onClick = onStartTimer,
+                )
+                .semantics {
+                    contentDescription = "$label: cronômetro de ${set.seconds?.let { SessionFlow.clock(it.toLong()) } ?: ""}"
+                    stateDescription = if (timerHere) "Cronômetro ativo" else "Pendente"
+                }
+        } else {
+            Modifier
                 .clickable(role = Role.Checkbox, onClickLabel = if (set.done) "Desmarcar" else "Concluir", onClick = onToggle)
                 .semantics {
                     contentDescription = "$label concluída"
                     stateDescription = if (set.done) "Feita" else "Pendente"
-                },
+                }
+        }
+        Box(
+            Modifier
+                .size(CheckSize)
+                .clip(MaterialTheme.shapes.medium)
+                .background(if (timerHere && !set.done) MidnightNavy else checkBg)
+                .then(checkModifier),
             contentAlignment = Alignment.Center,
         ) {
             Icon(
-                Icons.Filled.Check,
+                when {
+                    !playMode -> Icons.Filled.Check
+                    timerHere -> Icons.Filled.Timer
+                    else -> Icons.Filled.PlayArrow
+                },
                 contentDescription = null,
-                tint = if (set.done) onFill(Success) else TextSecondary,
+                tint = when {
+                    set.done -> onFill(Success)
+                    playMode -> BrandBlueLight
+                    else -> TextSecondary
+                },
                 modifier = Modifier.size(Dimens.iconLarge),
             )
         }
@@ -1192,6 +1392,118 @@ private fun RestPanel(
     }
 }
 
+/**
+ * Cronômetro da série por tempo: conta para baixo a partir de [SetTimer.endsAt] (como o descanso).
+ * Pausar / continuar, "Concluir" grava o tempo feito até aqui, "Cancelar" para sem marcar a série.
+ */
+@Composable
+private fun SetTimerPanel(
+    timer: SetTimer,
+    title: String,
+    onPauseResume: () -> Unit,
+    onFinishNow: () -> Unit,
+    onCancel: () -> Unit,
+) {
+    val now = rememberNow(250L)
+    val leftMs = timer.leftMs(now)
+    val leftSec = (leftMs + 999L) / 1000L
+    val total = timer.totalSec.coerceAtLeast(1)
+    val fraction = (leftMs / (total * 1000f)).coerceIn(0f, 1f)
+    val ending = timer.running && leftSec <= 5
+    val ringColor by animateColorAsState(
+        when {
+            !timer.running -> TextTertiary
+            ending -> Warning
+            else -> BrandBlue
+        },
+        label = "anelCronometro",
+    )
+    val text = SessionFlow.clock(leftSec)
+
+    Column(
+        Modifier
+            .fillMaxWidth()
+            .clip(RoundedCornerShape(topStart = 24.dp, topEnd = 24.dp))
+            .background(MidnightNavy)
+            .padding(horizontal = Spacing.screen, vertical = Spacing.md),
+        horizontalAlignment = Alignment.CenterHorizontally,
+    ) {
+        Text(
+            if (timer.running) "SÉRIE POR TEMPO" else "PAUSADO",
+            style = MaterialTheme.typography.labelSmall,
+            color = TextSecondary,
+        )
+        Text(
+            title,
+            style = MaterialTheme.typography.titleSmall,
+            color = TextPrimary,
+            textAlign = TextAlign.Center,
+            maxLines = 1,
+            overflow = TextOverflow.Ellipsis,
+            modifier = Modifier.padding(top = Spacing.xs),
+        )
+        Box(
+            Modifier
+                .padding(vertical = Spacing.sm)
+                .size(180.dp)
+                .semantics { contentDescription = "Tempo restante da série $text" },
+            contentAlignment = Alignment.Center,
+        ) {
+            Canvas(Modifier.fillMaxSize()) {
+                val stroke = 8.dp.toPx()
+                val inset = stroke / 2
+                val arcSize = Size(size.width - stroke, size.height - stroke)
+                drawArc(
+                    color = CardHighest,
+                    startAngle = 0f,
+                    sweepAngle = 360f,
+                    useCenter = false,
+                    topLeft = Offset(inset, inset),
+                    size = arcSize,
+                    style = Stroke(width = stroke),
+                )
+                drawArc(
+                    color = ringColor,
+                    startAngle = -90f,
+                    sweepAngle = 360f * fraction,
+                    useCenter = false,
+                    topLeft = Offset(inset, inset),
+                    size = arcSize,
+                    style = Stroke(width = stroke, cap = StrokeCap.Round),
+                )
+            }
+            Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                Text(
+                    text,
+                    style = NumberStyles.Timer.copy(fontSize = if (leftSec >= 600) 48.sp else 60.sp, lineHeight = 64.sp),
+                    color = if (ending) Warning else TextPrimary,
+                    maxLines = 1,
+                )
+                Text(
+                    "de ${SessionFlow.clock(total.toLong())}",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = TextSecondary,
+                )
+            }
+        }
+        Row(
+            Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.spacedBy(Spacing.sm),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            SecondaryButton(text = "Cancelar", onClick = onCancel, hero = true, modifier = Modifier.weight(1f))
+            PrimaryButton(
+                text = if (timer.running) "Pausar" else "Continuar",
+                onClick = onPauseResume,
+                icon = if (timer.running) Icons.Filled.Pause else Icons.Filled.PlayArrow,
+                hero = true,
+                modifier = Modifier.weight(1.2f),
+            )
+            SecondaryButton(text = "Concluir", onClick = onFinishNow, hero = true, modifier = Modifier.weight(1f))
+        }
+    }
+}
+
 // ---------------------------------------------------------------- Editar série
 
 @Composable
@@ -1200,6 +1512,7 @@ private fun SetEditorSheet(
     setIndex: Int,
     set: LoggedSet,
     stepKg: Double,
+    saveLabel: String,
     onDismiss: () -> Unit,
     onSave: (LoggedSet) -> Unit,
     onRemove: () -> Unit,
@@ -1248,19 +1561,19 @@ private fun SetEditorSheet(
             val showMeters = tracking == Tracking.DISTANCIA_TEMPO
             if (showKg) {
                 NumberStepper(value = kg, onValueChange = { kg = it }, step = step, label = "Carga", unit = "kg", onValueClick = { typing = "kg" })
-                if (typing == "kg") NumberField(initial = Stats.formatKg(kg), label = "Carga (kg)", decimal = true) { v -> v.toDoubleOrNull()?.let { kg = it } }
+                if (typing == "kg") NumberField(initial = Stats.formatKg(kg), current = kg, label = "Carga (kg)", decimal = true) { v -> v.toDoubleOrNull()?.let { kg = it } }
             }
             if (showReps) {
                 NumberStepper(value = reps, onValueChange = { reps = it }, label = "Repetições", unit = "reps", max = 999, onValueClick = { typing = "reps" })
-                if (typing == "reps") NumberField(initial = reps.toString(), label = "Repetições", decimal = false) { v -> v.toDoubleOrNull()?.let { reps = it.toInt().coerceIn(0, 999) } }
+                if (typing == "reps") NumberField(initial = reps.toString(), current = reps.toDouble(), label = "Repetições", decimal = false) { v -> v.toDoubleOrNull()?.let { reps = it.toInt().coerceIn(0, 999) } }
             }
             if (showMeters) {
                 NumberStepper(value = meters, onValueChange = { meters = it }, step = 100, label = "Distância", unit = "m", max = 100_000, onValueClick = { typing = "m" })
-                if (typing == "m") NumberField(initial = meters.toString(), label = "Distância (m)", decimal = false) { v -> v.toDoubleOrNull()?.let { meters = it.toInt().coerceIn(0, 100_000) } }
+                if (typing == "m") NumberField(initial = meters.toString(), current = meters.toDouble(), label = "Distância (m)", decimal = false) { v -> v.toDoubleOrNull()?.let { meters = it.toInt().coerceIn(0, 100_000) } }
             }
             if (showSecs) {
                 NumberStepper(value = secs, onValueChange = { secs = it }, step = 5, label = "Tempo", unit = "s", max = 36_000, onValueClick = { typing = "s" })
-                if (typing == "s") NumberField(initial = secs.toString(), label = "Tempo (segundos)", decimal = false) { v -> v.toDoubleOrNull()?.let { secs = it.toInt().coerceIn(0, 36_000) } }
+                if (typing == "s") NumberField(initial = secs.toString(), current = secs.toDouble(), label = "Tempo (segundos)", decimal = false) { v -> v.toDoubleOrNull()?.let { secs = it.toInt().coerceIn(0, 36_000) } }
             }
             HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
             Row(horizontalArrangement = Arrangement.spacedBy(Spacing.sm), verticalAlignment = Alignment.CenterVertically) {
@@ -1272,7 +1585,7 @@ private fun SetEditorSheet(
                     modifier = Modifier.weight(1f),
                 )
                 PrimaryButton(
-                    text = "Salvar",
+                    text = saveLabel,
                     onClick = {
                         onSave(
                             set.copy(
@@ -1294,10 +1607,17 @@ private fun SetEditorSheet(
 
 private fun index1(i: Int) = i + 1
 
-/** Campo para digitar um número (aceita vírgula; rejeita NaN e negativos). */
+/**
+ * Campo para digitar um número (aceita vírgula; rejeita NaN e negativos). [current] é o valor atual do
+ * stepper: se ele mudar pelos botões − / +, o texto acompanha ([initial] já vem formatado com ele).
+ */
 @Composable
-private fun NumberField(initial: String, label: String, decimal: Boolean, onNumber: (String) -> Unit) {
+private fun NumberField(initial: String, current: Double, label: String, decimal: Boolean, onNumber: (String) -> Unit) {
     var text by remember { mutableStateOf(initial) }
+    LaunchedEffect(current) {
+        val typed = text.trim().replace(',', '.').toDoubleOrNull()
+        if (typed != current) text = initial
+    }
     OutlinedTextField(
         value = text,
         onValueChange = { raw ->

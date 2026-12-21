@@ -8,12 +8,16 @@ import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
 import android.content.pm.PackageManager
+import android.media.AudioAttributes
+import android.media.RingtoneManager
 import android.os.Build
 import android.os.VibrationEffect
 import android.os.Vibrator
 import android.os.VibratorManager
 import androidx.core.app.NotificationCompat
 import androidx.core.app.NotificationManagerCompat
+import br.com.rumoaos5km.MainActivity
+import br.com.rumoaos5km.data.store.AppRepository
 import java.time.Instant
 
 /**
@@ -27,8 +31,16 @@ import java.time.Instant
 object RestAlarm {
     /** Canal silencioso da contagem regressiva. */
     const val CHANNEL_COUNTDOWN = "descanso_contagem"
-    /** Canal de alta prioridade do fim do descanso (vibra). */
-    const val CHANNEL_END = "descanso_fim"
+    /**
+     * Canais de alta prioridade do fim do descanso, um por combinação de som e vibração do Perfil
+     * (o som e a vibração de um canal não mudam depois de criado).
+     */
+    const val CHANNEL_END_SOUND_VIBRATE = "descanso_fim_som_vibra"
+    const val CHANNEL_END_SOUND = "descanso_fim_som"
+    const val CHANNEL_END_VIBRATE = "descanso_fim_vibra"
+    const val CHANNEL_END_QUIET = "descanso_fim_mudo"
+    /** Canal da v1 (sempre com som e vibração): apagado ao criar os novos. */
+    private const val CHANNEL_END_LEGACY = "descanso_fim"
     const val NOTIFICATION_COUNTDOWN = 4101
     const val NOTIFICATION_END = 4102
     private const val REQUEST_ALARM = 4103
@@ -36,6 +48,13 @@ object RestAlarm {
 
     const val EXTRA_TITLE = "br.com.rumoaos5km.extra.TITULO"
     const val EXTRA_TEXT = "br.com.rumoaos5km.extra.TEXTO"
+    const val EXTRA_SOUND = "br.com.rumoaos5km.extra.SOM"
+    const val EXTRA_VIBRATE = "br.com.rumoaos5km.extra.VIBRAR"
+
+    /** Extra do intent que abre o app: com o valor [OPEN_SESSION], o app vai direto para o treino. */
+    const val EXTRA_OPEN = "br.com.rumoaos5km.extra.ABRIR"
+    const val OPEN_SESSION = "sessao"
+    private const val ACTION_OPEN_SESSION = "br.com.rumoaos5km.action.ABRIR_TREINO"
 
     /** Padrão de vibração do fim do descanso: três pulsos fortes. */
     val VIBRATION: LongArray = longArrayOf(0, 450, 180, 450, 180, 650)
@@ -51,16 +70,35 @@ object RestAlarm {
                 setSound(null, null)
                 lockscreenVisibility = android.app.Notification.VISIBILITY_PUBLIC
             }
-            val end = NotificationChannel(CHANNEL_END, "Fim do descanso", NotificationManager.IMPORTANCE_HIGH).apply {
-                description = "Avisa com vibração quando o descanso acaba."
-                setShowBadge(false)
-                enableVibration(true)
-                vibrationPattern = VIBRATION
-                lockscreenVisibility = android.app.Notification.VISIBILITY_PUBLIC
-            }
             nm.createNotificationChannel(countdown)
-            nm.createNotificationChannel(end)
+            val soundUri = RingtoneManager.getDefaultUri(RingtoneManager.TYPE_NOTIFICATION)
+            val audio = AudioAttributes.Builder()
+                .setUsage(AudioAttributes.USAGE_NOTIFICATION)
+                .setContentType(AudioAttributes.CONTENT_TYPE_SONIFICATION)
+                .build()
+            fun end(id: String, name: String, sound: Boolean, vibrate: Boolean) =
+                NotificationChannel(id, name, NotificationManager.IMPORTANCE_HIGH).apply {
+                    description = "Avisa quando o descanso acaba."
+                    setShowBadge(false)
+                    enableVibration(vibrate)
+                    if (vibrate) vibrationPattern = VIBRATION
+                    if (sound) setSound(soundUri, audio) else setSound(null, null)
+                    lockscreenVisibility = android.app.Notification.VISIBILITY_PUBLIC
+                }
+            nm.createNotificationChannel(end(CHANNEL_END_SOUND_VIBRATE, "Fim do descanso (som e vibração)", sound = true, vibrate = true))
+            nm.createNotificationChannel(end(CHANNEL_END_SOUND, "Fim do descanso (só som)", sound = true, vibrate = false))
+            nm.createNotificationChannel(end(CHANNEL_END_VIBRATE, "Fim do descanso (só vibração)", sound = false, vibrate = true))
+            nm.createNotificationChannel(end(CHANNEL_END_QUIET, "Fim do descanso (silencioso)", sound = false, vibrate = false))
+            runCatching { nm.deleteNotificationChannel(CHANNEL_END_LEGACY) }
         }
+    }
+
+    /** Canal do aviso de fim conforme as preferências de som e vibração do Perfil. */
+    fun endChannel(sound: Boolean, vibrate: Boolean): String = when {
+        sound && vibrate -> CHANNEL_END_SOUND_VIBRATE
+        sound -> CHANNEL_END_SOUND
+        vibrate -> CHANNEL_END_VIBRATE
+        else -> CHANNEL_END_QUIET
     }
 
     /** true se o app pode mostrar notificações (permissão concedida e notificações ligadas). */
@@ -71,13 +109,28 @@ object RestAlarm {
      * Começa (ou reagenda) o descanso em segundo plano: mostra a contagem e agenda o alarme do fim.
      * [title] ex.: "Descanso · Supino reto"; [next] ex.: "Próxima: Série 3 · 62,5 kg × 10".
      */
-    fun schedule(context: Context, endsAt: Instant, title: String, next: String?) {
+    fun schedule(
+        context: Context,
+        endsAt: Instant,
+        title: String,
+        next: String?,
+        endTitle: String = "Descanso acabou",
+        endText: String? = null,
+    ) {
         val ctx = context.applicationContext
         val millis = endsAt.toEpochMilli()
         if (millis <= System.currentTimeMillis()) { cancel(ctx); return }
         ensureChannels(ctx)
         showCountdown(ctx, millis, title, next)
-        scheduleAlarm(ctx, millis, next)
+        // As preferências de alerta vão no próprio alarme: o receiver não precisa carregar o app inteiro.
+        val profile = runCatching { AppRepository.profile.value }.getOrNull()
+        scheduleAlarm(
+            ctx, millis,
+            title = endTitle,
+            text = endText ?: next ?: "Hora da próxima série",
+            sound = profile?.restAlertSound ?: true,
+            vibrate = profile?.restAlertVibrate ?: true,
+        )
     }
 
     /** Cancela o alarme e tira as notificações do descanso (pular, terminar ou descartar o treino). */
@@ -85,7 +138,7 @@ object RestAlarm {
         val ctx = context.applicationContext
         runCatching {
             val am = ctx.getSystemService(AlarmManager::class.java)
-            val pi = alarmIntent(ctx, null, PendingIntent.FLAG_NO_CREATE)
+            val pi = alarmIntent(ctx, PendingIntent.FLAG_NO_CREATE)
             if (am != null && pi != null) { am.cancel(pi); pi.cancel() }
         }
         clearCountdown(ctx)
@@ -115,11 +168,20 @@ object RestAlarm {
         }
     }
 
-    /** Intent que abre o app (a sessão aparece pela barra "Treino em andamento"). */
+    /** Toca o som padrão de notificação (fim do descanso com o app aberto ou sem permissão de notificação). */
+    fun playSound(context: Context) {
+        runCatching {
+            val uri = RingtoneManager.getDefaultUri(RingtoneManager.TYPE_NOTIFICATION) ?: return
+            RingtoneManager.getRingtone(context.applicationContext, uri)?.play()
+        }
+    }
+
+    /** Intent que abre o app direto no treino em andamento (extra [EXTRA_OPEN] = [OPEN_SESSION]). */
     fun openAppIntent(context: Context): PendingIntent? = runCatching {
-        val launch = context.packageManager.getLaunchIntentForPackage(context.packageName)
-            ?.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_SINGLE_TOP or Intent.FLAG_ACTIVITY_CLEAR_TOP)
-            ?: return@runCatching null
+        val launch = Intent(context, MainActivity::class.java)
+            .setAction(ACTION_OPEN_SESSION)
+            .putExtra(EXTRA_OPEN, OPEN_SESSION)
+            .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_SINGLE_TOP or Intent.FLAG_ACTIVITY_CLEAR_TOP)
         PendingIntent.getActivity(
             context, REQUEST_OPEN, launch,
             PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT,
@@ -153,9 +215,14 @@ object RestAlarm {
         }
     }
 
-    private fun scheduleAlarm(ctx: Context, endsAtMillis: Long, next: String?) {
+    private fun scheduleAlarm(ctx: Context, endsAtMillis: Long, title: String, text: String, sound: Boolean, vibrate: Boolean) {
         val am = runCatching { ctx.getSystemService(AlarmManager::class.java) }.getOrNull() ?: return
-        val pi = alarmIntent(ctx, next, PendingIntent.FLAG_UPDATE_CURRENT) ?: return
+        val pi = alarmIntent(ctx, PendingIntent.FLAG_UPDATE_CURRENT) { intent ->
+            intent.putExtra(EXTRA_TITLE, title)
+                .putExtra(EXTRA_TEXT, text)
+                .putExtra(EXTRA_SOUND, sound)
+                .putExtra(EXTRA_VIBRATE, vibrate)
+        } ?: return
         val exact = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
             runCatching { am.canScheduleExactAlarms() }.getOrDefault(false)
         } else {
@@ -175,11 +242,10 @@ object RestAlarm {
      * PendingIntent do alarme. Usa o receiver declarado no manifesto: `notify.RestAlarmReceiver`
      * (preferido) ou, se o manifesto declarar o nome antigo, `ui.session.RestAlarmReceiver`.
      */
-    private fun alarmIntent(ctx: Context, next: String?, flag: Int): PendingIntent? = runCatching {
+    private fun alarmIntent(ctx: Context, flag: Int, extras: (Intent) -> Unit = {}): PendingIntent? = runCatching {
         val intent = Intent().setComponent(receiverComponent(ctx))
             .setPackage(ctx.packageName)
-            .putExtra(EXTRA_TITLE, "Descanso acabou")
-            .putExtra(EXTRA_TEXT, next ?: "Hora da próxima série")
+        extras(intent)
         PendingIntent.getBroadcast(ctx, REQUEST_ALARM, intent, PendingIntent.FLAG_IMMUTABLE or flag)
     }.getOrNull()
 

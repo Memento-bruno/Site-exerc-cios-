@@ -23,6 +23,7 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.CalendarMonth
 import androidx.compose.material.icons.filled.LocalFireDepartment
+import androidx.compose.material.icons.filled.PlayArrow
 import androidx.compose.material.icons.filled.Timer
 import androidx.compose.material.icons.outlined.Delete
 import androidx.compose.material.icons.outlined.EventBusy
@@ -35,6 +36,7 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -68,6 +70,8 @@ import br.com.rumoaos5km.ui.theme.Spacing
 import br.com.rumoaos5km.ui.theme.TextSecondary
 import br.com.rumoaos5km.ui.theme.TextTertiary
 import br.com.rumoaos5km.ui.theme.workoutColor
+import kotlinx.coroutines.delay
+import java.time.Instant
 import java.time.LocalDate
 import java.time.YearMonth
 
@@ -75,11 +79,19 @@ private const val PAGE = 10
 
 /** Aba Histórico: calendário com os dias treinados e lista das sessões. */
 @Composable
-fun HistoryScreen(onOpenSession: (sessionId: String) -> Unit) {
+fun HistoryScreen(onOpenSession: (sessionId: String) -> Unit, onStartWorkout: (() -> Unit)? = null) {
     val sessions by AppRepository.sessions.collectAsStateWithLifecycle()
     val workouts by AppRepository.workouts.collectAsStateWithLifecycle()
 
-    val today = remember { LocalDate.now() }
+    // Relógio da tela: "hoje" vira sozinho à meia-noite com o app aberto (mesmo padrão do Início).
+    var now by remember { mutableStateOf(Instant.now()) }
+    LaunchedEffect(Unit) {
+        while (true) {
+            delay(30_000)
+            now = Instant.now()
+        }
+    }
+    val today = Stats.localDate(now)
     val currentMonth = YearMonth.from(today)
     var monthText by rememberSaveable { mutableStateOf(currentMonth.toString()) }
     val month = remember(monthText) { runCatching { YearMonth.parse(monthText) }.getOrDefault(currentMonth) }
@@ -167,7 +179,14 @@ fun HistoryScreen(onOpenSession: (sessionId: String) -> Unit) {
                         sessions.isEmpty() -> EmptyState(
                             icon = Icons.Filled.CalendarMonth,
                             title = "Seu calendário está em branco",
-                            message = "Cada treino concluído aparece aqui com a cor do treino. Comece um treino pela aba Início ou Treinos.",
+                            message = if (onStartWorkout != null) {
+                                "Cada treino concluído aparece aqui com a cor do treino."
+                            } else {
+                                "Cada treino concluído aparece aqui com a cor do treino. Comece um treino pela aba Início ou Treinos."
+                            },
+                            actionLabel = if (onStartWorkout != null) "Começar um treino" else null,
+                            onAction = onStartWorkout,
+                            actionIcon = if (onStartWorkout != null) Icons.Filled.PlayArrow else null,
                         )
                         month != currentMonth -> EmptyState(
                             icon = Icons.Outlined.EventBusy,

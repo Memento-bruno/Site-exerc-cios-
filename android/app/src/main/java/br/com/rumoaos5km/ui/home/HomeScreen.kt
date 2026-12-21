@@ -33,9 +33,9 @@ import androidx.compose.material.icons.filled.PlayArrow
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.Icon
-import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -94,7 +94,15 @@ private val WeekNames = listOf("segunda", "terça", "quarta", "quinta", "sexta",
 
 /** Aba Início. */
 @Composable
-fun HomeScreen(onStartWorkout: (workoutId: String?) -> Unit, onOpenSession: () -> Unit, onOpenWorkouts: () -> Unit, onOpenHistory: () -> Unit, onOpenReport: (sessionId: String) -> Unit) {
+fun HomeScreen(
+    onStartWorkout: (workoutId: String?) -> Unit,
+    onOpenSession: () -> Unit,
+    onOpenWorkouts: () -> Unit,
+    onOpenHistory: () -> Unit,
+    onOpenReport: (sessionId: String) -> Unit,
+    // Abre o construtor direto (sem passar pela aba Treinos). Sem ele, cai na aba Treinos.
+    onCreateWorkout: (() -> Unit)? = null,
+) {
     val profile by AppRepository.profile.collectAsStateWithLifecycle()
     val workouts by AppRepository.workouts.collectAsStateWithLifecycle()
     val sessions by AppRepository.sessions.collectAsStateWithLifecycle()
@@ -139,14 +147,22 @@ fun HomeScreen(onStartWorkout: (workoutId: String?) -> Unit, onOpenSession: () -
                         shape = MaterialTheme.shapes.large,
                         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainer),
                     ) {
-                        EmptyState(
-                            icon = Icons.Filled.FitnessCenter,
-                            title = "Monte seu primeiro treino",
-                            message = "Escolha os exercícios, as séries e o descanso. O Fullsterkur acompanha você na academia.",
-                            actionLabel = "Criar treino",
-                            onAction = onOpenWorkouts,
-                            actionIcon = Icons.Filled.Add,
-                        )
+                        Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                            EmptyState(
+                                icon = Icons.Filled.FitnessCenter,
+                                title = "Comece por um modelo ou monte o seu",
+                                message = "Escolha os exercícios, as séries e o descanso. O Fullsterkur acompanha você na academia.",
+                                actionLabel = "Criar treino",
+                                onAction = onCreateWorkout ?: onOpenWorkouts,
+                                actionIcon = Icons.Filled.Add,
+                            )
+                            TextButton(
+                                onClick = onOpenWorkouts,
+                                modifier = Modifier.padding(bottom = Spacing.md),
+                            ) {
+                                Text("Ver modelos prontos", color = BrandBlueLight)
+                            }
+                        }
                     }
                 } else {
                     HeroCard(
@@ -171,7 +187,6 @@ fun HomeScreen(onStartWorkout: (workoutId: String?) -> Unit, onOpenSession: () -
             WeekCard(
                 sessions = sessions,
                 workouts = workouts,
-                goal = profile.weeklyGoal,
                 today = today,
                 onClick = onOpenHistory,
                 modifier = Modifier.padding(horizontal = Spacing.screen).padding(top = Spacing.lg),
@@ -405,12 +420,11 @@ private fun HeroCard(
     }
 }
 
-/** "Treinos nesta semana: N de meta" com bolinhas de segunda a domingo. Toque abre o Histórico. */
+/** "Treinos nesta semana: N" com bolinhas de segunda a domingo. Toque abre o Histórico. Sem metas na v1. */
 @Composable
 private fun WeekCard(
     sessions: List<WorkoutSession>,
     workouts: List<Workout>,
-    goal: Int,
     today: LocalDate,
     onClick: () -> Unit,
     modifier: Modifier = Modifier,
@@ -419,10 +433,9 @@ private fun WeekCard(
     val week = Stats.inRange(sessions, monday, monday.plusDays(6))
     val byDay = week.groupBy { Stats.localDate(it.start) }
     val count = Stats.daysThisWeek(sessions, today)
-    val target = goal.coerceAtLeast(1)
     val trainedNames = (0..6).filter { byDay.containsKey(monday.plusDays(it.toLong())) }.map { WeekNames[it] }
     val spoken = buildString {
-        append("Treinos nesta semana: $count de $target.")
+        append("Treinos nesta semana: $count.")
         if (trainedNames.isNotEmpty()) append(" Treinou ${trainedNames.joinToString(", ")}.")
         append(" Toque para abrir o histórico.")
     }
@@ -440,18 +453,7 @@ private fun WeekCard(
                         "Treinos nesta semana",
                         style = MaterialTheme.typography.titleMedium,
                     )
-                    Row(verticalAlignment = Alignment.Bottom) {
-                        Text("$count", style = NumberStyles.Stat)
-                        Text(
-                            " de $target",
-                            style = NumberStyles.UnitLabel,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant,
-                            modifier = Modifier.padding(start = Spacing.xs, bottom = Spacing.xs),
-                        )
-                    }
-                }
-                if (count >= target) {
-                    Tag(text = "Meta batida", color = BrandBlueLight, icon = Icons.Filled.Check)
+                    Text("$count", style = NumberStyles.Stat)
                 }
                 Icon(
                     Icons.AutoMirrored.Filled.KeyboardArrowRight,
@@ -459,12 +461,6 @@ private fun WeekCard(
                     tint = TextSecondary,
                 )
             }
-            LinearProgressIndicator(
-                progress = { (count.toFloat() / target).coerceIn(0f, 1f) },
-                modifier = Modifier.fillMaxWidth().height(6.dp).clip(CircleShape),
-                color = BrandBlue,
-                trackColor = CardHigh,
-            )
             Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
                 for (i in 0..6) {
                     val day = monday.plusDays(i.toLong())

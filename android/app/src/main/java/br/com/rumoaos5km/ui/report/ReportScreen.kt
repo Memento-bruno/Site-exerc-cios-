@@ -170,7 +170,9 @@ private fun ReportContent(
     val workout = session.workoutId?.let { id -> workouts.firstOrNull { it.id == id } }
     val accent = workout?.let { workoutColor(it.colorIndex) } ?: BrandBlue
     val date = localDateOf(session.start)
-    val weightUsed = session.bodyWeightKg ?: profile.weightKg
+    // Mesma cadeia usada no cálculo das calorias (Calories.estimate): o peso mostrado é o peso da conta.
+    val weightUsed: Double = session.bodyWeightKg ?: profile.weightKg ?: Calories.DEFAULT_WEIGHT_KG
+    val weightKnown = session.bodyWeightKg != null || profile.weightKg != null
     val recordIds = remember(summary) { summary.records.map { it.exerciseId }.toSet() }
 
     val snackbar = remember { SnackbarHostState() }
@@ -191,7 +193,7 @@ private fun ReportContent(
             ) {
                 Spacer(Modifier.height(Spacing.xs))
                 HeroHeader(session.name, accent, summary, workout == null)
-                CaloriesCard(session, summary, weightUsed)
+                CaloriesCard(summary, weightUsed, weightKnown)
                 NumbersGrid(summary)
                 if (session.workoutId != null) ComparisonCard(change, previous)
                 RecordsSection(summary.records)
@@ -294,7 +296,7 @@ private fun HeroHeader(name: String, accent: Color, summary: SessionSummary, fre
 // ---------------------------------------------------------------- Calorias
 
 @Composable
-private fun CaloriesCard(session: WorkoutSession, summary: SessionSummary, weightUsed: Double?) {
+private fun CaloriesCard(summary: SessionSummary, weightUsed: Double, weightKnown: Boolean) {
     var expanded by rememberSaveable { mutableStateOf(false) }
     val animated = countUp(summary.kcal)
     val r = Calories.range(animated)
@@ -328,7 +330,7 @@ private fun CaloriesCard(session: WorkoutSession, summary: SessionSummary, weigh
                 )
                 Text("kcal gastas (faixa estimada)", style = NumberStyles.UnitLabel, color = TextSecondary)
             }
-            if (session.bodyWeightKg == null && weightUsed == null) {
+            if (!weightKnown) {
                 Row(
                     verticalAlignment = Alignment.CenterVertically,
                     modifier = Modifier.padding(top = Spacing.sm),
@@ -351,7 +353,7 @@ private fun CaloriesCard(session: WorkoutSession, summary: SessionSummary, weigh
                 )
             }
             AnimatedVisibility(visible = expanded, enter = fadeIn() + expandVertically(), exit = fadeOut() + shrinkVertically()) {
-                val kg = session.bodyWeightKg ?: weightUsed ?: Calories.DEFAULT_WEIGHT_KG
+                val kg = weightUsed
                 Text(
                     "Usamos o MET (equivalente metabólico) de cada exercício, do Compendium of Physical Activities: " +
                         "MET × peso (kg) × tempo de treino (horas). Neste treino: ${Stats.formatKg(kg)} kg e " +

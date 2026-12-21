@@ -18,6 +18,7 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -38,21 +39,37 @@ import br.com.rumoaos5km.ui.theme.Spacing
 import br.com.rumoaos5km.ui.theme.TextPrimary
 import br.com.rumoaos5km.ui.theme.TextSecondary
 import br.com.rumoaos5km.ui.theme.Warning
+import kotlinx.coroutines.delay
 import java.time.Duration
+import java.time.Instant
 
 /** Faixa acima da barra inferior quando há treino em andamento (some quando não há). */
 @Composable
 fun ActiveSessionBar(onOpen: () -> Unit) {
     val active by AppRepository.active.collectAsStateWithLifecycle()
     val rest by AppRepository.rest.collectAsStateWithLifecycle()
+    val timer by SetTimerStore.timer.collectAsStateWithLifecycle()
+
+    // Descanso vencido com o treino minimizado: o alarme já avisou; zera para a tela do treino não
+    // tratar como um fim novo (nem vibrar de novo) quando a pessoa voltar.
+    LaunchedEffect(rest.endsAt) {
+        val end = rest.endsAt ?: return@LaunchedEffect
+        val wait = Duration.between(Instant.now(), end).toMillis() + 2_000L
+        if (wait > 0) delay(wait)
+        if (AppRepository.rest.value.endsAt == end) AppRepository.skipRest()
+    }
+
     val session = active ?: return
     val now = rememberNow(500L)
 
     val elapsed = SessionFlow.clock(Duration.between(session.start, now).seconds)
     val restLeft = rest.endsAt?.let { Duration.between(now, it).seconds }?.takeIf { it > 0 }
+    // Cronômetro de série por tempo (prancha, alongamento) correndo ou pausado.
+    val timerLeft = timer?.let { (it.leftMs(now) + 999L) / 1000L }?.takeIf { it > 0 }
     val spoken = buildString {
         append("Treino em andamento: ${session.name}, $elapsed")
-        if (restLeft != null) append(", descanso ${SessionFlow.clock(restLeft)}")
+        if (timerLeft != null) append(", série por tempo ${SessionFlow.clock(timerLeft)}")
+        else if (restLeft != null) append(", descanso ${SessionFlow.clock(restLeft)}")
         append(". Toque para abrir.")
     }
 
@@ -84,7 +101,12 @@ fun ActiveSessionBar(onOpen: () -> Unit) {
                 maxLines = 1,
             )
         }
-        if (restLeft != null) {
+        if (timerLeft != null) {
+            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Spacing.xs)) {
+                Icon(Icons.Filled.Timer, contentDescription = null, tint = BrandBlue, modifier = Modifier.size(20.dp))
+                Text(SessionFlow.clock(timerLeft), style = NumberStyles.Inline, color = BrandBlue)
+            }
+        } else if (restLeft != null) {
             val tint = if (restLeft <= 10) Warning else BrandBlue
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Spacing.xs)) {
                 Icon(Icons.Filled.Timer, contentDescription = null, tint = tint, modifier = Modifier.size(20.dp))

@@ -25,7 +25,6 @@ import androidx.compose.runtime.setValue
 import androidx.compose.runtime.withFrameMillis
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
@@ -34,6 +33,8 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.em
 import androidx.compose.ui.unit.sp
 import br.com.rumoaos5km.ui.theme.Black
+import br.com.rumoaos5km.ui.theme.TextPrimary
+import br.com.rumoaos5km.ui.theme.TextSecondary
 import kotlin.math.PI
 import kotlin.math.cos
 
@@ -80,7 +81,7 @@ fun SplashScreen(onEnter: () -> Unit) {
         val slam = Slam.transform(progress(ms, 2950f, 450f))
         Text(
             "FULLSTERKUR",
-            color = Color.White,
+            color = TextPrimary,
             fontWeight = FontWeight.Black,
             fontSize = 26.sp,
             letterSpacing = (0.5f - 0.28f * slam).em,
@@ -101,7 +102,7 @@ fun SplashScreen(onEnter: () -> Unit) {
         }
         Text(
             "TOQUE PARA COMEÇAR",
-            color = Color(0xFFA3AAB5),
+            color = TextSecondary,
             fontWeight = FontWeight.SemiBold,
             fontSize = 14.sp,
             letterSpacing = 0.12.em,

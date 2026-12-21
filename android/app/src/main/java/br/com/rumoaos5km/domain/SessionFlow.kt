@@ -70,6 +70,8 @@ object SessionFlow {
      * Segundos de descanso depois de concluir [done] (com `entries` já contendo a série marcada).
      * 0 = não descansar: ainda falta alguma série da mesma rodada do bi-set, ou o treino acabou.
      * No bi-set, usa o maior descanso configurado entre os exercícios do bloco.
+     * - Próxima série do mesmo exercício é um drop set: 0 (o drop emenda na série anterior).
+     * - Série feita era aquecimento: descanso curto (metade do configurado, entre 30 e 60 s).
      */
     fun restAfter(entries: List<SessionEntry>, done: SetRef): Int {
         if (done.entry !in entries.indices) return 0
@@ -80,8 +82,19 @@ object SessionFlow {
             s != null && !s.done
         }
         if (roundOpen) return 0
-        return block.maxOf { entries[it].restSec }.coerceAtLeast(0)
+        val full = block.maxOf { entries[it].restSec }.coerceAtLeast(0)
+        if (full == 0) return 0
+        val nextHere = nextPending(entries, done)
+        if (nextHere != null && nextHere.entry == done.entry &&
+            entries[nextHere.entry].sets[nextHere.set].type == SetType.DROP
+        ) return 0
+        val doneSet = entries[done.entry].sets.getOrNull(done.set)
+        if (doneSet?.type == SetType.AQUECIMENTO) return minOf(full, warmupRest(full))
+        return full
     }
+
+    /** Descanso depois de um aquecimento: metade do configurado, no mínimo 30 s e no máximo 60 s. */
+    fun warmupRest(full: Int): Int = (full / 2).coerceIn(30, 60)
 
     /** (séries feitas, séries no total). */
     fun progress(entries: List<SessionEntry>): Pair<Int, Int> =

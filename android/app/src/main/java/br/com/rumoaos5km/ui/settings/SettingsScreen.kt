@@ -6,6 +6,7 @@ import android.content.ActivityNotFoundException
 import android.content.Context
 import android.content.Intent
 import android.net.Uri
+import android.provider.Settings
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.layout.Arrangement
@@ -27,6 +28,7 @@ import androidx.compose.material.icons.filled.FileUpload
 import androidx.compose.material.icons.filled.Info
 import androidx.compose.material.icons.filled.LightMode
 import androidx.compose.material.icons.filled.MusicNote
+import androidx.compose.material.icons.filled.NotificationsOff
 import androidx.compose.material.icons.filled.Share
 import androidx.compose.material.icons.filled.Vibration
 import androidx.compose.material.icons.filled.Warehouse
@@ -53,11 +55,14 @@ import androidx.compose.ui.text.input.KeyboardCapitalization
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.style.TextAlign
 import androidx.core.content.FileProvider
+import androidx.lifecycle.compose.LifecycleResumeEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import br.com.rumoaos5km.data.catalog.Equipment
 import br.com.rumoaos5km.data.model.Sex
 import br.com.rumoaos5km.data.model.UserProfile
 import br.com.rumoaos5km.data.store.AppRepository
+import br.com.rumoaos5km.notify.RestAlarm
+import br.com.rumoaos5km.ui.builder.BuilderLogic
 import br.com.rumoaos5km.ui.components.ConfirmDialog
 import br.com.rumoaos5km.ui.components.NumberStepper
 import br.com.rumoaos5km.ui.components.Pill
@@ -91,6 +96,13 @@ fun SettingsScreen() {
     var reloadKey by remember { mutableIntStateOf(0) }
     var showEquipment by remember { mutableStateOf(false) }
     var pendingImport by remember { mutableStateOf<PendingImport?>(null) }
+
+    // Relido sempre que a tela volta (a pessoa pode ter ligado as notificações nas configurações).
+    var notificationsOn by remember { mutableStateOf(RestAlarm.canNotify(context)) }
+    LifecycleResumeEffect(Unit) {
+        notificationsOn = RestAlarm.canNotify(context)
+        onPauseOrDispose { }
+    }
 
     /** Toda mudança grava na hora, sempre a partir do perfil mais recente. */
     fun update(transform: (UserProfile) -> UserProfile) {
@@ -154,7 +166,13 @@ fun SettingsScreen() {
                                 label = "Descanso padrão entre séries",
                                 unit = "s",
                             )
-                            Hint("${formatRest(profile.defaultRestSec)} entre séries nos exercícios novos.")
+                            Hint(
+                                if (profile.defaultRestSec == BuilderLogic.FACTORY_REST_SEC) {
+                                    "Em 90 s, cada exercício que você adiciona a um treino vem com o descanso sugerido para ele. Mude o valor para usar o seu em todos."
+                                } else {
+                                    "Cada exercício que você adiciona a um treino vem com ${formatRest(profile.defaultRestSec)} de descanso. Volte para 90 s para usar o sugerido de cada exercício."
+                                },
+                            )
                             NumberStepper(
                                 value = profile.weightStepKg,
                                 onValueChange = { v -> update { it.copy(weightStepKg = v) } },
@@ -165,15 +183,6 @@ fun SettingsScreen() {
                                 unit = "kg",
                             )
                             Hint("Quanto subir quando você bate as repetições.")
-                            NumberStepper(
-                                value = profile.weeklyGoal,
-                                onValueChange = { v -> update { it.copy(weeklyGoal = v) } },
-                                step = 1,
-                                min = 1,
-                                max = 7,
-                                label = "Meta semanal",
-                                unit = if (profile.weeklyGoal == 1) "treino" else "treinos",
-                            )
                         }
                     }
                 }
@@ -204,6 +213,18 @@ fun SettingsScreen() {
                 Box(Modifier.padding(horizontal = Spacing.screen)) {
                     Section("Alertas") {
                         Column {
+                            if (!notificationsOn) {
+                                SectionRow(
+                                    icon = Icons.Filled.NotificationsOff,
+                                    title = "Notificações desligadas · Ativar",
+                                    subtitle = "Sem elas, a contagem do descanso não aparece com a tela bloqueada",
+                                    onClick = { openNotificationSettings(context) },
+                                    trailing = {
+                                        Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, contentDescription = null, tint = TextSecondary)
+                                    },
+                                )
+                                HorizontalDivider(color = OutlineSoft)
+                            }
                             SwitchRow(
                                 icon = Icons.Filled.Vibration,
                                 title = "Vibrar no fim do descanso",
@@ -491,6 +512,23 @@ private fun Hint(text: String) {
 /** Aceita "82,5" e "82.5". Null se não for um número finito. */
 private fun parseDecimal(text: String): Double? =
     text.trim().replace(',', '.').toDoubleOrNull()?.takeIf { it.isFinite() }
+
+/** Abre a tela de notificações do app nas configurações do Android (cai nos detalhes do app se não houver). */
+private fun openNotificationSettings(context: Context) {
+    val notif = Intent(Settings.ACTION_APP_NOTIFICATION_SETTINGS)
+        .putExtra(Settings.EXTRA_APP_PACKAGE, context.packageName)
+        .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+    try {
+        context.startActivity(notif)
+    } catch (e: ActivityNotFoundException) {
+        runCatching {
+            context.startActivity(
+                Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, Uri.parse("package:" + context.packageName))
+                    .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK),
+            )
+        }
+    }
+}
 
 private fun formatRest(sec: Int): String = "%d:%02d".format(sec / 60, sec % 60)
 

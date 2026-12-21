@@ -165,8 +165,8 @@ fun WorkoutBuilderScreen(workoutId: String?, onBack: () -> Unit, onOpenExercise:
     }
 
     fun addExercises(ids: List<String>) {
-        val fallbackRest = profile.defaultRestSec
-        val new = ids.mapNotNull { id -> ExerciseCatalog.byId(id)?.let { BuilderLogic.newItem(it, fallbackRest) } }
+        val profileRest = profile.defaultRestSec
+        val new = ids.mapNotNull { id -> ExerciseCatalog.byId(id)?.let { BuilderLogic.newItem(it, profileRest) } }
         if (new.isEmpty()) return
         setItems { it + new }
         triedSave = false
@@ -406,6 +406,7 @@ fun WorkoutBuilderScreen(workoutId: String?, onBack: () -> Unit, onOpenExercise:
                     },
                     onCancel = { picker = null },
                     title = if (pick.startsWith(PICK_SWAP)) "Trocar exercício" else "Adicionar exercícios",
+                    singleSelect = pick.startsWith(PICK_SWAP),
                 )
             }
         }

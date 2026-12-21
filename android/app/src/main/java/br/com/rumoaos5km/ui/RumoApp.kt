@@ -30,6 +30,7 @@ import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -51,6 +52,7 @@ import androidx.navigation.compose.rememberNavController
 import br.com.rumoaos5km.data.model.WorkoutSession
 import br.com.rumoaos5km.data.store.AppRepository
 import br.com.rumoaos5km.domain.Stats
+import br.com.rumoaos5km.notify.RestAlarm
 import br.com.rumoaos5km.ui.builder.WorkoutBuilderScreen
 import br.com.rumoaos5km.ui.history.HistoryScreen
 import br.com.rumoaos5km.ui.home.HomeScreen
@@ -59,6 +61,7 @@ import br.com.rumoaos5km.ui.library.LibraryScreen
 import br.com.rumoaos5km.ui.report.ReportScreen
 import br.com.rumoaos5km.ui.session.ActiveSessionBar
 import br.com.rumoaos5km.ui.session.SessionScreen
+import br.com.rumoaos5km.ui.session.SetTimerStore
 import br.com.rumoaos5km.ui.settings.SettingsScreen
 import br.com.rumoaos5km.ui.theme.BrandBlue
 import br.com.rumoaos5km.ui.theme.BrandBlueLight
@@ -91,8 +94,12 @@ object Routes {
     fun report(id: String) = "relatorio/$id"
 }
 
+/**
+ * Navegação do app. [openSessionRequest] muda (cresce) cada vez que a pessoa toca na notificação do
+ * descanso: com treino em andamento, o app vai direto para a tela do treino.
+ */
 @Composable
-fun RumoApp() {
+fun RumoApp(openSessionRequest: Int = 0) {
     val nav = rememberNavController()
     val backStack by nav.currentBackStackEntryAsState()
     val current = backStack?.destination
@@ -108,6 +115,13 @@ fun RumoApp() {
 
     fun openSession() {
         nav.navigate(Routes.SESSION) { launchSingleTop = true }
+    }
+
+    // Veio da notificação do descanso: abre o treino (se ele ainda existir).
+    LaunchedEffect(openSessionRequest) {
+        if (openSessionRequest > 0 && AppRepository.active.value != null) {
+            runCatching { openSession() }
+        }
     }
 
     /** Android 13+: pede a permissão de notificação uma única vez, no primeiro início de treino. */
@@ -156,6 +170,10 @@ fun RumoApp() {
             },
             onDiscardAndStart = {
                 pendingStart = null
+                // O descanso e o cronômetro do treino descartado não podem tocar no treino novo.
+                RestAlarm.cancel(context)
+                RestAlarm.clearEnd(context)
+                SetTimerStore.clear()
                 AppRepository.discardActive()
                 beginNew(pending.workoutId)
             },
@@ -202,6 +220,7 @@ fun RumoApp() {
                     onOpenWorkouts = { nav.goToTab(Tab.Treinos) },
                     onOpenHistory = { nav.goToTab(Tab.Historico) },
                     onOpenReport = { nav.navigate(Routes.report(it)) },
+                    onCreateWorkout = { nav.navigate(Routes.builder(null)) },
                 )
             }
             composable(Tab.Treinos.route) {
@@ -215,7 +234,10 @@ fun RumoApp() {
                 LibraryScreen(onOpenExercise = { nav.navigate(Routes.exercise(it)) })
             }
             composable(Tab.Historico.route) {
-                HistoryScreen(onOpenSession = { nav.navigate(Routes.report(it)) })
+                HistoryScreen(
+                    onOpenSession = { nav.navigate(Routes.report(it)) },
+                    onStartWorkout = { nav.goToTab(Tab.Treinos) },
+                )
             }
             composable(Tab.Perfil.route) { SettingsScreen() }
 
@@ -279,7 +301,7 @@ private fun ActiveWorkoutDialog(
         1 -> "1 série feita"
         else -> "$done séries feitas"
     }
-    val elapsed = Stats.formatDuration(minutes * 60)
+    val elapsed = if (minutes < 1) "menos de 1 min" else Stats.formatDuration(minutes * 60)
     AlertDialog(
         onDismissRequest = onDismiss,
         icon = { Icon(Icons.Filled.Timer, contentDescription = null, tint = BrandBlueLight) },

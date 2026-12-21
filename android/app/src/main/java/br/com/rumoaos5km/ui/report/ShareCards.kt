@@ -35,15 +35,17 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Shadow
 import androidx.compose.ui.graphics.drawscope.DrawScope
 import androidx.compose.ui.graphics.layer.GraphicsLayer
-import androidx.compose.ui.graphics.layer.drawLayer
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.layout.layout
 import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.Constraints
 import androidx.compose.ui.unit.Density
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.TextUnit
@@ -61,7 +63,8 @@ import br.com.rumoaos5km.ui.theme.TextSecondary
 
 /*
  * Os 3 layouts de imagem do relatório (decisão do CEO): Stories 9:16, Quadrado 1:1 e Adesivo transparente.
- * A prévia tem tamanho fixo em dp; a exportação reescala para 1080 px de largura.
+ * A prévia tem tamanho fixo em dp. A exportação é desenhada numa cópia invisível do card, composta com
+ * densidade própria para sair com exatamente 1080 px de largura (texto e ícones nítidos, sem ampliar bitmap).
  * Todo texto da imagem tem ≥ 14 sp e a escala de fonte do sistema é ignorada no card (imagem previsível).
  */
 
@@ -103,8 +106,9 @@ private fun number(size: TextUnit) = TextStyle(
 )
 
 /**
- * Prévia do card escolhido. O conteúdo é gravado em [layer] a cada desenho; para exportar chame
- * `captureLayer(layer)`. O Adesivo é desenhado sem fundo (o xadrez da prévia fica fora da captura).
+ * Prévia do card escolhido. Uma cópia invisível do card, na resolução final (1080 px de largura),
+ * é gravada em [layer] a cada desenho; para exportar chame `captureLayer(layer)`.
+ * O Adesivo é desenhado sem fundo (o xadrez da prévia fica fora da captura).
  */
 @Composable
 internal fun ShareCardPreview(layout: ShareLayout, data: ShareData, layer: GraphicsLayer, modifier: Modifier = Modifier) {
@@ -119,21 +123,44 @@ internal fun ShareCardPreview(layout: ShareLayout, data: ShareData, layer: Graph
                 .then(if (layout == ShareLayout.ADESIVO) Modifier.drawBehind { checkerboard() } else Modifier)
                 .semantics { contentDescription = "Prévia da imagem: ${layout.label}" },
         ) {
+            // Prévia na tela.
+            Box(Modifier.fillMaxSize()) {
+                ShareCardContent(layout, data)
+            }
+            // Cópia para exportar: ocupa 0×0 no layout, não é desenhada na tela e não aparece no TalkBack.
+            // Com Density(1080 / larguraDp) o mesmo card em dp mede 1080 px de largura.
+            val exportDensity = Density(EXPORT_WIDTH_PX / layout.width.value, 1f)
             Box(
                 Modifier
-                    .fillMaxSize()
-                    .drawWithContent {
-                        layer.record { this@drawWithContent.drawContent() }
-                        drawLayer(layer)
+                    .clearAndSetSemantics { }
+                    .layout { measurable, _ ->
+                        val placeable = measurable.measure(Constraints())
+                        this.layout(0, 0) { placeable.place(0, 0) }
                     },
             ) {
-                when (layout) {
-                    ShareLayout.STORIES -> StoriesCard(data)
-                    ShareLayout.QUADRADO -> SquareCard(data)
-                    ShareLayout.ADESIVO -> StickerCard(data)
+                CompositionLocalProvider(LocalDensity provides exportDensity) {
+                    Box(
+                        Modifier
+                            .size(layout.width, layout.height)
+                            .drawWithContent {
+                                // Só grava; nada desta cópia vai para a tela.
+                                layer.record { this@drawWithContent.drawContent() }
+                            },
+                    ) {
+                        ShareCardContent(layout, data)
+                    }
                 }
             }
         }
+    }
+}
+
+@Composable
+private fun ShareCardContent(layout: ShareLayout, data: ShareData) {
+    when (layout) {
+        ShareLayout.STORIES -> StoriesCard(data)
+        ShareLayout.QUADRADO -> SquareCard(data)
+        ShareLayout.ADESIVO -> StickerCard(data)
     }
 }
 
@@ -263,7 +290,7 @@ private fun SquareCard(d: ShareData) {
         Spacer(Modifier.height(12.dp))
         Row(Modifier.fillMaxWidth()) {
             SquareStat("TEMPO", d.duration, null, PureWhite, SoftBlue, Modifier.weight(1f))
-            SquareStat("KCAL", d.kcal, null, PoppyRed, EmberText, Modifier.weight(1f))
+            SquareStat("KCAL · ESTIM.", d.kcal, null, PoppyRed, EmberText, Modifier.weight(1f))
         }
         Spacer(Modifier.height(8.dp))
         Row(Modifier.fillMaxWidth()) {
@@ -309,7 +336,11 @@ private fun SquareStat(label: String, value: String, unit: String?, color: Color
 @Composable
 private fun StickerCard(d: ShareData) {
     // Sem fundo nenhum: só texto e ícones, com sombra para ler sobre qualquer foto.
-    val shadow = Shadow(color = RavenBlack.copy(alpha = 0.6f), offset = Offset(0f, 3f), blurRadius = 10f)
+    // Sombra em dp: igual na prévia e na imagem de 1080 px.
+    val px = LocalDensity.current
+    val shadow = with(px) {
+        Shadow(color = RavenBlack.copy(alpha = 0.6f), offset = Offset(0f, 1.1.dp.toPx()), blurRadius = 3.6.dp.toPx())
+    }
     Column(
         Modifier.fillMaxSize().padding(20.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
@@ -326,7 +357,7 @@ private fun StickerCard(d: ShareData) {
             modifier = Modifier.padding(top = 4.dp, bottom = 12.dp),
         )
         StickerStat(Icons.Filled.Timer, PureWhite, d.duration, null, shadow)
-        StickerStat(Icons.Filled.LocalFireDepartment, PoppyRed, d.kcal, "kcal", shadow)
+        StickerStat(Icons.Filled.LocalFireDepartment, PoppyRed, d.kcal, "kcal (estim.)", shadow)
         StickerStat(
             if (d.thirdUnit == "kg") Icons.Filled.FitnessCenter else Icons.Filled.Repeat,
             PureWhite, d.thirdValue, d.thirdUnit, shadow,

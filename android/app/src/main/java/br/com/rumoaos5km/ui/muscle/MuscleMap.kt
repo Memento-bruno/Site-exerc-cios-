@@ -43,6 +43,7 @@ import br.com.rumoaos5km.data.catalog.MuscleGroup
 import br.com.rumoaos5km.ui.theme.Black
 import br.com.rumoaos5km.ui.theme.MuscleIdle
 import br.com.rumoaos5km.ui.theme.OutlineColor
+import br.com.rumoaos5km.ui.theme.PureWhite
 import br.com.rumoaos5km.ui.theme.Spacing
 import br.com.rumoaos5km.ui.theme.TextSecondary
 import br.com.rumoaos5km.ui.theme.TextTertiary
@@ -189,9 +190,9 @@ private fun DrawScope.drawFigures(values: Map<Muscle, Float>, sides: List<BodySi
                 drawPath(r.path, fill)
                 if (v > 0f) {
                     // Contorno suave e um pouco mais claro dá volume ao músculo aceso.
-                    drawPath(r.path, lerp(fill, Color.White, 0.25f).copy(alpha = 0.55f), style = Stroke(width = 0.45f))
+                    drawPath(r.path, lerp(fill, PureWhite, 0.25f).copy(alpha = 0.55f), style = Stroke(width = 0.45f))
                 } else {
-                    drawPath(r.path, lerp(MuscleIdle, Color.White, 0.06f), style = Stroke(width = 0.3f))
+                    drawPath(r.path, lerp(MuscleIdle, PureWhite, 0.06f), style = Stroke(width = 0.3f))
                 }
             }
         }

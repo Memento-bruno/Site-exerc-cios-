@@ -182,6 +182,7 @@ object AppRepository {
         val end = (endAt ?: Instant.now()).let { if (it.isBefore(cur.start)) cur.start else it }
         val ended = cur.copy(
             end = end,
+            bodyWeightKg = cur.bodyWeightKg ?: _profile.value.weightKg,
             notes = notes.ifBlank { cur.notes },
             feeling = feeling ?: cur.feeling,
             // Séries não marcadas como feitas não entram no histórico.

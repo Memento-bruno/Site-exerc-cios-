@@ -66,10 +66,8 @@ import br.com.rumoaos5km.data.catalog.Tracking
 import br.com.rumoaos5km.data.model.LoggedSet
 import br.com.rumoaos5km.data.model.SetType
 import br.com.rumoaos5km.data.model.Workout
-import br.com.rumoaos5km.data.model.WorkoutItem
 import br.com.rumoaos5km.data.model.WorkoutSession
 import br.com.rumoaos5km.data.store.AppRepository
-import br.com.rumoaos5km.domain.Progression
 import br.com.rumoaos5km.domain.Stats
 import br.com.rumoaos5km.ui.components.ConfirmDialog
 import br.com.rumoaos5km.ui.components.EmptyState
@@ -82,6 +80,7 @@ import br.com.rumoaos5km.ui.components.levelColor
 import br.com.rumoaos5km.ui.muscle.MuscleMap
 import br.com.rumoaos5km.ui.muscle.MuscleThumb
 import br.com.rumoaos5km.ui.muscle.forExercise
+import br.com.rumoaos5km.ui.builder.BuilderLogic
 import br.com.rumoaos5km.ui.theme.Black
 import br.com.rumoaos5km.ui.theme.BrandBlue
 import br.com.rumoaos5km.ui.theme.CardBg
@@ -89,6 +88,7 @@ import br.com.rumoaos5km.ui.theme.Ember
 import br.com.rumoaos5km.ui.theme.Ice
 import br.com.rumoaos5km.ui.theme.OutlineColor
 import br.com.rumoaos5km.ui.theme.PalePine
+import br.com.rumoaos5km.ui.theme.PowderBlue
 import br.com.rumoaos5km.ui.theme.Spacing
 import br.com.rumoaos5km.ui.theme.TextPrimary
 import br.com.rumoaos5km.ui.theme.TextSecondary
@@ -210,10 +210,10 @@ private fun ExerciseDetailContent(ex: Exercise, onBack: () -> Unit, onOpenExerci
                 }
 
                 InfoBlock("Músculos principais", visible = ex.primary.isNotEmpty()) {
-                    ex.primary.forEach { Tag(it.label, color = Ember) }
+                    ex.primary.forEach { Tag(it.label, color = PowderBlue) }
                 }
                 InfoBlock("Músculos secundários", visible = ex.secondary.isNotEmpty()) {
-                    ex.secondary.forEach { Tag(it.label, color = Ice) }
+                    ex.secondary.forEach { Tag(it.label, color = TextSecondary) }
                 }
                 InfoBlock("Equipamento", visible = ex.equipment.isNotEmpty()) {
                     ex.equipment.forEach { Tag(it.label, color = TextSecondary) }
@@ -284,11 +284,8 @@ private fun ExerciseDetailContent(ex: Exercise, onBack: () -> Unit, onOpenExerci
             workouts = workouts,
             onDismiss = { showAddSheet = false },
             onPick = { w ->
-                val item = WorkoutItem(
-                    exerciseId = ex.id,
-                    sets = Progression.defaultSets(ex),
-                    restSec = ex.defaultRestSec,
-                )
+                // Mesma regra de descanso do construtor (centralizada em BuilderLogic.newItem).
+                val item = BuilderLogic.newItem(ex, profile.defaultRestSec)
                 AppRepository.saveWorkout(w.copy(items = w.items + item))
                 showAddSheet = false
                 snackMessage = "Adicionado a ${w.name}"

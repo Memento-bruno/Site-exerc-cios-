@@ -63,8 +63,9 @@ data class WorkoutTemplate(
                     supersetGroup = e.supersetGroup,
                 )
             },
-            // Um milissegundo de diferença mantém a ordem A, B, C na lista (mais recente primeiro).
-            createdAt = now.plusMillis((days.size - i).toLong()),
+            // createdAt crescente (A < B < C): é a ordem da rotação "Próximo treino" no Início
+            // (A → B → C → A). O updatedAt decrescente deixa o A no topo da lista (mais recente primeiro).
+            createdAt = now.plusMillis(i.toLong()),
             updatedAt = now.plusMillis((days.size - i).toLong()),
         )
     }

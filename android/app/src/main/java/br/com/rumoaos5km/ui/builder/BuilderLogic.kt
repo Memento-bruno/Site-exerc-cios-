@@ -155,11 +155,26 @@ object BuilderLogic {
         return normalizeSupersets(items.filterIndexed { i, _ -> i != index })
     }
 
-    /** Novo item com as séries padrão do exercício. */
-    fun newItem(ex: Exercise, fallbackRestSec: Int): WorkoutItem = WorkoutItem(
+    /** Descanso padrão de fábrica do Perfil. Enquanto o Perfil estiver nele, vale o do catálogo. */
+    const val FACTORY_REST_SEC = 90
+
+    /**
+     * Descanso inicial de um exercício recém-adicionado. Regra única (é o que o texto de ajuda do
+     * Perfil promete): se a pessoa mudou o "Descanso padrão" no Perfil (≠ 90 s), vale o dela em
+     * todos os exercícios; senão vale o sugerido pelo catálogo para aquele exercício (90 s se não houver).
+     */
+    fun initialRestSec(ex: Exercise, profileRestSec: Int): Int = when {
+        profileRestSec > 0 && profileRestSec != FACTORY_REST_SEC -> profileRestSec
+        ex.defaultRestSec > 0 -> ex.defaultRestSec
+        profileRestSec > 0 -> profileRestSec
+        else -> FACTORY_REST_SEC
+    }
+
+    /** Novo item com as séries padrão do exercício. `profileRestSec` = `UserProfile.defaultRestSec`. */
+    fun newItem(ex: Exercise, profileRestSec: Int): WorkoutItem = WorkoutItem(
         exerciseId = ex.id,
         sets = Progression.defaultSets(ex),
-        restSec = if (ex.defaultRestSec > 0) ex.defaultRestSec else fallbackRestSec,
+        restSec = initialRestSec(ex, profileRestSec),
     )
 
     /**

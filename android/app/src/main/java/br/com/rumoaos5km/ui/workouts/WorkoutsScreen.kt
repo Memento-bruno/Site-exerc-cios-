@@ -79,6 +79,7 @@ import br.com.rumoaos5km.data.store.Json
 import br.com.rumoaos5km.domain.Templates
 import br.com.rumoaos5km.domain.WorkoutTemplate
 import br.com.rumoaos5km.ui.builder.BuilderLogic
+import br.com.rumoaos5km.ui.components.ConfirmDialog
 import br.com.rumoaos5km.ui.components.EmptyState
 import br.com.rumoaos5km.ui.components.ScreenHeader
 import br.com.rumoaos5km.ui.components.SecondaryButton
@@ -143,7 +144,7 @@ fun WorkoutsScreen(onCreate: () -> Unit, onEdit: (workoutId: String) -> Unit, on
         snack("Cópia criada: “${copy.name}”", "Editar") { onEdit(copy.id) }
     }
 
-    fun useTemplate(t: WorkoutTemplate) {
+    fun applyTemplate(t: WorkoutTemplate) {
         val created = t.toWorkouts()
         // Salva do último para o primeiro: o "A" fica no topo da lista.
         created.asReversed().forEach { AppRepository.saveWorkout(it) }
@@ -151,8 +152,38 @@ fun WorkoutsScreen(onCreate: () -> Unit, onEdit: (workoutId: String) -> Unit, on
         if (created.size == 1) {
             onEdit(created.first().id)
         } else {
-            snack("${created.size} treinos criados a partir de “${t.name}”. Edite como quiser.")
+            val ids = created.map { it.id }
+            snack("${created.size} treinos criados a partir de “${t.name}”", "Desfazer") {
+                ids.forEach { AppRepository.deleteWorkout(it) }
+            }
         }
+    }
+
+    // Modelo já usado (algum treino com o mesmo nome): pergunta antes de criar cópias repetidas.
+    var confirmTemplateId by rememberSaveable { mutableStateOf<String?>(null) }
+
+    fun useTemplate(t: WorkoutTemplate) {
+        val names = workouts.map { it.name.trim() }.toSet()
+        if (t.days.any { it.name.trim() in names }) confirmTemplateId = t.id else applyTemplate(t)
+    }
+
+    val confirmTemplate = confirmTemplateId?.let { id -> Templates.all.firstOrNull { it.id == id } }
+    if (confirmTemplate != null) {
+        val n = confirmTemplate.days.size
+        ConfirmDialog(
+            title = "Criar de novo?",
+            message = if (n == 1) {
+                "Você já tem um treino com o nome deste modelo. Usar de novo cria mais uma cópia."
+            } else {
+                "Você já tem treinos com os nomes deste modelo. Usar de novo cria mais $n treinos."
+            },
+            confirmLabel = "Criar de novo",
+            onConfirm = {
+                confirmTemplateId = null
+                applyTemplate(confirmTemplate)
+            },
+            onDismiss = { confirmTemplateId = null },
+        )
     }
 
     Scaffold(

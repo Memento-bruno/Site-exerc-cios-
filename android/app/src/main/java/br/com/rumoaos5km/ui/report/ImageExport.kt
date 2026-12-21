@@ -24,14 +24,15 @@ import kotlin.math.roundToInt
  */
 
 /** Largura final da imagem exportada (padrão das redes sociais). */
-private const val EXPORT_WIDTH_PX = 1080
+internal const val EXPORT_WIDTH_PX = 1080
 
 /** "Salvar na galeria" só existe no Android 10+ (MediaStore com RELATIVE_PATH, sem permissão). */
 internal val canSaveToGallery: Boolean get() = Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q
 
 /**
  * Converte o que foi gravado na [layer] num Bitmap de software ARGB_8888 com 1080 px de largura.
- * O fundo transparente é preservado (nada é pintado por baixo).
+ * O card já é gravado na resolução final (ver ShareCardPreview); o ajuste abaixo só corrige
+ * arredondamento de 1–2 px. O fundo transparente é preservado (nada é pintado por baixo).
  */
 internal suspend fun captureLayer(layer: GraphicsLayer): Bitmap {
     val image = layer.toImageBitmap()
