@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Imagens e backups gerados para compartilhar ficam em cache/compartilhar/. -->
+    <cache-path name="compartilhar" path="compartilhar/" />
+</paths>

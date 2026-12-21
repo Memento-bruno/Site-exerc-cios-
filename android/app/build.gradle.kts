@@ -10,12 +10,11 @@ android {
 
     defaultConfig {
         applicationId = "br.com.rumoaos5km"
-        // Health Connect exige Android 9 (API 28) ou superior.
         minSdk = 28
         targetSdk = 35
         // Cada build do CI ganha um número maior, para o Android aceitar a atualização.
         versionCode = (System.getenv("GITHUB_RUN_NUMBER")?.toIntOrNull() ?: 1) + 1
-        versionName = "0.2.0"
+        versionName = "0.3.0"
     }
 
     // Chave fixa e pública só para os APKs de teste: com ela, cada versão nova
@@ -65,4 +64,6 @@ dependencies {
     debugImplementation(libs.androidx.ui.tooling)
 
     testImplementation(libs.junit)
+    // org.json real nos testes de JVM (o do android.jar é só stub).
+    testImplementation(libs.org.json)
 }
