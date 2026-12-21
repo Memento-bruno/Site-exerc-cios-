@@ -1,0 +1,7043 @@
+[
+ {
+  "id": "supino-reto-barra",
+  "name": "Supino reto com barra",
+  "category": "MUSCULACAO",
+  "primary": [
+   "PEITORAL"
+  ],
+  "secondary": [
+   "DELTOIDE_ANTERIOR",
+   "TRICEPS"
+  ],
+  "equipment": [
+   "BARRA",
+   "BANCO_RETO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 6.0,
+  "unilateral": false,
+  "steps": [
+   "Deite no banco reto com os olhos abaixo da barra e os pés firmes no chão.",
+   "Segure a barra um pouco mais aberta que a largura dos ombros, retraia as escápulas e arqueie levemente a lombar.",
+   "Tire a barra do suporte e posicione-a acima da linha dos ombros com os braços estendidos.",
+   "Inspire e desça a barra controladamente até tocar a parte média/baixa do peito, cotovelos a cerca de 45–70° do tronco.",
+   "Expire empurrando a barra para cima e levemente para trás, até estender os braços sem travar os cotovelos."
+  ],
+  "tips": [
+   "Mantenha as escápulas retraídas e deprimidas (ombros para trás e para baixo) durante toda a série.",
+   "Desça em 2–3 segundos e suba com força, sem perder o controle.",
+   "Use um parceiro ou travas de segurança quando for perto da falha."
+  ],
+  "mistakes": [
+   "Abrir demais os cotovelos (90° do tronco), sobrecarregando os ombros.",
+   "Tirar o quadril do banco ou quicar a carga no peito.",
+   "Tirar a barra do suporte sem estabilizar antes de começar."
+  ],
+  "aliases": [
+   "bench press",
+   "supino",
+   "supino com barra",
+   "barbell bench press"
+  ],
+  "variationOf": null,
+  "defaultSets": 4,
+  "defaultReps": 8,
+  "defaultSeconds": null,
+  "defaultRestSec": 120
+ },
+ {
+  "id": "supino-reto-halteres",
+  "name": "Supino reto com halteres",
+  "category": "MUSCULACAO",
+  "primary": [
+   "PEITORAL"
+  ],
+  "secondary": [
+   "DELTOIDE_ANTERIOR",
+   "TRICEPS"
+  ],
+  "equipment": [
+   "HALTER",
+   "BANCO_RETO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Sente na ponta do banco com os halteres apoiados nas coxas e deite levando-os junto ao peito.",
+   "Posicione os halteres na linha do peito, palmas para a frente, escápulas retraídas e pés firmes.",
+   "Inspire e desça os halteres abrindo os cotovelos a cerca de 45°, até sentir alongar o peitoral.",
+   "Expire empurrando os halteres para cima, aproximando-os levemente no topo sem bater um no outro.",
+   "Ao terminar, traga os halteres ao peito e sente usando as coxas como apoio."
+  ],
+  "tips": [
+   "Mantenha as escápulas retraídas e deprimidas (ombros para trás e para baixo) durante toda a série.",
+   "Desça em 2–3 segundos e suba com força, sem perder o controle.",
+   "A amplitude é maior que na barra: aproveite o alongamento sem forçar o ombro."
+  ],
+  "mistakes": [
+   "Abrir demais os cotovelos (90° do tronco), sobrecarregando os ombros.",
+   "Tirar o quadril do banco ou quicar a carga no peito."
+  ],
+  "aliases": [
+   "dumbbell bench press",
+   "supino com halter",
+   "supino halteres"
+  ],
+  "variationOf": "supino-reto-barra",
+  "defaultSets": 4,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "supino-reto-halteres-pegada-neutra",
+  "name": "Supino reto com halteres pegada neutra",
+  "category": "MUSCULACAO",
+  "primary": [
+   "PEITORAL",
+   "TRICEPS"
+  ],
+  "secondary": [
+   "DELTOIDE_ANTERIOR"
+  ],
+  "equipment": [
+   "HALTER",
+   "BANCO_RETO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Deite no banco reto com os halteres acima do peito e as palmas voltadas uma para a outra.",
+   "Retraia as escápulas e mantenha os pés firmes no chão.",
+   "Inspire e desça os halteres com os cotovelos próximos ao tronco até a lateral do peito.",
+   "Expire e empurre os halteres para cima até estender os braços.",
+   "Mantenha os halteres paralelos durante todo o percurso."
+  ],
+  "tips": [
+   "Ótima opção para quem sente desconforto no ombro no supino tradicional.",
+   "Controle a descida em 2–3 segundos."
+  ],
+  "mistakes": [
+   "Deixar os halteres girarem e perder a pegada neutra.",
+   "Encurtar a amplitude por usar carga excessiva."
+  ],
+  "aliases": [
+   "neutral grip dumbbell press",
+   "supino martelo",
+   "supino pegada martelo"
+  ],
+  "variationOf": "supino-reto-barra",
+  "defaultSets": 4,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "supino-reto-smith",
+  "name": "Supino reto no Smith",
+  "category": "MUSCULACAO",
+  "primary": [
+   "PEITORAL"
+  ],
+  "secondary": [
+   "DELTOIDE_ANTERIOR",
+   "TRICEPS"
+  ],
+  "equipment": [
+   "SMITH",
+   "BANCO_RETO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Posicione o banco reto sob o Smith de modo que a barra desça na linha do meio do peito.",
+   "Segure a barra um pouco mais aberta que os ombros e retraia as escápulas.",
+   "Gire a barra para destravar e estenda os braços.",
+   "Inspire e desça a barra até tocar levemente o peito.",
+   "Expire e empurre até estender os braços; ao final, gire a barra para travar nos ganchos."
+  ],
+  "tips": [
+   "Mantenha as escápulas retraídas e deprimidas (ombros para trás e para baixo) durante toda a série.",
+   "Desça em 2–3 segundos e suba com força, sem perder o controle.",
+   "Ajuste as travas de segurança logo acima do peito para treinar com tranquilidade."
+  ],
+  "mistakes": [
+   "Abrir demais os cotovelos (90° do tronco), sobrecarregando os ombros.",
+   "Tirar o quadril do banco ou quicar a carga no peito.",
+   "Posicionar o banco errado e a barra descer no pescoço ou na barriga."
+  ],
+  "aliases": [
+   "smith bench press",
+   "supino guiado",
+   "supino no smith"
+  ],
+  "variationOf": "supino-reto-barra",
+  "defaultSets": 4,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "supino-reto-maquina",
+  "name": "Supino reto na máquina",
+  "category": "MUSCULACAO",
+  "primary": [
+   "PEITORAL"
+  ],
+  "secondary": [
+   "DELTOIDE_ANTERIOR",
+   "TRICEPS"
+  ],
+  "equipment": [
+   "SUPINO_MAQUINA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Ajuste o banco para que as pegadas fiquem na altura do meio do peito.",
+   "Sente com as costas apoiadas, escápulas retraídas e pés firmes no chão.",
+   "Segure as pegadas e expire empurrando até estender os braços, sem travar os cotovelos.",
+   "Inspire e retorne devagar até sentir o peitoral alongar, sem deixar a carga encostar na pilha."
+  ],
+  "tips": [
+   "Mantenha o peito aberto e os ombros longe das orelhas.",
+   "Ótimo para iniciantes e para séries até a falha com segurança."
+  ],
+  "mistakes": [
+   "Afastar as costas do encosto ao empurrar.",
+   "Bater a pilha de pesos entre as repetições."
+  ],
+  "aliases": [
+   "chest press",
+   "supino articulado",
+   "supino sentado máquina",
+   "chest press machine"
+  ],
+  "variationOf": "supino-reto-barra",
+  "defaultSets": 4,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "supino-unilateral-halter",
+  "name": "Supino unilateral com halter",
+  "category": "MUSCULACAO",
+  "primary": [
+   "PEITORAL"
+  ],
+  "secondary": [
+   "DELTOIDE_ANTERIOR",
+   "TRICEPS",
+   "OBLIQUOS",
+   "TRANSVERSO"
+  ],
+  "equipment": [
+   "HALTER",
+   "BANCO_RETO"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": true,
+  "steps": [
+   "Deite no banco reto com um halter em uma das mãos, acima do peito; a outra mão segura o banco.",
+   "Contraia o abdômen para impedir que o tronco gire para o lado do peso.",
+   "Inspire e desça o halter até a lateral do peito, cotovelo a cerca de 45°.",
+   "Expire e empurre o halter de volta para cima.",
+   "Complete as repetições e troque de lado."
+  ],
+  "tips": [
+   "Comece pelo lado mais fraco e repita o mesmo número no outro.",
+   "Pés bem afastados dão mais estabilidade."
+  ],
+  "mistakes": [
+   "Deixar o quadril e o tronco rodarem para o lado do halter.",
+   "Usar carga alta demais e perder a trajetória."
+  ],
+  "aliases": [
+   "single arm dumbbell press",
+   "supino unilateral"
+  ],
+  "variationOf": "supino-reto-barra",
+  "defaultSets": 4,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "squeeze-press-halteres",
+  "name": "Supino com halteres unidos (squeeze press)",
+  "category": "MUSCULACAO",
+  "primary": [
+   "PEITORAL"
+  ],
+  "secondary": [
+   "TRICEPS",
+   "DELTOIDE_ANTERIOR"
+  ],
+  "equipment": [
+   "HALTER",
+   "BANCO_RETO"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Deite no banco reto e encoste um halter no outro sobre o peito, palmas voltadas uma para a outra.",
+   "Pressione um halter contra o outro com força durante toda a série.",
+   "Inspire e desça os halteres unidos até quase tocar o peito.",
+   "Expire e empurre para cima mantendo a pressão entre eles."
+  ],
+  "tips": [
+   "A força de apertar os halteres é o que ativa o peitoral: não relaxe.",
+   "Use cargas moderadas."
+  ],
+  "mistakes": [
+   "Deixar os halteres se separarem durante o movimento.",
+   "Descer rápido e quicar no peito."
+  ],
+  "aliases": [
+   "squeeze press",
+   "supino crush",
+   "supino pressionado"
+  ],
+  "variationOf": "supino-reto-barra",
+  "defaultSets": 4,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "supino-inclinado-barra",
+  "name": "Supino inclinado com barra",
+  "category": "MUSCULACAO",
+  "primary": [
+   "PEITORAL_SUPERIOR"
+  ],
+  "secondary": [
+   "DELTOIDE_ANTERIOR",
+   "TRICEPS"
+  ],
+  "equipment": [
+   "BARRA",
+   "BANCO_INCLINADO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 6.0,
+  "unilateral": false,
+  "steps": [
+   "Ajuste o banco entre 30° e 45° e deite com os olhos abaixo da barra.",
+   "Segure a barra um pouco mais aberta que os ombros, retraia as escápulas e firme os pés.",
+   "Tire a barra do suporte e posicione-a acima da clavícula.",
+   "Inspire e desça a barra até tocar a parte alta do peito, logo abaixo da clavícula.",
+   "Expire e empurre a barra para cima até estender os braços."
+  ],
+  "tips": [
+   "Mantenha as escápulas retraídas e deprimidas (ombros para trás e para baixo) durante toda a série.",
+   "Desça em 2–3 segundos e suba com força, sem perder o controle.",
+   "Inclinações acima de 45° transferem o trabalho para o ombro."
+  ],
+  "mistakes": [
+   "Abrir demais os cotovelos (90° do tronco), sobrecarregando os ombros.",
+   "Tirar o quadril do banco ou quicar a carga no peito."
+  ],
+  "aliases": [
+   "incline bench press",
+   "supino inclinado",
+   "incline barbell press"
+  ],
+  "variationOf": null,
+  "defaultSets": 4,
+  "defaultReps": 8,
+  "defaultSeconds": null,
+  "defaultRestSec": 120
+ },
+ {
+  "id": "supino-inclinado-halteres",
+  "name": "Supino inclinado com halteres",
+  "category": "MUSCULACAO",
+  "primary": [
+   "PEITORAL_SUPERIOR"
+  ],
+  "secondary": [
+   "DELTOIDE_ANTERIOR",
+   "TRICEPS"
+  ],
+  "equipment": [
+   "HALTER",
+   "BANCO_INCLINADO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Ajuste o banco entre 30° e 45° e deite com os halteres apoiados nas coxas, levando-os ao peito.",
+   "Posicione os halteres na linha da parte alta do peito, palmas para a frente.",
+   "Inspire e desça os halteres até sentir o peitoral alongar, cotovelos a cerca de 45°.",
+   "Expire e empurre os halteres para cima, aproximando-os no topo.",
+   "Ao terminar, traga os halteres ao peito antes de sentar."
+  ],
+  "tips": [
+   "Mantenha as escápulas retraídas e deprimidas (ombros para trás e para baixo) durante toda a série.",
+   "Desça em 2–3 segundos e suba com força, sem perder o controle."
+  ],
+  "mistakes": [
+   "Abrir demais os cotovelos (90° do tronco), sobrecarregando os ombros.",
+   "Tirar o quadril do banco ou quicar a carga no peito."
+  ],
+  "aliases": [
+   "incline dumbbell press",
+   "supino inclinado halter"
+  ],
+  "variationOf": "supino-inclinado-barra",
+  "defaultSets": 4,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "supino-inclinado-halteres-pegada-neutra",
+  "name": "Supino inclinado com halteres pegada neutra",
+  "category": "MUSCULACAO",
+  "primary": [
+   "PEITORAL_SUPERIOR"
+  ],
+  "secondary": [
+   "DELTOIDE_ANTERIOR",
+   "TRICEPS"
+  ],
+  "equipment": [
+   "HALTER",
+   "BANCO_INCLINADO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Ajuste o banco a 30° e deite com os halteres acima do peito, palmas voltadas uma para a outra.",
+   "Retraia as escápulas e firme os pés no chão.",
+   "Inspire e desça os halteres com os cotovelos próximos ao tronco.",
+   "Expire e empurre para cima até estender os braços."
+  ],
+  "tips": [
+   "Boa alternativa para ombros sensíveis.",
+   "Mantenha o punho alinhado com o antebraço."
+  ],
+  "mistakes": [
+   "Abrir os cotovelos e perder a pegada neutra.",
+   "Arquear demais a lombar para levantar mais peso."
+  ],
+  "aliases": [
+   "neutral grip incline press",
+   "supino inclinado martelo"
+  ],
+  "variationOf": "supino-inclinado-barra",
+  "defaultSets": 4,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "supino-inclinado-smith",
+  "name": "Supino inclinado no Smith",
+  "category": "MUSCULACAO",
+  "primary": [
+   "PEITORAL_SUPERIOR"
+  ],
+  "secondary": [
+   "DELTOIDE_ANTERIOR",
+   "TRICEPS"
+  ],
+  "equipment": [
+   "SMITH",
+   "BANCO_INCLINADO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Coloque o banco inclinado (30°–45°) sob o Smith para a barra descer na parte alta do peito.",
+   "Segure a barra um pouco mais aberta que os ombros e retraia as escápulas.",
+   "Destrave a barra girando os punhos e estenda os braços.",
+   "Inspire e desça até tocar a parte alta do peito.",
+   "Expire e empurre até estender os braços; trave a barra ao final."
+  ],
+  "tips": [
+   "Mantenha as escápulas retraídas e deprimidas (ombros para trás e para baixo) durante toda a série.",
+   "Desça em 2–3 segundos e suba com força, sem perder o controle.",
+   "Ajuste as travas de segurança antes de começar."
+  ],
+  "mistakes": [
+   "Abrir demais os cotovelos (90° do tronco), sobrecarregando os ombros.",
+   "Tirar o quadril do banco ou quicar a carga no peito."
+  ],
+  "aliases": [
+   "smith incline press",
+   "supino inclinado guiado"
+  ],
+  "variationOf": "supino-inclinado-barra",
+  "defaultSets": 4,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "supino-inclinado-maquina",
+  "name": "Supino inclinado na máquina",
+  "category": "MUSCULACAO",
+  "primary": [
+   "PEITORAL_SUPERIOR"
+  ],
+  "secondary": [
+   "DELTOIDE_ANTERIOR",
+   "TRICEPS"
+  ],
+  "equipment": [
+   "SUPINO_MAQUINA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Ajuste o banco para que as pegadas fiquem na altura da parte alta do peito.",
+   "Sente com as costas apoiadas e escápulas retraídas.",
+   "Expire empurrando as pegadas para cima e para a frente até estender os braços.",
+   "Inspire e retorne devagar, sem encostar a carga na pilha."
+  ],
+  "tips": [
+   "Mantenha o peito aberto durante todo o movimento.",
+   "Controle a volta em 2–3 segundos."
+  ],
+  "mistakes": [
+   "Tirar as costas do encosto.",
+   "Elevar os ombros em direção às orelhas."
+  ],
+  "aliases": [
+   "incline chest press",
+   "supino inclinado articulado"
+  ],
+  "variationOf": "supino-inclinado-barra",
+  "defaultSets": 4,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "supino-landmine",
+  "name": "Supino na landmine",
+  "category": "MUSCULACAO",
+  "primary": [
+   "PEITORAL_SUPERIOR"
+  ],
+  "secondary": [
+   "DELTOIDE_ANTERIOR",
+   "TRICEPS",
+   "SERRATIL"
+  ],
+  "equipment": [
+   "LANDMINE",
+   "BARRA"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": true,
+  "steps": [
+   "Encaixe uma ponta da barra na landmine (ou no canto) e coloque anilhas na outra ponta.",
+   "Fique em pé ou ajoelhado, segurando a ponta da barra com uma mão na altura do ombro.",
+   "Contraia o abdômen e os glúteos para estabilizar o tronco.",
+   "Expire empurrando a barra para cima e para a frente até estender o braço.",
+   "Inspire e retorne devagar até o ombro; complete e troque de lado."
+  ],
+  "tips": [
+   "Avance o ombro no final do movimento para ativar o serrátil.",
+   "Mantenha o tronco firme, sem girar."
+  ],
+  "mistakes": [
+   "Arquear a lombar para empurrar.",
+   "Deixar o cotovelo abrir demais."
+  ],
+  "aliases": [
+   "landmine press",
+   "supino landmine",
+   "meio supino"
+  ],
+  "variationOf": "supino-inclinado-barra",
+  "defaultSets": 4,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "supino-declinado-barra",
+  "name": "Supino declinado com barra",
+  "category": "MUSCULACAO",
+  "primary": [
+   "PEITORAL"
+  ],
+  "secondary": [
+   "TRICEPS",
+   "DELTOIDE_ANTERIOR"
+  ],
+  "equipment": [
+   "BARRA",
+   "BANCO_DECLINADO"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 6.0,
+  "unilateral": false,
+  "steps": [
+   "Prenda as pernas no apoio do banco declinado e deite com os olhos abaixo da barra.",
+   "Segure a barra um pouco mais aberta que os ombros e retraia as escápulas.",
+   "Com ajuda de um parceiro, tire a barra do suporte e posicione-a acima da parte baixa do peito.",
+   "Inspire e desça a barra até tocar a parte inferior do peito.",
+   "Expire e empurre a barra até estender os braços."
+  ],
+  "tips": [
+   "Mantenha as escápulas retraídas e deprimidas (ombros para trás e para baixo) durante toda a série.",
+   "Desça em 2–3 segundos e suba com força, sem perder o controle.",
+   "Use parceiro: sair do banco declinado com a barra é difícil."
+  ],
+  "mistakes": [
+   "Abrir demais os cotovelos (90° do tronco), sobrecarregando os ombros.",
+   "Tirar o quadril do banco ou quicar a carga no peito."
+  ],
+  "aliases": [
+   "decline bench press",
+   "supino declinado"
+  ],
+  "variationOf": null,
+  "defaultSets": 4,
+  "defaultReps": 8,
+  "defaultSeconds": null,
+  "defaultRestSec": 120
+ },
+ {
+  "id": "supino-declinado-halteres",
+  "name": "Supino declinado com halteres",
+  "category": "MUSCULACAO",
+  "primary": [
+   "PEITORAL"
+  ],
+  "secondary": [
+   "TRICEPS",
+   "DELTOIDE_ANTERIOR"
+  ],
+  "equipment": [
+   "HALTER",
+   "BANCO_DECLINADO"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Sente no banco declinado com os halteres nas coxas, prenda as pernas e deite levando os halteres ao peito.",
+   "Posicione os halteres na linha da parte baixa do peito.",
+   "Inspire e desça os halteres com os cotovelos a cerca de 45°.",
+   "Expire e empurre para cima até estender os braços.",
+   "Ao terminar, apoie os halteres no peito e sente com cuidado."
+  ],
+  "tips": [
+   "Mantenha as escápulas retraídas e deprimidas (ombros para trás e para baixo) durante toda a série.",
+   "Desça em 2–3 segundos e suba com força, sem perder o controle."
+  ],
+  "mistakes": [
+   "Abrir demais os cotovelos (90° do tronco), sobrecarregando os ombros.",
+   "Tirar o quadril do banco ou quicar a carga no peito."
+  ],
+  "aliases": [
+   "decline dumbbell press",
+   "supino declinado halter"
+  ],
+  "variationOf": "supino-declinado-barra",
+  "defaultSets": 4,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "supino-declinado-smith",
+  "name": "Supino declinado no Smith",
+  "category": "MUSCULACAO",
+  "primary": [
+   "PEITORAL"
+  ],
+  "secondary": [
+   "TRICEPS",
+   "DELTOIDE_ANTERIOR"
+  ],
+  "equipment": [
+   "SMITH",
+   "BANCO_DECLINADO"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Posicione o banco declinado sob o Smith de modo que a barra desça na parte baixa do peito.",
+   "Prenda as pernas, segure a barra e retraia as escápulas.",
+   "Destrave a barra e estenda os braços.",
+   "Inspire e desça até tocar a parte baixa do peito.",
+   "Expire e empurre até estender os braços; trave ao final."
+  ],
+  "tips": [
+   "Mantenha as escápulas retraídas e deprimidas (ombros para trás e para baixo) durante toda a série.",
+   "Desça em 2–3 segundos e suba com força, sem perder o controle."
+  ],
+  "mistakes": [
+   "Abrir demais os cotovelos (90° do tronco), sobrecarregando os ombros.",
+   "Tirar o quadril do banco ou quicar a carga no peito."
+  ],
+  "aliases": [
+   "smith decline press",
+   "supino declinado guiado"
+  ],
+  "variationOf": "supino-declinado-barra",
+  "defaultSets": 4,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "crucifixo-reto-halteres",
+  "name": "Crucifixo reto com halteres",
+  "category": "MUSCULACAO",
+  "primary": [
+   "PEITORAL"
+  ],
+  "secondary": [
+   "DELTOIDE_ANTERIOR"
+  ],
+  "equipment": [
+   "HALTER",
+   "BANCO_RETO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Deite no banco reto com os halteres acima do peito, palmas voltadas uma para a outra e cotovelos levemente flexionados.",
+   "Retraia as escápulas e firme os pés no chão.",
+   "Inspire e abra os braços em arco até os halteres chegarem perto da linha do peito.",
+   "Expire e feche os braços pelo mesmo arco, contraindo o peitoral, até os halteres quase se tocarem."
+  ],
+  "tips": [
+   "Mantenha os cotovelos levemente flexionados e fixos, como se abraçasse uma árvore.",
+   "Pense em aproximar os braços, não em empurrar o peso."
+  ],
+  "mistakes": [
+   "Estender e flexionar os cotovelos, transformando o movimento em supino.",
+   "Descer além da linha do ombro, forçando a articulação."
+  ],
+  "aliases": [
+   "dumbbell fly",
+   "crucifixo",
+   "fly com halteres",
+   "voador com halteres"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "crucifixo-inclinado-halteres",
+  "name": "Crucifixo inclinado com halteres",
+  "category": "MUSCULACAO",
+  "primary": [
+   "PEITORAL_SUPERIOR"
+  ],
+  "secondary": [
+   "DELTOIDE_ANTERIOR"
+  ],
+  "equipment": [
+   "HALTER",
+   "BANCO_INCLINADO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Ajuste o banco a 30° e deite com os halteres acima do peito, palmas voltadas uma para a outra.",
+   "Mantenha os cotovelos levemente flexionados e as escápulas retraídas.",
+   "Inspire e abra os braços em arco até sentir o peitoral alongar.",
+   "Expire e feche pelo mesmo arco até os halteres quase se tocarem."
+  ],
+  "tips": [
+   "Mantenha os cotovelos levemente flexionados e fixos, como se abraçasse uma árvore.",
+   "Pense em aproximar os braços, não em empurrar o peso."
+  ],
+  "mistakes": [
+   "Estender e flexionar os cotovelos, transformando o movimento em supino.",
+   "Descer além da linha do ombro, forçando a articulação."
+  ],
+  "aliases": [
+   "incline dumbbell fly",
+   "crucifixo inclinado"
+  ],
+  "variationOf": "crucifixo-reto-halteres",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "crucifixo-declinado-halteres",
+  "name": "Crucifixo declinado com halteres",
+  "category": "MUSCULACAO",
+  "primary": [
+   "PEITORAL"
+  ],
+  "secondary": [
+   "DELTOIDE_ANTERIOR"
+  ],
+  "equipment": [
+   "HALTER",
+   "BANCO_DECLINADO"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Prenda as pernas no banco declinado e deite com os halteres acima do peito.",
+   "Mantenha os cotovelos levemente flexionados.",
+   "Inspire e abra os braços em arco até a linha do peito.",
+   "Expire e feche pelo mesmo arco contraindo o peitoral."
+  ],
+  "tips": [
+   "Mantenha os cotovelos levemente flexionados e fixos, como se abraçasse uma árvore.",
+   "Pense em aproximar os braços, não em empurrar o peso."
+  ],
+  "mistakes": [
+   "Estender e flexionar os cotovelos, transformando o movimento em supino.",
+   "Descer além da linha do ombro, forçando a articulação."
+  ],
+  "aliases": [
+   "decline dumbbell fly",
+   "crucifixo declinado"
+  ],
+  "variationOf": "crucifixo-reto-halteres",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "crucifixo-reto-polia",
+  "name": "Crucifixo reto na polia (deitado)",
+  "category": "MUSCULACAO",
+  "primary": [
+   "PEITORAL"
+  ],
+  "secondary": [
+   "DELTOIDE_ANTERIOR"
+  ],
+  "equipment": [
+   "CROSSOVER",
+   "BANCO_RETO"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Coloque um banco reto no meio do crossover com as polias na posição mais baixa.",
+   "Deite segurando um puxador em cada mão, braços abertos e cotovelos levemente flexionados.",
+   "Expire e feche os braços em arco até as mãos se encontrarem acima do peito.",
+   "Inspire e retorne devagar até a linha do peito, sentindo o alongamento."
+  ],
+  "tips": [
+   "Mantenha os cotovelos levemente flexionados e fixos, como se abraçasse uma árvore.",
+   "Pense em aproximar os braços, não em empurrar o peso.",
+   "A polia mantém tensão constante, inclusive no topo."
+  ],
+  "mistakes": [
+   "Estender e flexionar os cotovelos, transformando o movimento em supino.",
+   "Descer além da linha do ombro, forçando a articulação."
+  ],
+  "aliases": [
+   "cable fly deitado",
+   "crucifixo no cabo",
+   "lying cable fly"
+  ],
+  "variationOf": "crucifixo-reto-halteres",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "crucifixo-inclinado-polia",
+  "name": "Crucifixo inclinado na polia",
+  "category": "MUSCULACAO",
+  "primary": [
+   "PEITORAL_SUPERIOR"
+  ],
+  "secondary": [
+   "DELTOIDE_ANTERIOR"
+  ],
+  "equipment": [
+   "CROSSOVER",
+   "BANCO_INCLINADO"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Posicione um banco inclinado (30°) no meio do crossover com as polias embaixo.",
+   "Deite segurando os puxadores, braços abertos e cotovelos levemente flexionados.",
+   "Expire e feche os braços em arco até as mãos se encontrarem acima da parte alta do peito.",
+   "Inspire e volte devagar ao alongamento."
+  ],
+  "tips": [
+   "Mantenha os cotovelos levemente flexionados e fixos, como se abraçasse uma árvore.",
+   "Pense em aproximar os braços, não em empurrar o peso."
+  ],
+  "mistakes": [
+   "Estender e flexionar os cotovelos, transformando o movimento em supino.",
+   "Descer além da linha do ombro, forçando a articulação."
+  ],
+  "aliases": [
+   "incline cable fly",
+   "crucifixo inclinado cabo"
+  ],
+  "variationOf": "crucifixo-reto-halteres",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "peck-deck",
+  "name": "Peck deck (voador)",
+  "category": "MUSCULACAO",
+  "primary": [
+   "PEITORAL"
+  ],
+  "secondary": [
+   "DELTOIDE_ANTERIOR"
+  ],
+  "equipment": [
+   "PEC_DECK"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Ajuste o banco para que as pegadas fiquem na altura do peito e os braços paralelos ao chão.",
+   "Sente com as costas apoiadas, escápulas retraídas, segurando as pegadas com os cotovelos levemente flexionados.",
+   "Expire e feche os braços à frente do peito, contraindo o peitoral por 1 segundo.",
+   "Inspire e retorne devagar até sentir o alongamento, sem deixar a carga bater."
+  ],
+  "tips": [
+   "Mantenha os cotovelos levemente flexionados e fixos, como se abraçasse uma árvore.",
+   "Pense em aproximar os braços, não em empurrar o peso."
+  ],
+  "mistakes": [
+   "Estender e flexionar os cotovelos, transformando o movimento em supino.",
+   "Descer além da linha do ombro, forçando a articulação.",
+   "Afastar as costas do encosto para ajudar o movimento."
+  ],
+  "aliases": [
+   "pec deck",
+   "voador",
+   "fly máquina",
+   "chest fly machine",
+   "peck deck"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "crossover-polia-alta",
+  "name": "Crossover com polia alta",
+  "category": "MUSCULACAO",
+  "primary": [
+   "PEITORAL"
+  ],
+  "secondary": [
+   "DELTOIDE_ANTERIOR"
+  ],
+  "equipment": [
+   "CROSSOVER"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Ajuste as duas polias no alto e segure um puxador em cada mão.",
+   "Dê um passo à frente, incline o tronco levemente e mantenha os cotovelos semiflexionados.",
+   "Expire e traga as mãos para baixo e para a frente em arco, até se encontrarem na frente do quadril.",
+   "Segure a contração por 1 segundo.",
+   "Inspire e volte devagar até os braços ficarem alinhados com o tronco."
+  ],
+  "tips": [
+   "Mantenha os cotovelos levemente flexionados e fixos, como se abraçasse uma árvore.",
+   "Pense em aproximar os braços, não em empurrar o peso."
+  ],
+  "mistakes": [
+   "Estender e flexionar os cotovelos, transformando o movimento em supino.",
+   "Descer além da linha do ombro, forçando a articulação.",
+   "Balançar o corpo para ajudar a puxar."
+  ],
+  "aliases": [
+   "cable crossover",
+   "crossover",
+   "crucifixo no crossover"
+  ],
+  "variationOf": "peck-deck",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "crossover-polia-media",
+  "name": "Crossover com polia na altura do peito",
+  "category": "MUSCULACAO",
+  "primary": [
+   "PEITORAL"
+  ],
+  "secondary": [
+   "DELTOIDE_ANTERIOR"
+  ],
+  "equipment": [
+   "CROSSOVER"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Ajuste as polias na altura do peito e segure um puxador em cada mão.",
+   "Dê um passo à frente, base escalonada e cotovelos levemente flexionados.",
+   "Expire e traga as mãos à frente do peito em arco horizontal.",
+   "Contraia o peitoral por 1 segundo e volte devagar."
+  ],
+  "tips": [
+   "Mantenha os cotovelos levemente flexionados e fixos, como se abraçasse uma árvore.",
+   "Pense em aproximar os braços, não em empurrar o peso."
+  ],
+  "mistakes": [
+   "Estender e flexionar os cotovelos, transformando o movimento em supino.",
+   "Descer além da linha do ombro, forçando a articulação."
+  ],
+  "aliases": [
+   "mid cable fly",
+   "crossover médio",
+   "crucifixo em pé no cabo"
+  ],
+  "variationOf": "peck-deck",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "crossover-polia-baixa",
+  "name": "Crossover de baixo para cima",
+  "category": "MUSCULACAO",
+  "primary": [
+   "PEITORAL_SUPERIOR"
+  ],
+  "secondary": [
+   "DELTOIDE_ANTERIOR"
+  ],
+  "equipment": [
+   "CROSSOVER"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Ajuste as polias na posição mais baixa e segure um puxador em cada mão.",
+   "Dê um passo à frente com o tronco ereto e os braços abertos ao lado do corpo.",
+   "Expire e traga as mãos para cima e para a frente em arco até a altura do queixo.",
+   "Contraia a parte alta do peito e volte devagar."
+  ],
+  "tips": [
+   "Mantenha os cotovelos levemente flexionados e fixos, como se abraçasse uma árvore.",
+   "Pense em aproximar os braços, não em empurrar o peso."
+  ],
+  "mistakes": [
+   "Estender e flexionar os cotovelos, transformando o movimento em supino.",
+   "Descer além da linha do ombro, forçando a articulação.",
+   "Usar o ombro e elevar os braços acima da cabeça."
+  ],
+  "aliases": [
+   "low to high cable fly",
+   "crossover invertido",
+   "crossover polia baixa"
+  ],
+  "variationOf": "peck-deck",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "crossover-unilateral",
+  "name": "Crossover unilateral",
+  "category": "MUSCULACAO",
+  "primary": [
+   "PEITORAL"
+  ],
+  "secondary": [
+   "DELTOIDE_ANTERIOR",
+   "OBLIQUOS"
+  ],
+  "equipment": [
+   "CROSSOVER"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": true,
+  "steps": [
+   "Ajuste uma polia na altura do ombro e fique de lado para ela, segurando o puxador com a mão mais próxima.",
+   "Afaste-se para ter tensão com o braço aberto e o cotovelo levemente flexionado.",
+   "Expire e traga a mão em arco até passar levemente da linha média do corpo.",
+   "Inspire e volte devagar; complete as repetições e troque de lado."
+  ],
+  "tips": [
+   "Cruzar a mão além do meio do corpo aumenta a contração.",
+   "Mantenha o tronco parado."
+  ],
+  "mistakes": [
+   "Girar o tronco junto com o braço.",
+   "Flexionar o cotovelo para puxar mais peso."
+  ],
+  "aliases": [
+   "single arm cable fly",
+   "crucifixo unilateral no cabo"
+  ],
+  "variationOf": "peck-deck",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "supino-polia-em-pe",
+  "name": "Supino em pé na polia",
+  "category": "MUSCULACAO",
+  "primary": [
+   "PEITORAL"
+  ],
+  "secondary": [
+   "DELTOIDE_ANTERIOR",
+   "TRICEPS",
+   "TRANSVERSO"
+  ],
+  "equipment": [
+   "CROSSOVER"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Ajuste as polias na altura do peito e segure os puxadores de costas para o aparelho.",
+   "Dê um passo à frente em base escalonada, com as mãos ao lado do peito.",
+   "Expire e empurre as mãos para a frente até estender os braços, aproximando-as.",
+   "Inspire e retorne devagar até as mãos voltarem ao lado do peito."
+  ],
+  "tips": [
+   "Contraia o abdômen para não ser puxado para trás.",
+   "Mantenha os punhos firmes e alinhados."
+  ],
+  "mistakes": [
+   "Inclinar demais o tronco para a frente.",
+   "Deixar os cotovelos subirem acima da linha dos ombros."
+  ],
+  "aliases": [
+   "cable chest press",
+   "supino no cabo",
+   "standing cable press"
+  ],
+  "variationOf": "supino-reto-barra",
+  "defaultSets": 4,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "svend-press-anilha",
+  "name": "Svend press com anilha",
+  "category": "MUSCULACAO",
+  "primary": [
+   "PEITORAL"
+  ],
+  "secondary": [
+   "DELTOIDE_ANTERIOR"
+  ],
+  "equipment": [
+   "ANILHA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Fique em pé segurando uma ou duas anilhas lisas entre as palmas, na frente do peito.",
+   "Pressione as anilhas com força uma contra a outra.",
+   "Expire e estenda os braços à frente mantendo a pressão.",
+   "Inspire e traga as anilhas de volta ao peito."
+  ],
+  "tips": [
+   "A ativação vem da pressão entre as mãos, não do peso.",
+   "Mantenha os ombros baixos."
+  ],
+  "mistakes": [
+   "Soltar a pressão das mãos durante o movimento.",
+   "Elevar as anilhas acima da linha do peito."
+  ],
+  "aliases": [
+   "svend press",
+   "plate press",
+   "aperto de anilha"
+  ],
+  "variationOf": "peck-deck",
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "pullover-halter",
+  "name": "Pullover com halter",
+  "category": "MUSCULACAO",
+  "primary": [
+   "PEITORAL",
+   "DORSAL"
+  ],
+  "secondary": [
+   "TRICEPS",
+   "SERRATIL"
+  ],
+  "equipment": [
+   "HALTER",
+   "BANCO_RETO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Deite atravessado ou ao longo do banco reto e segure um halter com as duas mãos pela anilha, acima do peito.",
+   "Mantenha os cotovelos levemente flexionados e o abdômen contraído.",
+   "Inspire e leve o halter para trás da cabeça em arco, até os braços ficarem alinhados com o tronco.",
+   "Expire e traga o halter de volta pelo mesmo arco até cima do peito."
+  ],
+  "tips": [
+   "Desça só até onde o ombro permite sem dor.",
+   "Mantenha os cotovelos com o mesmo ângulo do início ao fim."
+  ],
+  "mistakes": [
+   "Flexionar e estender os cotovelos como num tríceps testa.",
+   "Arquear muito a lombar no final da descida."
+  ],
+  "aliases": [
+   "dumbbell pullover",
+   "pullover",
+   "pull over"
+  ],
+  "variationOf": null,
+  "defaultSets": 4,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "pullover-barra-w",
+  "name": "Pullover com barra W",
+  "category": "MUSCULACAO",
+  "primary": [
+   "PEITORAL",
+   "DORSAL"
+  ],
+  "secondary": [
+   "TRICEPS",
+   "SERRATIL"
+  ],
+  "equipment": [
+   "BARRA_W",
+   "BANCO_RETO"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Deite no banco reto segurando a barra W acima do peito com pegada fechada.",
+   "Flexione levemente os cotovelos e contraia o abdômen.",
+   "Inspire e leve a barra para trás da cabeça em arco até sentir alongar.",
+   "Expire e retorne a barra até cima do peito."
+  ],
+  "tips": [
+   "Mantenha a lombar apoiada no banco.",
+   "Movimento lento e controlado."
+  ],
+  "mistakes": [
+   "Usar carga alta e perder o controle atrás da cabeça.",
+   "Dobrar os cotovelos durante a volta."
+  ],
+  "aliases": [
+   "barbell pullover",
+   "ez bar pullover",
+   "pullover com barra"
+  ],
+  "variationOf": "pullover-halter",
+  "defaultSets": 4,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "paralelas-com-carga",
+  "name": "Paralelas com carga",
+  "category": "MUSCULACAO",
+  "primary": [
+   "PEITORAL",
+   "TRICEPS"
+  ],
+  "secondary": [
+   "DELTOIDE_ANTERIOR"
+  ],
+  "equipment": [
+   "PARALELAS",
+   "ANILHA"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 6.0,
+  "unilateral": false,
+  "steps": [
+   "Prenda uma anilha no cinto de carga (ou segure um halter entre os pés) e apoie-se nas paralelas com os braços estendidos.",
+   "Incline levemente o tronco à frente para enfatizar o peitoral.",
+   "Inspire e desça flexionando os cotovelos até os ombros ficarem na altura dos cotovelos.",
+   "Expire e empurre até estender os braços, sem travar os cotovelos."
+  ],
+  "tips": [
+   "Tronco mais inclinado enfatiza peito; mais vertical, tríceps.",
+   "Mantenha os ombros longe das orelhas."
+  ],
+  "mistakes": [
+   "Descer demais e forçar a cápsula do ombro.",
+   "Balançar a carga e as pernas durante a série."
+  ],
+  "aliases": [
+   "weighted dips",
+   "dips com carga",
+   "mergulho com carga",
+   "paralela com peso"
+  ],
+  "variationOf": null,
+  "defaultSets": 4,
+  "defaultReps": 8,
+  "defaultSeconds": null,
+  "defaultRestSec": 120
+ },
+ {
+  "id": "paralelas-assistidas-gravitron",
+  "name": "Paralelas assistidas no gravitron",
+  "category": "MUSCULACAO",
+  "primary": [
+   "PEITORAL",
+   "TRICEPS"
+  ],
+  "secondary": [
+   "DELTOIDE_ANTERIOR"
+  ],
+  "equipment": [
+   "GRAVITRON"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Escolha a carga de assistência (quanto maior, mais fácil) e ajoelhe ou fique em pé na plataforma.",
+   "Segure as pegadas das paralelas com os braços estendidos.",
+   "Inspire e desça flexionando os cotovelos até cerca de 90°.",
+   "Expire e empurre até estender os braços.",
+   "Ao terminar, desça da plataforma com cuidado."
+  ],
+  "tips": [
+   "Reduza a assistência aos poucos, conforme ganhar força.",
+   "Mantenha o tronco firme e levemente inclinado."
+  ],
+  "mistakes": [
+   "Deixar a plataforma subir rápido demais na volta.",
+   "Encolher os ombros no fundo do movimento."
+  ],
+  "aliases": [
+   "assisted dips",
+   "paralela assistida",
+   "dips no gravitron"
+  ],
+  "variationOf": "paralelas-com-carga",
+  "defaultSets": 4,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "puxada-frente-aberta",
+  "name": "Puxada frente aberta",
+  "category": "MUSCULACAO",
+  "primary": [
+   "DORSAL"
+  ],
+  "secondary": [
+   "BICEPS",
+   "ROMBOIDES",
+   "DELTOIDE_POSTERIOR",
+   "TRAPEZIO"
+  ],
+  "equipment": [
+   "PUXADOR_ALTO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Ajuste o apoio das coxas e sente de frente para o puxador.",
+   "Segure a barra com pegada pronada, mais aberta que os ombros, braços estendidos.",
+   "Incline levemente o tronco para trás e abra o peito.",
+   "Expire e puxe a barra até a parte alta do peito, levando os cotovelos para baixo e para trás.",
+   "Inspire e retorne devagar até estender os braços."
+  ],
+  "tips": [
+   "Inicie o movimento descendo as escápulas, depois puxe com os cotovelos.",
+   "Mantenha o peito aberto e o tronco estável."
+  ],
+  "mistakes": [
+   "Jogar o tronco para trás e usar o impulso do corpo.",
+   "Soltar a barra rápido na subida, sem controle."
+  ],
+  "aliases": [
+   "lat pulldown",
+   "puxada alta",
+   "pulley frente",
+   "puxada na frente"
+  ],
+  "variationOf": null,
+  "defaultSets": 4,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "puxada-triangulo",
+  "name": "Puxada com triângulo",
+  "category": "MUSCULACAO",
+  "primary": [
+   "DORSAL"
+  ],
+  "secondary": [
+   "BICEPS",
+   "ROMBOIDES",
+   "BRAQUIAL"
+  ],
+  "equipment": [
+   "PUXADOR_ALTO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Encaixe o triângulo no puxador alto e sente com as coxas presas.",
+   "Segure o triângulo com as palmas voltadas uma para a outra e braços estendidos.",
+   "Expire e puxe até o triângulo chegar perto do peito, cotovelos junto ao corpo.",
+   "Inspire e volte devagar até alongar as costas."
+  ],
+  "tips": [
+   "Inicie o movimento descendo as escápulas, depois puxe com os cotovelos.",
+   "Mantenha o peito aberto e o tronco estável."
+  ],
+  "mistakes": [
+   "Jogar o tronco para trás e usar o impulso do corpo.",
+   "Soltar a barra rápido na subida, sem controle."
+  ],
+  "aliases": [
+   "close grip pulldown",
+   "puxada fechada",
+   "puxada neutra"
+  ],
+  "variationOf": "puxada-frente-aberta",
+  "defaultSets": 4,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "puxada-supinada",
+  "name": "Puxada supinada",
+  "category": "MUSCULACAO",
+  "primary": [
+   "DORSAL",
+   "BICEPS"
+  ],
+  "secondary": [
+   "ROMBOIDES",
+   "BRAQUIAL"
+  ],
+  "equipment": [
+   "PUXADOR_ALTO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Sente no puxador alto e segure a barra com pegada supinada (palmas para você), na largura dos ombros.",
+   "Incline levemente o tronco para trás e abra o peito.",
+   "Expire e puxe a barra até a parte alta do peito, cotovelos junto ao corpo.",
+   "Inspire e retorne devagar até estender os braços."
+  ],
+  "tips": [
+   "Inicie o movimento descendo as escápulas, depois puxe com os cotovelos.",
+   "Mantenha o peito aberto e o tronco estável."
+  ],
+  "mistakes": [
+   "Jogar o tronco para trás e usar o impulso do corpo.",
+   "Soltar a barra rápido na subida, sem controle."
+  ],
+  "aliases": [
+   "reverse grip pulldown",
+   "puxada invertida",
+   "underhand pulldown"
+  ],
+  "variationOf": "puxada-frente-aberta",
+  "defaultSets": 4,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "puxada-pegada-neutra-aberta",
+  "name": "Puxada com pegada neutra aberta",
+  "category": "MUSCULACAO",
+  "primary": [
+   "DORSAL"
+  ],
+  "secondary": [
+   "BICEPS",
+   "BRAQUIAL",
+   "ROMBOIDES"
+  ],
+  "equipment": [
+   "PUXADOR_ALTO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Encaixe a barra de pegada neutra larga no puxador e sente com as coxas presas.",
+   "Segure as pegadas com as palmas voltadas uma para a outra.",
+   "Expire e puxe até as mãos chegarem perto dos ombros.",
+   "Inspire e retorne devagar."
+  ],
+  "tips": [
+   "Inicie o movimento descendo as escápulas, depois puxe com os cotovelos.",
+   "Mantenha o peito aberto e o tronco estável."
+  ],
+  "mistakes": [
+   "Jogar o tronco para trás e usar o impulso do corpo.",
+   "Soltar a barra rápido na subida, sem controle."
+  ],
+  "aliases": [
+   "wide neutral grip pulldown",
+   "puxada neutra aberta"
+  ],
+  "variationOf": "puxada-frente-aberta",
+  "defaultSets": 4,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "puxada-unilateral-polia",
+  "name": "Puxada unilateral na polia",
+  "category": "MUSCULACAO",
+  "primary": [
+   "DORSAL"
+  ],
+  "secondary": [
+   "BICEPS",
+   "ROMBOIDES",
+   "OBLIQUOS"
+  ],
+  "equipment": [
+   "POLIA"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": true,
+  "steps": [
+   "Ajuste a polia no alto com um puxador simples e sente ou ajoelhe de frente para ela.",
+   "Segure o puxador com uma mão, braço estendido acima da cabeça.",
+   "Expire e puxe o cotovelo para baixo e junto ao corpo, até a mão chegar ao lado do peito.",
+   "Inspire e retorne devagar, deixando a escápula subir para alongar.",
+   "Complete as repetições e troque de lado."
+  ],
+  "tips": [
+   "Gire levemente a mão durante a puxada para acompanhar o movimento natural.",
+   "Mantenha o tronco parado."
+  ],
+  "mistakes": [
+   "Inclinar o tronco para o lado.",
+   "Puxar só com o bíceps, sem descer a escápula."
+  ],
+  "aliases": [
+   "single arm pulldown",
+   "puxada unilateral",
+   "one arm lat pulldown"
+  ],
+  "variationOf": "puxada-frente-aberta",
+  "defaultSets": 4,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "pulldown-articulado",
+  "name": "Puxada no pulldown articulado",
+  "category": "MUSCULACAO",
+  "primary": [
+   "DORSAL"
+  ],
+  "secondary": [
+   "BICEPS",
+   "ROMBOIDES"
+  ],
+  "equipment": [
+   "PULLDOWN_MAQUINA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Ajuste o banco e o apoio das coxas, e sente de frente para a máquina.",
+   "Segure as pegadas com os braços estendidos.",
+   "Expire e puxe as pegadas para baixo levando os cotovelos para o quadril.",
+   "Inspire e retorne devagar até estender os braços."
+  ],
+  "tips": [
+   "Inicie o movimento descendo as escápulas, depois puxe com os cotovelos.",
+   "Mantenha o peito aberto e o tronco estável."
+  ],
+  "mistakes": [
+   "Jogar o tronco para trás e usar o impulso do corpo.",
+   "Soltar a barra rápido na subida, sem controle."
+  ],
+  "aliases": [
+   "machine pulldown",
+   "pulldown máquina",
+   "puxada articulada"
+  ],
+  "variationOf": "puxada-frente-aberta",
+  "defaultSets": 4,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "pulldown-bracos-estendidos",
+  "name": "Pulldown com braços estendidos",
+  "category": "MUSCULACAO",
+  "primary": [
+   "DORSAL"
+  ],
+  "secondary": [
+   "TRICEPS",
+   "DELTOIDE_POSTERIOR"
+  ],
+  "equipment": [
+   "PUXADOR_ALTO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Fique em pé de frente para o puxador alto segurando a barra reta com os braços estendidos.",
+   "Incline o tronco levemente à frente, cotovelos levemente flexionados.",
+   "Expire e leve a barra em arco até a frente das coxas, contraindo as costas.",
+   "Inspire e retorne devagar até os braços ficarem acima da cabeça."
+  ],
+  "tips": [
+   "Mantenha o ângulo dos cotovelos fixo.",
+   "Pense em empurrar a barra com as axilas."
+  ],
+  "mistakes": [
+   "Dobrar os cotovelos e transformar em tríceps.",
+   "Balançar o tronco."
+  ],
+  "aliases": [
+   "straight arm pulldown",
+   "pullover na polia",
+   "pulldown braço estendido"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "pullover-corda-polia",
+  "name": "Pullover com corda na polia",
+  "category": "MUSCULACAO",
+  "primary": [
+   "DORSAL"
+  ],
+  "secondary": [
+   "TRICEPS",
+   "DELTOIDE_POSTERIOR"
+  ],
+  "equipment": [
+   "PUXADOR_ALTO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Encaixe a corda na polia alta e segure as pontas com os braços estendidos à frente.",
+   "Incline o tronco à frente com o quadril para trás.",
+   "Expire e puxe a corda em arco até as mãos passarem ao lado do quadril.",
+   "Inspire e volte devagar até alongar."
+  ],
+  "tips": [
+   "Abra levemente a corda no final para contrair mais.",
+   "Mantenha os cotovelos quase estendidos."
+  ],
+  "mistakes": [
+   "Flexionar os cotovelos durante a puxada.",
+   "Subir o tronco para ajudar."
+  ],
+  "aliases": [
+   "rope pullover",
+   "pullover com corda"
+  ],
+  "variationOf": "pulldown-bracos-estendidos",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "barra-fixa-assistida-gravitron",
+  "name": "Barra fixa assistida no gravitron",
+  "category": "MUSCULACAO",
+  "primary": [
+   "DORSAL"
+  ],
+  "secondary": [
+   "BICEPS",
+   "ROMBOIDES",
+   "BRAQUIAL"
+  ],
+  "equipment": [
+   "GRAVITRON"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Escolha a carga de assistência (quanto maior, mais fácil) e ajoelhe ou fique na plataforma.",
+   "Segure a barra com pegada pronada um pouco mais aberta que os ombros.",
+   "Expire e puxe até o queixo passar a barra, descendo as escápulas primeiro.",
+   "Inspire e desça devagar até estender os braços."
+  ],
+  "tips": [
+   "Diminua a assistência gradualmente.",
+   "Mantenha o abdômen firme e as pernas paradas."
+  ],
+  "mistakes": [
+   "Subir só até a metade.",
+   "Deixar a plataforma te jogar para cima."
+  ],
+  "aliases": [
+   "assisted pull up",
+   "barra assistida",
+   "barra no gravitron"
+  ],
+  "variationOf": null,
+  "defaultSets": 4,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "barra-fixa-com-carga",
+  "name": "Barra fixa com carga",
+  "category": "MUSCULACAO",
+  "primary": [
+   "DORSAL"
+  ],
+  "secondary": [
+   "BICEPS",
+   "ROMBOIDES",
+   "BRAQUIAL",
+   "TRAPEZIO"
+  ],
+  "equipment": [
+   "BARRA_FIXA",
+   "ANILHA"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 6.0,
+  "unilateral": false,
+  "steps": [
+   "Prenda uma anilha no cinto de carga (ou um halter entre os pés) e pendure-se na barra com pegada pronada aberta.",
+   "Contraia o abdômen e desça as escápulas.",
+   "Expire e puxe até o queixo passar a barra.",
+   "Inspire e desça controlando até estender os braços."
+  ],
+  "tips": [
+   "Aumente a carga só quando fizer as repetições com boa forma.",
+   "Evite balançar a carga."
+  ],
+  "mistakes": [
+   "Fazer meia repetição.",
+   "Usar kipping com carga, arriscando o ombro."
+  ],
+  "aliases": [
+   "weighted pull up",
+   "barra com peso",
+   "pull up com carga"
+  ],
+  "variationOf": "barra-fixa-assistida-gravitron",
+  "defaultSets": 4,
+  "defaultReps": 6,
+  "defaultSeconds": null,
+  "defaultRestSec": 150
+ },
+ {
+  "id": "barra-supinada-com-carga",
+  "name": "Barra supinada com carga",
+  "category": "MUSCULACAO",
+  "primary": [
+   "DORSAL",
+   "BICEPS"
+  ],
+  "secondary": [
+   "BRAQUIAL",
+   "ROMBOIDES"
+  ],
+  "equipment": [
+   "BARRA_FIXA",
+   "ANILHA"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 6.0,
+  "unilateral": false,
+  "steps": [
+   "Prenda a carga no cinto e pendure-se com pegada supinada na largura dos ombros.",
+   "Desça as escápulas e contraia o abdômen.",
+   "Expire e puxe até o queixo passar a barra.",
+   "Inspire e desça devagar até estender os braços."
+  ],
+  "tips": [
+   "Leve o peito em direção à barra.",
+   "Controle a descida em 2–3 segundos."
+  ],
+  "mistakes": [
+   "Balançar as pernas.",
+   "Não estender os braços na descida."
+  ],
+  "aliases": [
+   "weighted chin up",
+   "chin up com carga",
+   "barra supinada com peso"
+  ],
+  "variationOf": "barra-fixa-assistida-gravitron",
+  "defaultSets": 4,
+  "defaultReps": 6,
+  "defaultSeconds": null,
+  "defaultRestSec": 150
+ },
+ {
+  "id": "remada-curvada-barra",
+  "name": "Remada curvada com barra",
+  "category": "MUSCULACAO",
+  "primary": [
+   "DORSAL",
+   "ROMBOIDES"
+  ],
+  "secondary": [
+   "TRAPEZIO",
+   "DELTOIDE_POSTERIOR",
+   "BICEPS",
+   "LOMBAR"
+  ],
+  "equipment": [
+   "BARRA"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 6.0,
+  "unilateral": false,
+  "steps": [
+   "Fique em pé com os pés na largura do quadril, segurando a barra com pegada pronada um pouco mais aberta que os ombros.",
+   "Flexione levemente os joelhos e incline o tronco à frente (cerca de 45°) mantendo a coluna neutra.",
+   "Expire e puxe a barra em direção ao umbigo, levando os cotovelos para trás.",
+   "Junte as escápulas no topo por 1 segundo.",
+   "Inspire e desça a barra devagar até estender os braços."
+  ],
+  "tips": [
+   "Puxe com os cotovelos, pensando em levar o cotovelo para o quadril.",
+   "Junte as escápulas no fim do movimento por 1 segundo."
+  ],
+  "mistakes": [
+   "Arredondar a lombar durante a remada.",
+   "Usar o impulso do tronco para levantar a carga."
+  ],
+  "aliases": [
+   "barbell row",
+   "bent over row",
+   "remada curvada"
+  ],
+  "variationOf": null,
+  "defaultSets": 4,
+  "defaultReps": 8,
+  "defaultSeconds": null,
+  "defaultRestSec": 120
+ },
+ {
+  "id": "remada-curvada-supinada",
+  "name": "Remada curvada supinada",
+  "category": "MUSCULACAO",
+  "primary": [
+   "DORSAL"
+  ],
+  "secondary": [
+   "ROMBOIDES",
+   "BICEPS",
+   "TRAPEZIO",
+   "LOMBAR"
+  ],
+  "equipment": [
+   "BARRA"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 6.0,
+  "unilateral": false,
+  "steps": [
+   "Segure a barra com pegada supinada na largura dos ombros.",
+   "Incline o tronco à frente com a coluna neutra e joelhos levemente flexionados.",
+   "Expire e puxe a barra até a parte baixa do abdômen, cotovelos junto ao corpo.",
+   "Inspire e desça devagar."
+  ],
+  "tips": [
+   "Puxe com os cotovelos, pensando em levar o cotovelo para o quadril.",
+   "Junte as escápulas no fim do movimento por 1 segundo."
+  ],
+  "mistakes": [
+   "Arredondar a lombar durante a remada.",
+   "Usar o impulso do tronco para levantar a carga."
+  ],
+  "aliases": [
+   "reverse grip barbell row",
+   "remada supinada",
+   "yates row"
+  ],
+  "variationOf": "remada-curvada-barra",
+  "defaultSets": 4,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 120
+ },
+ {
+  "id": "remada-pendlay",
+  "name": "Remada Pendlay",
+  "category": "MUSCULACAO",
+  "primary": [
+   "DORSAL",
+   "ROMBOIDES"
+  ],
+  "secondary": [
+   "TRAPEZIO",
+   "DELTOIDE_POSTERIOR",
+   "LOMBAR",
+   "BICEPS"
+  ],
+  "equipment": [
+   "BARRA"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 6.0,
+  "unilateral": false,
+  "steps": [
+   "Posicione a barra no chão e incline o tronco até ficar quase paralelo ao solo, coluna neutra.",
+   "Segure a barra com pegada pronada um pouco mais aberta que os ombros.",
+   "Expire e puxe a barra de forma explosiva até a parte baixa do peito.",
+   "Desça a barra de volta ao chão, deixando-a parar completamente.",
+   "Reajuste a posição e repita."
+  ],
+  "tips": [
+   "Cada repetição começa do chão parada.",
+   "Mantenha o tronco paralelo ao chão."
+  ],
+  "mistakes": [
+   "Levantar o tronco durante a puxada.",
+   "Arredondar as costas para alcançar a barra."
+  ],
+  "aliases": [
+   "pendlay row",
+   "remada do chão"
+  ],
+  "variationOf": "remada-curvada-barra",
+  "defaultSets": 4,
+  "defaultReps": 6,
+  "defaultSeconds": null,
+  "defaultRestSec": 150
+ },
+ {
+  "id": "remada-curvada-halteres",
+  "name": "Remada curvada com halteres",
+  "category": "MUSCULACAO",
+  "primary": [
+   "DORSAL",
+   "ROMBOIDES"
+  ],
+  "secondary": [
+   "TRAPEZIO",
+   "DELTOIDE_POSTERIOR",
+   "BICEPS",
+   "LOMBAR"
+  ],
+  "equipment": [
+   "HALTER"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Segure um halter em cada mão, flexione levemente os joelhos e incline o tronco à frente com a coluna neutra.",
+   "Deixe os braços estendidos com as palmas voltadas para o corpo.",
+   "Expire e puxe os halteres em direção ao quadril.",
+   "Inspire e desça devagar."
+  ],
+  "tips": [
+   "Puxe com os cotovelos, pensando em levar o cotovelo para o quadril.",
+   "Junte as escápulas no fim do movimento por 1 segundo."
+  ],
+  "mistakes": [
+   "Arredondar a lombar durante a remada.",
+   "Usar o impulso do tronco para levantar a carga."
+  ],
+  "aliases": [
+   "bent over dumbbell row",
+   "remada com halteres"
+  ],
+  "variationOf": "remada-curvada-barra",
+  "defaultSets": 4,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "remada-unilateral-halter",
+  "name": "Remada unilateral com halter (serrote)",
+  "category": "MUSCULACAO",
+  "primary": [
+   "DORSAL"
+  ],
+  "secondary": [
+   "ROMBOIDES",
+   "DELTOIDE_POSTERIOR",
+   "BICEPS",
+   "TRAPEZIO"
+  ],
+  "equipment": [
+   "HALTER",
+   "BANCO_RETO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": true,
+  "steps": [
+   "Apoie o joelho e a mão do mesmo lado no banco reto, com o outro pé firme no chão.",
+   "Segure o halter com a mão livre, braço estendido, e mantenha as costas paralelas ao chão.",
+   "Expire e puxe o halter em direção ao quadril, cotovelo rente ao corpo.",
+   "Inspire e desça devagar até alongar as costas.",
+   "Complete as repetições e troque de lado."
+  ],
+  "tips": [
+   "Puxe com os cotovelos, pensando em levar o cotovelo para o quadril.",
+   "Junte as escápulas no fim do movimento por 1 segundo."
+  ],
+  "mistakes": [
+   "Arredondar a lombar durante a remada.",
+   "Usar o impulso do tronco para levantar a carga.",
+   "Girar o tronco para subir o halter."
+  ],
+  "aliases": [
+   "one arm dumbbell row",
+   "serrote",
+   "remada serrote"
+  ],
+  "variationOf": null,
+  "defaultSets": 4,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "remada-kroc",
+  "name": "Remada Kroc",
+  "category": "MUSCULACAO",
+  "primary": [
+   "DORSAL"
+  ],
+  "secondary": [
+   "TRAPEZIO",
+   "ROMBOIDES",
+   "BICEPS",
+   "ANTEBRACO"
+  ],
+  "equipment": [
+   "HALTER",
+   "BANCO_RETO"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 6.0,
+  "unilateral": true,
+  "steps": [
+   "Apoie uma mão no banco e posicione os pés afastados, tronco a cerca de 30° do chão.",
+   "Segure um halter pesado com a outra mão.",
+   "Puxe o halter com força até o quadril, aceitando um leve movimento do tronco.",
+   "Desça controlando e repita por muitas repetições (15–20).",
+   "Troque de lado."
+  ],
+  "tips": [
+   "Use straps se a pegada falhar antes das costas.",
+   "Mantenha a coluna neutra mesmo com o impulso."
+  ],
+  "mistakes": [
+   "Arredondar a lombar.",
+   "Encurtar demais a amplitude."
+  ],
+  "aliases": [
+   "kroc row",
+   "remada pesada unilateral"
+  ],
+  "variationOf": "remada-unilateral-halter",
+  "defaultSets": 4,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 120
+ },
+ {
+  "id": "remada-apoiada-banco-inclinado",
+  "name": "Remada com halteres apoiada no banco inclinado",
+  "category": "MUSCULACAO",
+  "primary": [
+   "DORSAL",
+   "ROMBOIDES"
+  ],
+  "secondary": [
+   "TRAPEZIO",
+   "DELTOIDE_POSTERIOR",
+   "BICEPS"
+  ],
+  "equipment": [
+   "HALTER",
+   "BANCO_INCLINADO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Ajuste o banco a 30°–45° e deite de bruços com o peito apoiado.",
+   "Segure um halter em cada mão com os braços estendidos para baixo.",
+   "Expire e puxe os halteres levando os cotovelos para trás e juntando as escápulas.",
+   "Inspire e desça devagar."
+  ],
+  "tips": [
+   "Puxe com os cotovelos, pensando em levar o cotovelo para o quadril.",
+   "Junte as escápulas no fim do movimento por 1 segundo.",
+   "Sem carga na lombar: ótimo para quem tem dor nas costas."
+  ],
+  "mistakes": [
+   "Tirar o peito do banco.",
+   "Encolher os ombros em direção às orelhas."
+  ],
+  "aliases": [
+   "chest supported row",
+   "remada apoiada",
+   "remada no banco inclinado"
+  ],
+  "variationOf": "remada-curvada-barra",
+  "defaultSets": 4,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "remada-prona-banco-barra",
+  "name": "Remada prona no banco (seal row)",
+  "category": "MUSCULACAO",
+  "primary": [
+   "DORSAL",
+   "ROMBOIDES"
+  ],
+  "secondary": [
+   "TRAPEZIO",
+   "DELTOIDE_POSTERIOR",
+   "BICEPS"
+  ],
+  "equipment": [
+   "BARRA",
+   "BANCO_RETO"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Eleve o banco reto sobre suportes ou anilhas e deite de bruços com a barra embaixo.",
+   "Segure a barra com pegada pronada, braços estendidos.",
+   "Expire e puxe a barra até tocar a parte de baixo do banco.",
+   "Inspire e desça devagar até estender."
+  ],
+  "tips": [
+   "Puxe com os cotovelos, pensando em levar o cotovelo para o quadril.",
+   "Junte as escápulas no fim do movimento por 1 segundo."
+  ],
+  "mistakes": [
+   "Tirar o peito do banco.",
+   "Puxar com impulso das pernas."
+  ],
+  "aliases": [
+   "seal row",
+   "remada foca",
+   "remada prona"
+  ],
+  "variationOf": "remada-curvada-barra",
+  "defaultSets": 4,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "remada-baixa-triangulo",
+  "name": "Remada baixa com triângulo",
+  "category": "MUSCULACAO",
+  "primary": [
+   "DORSAL",
+   "ROMBOIDES"
+  ],
+  "secondary": [
+   "TRAPEZIO",
+   "BICEPS",
+   "DELTOIDE_POSTERIOR"
+  ],
+  "equipment": [
+   "REMADA_BAIXA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Sente na remada baixa com os pés no apoio e os joelhos levemente flexionados.",
+   "Segure o triângulo com o tronco ereto e os braços estendidos.",
+   "Expire e puxe o triângulo até o abdômen, levando os cotovelos para trás e juntando as escápulas.",
+   "Inspire e retorne devagar até estender os braços, deixando as escápulas irem à frente."
+  ],
+  "tips": [
+   "Puxe com os cotovelos, pensando em levar o cotovelo para o quadril.",
+   "Junte as escápulas no fim do movimento por 1 segundo."
+  ],
+  "mistakes": [
+   "Arredondar a lombar durante a remada.",
+   "Usar o impulso do tronco para levantar a carga.",
+   "Balançar o tronco para frente e para trás."
+  ],
+  "aliases": [
+   "seated cable row",
+   "remada baixa",
+   "remada sentada"
+  ],
+  "variationOf": null,
+  "defaultSets": 4,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "remada-baixa-pegada-aberta",
+  "name": "Remada baixa com pegada aberta",
+  "category": "MUSCULACAO",
+  "primary": [
+   "ROMBOIDES",
+   "DELTOIDE_POSTERIOR"
+  ],
+  "secondary": [
+   "DORSAL",
+   "TRAPEZIO",
+   "BICEPS"
+  ],
+  "equipment": [
+   "REMADA_BAIXA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Encaixe a barra reta na remada baixa e sente com os pés no apoio.",
+   "Segure a barra com pegada pronada aberta.",
+   "Expire e puxe até a parte baixa do peito, cotovelos abertos.",
+   "Inspire e retorne devagar."
+  ],
+  "tips": [
+   "Puxe com os cotovelos, pensando em levar o cotovelo para o quadril.",
+   "Junte as escápulas no fim do movimento por 1 segundo."
+  ],
+  "mistakes": [
+   "Arredondar a lombar durante a remada.",
+   "Usar o impulso do tronco para levantar a carga."
+  ],
+  "aliases": [
+   "wide grip cable row",
+   "remada aberta"
+  ],
+  "variationOf": "remada-baixa-triangulo",
+  "defaultSets": 4,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "remada-baixa-unilateral",
+  "name": "Remada baixa unilateral",
+  "category": "MUSCULACAO",
+  "primary": [
+   "DORSAL"
+  ],
+  "secondary": [
+   "ROMBOIDES",
+   "BICEPS",
+   "OBLIQUOS"
+  ],
+  "equipment": [
+   "REMADA_BAIXA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": true,
+  "steps": [
+   "Encaixe um puxador simples na remada baixa e sente com os pés no apoio.",
+   "Segure com uma mão, braço estendido.",
+   "Expire e puxe o cotovelo para trás junto ao corpo.",
+   "Inspire e retorne devagar; troque de lado."
+  ],
+  "tips": [
+   "Puxe com os cotovelos, pensando em levar o cotovelo para o quadril.",
+   "Junte as escápulas no fim do movimento por 1 segundo."
+  ],
+  "mistakes": [
+   "Girar o tronco para puxar.",
+   "Encolher o ombro."
+  ],
+  "aliases": [
+   "single arm cable row",
+   "remada unilateral na polia"
+  ],
+  "variationOf": "remada-baixa-triangulo",
+  "defaultSets": 4,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "remada-polia-em-pe-unilateral",
+  "name": "Remada unilateral em pé na polia",
+  "category": "MUSCULACAO",
+  "primary": [
+   "DORSAL"
+  ],
+  "secondary": [
+   "ROMBOIDES",
+   "BICEPS",
+   "OBLIQUOS",
+   "TRANSVERSO"
+  ],
+  "equipment": [
+   "POLIA"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": true,
+  "steps": [
+   "Ajuste a polia na altura do peito e fique de frente para ela em base escalonada.",
+   "Segure o puxador com uma mão e o braço estendido.",
+   "Expire e puxe o cotovelo para trás junto ao corpo.",
+   "Inspire e retorne devagar; troque de lado."
+  ],
+  "tips": [
+   "Puxe com os cotovelos, pensando em levar o cotovelo para o quadril.",
+   "Junte as escápulas no fim do movimento por 1 segundo."
+  ],
+  "mistakes": [
+   "Girar o tronco.",
+   "Perder a postura e curvar as costas."
+  ],
+  "aliases": [
+   "standing cable row",
+   "remada em pé no cabo"
+  ],
+  "variationOf": "remada-baixa-triangulo",
+  "defaultSets": 4,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "remada-maquina-articulada",
+  "name": "Remada na máquina articulada",
+  "category": "MUSCULACAO",
+  "primary": [
+   "DORSAL",
+   "ROMBOIDES"
+  ],
+  "secondary": [
+   "TRAPEZIO",
+   "BICEPS",
+   "DELTOIDE_POSTERIOR"
+  ],
+  "equipment": [
+   "REMADA_MAQUINA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Ajuste o banco para que as pegadas fiquem na altura do peito e apoie o peito no encosto.",
+   "Segure as pegadas com os braços estendidos.",
+   "Expire e puxe levando os cotovelos para trás e juntando as escápulas.",
+   "Inspire e retorne devagar."
+  ],
+  "tips": [
+   "Puxe com os cotovelos, pensando em levar o cotovelo para o quadril.",
+   "Junte as escápulas no fim do movimento por 1 segundo."
+  ],
+  "mistakes": [
+   "Tirar o peito do apoio.",
+   "Puxar com os ombros encolhidos."
+  ],
+  "aliases": [
+   "machine row",
+   "remada articulada",
+   "remada máquina"
+  ],
+  "variationOf": "remada-baixa-triangulo",
+  "defaultSets": 4,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "remada-maquina-unilateral",
+  "name": "Remada unilateral na máquina articulada",
+  "category": "MUSCULACAO",
+  "primary": [
+   "DORSAL"
+  ],
+  "secondary": [
+   "ROMBOIDES",
+   "BICEPS"
+  ],
+  "equipment": [
+   "REMADA_MAQUINA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": true,
+  "steps": [
+   "Sente na remada articulada com o peito apoiado.",
+   "Segure uma pegada com uma mão, braço estendido.",
+   "Expire e puxe o cotovelo para trás.",
+   "Inspire e retorne devagar; troque de lado."
+  ],
+  "tips": [
+   "Puxe com os cotovelos, pensando em levar o cotovelo para o quadril.",
+   "Junte as escápulas no fim do movimento por 1 segundo."
+  ],
+  "mistakes": [
+   "Girar o tronco.",
+   "Encurtar a volta."
+  ],
+  "aliases": [
+   "single arm machine row",
+   "remada articulada unilateral"
+  ],
+  "variationOf": "remada-maquina-articulada",
+  "defaultSets": 4,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "remada-cavalinho",
+  "name": "Remada cavalinho (T-bar)",
+  "category": "MUSCULACAO",
+  "primary": [
+   "DORSAL",
+   "ROMBOIDES"
+  ],
+  "secondary": [
+   "TRAPEZIO",
+   "BICEPS",
+   "LOMBAR"
+  ],
+  "equipment": [
+   "LANDMINE",
+   "BARRA"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 6.0,
+  "unilateral": false,
+  "steps": [
+   "Encaixe uma ponta da barra na landmine, carregue a outra e fique com a barra entre as pernas.",
+   "Encaixe um triângulo sob a barra, flexione os joelhos e incline o tronco com coluna neutra.",
+   "Expire e puxe a barra até o peito, cotovelos junto ao corpo.",
+   "Inspire e desça devagar até estender os braços."
+  ],
+  "tips": [
+   "Puxe com os cotovelos, pensando em levar o cotovelo para o quadril.",
+   "Junte as escápulas no fim do movimento por 1 segundo."
+  ],
+  "mistakes": [
+   "Arredondar a lombar durante a remada.",
+   "Usar o impulso do tronco para levantar a carga."
+  ],
+  "aliases": [
+   "t-bar row",
+   "remada cavalo",
+   "remada T"
+  ],
+  "variationOf": "remada-curvada-barra",
+  "defaultSets": 4,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 120
+ },
+ {
+  "id": "remada-meadows",
+  "name": "Remada Meadows",
+  "category": "MUSCULACAO",
+  "primary": [
+   "DORSAL"
+  ],
+  "secondary": [
+   "ROMBOIDES",
+   "DELTOIDE_POSTERIOR",
+   "TRAPEZIO",
+   "BICEPS"
+  ],
+  "equipment": [
+   "LANDMINE",
+   "BARRA"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": true,
+  "steps": [
+   "Fique de lado para a ponta carregada da barra na landmine, em base escalonada.",
+   "Incline o tronco e segure a ponta da barra com pegada pronada.",
+   "Apoie o antebraço livre na coxa da frente.",
+   "Expire e puxe o cotovelo para cima e para trás.",
+   "Inspire e desça devagar; troque de lado."
+  ],
+  "tips": [
+   "Puxe com os cotovelos, pensando em levar o cotovelo para o quadril.",
+   "Junte as escápulas no fim do movimento por 1 segundo."
+  ],
+  "mistakes": [
+   "Arredondar a lombar durante a remada.",
+   "Usar o impulso do tronco para levantar a carga."
+  ],
+  "aliases": [
+   "meadows row",
+   "remada landmine unilateral"
+  ],
+  "variationOf": "remada-curvada-barra",
+  "defaultSets": 4,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "remada-curvada-smith",
+  "name": "Remada curvada no Smith",
+  "category": "MUSCULACAO",
+  "primary": [
+   "DORSAL",
+   "ROMBOIDES"
+  ],
+  "secondary": [
+   "TRAPEZIO",
+   "BICEPS",
+   "LOMBAR"
+  ],
+  "equipment": [
+   "SMITH"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Ajuste a barra do Smith na altura dos joelhos.",
+   "Segure com pegada pronada, flexione os joelhos e incline o tronco com coluna neutra.",
+   "Destrave a barra, expire e puxe até o umbigo.",
+   "Inspire e desça devagar; trave ao final."
+  ],
+  "tips": [
+   "Puxe com os cotovelos, pensando em levar o cotovelo para o quadril.",
+   "Junte as escápulas no fim do movimento por 1 segundo."
+  ],
+  "mistakes": [
+   "Arredondar a lombar durante a remada.",
+   "Usar o impulso do tronco para levantar a carga."
+  ],
+  "aliases": [
+   "smith row",
+   "remada no smith"
+  ],
+  "variationOf": "remada-curvada-barra",
+  "defaultSets": 4,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "remada-gorila-kettlebell",
+  "name": "Remada gorila com kettlebells",
+  "category": "MUSCULACAO",
+  "primary": [
+   "DORSAL"
+  ],
+  "secondary": [
+   "ROMBOIDES",
+   "OBLIQUOS",
+   "LOMBAR",
+   "BICEPS"
+  ],
+  "equipment": [
+   "KETTLEBELL"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Coloque dois kettlebells entre os pés afastados e agache até o tronco ficar inclinado com coluna neutra.",
+   "Segure um kettlebell em cada mão.",
+   "Expire e puxe um kettlebell em direção ao quadril enquanto empurra o outro contra o chão.",
+   "Inspire, desça e alterne os lados."
+  ],
+  "tips": [
+   "Puxe com os cotovelos, pensando em levar o cotovelo para o quadril.",
+   "Junte as escápulas no fim do movimento por 1 segundo."
+  ],
+  "mistakes": [
+   "Girar o tronco demais.",
+   "Arredondar as costas."
+  ],
+  "aliases": [
+   "gorilla row",
+   "remada gorila"
+  ],
+  "variationOf": "remada-curvada-barra",
+  "defaultSets": 4,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "levantamento-terra-parcial-rack",
+  "name": "Terra parcial no rack (rack pull)",
+  "category": "MUSCULACAO",
+  "primary": [
+   "TRAPEZIO",
+   "DORSAL",
+   "LOMBAR"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO",
+   "POSTERIORES",
+   "ANTEBRACO"
+  ],
+  "equipment": [
+   "BARRA",
+   "RACK"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 6.0,
+  "unilateral": false,
+  "steps": [
+   "Ajuste os pinos do rack na altura logo abaixo ou acima dos joelhos e apoie a barra neles.",
+   "Segure a barra com pegada pronada na largura dos ombros, coluna neutra e peito aberto.",
+   "Inspire, contraia o abdômen e estenda o quadril puxando a barra até ficar ereto.",
+   "Contraia as costas no topo sem hiperestender a lombar.",
+   "Desça a barra controlando até os pinos."
+  ],
+  "tips": [
+   "Mantenha a barra rente às pernas.",
+   "Use straps se a pegada limitar."
+  ],
+  "mistakes": [
+   "Arredondar a lombar.",
+   "Jogar o tronco para trás no topo."
+  ],
+  "aliases": [
+   "rack pull",
+   "terra parcial",
+   "levantamento terra no rack"
+  ],
+  "variationOf": null,
+  "defaultSets": 4,
+  "defaultReps": 6,
+  "defaultSeconds": null,
+  "defaultRestSec": 150
+ },
+ {
+  "id": "desenvolvimento-militar-barra",
+  "name": "Desenvolvimento militar com barra em pé",
+  "category": "MUSCULACAO",
+  "primary": [
+   "DELTOIDE_ANTERIOR",
+   "DELTOIDE_LATERAL"
+  ],
+  "secondary": [
+   "TRICEPS",
+   "TRAPEZIO",
+   "TRANSVERSO"
+  ],
+  "equipment": [
+   "BARRA",
+   "RACK"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 6.0,
+  "unilateral": false,
+  "steps": [
+   "Ajuste a barra no rack na altura do peito e segure-a com pegada pronada um pouco mais aberta que os ombros.",
+   "Tire a barra apoiando-a na parte alta do peito, cotovelos levemente à frente da barra.",
+   "Contraia abdômen e glúteos, pés na largura do quadril.",
+   "Expire e empurre a barra para cima, afastando a cabeça para trás para ela passar, até estender os braços.",
+   "Leve a cabeça à frente no topo e inspire descendo a barra devagar até o peito."
+  ],
+  "tips": [
+   "Contraia abdômen e glúteos para não arquear a lombar.",
+   "Empurre a carga em linha reta, passando perto do rosto."
+  ],
+  "mistakes": [
+   "Hiperestender a lombar para empurrar o peso.",
+   "Descer pouco e encurtar a amplitude."
+  ],
+  "aliases": [
+   "overhead press",
+   "military press",
+   "desenvolvimento em pé",
+   "OHP"
+  ],
+  "variationOf": null,
+  "defaultSets": 4,
+  "defaultReps": 8,
+  "defaultSeconds": null,
+  "defaultRestSec": 120
+ },
+ {
+  "id": "desenvolvimento-barra-sentado",
+  "name": "Desenvolvimento com barra sentado",
+  "category": "MUSCULACAO",
+  "primary": [
+   "DELTOIDE_ANTERIOR",
+   "DELTOIDE_LATERAL"
+  ],
+  "secondary": [
+   "TRICEPS",
+   "TRAPEZIO"
+  ],
+  "equipment": [
+   "BARRA",
+   "BANCO_INCLINADO",
+   "RACK"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Ajuste o banco a 90° (ou perto disso) dentro do rack e sente com as costas apoiadas.",
+   "Segure a barra um pouco mais aberta que os ombros e tire-a do suporte na altura do queixo.",
+   "Expire e empurre a barra para cima até estender os braços.",
+   "Inspire e desça a barra até a altura do queixo/parte alta do peito."
+  ],
+  "tips": [
+   "Contraia abdômen e glúteos para não arquear a lombar.",
+   "Empurre a carga em linha reta, passando perto do rosto."
+  ],
+  "mistakes": [
+   "Hiperestender a lombar para empurrar o peso.",
+   "Descer pouco e encurtar a amplitude."
+  ],
+  "aliases": [
+   "seated barbell press",
+   "desenvolvimento sentado barra"
+  ],
+  "variationOf": "desenvolvimento-militar-barra",
+  "defaultSets": 4,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "desenvolvimento-halteres-sentado",
+  "name": "Desenvolvimento com halteres sentado",
+  "category": "MUSCULACAO",
+  "primary": [
+   "DELTOIDE_ANTERIOR",
+   "DELTOIDE_LATERAL"
+  ],
+  "secondary": [
+   "TRICEPS",
+   "TRAPEZIO"
+  ],
+  "equipment": [
+   "HALTER",
+   "BANCO_INCLINADO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Ajuste o banco a 80°–90° e sente com os halteres apoiados nas coxas.",
+   "Leve os halteres à altura dos ombros, palmas para a frente e cotovelos levemente à frente do corpo.",
+   "Expire e empurre os halteres para cima, aproximando-os no topo.",
+   "Inspire e desça devagar até a altura das orelhas."
+  ],
+  "tips": [
+   "Contraia abdômen e glúteos para não arquear a lombar.",
+   "Empurre a carga em linha reta, passando perto do rosto."
+  ],
+  "mistakes": [
+   "Hiperestender a lombar para empurrar o peso.",
+   "Descer pouco e encurtar a amplitude."
+  ],
+  "aliases": [
+   "seated dumbbell press",
+   "desenvolvimento halteres",
+   "dumbbell shoulder press"
+  ],
+  "variationOf": "desenvolvimento-militar-barra",
+  "defaultSets": 4,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "desenvolvimento-halteres-em-pe",
+  "name": "Desenvolvimento com halteres em pé",
+  "category": "MUSCULACAO",
+  "primary": [
+   "DELTOIDE_ANTERIOR",
+   "DELTOIDE_LATERAL"
+  ],
+  "secondary": [
+   "TRICEPS",
+   "TRAPEZIO",
+   "TRANSVERSO"
+  ],
+  "equipment": [
+   "HALTER"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Fique em pé com os pés na largura do quadril e os halteres na altura dos ombros.",
+   "Contraia abdômen e glúteos.",
+   "Expire e empurre os halteres para cima até estender os braços.",
+   "Inspire e desça devagar até a altura dos ombros."
+  ],
+  "tips": [
+   "Contraia abdômen e glúteos para não arquear a lombar.",
+   "Empurre a carga em linha reta, passando perto do rosto."
+  ],
+  "mistakes": [
+   "Hiperestender a lombar para empurrar o peso.",
+   "Descer pouco e encurtar a amplitude."
+  ],
+  "aliases": [
+   "standing dumbbell press",
+   "desenvolvimento em pé halteres"
+  ],
+  "variationOf": "desenvolvimento-militar-barra",
+  "defaultSets": 4,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "desenvolvimento-arnold",
+  "name": "Desenvolvimento Arnold",
+  "category": "MUSCULACAO",
+  "primary": [
+   "DELTOIDE_ANTERIOR",
+   "DELTOIDE_LATERAL"
+  ],
+  "secondary": [
+   "TRICEPS"
+  ],
+  "equipment": [
+   "HALTER",
+   "BANCO_INCLINADO"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Sente no banco a 90° segurando os halteres à frente dos ombros, palmas voltadas para você.",
+   "Expire e empurre os halteres para cima girando as palmas para a frente durante a subida.",
+   "Estenda os braços no topo com as palmas para a frente.",
+   "Inspire e desça invertendo a rotação até as palmas voltarem para você."
+  ],
+  "tips": [
+   "Faça a rotação de forma fluida, junto com a subida.",
+   "Use carga menor que no desenvolvimento comum."
+  ],
+  "mistakes": [
+   "Girar só no topo, separando os movimentos.",
+   "Arquear a lombar."
+  ],
+  "aliases": [
+   "arnold press",
+   "desenvolvimento arnold"
+  ],
+  "variationOf": "desenvolvimento-militar-barra",
+  "defaultSets": 4,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "desenvolvimento-smith",
+  "name": "Desenvolvimento no Smith",
+  "category": "MUSCULACAO",
+  "primary": [
+   "DELTOIDE_ANTERIOR",
+   "DELTOIDE_LATERAL"
+  ],
+  "secondary": [
+   "TRICEPS"
+  ],
+  "equipment": [
+   "SMITH",
+   "BANCO_INCLINADO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Coloque o banco a 80°–90° sob o Smith, de forma que a barra desça à frente do rosto.",
+   "Segure a barra um pouco mais aberta que os ombros e destrave-a.",
+   "Expire e empurre até estender os braços.",
+   "Inspire e desça até a altura do queixo; trave ao final."
+  ],
+  "tips": [
+   "Contraia abdômen e glúteos para não arquear a lombar.",
+   "Empurre a carga em linha reta, passando perto do rosto."
+  ],
+  "mistakes": [
+   "Hiperestender a lombar para empurrar o peso.",
+   "Descer pouco e encurtar a amplitude."
+  ],
+  "aliases": [
+   "smith shoulder press",
+   "desenvolvimento guiado"
+  ],
+  "variationOf": "desenvolvimento-militar-barra",
+  "defaultSets": 4,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "desenvolvimento-maquina",
+  "name": "Desenvolvimento na máquina",
+  "category": "MUSCULACAO",
+  "primary": [
+   "DELTOIDE_ANTERIOR",
+   "DELTOIDE_LATERAL"
+  ],
+  "secondary": [
+   "TRICEPS"
+  ],
+  "equipment": [
+   "DESENVOLVIMENTO_MAQUINA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Ajuste o banco para que as pegadas fiquem na altura dos ombros.",
+   "Sente com as costas apoiadas e segure as pegadas.",
+   "Expire e empurre até estender os braços sem travar.",
+   "Inspire e retorne devagar."
+  ],
+  "tips": [
+   "Contraia abdômen e glúteos para não arquear a lombar.",
+   "Empurre a carga em linha reta, passando perto do rosto."
+  ],
+  "mistakes": [
+   "Tirar as costas do encosto.",
+   "Bater a pilha de peso entre repetições."
+  ],
+  "aliases": [
+   "machine shoulder press",
+   "desenvolvimento articulado"
+  ],
+  "variationOf": "desenvolvimento-militar-barra",
+  "defaultSets": 4,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "desenvolvimento-unilateral-halter",
+  "name": "Desenvolvimento unilateral com halter",
+  "category": "MUSCULACAO",
+  "primary": [
+   "DELTOIDE_ANTERIOR",
+   "DELTOIDE_LATERAL"
+  ],
+  "secondary": [
+   "TRICEPS",
+   "OBLIQUOS",
+   "TRANSVERSO"
+  ],
+  "equipment": [
+   "HALTER"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": true,
+  "steps": [
+   "Fique em pé com um halter na altura do ombro e a outra mão na cintura.",
+   "Contraia abdômen e glúteos para não inclinar o tronco.",
+   "Expire e empurre o halter até estender o braço.",
+   "Inspire e desça devagar; troque de lado."
+  ],
+  "tips": [
+   "Contraia abdômen e glúteos para não arquear a lombar.",
+   "Empurre a carga em linha reta, passando perto do rosto."
+  ],
+  "mistakes": [
+   "Inclinar o tronco para o lado oposto.",
+   "Arquear a lombar."
+  ],
+  "aliases": [
+   "single arm shoulder press",
+   "desenvolvimento unilateral"
+  ],
+  "variationOf": "desenvolvimento-militar-barra",
+  "defaultSets": 4,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "desenvolvimento-landmine",
+  "name": "Desenvolvimento na landmine",
+  "category": "MUSCULACAO",
+  "primary": [
+   "DELTOIDE_ANTERIOR"
+  ],
+  "secondary": [
+   "PEITORAL_SUPERIOR",
+   "TRICEPS",
+   "SERRATIL"
+  ],
+  "equipment": [
+   "LANDMINE",
+   "BARRA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": true,
+  "steps": [
+   "Segure a ponta da barra na landmine com uma mão, na altura do ombro, em pé ou ajoelhado.",
+   "Contraia o abdômen.",
+   "Expire e empurre a barra para cima e à frente até estender o braço.",
+   "Inspire e retorne ao ombro; troque de lado."
+  ],
+  "tips": [
+   "Ótima opção para ombros que não toleram movimento acima da cabeça.",
+   "Mantenha o tronco firme."
+  ],
+  "mistakes": [
+   "Girar o tronco.",
+   "Arquear a lombar."
+  ],
+  "aliases": [
+   "landmine press",
+   "desenvolvimento landmine"
+  ],
+  "variationOf": "desenvolvimento-militar-barra",
+  "defaultSets": 4,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "push-press",
+  "name": "Push press",
+  "category": "MUSCULACAO",
+  "primary": [
+   "DELTOIDE_ANTERIOR",
+   "DELTOIDE_LATERAL"
+  ],
+  "secondary": [
+   "TRICEPS",
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO",
+   "TRAPEZIO"
+  ],
+  "equipment": [
+   "BARRA",
+   "RACK"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 6.0,
+  "unilateral": false,
+  "steps": [
+   "Tire a barra do rack na altura do peito, pegada um pouco mais aberta que os ombros.",
+   "Flexione levemente os joelhos (cerca de 10 cm) mantendo o tronco ereto.",
+   "Estenda os joelhos com explosão e use esse impulso para empurrar a barra acima da cabeça.",
+   "Trave os braços no topo com a barra sobre a cabeça.",
+   "Desça a barra ao peito absorvendo com os joelhos."
+  ],
+  "tips": [
+   "O impulso vem das pernas; o tronco não inclina.",
+   "Respire e contraia o abdômen antes de cada repetição."
+  ],
+  "mistakes": [
+   "Agachar demais e transformar em arremesso.",
+   "Inclinar o tronco para trás."
+  ],
+  "aliases": [
+   "push press",
+   "desenvolvimento com impulso"
+  ],
+  "variationOf": "desenvolvimento-militar-barra",
+  "defaultSets": 4,
+  "defaultReps": 6,
+  "defaultSeconds": null,
+  "defaultRestSec": 150
+ },
+ {
+  "id": "z-press",
+  "name": "Z press",
+  "category": "MUSCULACAO",
+  "primary": [
+   "DELTOIDE_ANTERIOR",
+   "DELTOIDE_LATERAL"
+  ],
+  "secondary": [
+   "TRICEPS",
+   "TRANSVERSO",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "BARRA"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Sente no chão com as pernas estendidas dentro do rack, barra na altura do peito.",
+   "Tire a barra mantendo o tronco ereto sem apoio nas costas.",
+   "Expire e empurre a barra até estender os braços.",
+   "Inspire e desça devagar ao peito."
+  ],
+  "tips": [
+   "Exige muito core: comece leve.",
+   "Mantenha o tronco vertical."
+  ],
+  "mistakes": [
+   "Inclinar o tronco para trás.",
+   "Arredondar a lombar."
+  ],
+  "aliases": [
+   "z press",
+   "desenvolvimento sentado no chão"
+  ],
+  "variationOf": "desenvolvimento-militar-barra",
+  "defaultSets": 4,
+  "defaultReps": 8,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "elevacao-lateral-halteres",
+  "name": "Elevação lateral com halteres",
+  "category": "MUSCULACAO",
+  "primary": [
+   "DELTOIDE_LATERAL"
+  ],
+  "secondary": [
+   "TRAPEZIO",
+   "DELTOIDE_ANTERIOR"
+  ],
+  "equipment": [
+   "HALTER"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Fique em pé com um halter em cada mão ao lado do corpo, cotovelos levemente flexionados.",
+   "Incline levemente o tronco à frente e contraia o abdômen.",
+   "Expire e eleve os braços para os lados até a altura dos ombros.",
+   "Inspire e desça devagar, sem deixar os halteres encostarem no corpo."
+  ],
+  "tips": [
+   "Lidere o movimento com os cotovelos, não com as mãos.",
+   "Suba até a linha dos ombros, sem precisar passar dela."
+  ],
+  "mistakes": [
+   "Usar impulso do tronco para levantar a carga.",
+   "Encolher os ombros e transferir o trabalho para o trapézio."
+  ],
+  "aliases": [
+   "lateral raise",
+   "elevação lateral",
+   "abertura lateral"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "elevacao-lateral-sentado",
+  "name": "Elevação lateral sentado",
+  "category": "MUSCULACAO",
+  "primary": [
+   "DELTOIDE_LATERAL"
+  ],
+  "secondary": [
+   "TRAPEZIO"
+  ],
+  "equipment": [
+   "HALTER",
+   "BANCO_RETO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Sente na ponta do banco com a coluna ereta e um halter em cada mão.",
+   "Mantenha os cotovelos levemente flexionados.",
+   "Expire e eleve os braços para os lados até a linha dos ombros.",
+   "Inspire e desça devagar."
+  ],
+  "tips": [
+   "Lidere o movimento com os cotovelos, não com as mãos.",
+   "Suba até a linha dos ombros, sem precisar passar dela."
+  ],
+  "mistakes": [
+   "Usar impulso do tronco para levantar a carga.",
+   "Encolher os ombros e transferir o trabalho para o trapézio."
+  ],
+  "aliases": [
+   "seated lateral raise",
+   "elevação lateral sentada"
+  ],
+  "variationOf": "elevacao-lateral-halteres",
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "elevacao-lateral-polia",
+  "name": "Elevação lateral unilateral na polia",
+  "category": "MUSCULACAO",
+  "primary": [
+   "DELTOIDE_LATERAL"
+  ],
+  "secondary": [
+   "TRAPEZIO"
+  ],
+  "equipment": [
+   "POLIA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": true,
+  "steps": [
+   "Ajuste a polia na posição mais baixa e fique de lado para ela.",
+   "Segure o puxador com a mão mais distante, cruzando à frente do corpo.",
+   "Expire e eleve o braço para o lado até a altura do ombro.",
+   "Inspire e desça devagar; troque de lado."
+  ],
+  "tips": [
+   "Lidere o movimento com os cotovelos, não com as mãos.",
+   "Suba até a linha dos ombros, sem precisar passar dela.",
+   "A polia mantém tensão no início do movimento, onde o halter alivia."
+  ],
+  "mistakes": [
+   "Usar impulso do tronco para levantar a carga.",
+   "Encolher os ombros e transferir o trabalho para o trapézio."
+  ],
+  "aliases": [
+   "cable lateral raise",
+   "elevação lateral no cabo"
+  ],
+  "variationOf": "elevacao-lateral-halteres",
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "elevacao-lateral-maquina",
+  "name": "Elevação lateral na máquina",
+  "category": "MUSCULACAO",
+  "primary": [
+   "DELTOIDE_LATERAL"
+  ],
+  "secondary": [
+   "TRAPEZIO"
+  ],
+  "equipment": [
+   "ELEVACAO_LATERAL_MAQUINA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Ajuste o banco para que o eixo da máquina fique alinhado ao ombro.",
+   "Sente com o peito no apoio e os braços nas almofadas.",
+   "Expire e eleve os braços até a linha dos ombros.",
+   "Inspire e retorne devagar."
+  ],
+  "tips": [
+   "Lidere o movimento com os cotovelos, não com as mãos.",
+   "Suba até a linha dos ombros, sem precisar passar dela."
+  ],
+  "mistakes": [
+   "Usar impulso do tronco para levantar a carga.",
+   "Encolher os ombros e transferir o trabalho para o trapézio."
+  ],
+  "aliases": [
+   "machine lateral raise",
+   "elevação lateral máquina"
+  ],
+  "variationOf": "elevacao-lateral-halteres",
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "elevacao-lateral-inclinada",
+  "name": "Elevação lateral deitado de lado no banco inclinado",
+  "category": "MUSCULACAO",
+  "primary": [
+   "DELTOIDE_LATERAL"
+  ],
+  "secondary": [
+   "DELTOIDE_POSTERIOR"
+  ],
+  "equipment": [
+   "HALTER",
+   "BANCO_INCLINADO"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": true,
+  "steps": [
+   "Ajuste o banco a cerca de 45° e deite de lado com o ombro de baixo apoiado no encosto.",
+   "Segure o halter com a mão de cima, braço pendendo à frente do corpo.",
+   "Expire e eleve o braço para o lado até ficar quase vertical.",
+   "Inspire e desça devagar; troque de lado."
+  ],
+  "tips": [
+   "Lidere o movimento com os cotovelos, não com as mãos.",
+   "Suba até a linha dos ombros, sem precisar passar dela."
+  ],
+  "mistakes": [
+   "Usar impulso do tronco para levantar a carga.",
+   "Encolher os ombros e transferir o trabalho para o trapézio."
+  ],
+  "aliases": [
+   "lean away lateral raise",
+   "elevação lateral no banco",
+   "lying lateral raise"
+  ],
+  "variationOf": "elevacao-lateral-halteres",
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "elevacao-lateral-crossover-dupla",
+  "name": "Elevação lateral no crossover (dupla)",
+  "category": "MUSCULACAO",
+  "primary": [
+   "DELTOIDE_LATERAL"
+  ],
+  "secondary": [
+   "TRAPEZIO"
+  ],
+  "equipment": [
+   "CROSSOVER"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Ajuste as duas polias embaixo e fique no centro do crossover.",
+   "Cruze os cabos: mão direita segura o puxador da esquerda e vice-versa.",
+   "Expire e eleve os braços para os lados até a altura dos ombros.",
+   "Inspire e desça devagar."
+  ],
+  "tips": [
+   "Lidere o movimento com os cotovelos, não com as mãos.",
+   "Suba até a linha dos ombros, sem precisar passar dela."
+  ],
+  "mistakes": [
+   "Usar impulso do tronco para levantar a carga.",
+   "Encolher os ombros e transferir o trabalho para o trapézio."
+  ],
+  "aliases": [
+   "cable cross lateral raise",
+   "elevação lateral cruzada"
+  ],
+  "variationOf": "elevacao-lateral-halteres",
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "elevacao-frontal-halteres",
+  "name": "Elevação frontal com halteres",
+  "category": "MUSCULACAO",
+  "primary": [
+   "DELTOIDE_ANTERIOR"
+  ],
+  "secondary": [
+   "PEITORAL_SUPERIOR",
+   "DELTOIDE_LATERAL"
+  ],
+  "equipment": [
+   "HALTER"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Fique em pé com os halteres à frente das coxas, palmas para trás.",
+   "Contraia o abdômen e mantenha os cotovelos levemente flexionados.",
+   "Expire e eleve os halteres à frente até a altura dos ombros.",
+   "Inspire e desça devagar."
+  ],
+  "tips": [
+   "Pode alternar os braços para mais controle.",
+   "Mantenha o tronco parado."
+  ],
+  "mistakes": [
+   "Balançar o tronco.",
+   "Subir muito acima da linha dos ombros."
+  ],
+  "aliases": [
+   "front raise",
+   "elevação frontal"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "elevacao-frontal-barra",
+  "name": "Elevação frontal com barra",
+  "category": "MUSCULACAO",
+  "primary": [
+   "DELTOIDE_ANTERIOR"
+  ],
+  "secondary": [
+   "PEITORAL_SUPERIOR"
+  ],
+  "equipment": [
+   "BARRA_W"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Segure a barra W com pegada pronada na largura dos ombros, à frente das coxas.",
+   "Contraia o abdômen.",
+   "Expire e eleve a barra à frente até a altura dos ombros.",
+   "Inspire e desça devagar."
+  ],
+  "tips": [
+   "Mantenha os cotovelos levemente flexionados.",
+   "Use carga moderada."
+  ],
+  "mistakes": [
+   "Jogar o quadril à frente.",
+   "Encolher os ombros."
+  ],
+  "aliases": [
+   "barbell front raise",
+   "elevação frontal barra"
+  ],
+  "variationOf": "elevacao-frontal-halteres",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "elevacao-frontal-anilha",
+  "name": "Elevação frontal com anilha",
+  "category": "MUSCULACAO",
+  "primary": [
+   "DELTOIDE_ANTERIOR"
+  ],
+  "secondary": [
+   "PEITORAL_SUPERIOR",
+   "TRAPEZIO"
+  ],
+  "equipment": [
+   "ANILHA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Segure a anilha pelas laterais (posição de volante) à frente do quadril.",
+   "Contraia o abdômen.",
+   "Expire e eleve a anilha à frente até a altura dos olhos.",
+   "Inspire e desça devagar."
+  ],
+  "tips": [
+   "Aperte bem a anilha com as duas mãos.",
+   "Movimento controlado."
+  ],
+  "mistakes": [
+   "Usar impulso do quadril.",
+   "Arquear a lombar."
+  ],
+  "aliases": [
+   "plate front raise",
+   "elevação com anilha"
+  ],
+  "variationOf": "elevacao-frontal-halteres",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "elevacao-frontal-polia",
+  "name": "Elevação frontal na polia",
+  "category": "MUSCULACAO",
+  "primary": [
+   "DELTOIDE_ANTERIOR"
+  ],
+  "secondary": [
+   "PEITORAL_SUPERIOR"
+  ],
+  "equipment": [
+   "POLIA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Ajuste a polia embaixo com corda ou barra e fique de costas para ela.",
+   "Segure com os braços estendidos à frente das coxas.",
+   "Expire e eleve até a altura dos ombros.",
+   "Inspire e desça devagar."
+  ],
+  "tips": [
+   "Tensão constante durante todo o movimento.",
+   "Tronco firme."
+  ],
+  "mistakes": [
+   "Inclinar o tronco para trás.",
+   "Flexionar os cotovelos."
+  ],
+  "aliases": [
+   "cable front raise",
+   "elevação frontal no cabo"
+  ],
+  "variationOf": "elevacao-frontal-halteres",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "crucifixo-invertido-maquina",
+  "name": "Crucifixo invertido na máquina (voador inverso)",
+  "category": "MUSCULACAO",
+  "primary": [
+   "DELTOIDE_POSTERIOR"
+  ],
+  "secondary": [
+   "ROMBOIDES",
+   "TRAPEZIO"
+  ],
+  "equipment": [
+   "PEC_DECK"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Ajuste as pegadas do voador para trás e o banco para que as mãos fiquem na altura dos ombros.",
+   "Sente de frente para o encosto com o peito apoiado.",
+   "Segure as pegadas com os braços estendidos à frente.",
+   "Expire e abra os braços para trás até a linha do corpo.",
+   "Inspire e retorne devagar."
+  ],
+  "tips": [
+   "Mantenha os ombros baixos e os cotovelos levemente flexionados.",
+   "Pense em abrir os braços para os lados, não em juntar as escápulas."
+  ],
+  "mistakes": [
+   "Usar carga demais e balançar o tronco.",
+   "Juntar as escápulas e transformar o exercício em remada."
+  ],
+  "aliases": [
+   "reverse pec deck",
+   "voador inverso",
+   "crucifixo inverso máquina",
+   "rear delt fly"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "crucifixo-invertido-halteres",
+  "name": "Crucifixo invertido com halteres",
+  "category": "MUSCULACAO",
+  "primary": [
+   "DELTOIDE_POSTERIOR"
+  ],
+  "secondary": [
+   "ROMBOIDES",
+   "TRAPEZIO"
+  ],
+  "equipment": [
+   "HALTER"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Segure um halter em cada mão, flexione os joelhos e incline o tronco quase paralelo ao chão com a coluna neutra.",
+   "Deixe os braços pendurados com os cotovelos levemente flexionados.",
+   "Expire e abra os braços para os lados até a linha dos ombros.",
+   "Inspire e desça devagar."
+  ],
+  "tips": [
+   "Mantenha os ombros baixos e os cotovelos levemente flexionados.",
+   "Pense em abrir os braços para os lados, não em juntar as escápulas."
+  ],
+  "mistakes": [
+   "Usar carga demais e balançar o tronco.",
+   "Juntar as escápulas e transformar o exercício em remada."
+  ],
+  "aliases": [
+   "bent over reverse fly",
+   "crucifixo inverso",
+   "rear delt raise"
+  ],
+  "variationOf": "crucifixo-invertido-maquina",
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "crucifixo-invertido-banco-inclinado",
+  "name": "Crucifixo invertido apoiado no banco inclinado",
+  "category": "MUSCULACAO",
+  "primary": [
+   "DELTOIDE_POSTERIOR"
+  ],
+  "secondary": [
+   "ROMBOIDES",
+   "TRAPEZIO"
+  ],
+  "equipment": [
+   "HALTER",
+   "BANCO_INCLINADO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Deite de bruços no banco a 30°–45° com um halter em cada mão.",
+   "Deixe os braços pendurados, cotovelos levemente flexionados.",
+   "Expire e abra os braços para os lados até a linha dos ombros.",
+   "Inspire e desça devagar."
+  ],
+  "tips": [
+   "Mantenha os ombros baixos e os cotovelos levemente flexionados.",
+   "Pense em abrir os braços para os lados, não em juntar as escápulas."
+  ],
+  "mistakes": [
+   "Usar carga demais e balançar o tronco.",
+   "Juntar as escápulas e transformar o exercício em remada."
+  ],
+  "aliases": [
+   "chest supported reverse fly",
+   "crucifixo inverso no banco"
+  ],
+  "variationOf": "crucifixo-invertido-maquina",
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "crucifixo-invertido-polia",
+  "name": "Crucifixo invertido no crossover",
+  "category": "MUSCULACAO",
+  "primary": [
+   "DELTOIDE_POSTERIOR"
+  ],
+  "secondary": [
+   "ROMBOIDES",
+   "TRAPEZIO"
+  ],
+  "equipment": [
+   "CROSSOVER"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Ajuste as polias na altura dos ombros e fique no centro do crossover.",
+   "Cruze os cabos: mão direita segura o cabo da esquerda e vice-versa, braços estendidos à frente.",
+   "Expire e abra os braços para trás até a linha do corpo.",
+   "Inspire e retorne devagar."
+  ],
+  "tips": [
+   "Mantenha os ombros baixos e os cotovelos levemente flexionados.",
+   "Pense em abrir os braços para os lados, não em juntar as escápulas."
+  ],
+  "mistakes": [
+   "Usar carga demais e balançar o tronco.",
+   "Juntar as escápulas e transformar o exercício em remada."
+  ],
+  "aliases": [
+   "cable reverse fly",
+   "crucifixo inverso no cabo"
+  ],
+  "variationOf": "crucifixo-invertido-maquina",
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "face-pull",
+  "name": "Face pull na polia",
+  "category": "MUSCULACAO",
+  "primary": [
+   "DELTOIDE_POSTERIOR",
+   "MANGUITO_ROTADOR"
+  ],
+  "secondary": [
+   "ROMBOIDES",
+   "TRAPEZIO"
+  ],
+  "equipment": [
+   "POLIA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Ajuste a polia na altura dos olhos com a corda.",
+   "Segure as pontas da corda com pegada neutra e dê um passo para trás.",
+   "Expire e puxe a corda em direção ao rosto, abrindo as mãos e levando os cotovelos para trás e para cima.",
+   "No final, gire os punhos para fora (como mostrando os bíceps).",
+   "Inspire e retorne devagar."
+  ],
+  "tips": [
+   "Ótimo para saúde dos ombros: use carga moderada.",
+   "Pause 1 segundo na contração."
+  ],
+  "mistakes": [
+   "Puxar com carga demais e jogar o tronco para trás.",
+   "Deixar os cotovelos caírem abaixo das mãos."
+  ],
+  "aliases": [
+   "face pull",
+   "puxada para o rosto"
+  ],
+  "variationOf": null,
+  "defaultSets": 4,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "remada-alta-barra",
+  "name": "Remada alta com barra",
+  "category": "MUSCULACAO",
+  "primary": [
+   "DELTOIDE_LATERAL",
+   "TRAPEZIO"
+  ],
+  "secondary": [
+   "DELTOIDE_ANTERIOR",
+   "BICEPS"
+  ],
+  "equipment": [
+   "BARRA_W"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Segure a barra W com pegada pronada um pouco mais aberta que os ombros, à frente das coxas.",
+   "Mantenha o tronco ereto e o abdômen contraído.",
+   "Expire e puxe a barra para cima rente ao corpo, cotovelos liderando, até a altura do peito.",
+   "Inspire e desça devagar."
+  ],
+  "tips": [
+   "Pegada mais aberta é mais segura para o ombro.",
+   "Não suba os cotovelos acima da linha dos ombros."
+  ],
+  "mistakes": [
+   "Pegada muito fechada, que comprime o ombro.",
+   "Usar impulso do quadril."
+  ],
+  "aliases": [
+   "upright row",
+   "remada alta"
+  ],
+  "variationOf": null,
+  "defaultSets": 4,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "remada-alta-polia",
+  "name": "Remada alta na polia",
+  "category": "MUSCULACAO",
+  "primary": [
+   "DELTOIDE_LATERAL",
+   "TRAPEZIO"
+  ],
+  "secondary": [
+   "DELTOIDE_ANTERIOR",
+   "BICEPS"
+  ],
+  "equipment": [
+   "POLIA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Encaixe a barra reta ou corda na polia baixa e fique de frente para ela.",
+   "Segure com pegada pronada na largura dos ombros.",
+   "Expire e puxe até a altura do peito com os cotovelos liderando.",
+   "Inspire e desça devagar."
+  ],
+  "tips": [
+   "Tensão contínua: controle a descida.",
+   "Cotovelos sempre acima das mãos."
+  ],
+  "mistakes": [
+   "Elevar os cotovelos acima dos ombros.",
+   "Jogar o tronco para trás."
+  ],
+  "aliases": [
+   "cable upright row",
+   "remada alta no cabo"
+  ],
+  "variationOf": "remada-alta-barra",
+  "defaultSets": 4,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "remada-alta-halteres",
+  "name": "Remada alta com halteres",
+  "category": "MUSCULACAO",
+  "primary": [
+   "DELTOIDE_LATERAL",
+   "TRAPEZIO"
+  ],
+  "secondary": [
+   "DELTOIDE_ANTERIOR"
+  ],
+  "equipment": [
+   "HALTER"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Segure um halter em cada mão à frente das coxas.",
+   "Expire e puxe os halteres para cima com os cotovelos liderando, até a altura do peito.",
+   "Mantenha os halteres próximos ao corpo.",
+   "Inspire e desça devagar."
+  ],
+  "tips": [
+   "Os halteres permitem trajetória mais natural para o ombro.",
+   "Controle a descida."
+  ],
+  "mistakes": [
+   "Subir com impulso.",
+   "Encolher o pescoço."
+  ],
+  "aliases": [
+   "dumbbell upright row",
+   "remada alta halteres"
+  ],
+  "variationOf": "remada-alta-barra",
+  "defaultSets": 4,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "rotacao-externa-polia",
+  "name": "Rotação externa na polia",
+  "category": "MUSCULACAO",
+  "primary": [
+   "MANGUITO_ROTADOR"
+  ],
+  "secondary": [
+   "DELTOIDE_POSTERIOR"
+  ],
+  "equipment": [
+   "POLIA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": true,
+  "steps": [
+   "Ajuste a polia na altura do cotovelo e fique de lado para ela.",
+   "Segure o puxador com a mão mais distante, cotovelo dobrado a 90° e colado ao corpo (uma toalha enrolada ajuda).",
+   "Expire e gire o antebraço para fora, afastando a mão do abdômen.",
+   "Inspire e retorne devagar; troque de lado."
+  ],
+  "tips": [
+   "Use carga leve: o foco é controle.",
+   "O cotovelo não sai do lugar."
+  ],
+  "mistakes": [
+   "Afastar o cotovelo do corpo.",
+   "Girar o tronco junto."
+  ],
+  "aliases": [
+   "external rotation",
+   "rotação externa",
+   "manguito rotador"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "rotacao-interna-polia",
+  "name": "Rotação interna na polia",
+  "category": "MUSCULACAO",
+  "primary": [
+   "MANGUITO_ROTADOR"
+  ],
+  "secondary": [
+   "PEITORAL"
+  ],
+  "equipment": [
+   "POLIA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": true,
+  "steps": [
+   "Ajuste a polia na altura do cotovelo e fique de lado para ela.",
+   "Segure o puxador com a mão mais próxima, cotovelo a 90° colado ao corpo.",
+   "Expire e gire o antebraço para dentro, em direção ao abdômen.",
+   "Inspire e retorne devagar; troque de lado."
+  ],
+  "tips": [
+   "Carga leve e movimento lento.",
+   "Mantenha o ombro baixo."
+  ],
+  "mistakes": [
+   "Afastar o cotovelo.",
+   "Usar o tronco para girar."
+  ],
+  "aliases": [
+   "internal rotation",
+   "rotação interna"
+  ],
+  "variationOf": "rotacao-externa-polia",
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "rotacao-externa-halter-deitado",
+  "name": "Rotação externa com halter deitado de lado",
+  "category": "MUSCULACAO",
+  "primary": [
+   "MANGUITO_ROTADOR"
+  ],
+  "secondary": [
+   "DELTOIDE_POSTERIOR"
+  ],
+  "equipment": [
+   "HALTER",
+   "BANCO_RETO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": true,
+  "steps": [
+   "Deite de lado no banco ou colchonete, com o halter na mão de cima.",
+   "Cotovelo dobrado a 90° apoiado na lateral do corpo, antebraço sobre o abdômen.",
+   "Expire e gire o antebraço para cima, sem tirar o cotovelo do corpo.",
+   "Inspire e desça devagar; troque de lado."
+  ],
+  "tips": [
+   "Use halter leve.",
+   "Pause 1 segundo no topo."
+  ],
+  "mistakes": [
+   "Tirar o cotovelo da lateral do corpo.",
+   "Girar o tronco para trás."
+  ],
+  "aliases": [
+   "side lying external rotation",
+   "rotação externa deitado"
+  ],
+  "variationOf": "rotacao-externa-polia",
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "cuban-press-halteres",
+  "name": "Cuban press com halteres",
+  "category": "MUSCULACAO",
+  "primary": [
+   "MANGUITO_ROTADOR",
+   "DELTOIDE_LATERAL"
+  ],
+  "secondary": [
+   "DELTOIDE_POSTERIOR",
+   "TRAPEZIO"
+  ],
+  "equipment": [
+   "HALTER"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Segure halteres leves em pé, faça uma remada alta até os cotovelos ficarem na linha dos ombros.",
+   "Gire os antebraços para cima mantendo os cotovelos na mesma altura.",
+   "Empurre os halteres acima da cabeça.",
+   "Retorne invertendo a sequência, devagar."
+  ],
+  "tips": [
+   "Use cargas bem leves.",
+   "Movimento fluido e controlado."
+  ],
+  "mistakes": [
+   "Deixar os cotovelos caírem na rotação.",
+   "Usar carga pesada."
+  ],
+  "aliases": [
+   "cuban press"
+  ],
+  "variationOf": "rotacao-externa-polia",
+  "defaultSets": 4,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "elevacao-y-banco-inclinado",
+  "name": "Elevação em Y no banco inclinado",
+  "category": "MUSCULACAO",
+  "primary": [
+   "TRAPEZIO",
+   "DELTOIDE_POSTERIOR"
+  ],
+  "secondary": [
+   "DELTOIDE_LATERAL",
+   "MANGUITO_ROTADOR",
+   "ROMBOIDES"
+  ],
+  "equipment": [
+   "HALTER",
+   "BANCO_INCLINADO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Deite de bruços no banco a 30°–45° com halteres leves, braços pendurados.",
+   "Polegares para cima.",
+   "Expire e eleve os braços à frente e para fora formando um Y com o corpo.",
+   "Inspire e desça devagar."
+  ],
+  "tips": [
+   "Pense em descer as escápulas ao elevar os braços.",
+   "Carga leve."
+  ],
+  "mistakes": [
+   "Encolher os ombros.",
+   "Tirar o peito do banco."
+  ],
+  "aliases": [
+   "Y raise",
+   "incline Y raise",
+   "elevação Y"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "encolhimento-barra",
+  "name": "Encolhimento com barra",
+  "category": "MUSCULACAO",
+  "primary": [
+   "TRAPEZIO"
+  ],
+  "secondary": [
+   "ANTEBRACO"
+  ],
+  "equipment": [
+   "BARRA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Fique em pé segurando a barra com pegada pronada na largura dos ombros, braços estendidos à frente das coxas.",
+   "Mantenha o tronco ereto e o abdômen contraído.",
+   "Expire e eleve os ombros o máximo possível em direção às orelhas.",
+   "Segure 1 segundo e inspire descendo devagar."
+  ],
+  "tips": [
+   "Suba os ombros em direção às orelhas, não para trás em círculos.",
+   "Segure 1 segundo no topo."
+  ],
+  "mistakes": [
+   "Girar os ombros, o que não adiciona estímulo e estressa a articulação.",
+   "Flexionar os cotovelos para ajudar."
+  ],
+  "aliases": [
+   "barbell shrug",
+   "encolhimento",
+   "shrug"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "encolhimento-halteres",
+  "name": "Encolhimento com halteres",
+  "category": "MUSCULACAO",
+  "primary": [
+   "TRAPEZIO"
+  ],
+  "secondary": [
+   "ANTEBRACO"
+  ],
+  "equipment": [
+   "HALTER"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Fique em pé com um halter em cada mão ao lado do corpo.",
+   "Mantenha os braços estendidos e o tronco ereto.",
+   "Expire e eleve os ombros em direção às orelhas.",
+   "Segure 1 segundo e desça devagar."
+  ],
+  "tips": [
+   "Suba os ombros em direção às orelhas, não para trás em círculos.",
+   "Segure 1 segundo no topo."
+  ],
+  "mistakes": [
+   "Girar os ombros, o que não adiciona estímulo e estressa a articulação.",
+   "Flexionar os cotovelos para ajudar."
+  ],
+  "aliases": [
+   "dumbbell shrug",
+   "encolhimento halteres"
+  ],
+  "variationOf": "encolhimento-barra",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "encolhimento-smith",
+  "name": "Encolhimento no Smith",
+  "category": "MUSCULACAO",
+  "primary": [
+   "TRAPEZIO"
+  ],
+  "secondary": [
+   "ANTEBRACO"
+  ],
+  "equipment": [
+   "SMITH"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Ajuste a barra do Smith na altura das coxas e segure com pegada pronada.",
+   "Destrave a barra com os braços estendidos.",
+   "Expire e eleve os ombros ao máximo.",
+   "Inspire e desça devagar; trave ao final."
+  ],
+  "tips": [
+   "Suba os ombros em direção às orelhas, não para trás em círculos.",
+   "Segure 1 segundo no topo."
+  ],
+  "mistakes": [
+   "Girar os ombros, o que não adiciona estímulo e estressa a articulação.",
+   "Flexionar os cotovelos para ajudar."
+  ],
+  "aliases": [
+   "smith shrug",
+   "encolhimento guiado"
+  ],
+  "variationOf": "encolhimento-barra",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "encolhimento-barra-atras",
+  "name": "Encolhimento com barra atrás do corpo",
+  "category": "MUSCULACAO",
+  "primary": [
+   "TRAPEZIO"
+  ],
+  "secondary": [
+   "ROMBOIDES",
+   "ANTEBRACO"
+  ],
+  "equipment": [
+   "BARRA",
+   "RACK"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Ajuste a barra no rack na altura do quadril e segure-a atrás do corpo com pegada pronada.",
+   "Dê um passo à frente com os braços estendidos.",
+   "Expire e eleve os ombros levando-os levemente para trás.",
+   "Inspire e desça devagar."
+  ],
+  "tips": [
+   "Suba os ombros em direção às orelhas, não para trás em círculos.",
+   "Segure 1 segundo no topo."
+  ],
+  "mistakes": [
+   "Girar os ombros, o que não adiciona estímulo e estressa a articulação.",
+   "Flexionar os cotovelos para ajudar."
+  ],
+  "aliases": [
+   "behind the back shrug",
+   "encolhimento por trás"
+  ],
+  "variationOf": "encolhimento-barra",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "encolhimento-barra-hexagonal",
+  "name": "Encolhimento com barra hexagonal",
+  "category": "MUSCULACAO",
+  "primary": [
+   "TRAPEZIO"
+  ],
+  "secondary": [
+   "ANTEBRACO"
+  ],
+  "equipment": [
+   "BARRA_HEXAGONAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Fique dentro da barra hexagonal e levante-a com pegada neutra, como num terra.",
+   "Com o tronco ereto, expire e eleve os ombros ao máximo.",
+   "Segure 1 segundo no topo.",
+   "Inspire e desça devagar."
+  ],
+  "tips": [
+   "Suba os ombros em direção às orelhas, não para trás em círculos.",
+   "Segure 1 segundo no topo.",
+   "Permite cargas altas com a coluna bem alinhada."
+  ],
+  "mistakes": [
+   "Girar os ombros, o que não adiciona estímulo e estressa a articulação.",
+   "Flexionar os cotovelos para ajudar."
+  ],
+  "aliases": [
+   "trap bar shrug",
+   "encolhimento hexagonal"
+  ],
+  "variationOf": "encolhimento-barra",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "encolhimento-polia",
+  "name": "Encolhimento na polia",
+  "category": "MUSCULACAO",
+  "primary": [
+   "TRAPEZIO"
+  ],
+  "secondary": [
+   "ANTEBRACO"
+  ],
+  "equipment": [
+   "CROSSOVER"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Ajuste as polias do crossover embaixo e fique no centro segurando um puxador em cada mão.",
+   "Braços estendidos ao lado do corpo, tronco ereto.",
+   "Expire e eleve os ombros em direção às orelhas.",
+   "Inspire e desça devagar."
+  ],
+  "tips": [
+   "Suba os ombros em direção às orelhas, não para trás em círculos.",
+   "Segure 1 segundo no topo.",
+   "A polia mantém tensão também embaixo."
+  ],
+  "mistakes": [
+   "Girar os ombros, o que não adiciona estímulo e estressa a articulação.",
+   "Flexionar os cotovelos para ajudar."
+  ],
+  "aliases": [
+   "cable shrug",
+   "encolhimento no cabo"
+  ],
+  "variationOf": "encolhimento-barra",
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "encolhimento-unilateral-halter",
+  "name": "Encolhimento unilateral com halter",
+  "category": "MUSCULACAO",
+  "primary": [
+   "TRAPEZIO"
+  ],
+  "secondary": [
+   "OBLIQUOS",
+   "ANTEBRACO"
+  ],
+  "equipment": [
+   "HALTER"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": true,
+  "steps": [
+   "Segure um halter em uma mão ao lado do corpo e apoie a outra mão em algo firme.",
+   "Mantenha o tronco ereto sem inclinar.",
+   "Expire e eleve o ombro em direção à orelha.",
+   "Desça devagar; troque de lado."
+  ],
+  "tips": [
+   "Suba os ombros em direção às orelhas, não para trás em círculos.",
+   "Segure 1 segundo no topo."
+  ],
+  "mistakes": [
+   "Girar os ombros, o que não adiciona estímulo e estressa a articulação.",
+   "Flexionar os cotovelos para ajudar.",
+   "Inclinar o tronco para o lado oposto."
+  ],
+  "aliases": [
+   "single arm shrug",
+   "encolhimento unilateral"
+  ],
+  "variationOf": "encolhimento-barra",
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "encolhimento-banco-inclinado",
+  "name": "Encolhimento deitado no banco inclinado",
+  "category": "MUSCULACAO",
+  "primary": [
+   "TRAPEZIO",
+   "ROMBOIDES"
+  ],
+  "secondary": [
+   "DELTOIDE_POSTERIOR"
+  ],
+  "equipment": [
+   "HALTER",
+   "BANCO_INCLINADO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Deite de bruços no banco a 30°–45° com um halter em cada mão, braços pendurados.",
+   "Expire e junte as escápulas elevando-as levemente, sem dobrar os cotovelos.",
+   "Segure 1 segundo.",
+   "Inspire e desça devagar."
+  ],
+  "tips": [
+   "Enfatiza o trapézio médio.",
+   "Movimento curto e controlado."
+  ],
+  "mistakes": [
+   "Dobrar os cotovelos e fazer remada.",
+   "Tirar o peito do banco."
+  ],
+  "aliases": [
+   "incline shrug",
+   "encolhimento inclinado",
+   "prone shrug"
+  ],
+  "variationOf": "encolhimento-barra",
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "encolhimento-kettlebell",
+  "name": "Encolhimento com kettlebells",
+  "category": "MUSCULACAO",
+  "primary": [
+   "TRAPEZIO"
+  ],
+  "secondary": [
+   "ANTEBRACO"
+  ],
+  "equipment": [
+   "KETTLEBELL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Segure um kettlebell em cada mão ao lado do corpo.",
+   "Mantenha o tronco ereto e os braços estendidos.",
+   "Expire e eleve os ombros ao máximo.",
+   "Inspire e desça devagar."
+  ],
+  "tips": [
+   "Suba os ombros em direção às orelhas, não para trás em círculos.",
+   "Segure 1 segundo no topo."
+  ],
+  "mistakes": [
+   "Girar os ombros, o que não adiciona estímulo e estressa a articulação.",
+   "Flexionar os cotovelos para ajudar."
+  ],
+  "aliases": [
+   "kettlebell shrug",
+   "encolhimento kettlebell"
+  ],
+  "variationOf": "encolhimento-barra",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "rosca-direta-barra",
+  "name": "Rosca direta com barra",
+  "category": "MUSCULACAO",
+  "primary": [
+   "BICEPS"
+  ],
+  "secondary": [
+   "BRAQUIAL",
+   "ANTEBRACO"
+  ],
+  "equipment": [
+   "BARRA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Fique em pé com os pés na largura do quadril segurando a barra com pegada supinada na largura dos ombros.",
+   "Braços estendidos, cotovelos junto ao tronco e abdômen contraído.",
+   "Expire e flexione os cotovelos levando a barra até a altura dos ombros.",
+   "Contraia o bíceps por 1 segundo.",
+   "Inspire e desça devagar até estender os braços."
+  ],
+  "tips": [
+   "Mantenha os cotovelos fixos ao lado do corpo.",
+   "Desça em 2–3 segundos, estendendo totalmente os braços."
+  ],
+  "mistakes": [
+   "Balançar o tronco e usar o quadril para subir a carga.",
+   "Levar os cotovelos à frente no final da subida."
+  ],
+  "aliases": [
+   "barbell curl",
+   "rosca direta",
+   "rosca com barra"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "rosca-direta-barra-w",
+  "name": "Rosca direta com barra W",
+  "category": "MUSCULACAO",
+  "primary": [
+   "BICEPS"
+  ],
+  "secondary": [
+   "BRAQUIAL",
+   "ANTEBRACO"
+  ],
+  "equipment": [
+   "BARRA_W"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Segure a barra W na parte angulada com pegada supinada.",
+   "Fique em pé com cotovelos junto ao tronco.",
+   "Expire e flexione os cotovelos até a barra chegar perto dos ombros.",
+   "Inspire e desça devagar."
+  ],
+  "tips": [
+   "Mantenha os cotovelos fixos ao lado do corpo.",
+   "Desça em 2–3 segundos, estendendo totalmente os braços.",
+   "A barra W reduz o estresse nos punhos."
+  ],
+  "mistakes": [
+   "Balançar o tronco e usar o quadril para subir a carga.",
+   "Levar os cotovelos à frente no final da subida."
+  ],
+  "aliases": [
+   "ez bar curl",
+   "rosca barra W",
+   "rosca W"
+  ],
+  "variationOf": "rosca-direta-barra",
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "rosca-alternada-halteres",
+  "name": "Rosca alternada com halteres",
+  "category": "MUSCULACAO",
+  "primary": [
+   "BICEPS"
+  ],
+  "secondary": [
+   "BRAQUIAL",
+   "ANTEBRACO"
+  ],
+  "equipment": [
+   "HALTER"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Fique em pé com um halter em cada mão, palmas voltadas para o corpo.",
+   "Expire e flexione um braço girando a palma para cima durante a subida.",
+   "Contraia no topo e inspire descendo devagar.",
+   "Repita com o outro braço, alternando."
+  ],
+  "tips": [
+   "Mantenha os cotovelos fixos ao lado do corpo.",
+   "Desça em 2–3 segundos, estendendo totalmente os braços."
+  ],
+  "mistakes": [
+   "Balançar o tronco e usar o quadril para subir a carga.",
+   "Levar os cotovelos à frente no final da subida."
+  ],
+  "aliases": [
+   "alternating dumbbell curl",
+   "rosca alternada"
+  ],
+  "variationOf": "rosca-direta-barra",
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "rosca-simultanea-halteres",
+  "name": "Rosca simultânea com halteres",
+  "category": "MUSCULACAO",
+  "primary": [
+   "BICEPS"
+  ],
+  "secondary": [
+   "BRAQUIAL",
+   "ANTEBRACO"
+  ],
+  "equipment": [
+   "HALTER"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Fique em pé com um halter em cada mão, palmas para a frente.",
+   "Expire e flexione os dois cotovelos ao mesmo tempo até a altura dos ombros.",
+   "Contraia por 1 segundo.",
+   "Inspire e desça devagar."
+  ],
+  "tips": [
+   "Mantenha os cotovelos fixos ao lado do corpo.",
+   "Desça em 2–3 segundos, estendendo totalmente os braços."
+  ],
+  "mistakes": [
+   "Balançar o tronco e usar o quadril para subir a carga.",
+   "Levar os cotovelos à frente no final da subida."
+  ],
+  "aliases": [
+   "dumbbell curl",
+   "rosca simultânea",
+   "rosca com halteres"
+  ],
+  "variationOf": "rosca-direta-barra",
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "rosca-martelo-halteres",
+  "name": "Rosca martelo com halteres",
+  "category": "MUSCULACAO",
+  "primary": [
+   "BRAQUIAL",
+   "BICEPS"
+  ],
+  "secondary": [
+   "ANTEBRACO"
+  ],
+  "equipment": [
+   "HALTER"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Fique em pé com um halter em cada mão, palmas voltadas para o corpo (pegada neutra).",
+   "Expire e flexione os cotovelos mantendo a pegada neutra até a altura dos ombros.",
+   "Contraia no topo.",
+   "Inspire e desça devagar."
+  ],
+  "tips": [
+   "Mantenha os cotovelos fixos ao lado do corpo.",
+   "Desça em 2–3 segundos, estendendo totalmente os braços."
+  ],
+  "mistakes": [
+   "Balançar o tronco e usar o quadril para subir a carga.",
+   "Levar os cotovelos à frente no final da subida."
+  ],
+  "aliases": [
+   "hammer curl",
+   "rosca martelo"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "rosca-martelo-cruzada",
+  "name": "Rosca martelo cruzada",
+  "category": "MUSCULACAO",
+  "primary": [
+   "BRAQUIAL"
+  ],
+  "secondary": [
+   "BICEPS",
+   "ANTEBRACO"
+  ],
+  "equipment": [
+   "HALTER"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Fique em pé com os halteres ao lado do corpo em pegada neutra.",
+   "Expire e leve um halter em direção ao ombro oposto, cruzando à frente do peito.",
+   "Inspire e desça devagar.",
+   "Alterne os braços."
+  ],
+  "tips": [
+   "Mantenha os cotovelos fixos ao lado do corpo.",
+   "Desça em 2–3 segundos, estendendo totalmente os braços."
+  ],
+  "mistakes": [
+   "Balançar o tronco e usar o quadril para subir a carga.",
+   "Levar os cotovelos à frente no final da subida."
+  ],
+  "aliases": [
+   "cross body hammer curl",
+   "rosca martelo cruzada",
+   "rosca pinwheel"
+  ],
+  "variationOf": "rosca-martelo-halteres",
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "rosca-martelo-corda",
+  "name": "Rosca martelo com corda na polia",
+  "category": "MUSCULACAO",
+  "primary": [
+   "BRAQUIAL",
+   "BICEPS"
+  ],
+  "secondary": [
+   "ANTEBRACO"
+  ],
+  "equipment": [
+   "POLIA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Encaixe a corda na polia baixa e segure as pontas com pegada neutra.",
+   "Fique em pé com os cotovelos junto ao corpo.",
+   "Expire e flexione os cotovelos até as mãos chegarem perto dos ombros.",
+   "Inspire e desça devagar."
+  ],
+  "tips": [
+   "Mantenha os cotovelos fixos ao lado do corpo.",
+   "Desça em 2–3 segundos, estendendo totalmente os braços."
+  ],
+  "mistakes": [
+   "Balançar o tronco e usar o quadril para subir a carga.",
+   "Levar os cotovelos à frente no final da subida."
+  ],
+  "aliases": [
+   "rope hammer curl",
+   "rosca corda"
+  ],
+  "variationOf": "rosca-martelo-halteres",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "rosca-scott-barra-w",
+  "name": "Rosca Scott com barra W",
+  "category": "MUSCULACAO",
+  "primary": [
+   "BICEPS"
+  ],
+  "secondary": [
+   "BRAQUIAL"
+  ],
+  "equipment": [
+   "BARRA_W",
+   "BANCO_SCOTT"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Ajuste o banco Scott para que as axilas encostem no topo do apoio.",
+   "Segure a barra W com pegada supinada e apoie a parte de trás dos braços no apoio.",
+   "Expire e flexione os cotovelos até a barra chegar perto dos ombros.",
+   "Inspire e desça devagar até quase estender, sem travar o cotovelo."
+  ],
+  "tips": [
+   "Não estenda bruscamente no final: proteja o cotovelo.",
+   "Mantenha os braços colados no apoio."
+  ],
+  "mistakes": [
+   "Tirar os cotovelos do apoio ao subir.",
+   "Soltar a carga na descida."
+  ],
+  "aliases": [
+   "preacher curl",
+   "rosca scott",
+   "rosca no banco scott"
+  ],
+  "variationOf": "rosca-direta-barra",
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "rosca-scott-halter-unilateral",
+  "name": "Rosca Scott unilateral com halter",
+  "category": "MUSCULACAO",
+  "primary": [
+   "BICEPS"
+  ],
+  "secondary": [
+   "BRAQUIAL"
+  ],
+  "equipment": [
+   "HALTER",
+   "BANCO_SCOTT"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": true,
+  "steps": [
+   "Apoie um braço no banco Scott segurando um halter com pegada supinada.",
+   "Expire e flexione o cotovelo até o halter chegar perto do ombro.",
+   "Contraia no topo.",
+   "Inspire e desça devagar; troque de lado."
+  ],
+  "tips": [
+   "Controle total na descida.",
+   "Mantenha o punho neutro."
+  ],
+  "mistakes": [
+   "Tirar o cotovelo do apoio.",
+   "Girar o tronco para ajudar."
+  ],
+  "aliases": [
+   "single arm preacher curl",
+   "scott unilateral"
+  ],
+  "variationOf": "rosca-scott-barra-w",
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "rosca-scott-maquina",
+  "name": "Rosca Scott na máquina",
+  "category": "MUSCULACAO",
+  "primary": [
+   "BICEPS"
+  ],
+  "secondary": [
+   "BRAQUIAL"
+  ],
+  "equipment": [
+   "BICEPS_MAQUINA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Ajuste o banco para que os cotovelos fiquem alinhados ao eixo da máquina.",
+   "Apoie os braços e segure as pegadas.",
+   "Expire e flexione os cotovelos até o final.",
+   "Inspire e retorne devagar."
+  ],
+  "tips": [
+   "Bom para séries até a falha com segurança.",
+   "Mantenha as costas paradas."
+  ],
+  "mistakes": [
+   "Levantar o quadril do banco.",
+   "Encurtar a amplitude."
+  ],
+  "aliases": [
+   "machine preacher curl",
+   "rosca máquina",
+   "rosca scott máquina"
+  ],
+  "variationOf": "rosca-scott-barra-w",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "rosca-concentrada",
+  "name": "Rosca concentrada",
+  "category": "MUSCULACAO",
+  "primary": [
+   "BICEPS"
+  ],
+  "secondary": [
+   "BRAQUIAL"
+  ],
+  "equipment": [
+   "HALTER",
+   "BANCO_RETO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": true,
+  "steps": [
+   "Sente no banco com as pernas afastadas e apoie o cotovelo na parte interna da coxa.",
+   "Segure o halter com o braço estendido.",
+   "Expire e flexione o cotovelo até o halter chegar perto do ombro.",
+   "Inspire e desça devagar; troque de lado."
+  ],
+  "tips": [
+   "Gire levemente o mindinho para fora no topo.",
+   "Movimento lento."
+  ],
+  "mistakes": [
+   "Usar o tronco para subir.",
+   "Apoiar o cotovelo longe da coxa."
+  ],
+  "aliases": [
+   "concentration curl",
+   "rosca concentrada"
+  ],
+  "variationOf": "rosca-direta-barra",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "rosca-inclinada-halteres",
+  "name": "Rosca inclinada com halteres",
+  "category": "MUSCULACAO",
+  "primary": [
+   "BICEPS"
+  ],
+  "secondary": [
+   "BRAQUIAL",
+   "ANTEBRACO"
+  ],
+  "equipment": [
+   "HALTER",
+   "BANCO_INCLINADO"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Ajuste o banco a 45°–60° e deite com um halter em cada mão, braços pendurados.",
+   "Mantenha os cotovelos apontados para o chão.",
+   "Expire e flexione os cotovelos sem levá-los à frente.",
+   "Inspire e desça devagar até estender totalmente."
+  ],
+  "tips": [
+   "Ótimo para trabalhar o bíceps alongado.",
+   "Mantenha as costas apoiadas."
+  ],
+  "mistakes": [
+   "Trazer os cotovelos à frente.",
+   "Tirar a cabeça e os ombros do banco."
+  ],
+  "aliases": [
+   "incline dumbbell curl",
+   "rosca inclinada"
+  ],
+  "variationOf": "rosca-direta-barra",
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "rosca-direta-polia",
+  "name": "Rosca direta na polia",
+  "category": "MUSCULACAO",
+  "primary": [
+   "BICEPS"
+  ],
+  "secondary": [
+   "BRAQUIAL",
+   "ANTEBRACO"
+  ],
+  "equipment": [
+   "POLIA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Encaixe a barra reta na polia baixa e segure com pegada supinada.",
+   "Fique em pé com os cotovelos junto ao tronco.",
+   "Expire e flexione até a barra chegar perto dos ombros.",
+   "Inspire e desça devagar."
+  ],
+  "tips": [
+   "Mantenha os cotovelos fixos ao lado do corpo.",
+   "Desça em 2–3 segundos, estendendo totalmente os braços."
+  ],
+  "mistakes": [
+   "Balançar o tronco e usar o quadril para subir a carga.",
+   "Levar os cotovelos à frente no final da subida."
+  ],
+  "aliases": [
+   "cable curl",
+   "rosca na polia",
+   "rosca no cabo"
+  ],
+  "variationOf": "rosca-direta-barra",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "rosca-unilateral-polia",
+  "name": "Rosca unilateral na polia",
+  "category": "MUSCULACAO",
+  "primary": [
+   "BICEPS"
+  ],
+  "secondary": [
+   "BRAQUIAL"
+  ],
+  "equipment": [
+   "POLIA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": true,
+  "steps": [
+   "Encaixe um puxador simples na polia baixa e segure com pegada supinada.",
+   "Expire e flexione o cotovelo até a mão chegar perto do ombro.",
+   "Inspire e desça devagar.",
+   "Troque de lado."
+  ],
+  "tips": [
+   "Mantenha os cotovelos fixos ao lado do corpo.",
+   "Desça em 2–3 segundos, estendendo totalmente os braços."
+  ],
+  "mistakes": [
+   "Balançar o tronco e usar o quadril para subir a carga.",
+   "Levar os cotovelos à frente no final da subida."
+  ],
+  "aliases": [
+   "single arm cable curl",
+   "rosca unilateral cabo"
+  ],
+  "variationOf": "rosca-direta-polia",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "rosca-bayesian",
+  "name": "Rosca Bayesian na polia",
+  "category": "MUSCULACAO",
+  "primary": [
+   "BICEPS"
+  ],
+  "secondary": [
+   "BRAQUIAL"
+  ],
+  "equipment": [
+   "POLIA"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": true,
+  "steps": [
+   "Ajuste a polia embaixo e fique de costas para ela, segurando o puxador com uma mão.",
+   "Dê um passo à frente, deixando o braço estendido atrás do corpo.",
+   "Expire e flexione o cotovelo mantendo-o atrás do tronco.",
+   "Inspire e desça devagar até alongar; troque de lado."
+  ],
+  "tips": [
+   "Trabalha o bíceps em posição muito alongada.",
+   "O cotovelo não deve ir à frente."
+  ],
+  "mistakes": [
+   "Trazer o cotovelo para frente.",
+   "Girar o tronco."
+  ],
+  "aliases": [
+   "bayesian curl",
+   "rosca bayesiana"
+  ],
+  "variationOf": "rosca-direta-polia",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "rosca-polia-alta-duplo",
+  "name": "Rosca na polia alta (duplo bíceps)",
+  "category": "MUSCULACAO",
+  "primary": [
+   "BICEPS"
+  ],
+  "secondary": [
+   "BRAQUIAL"
+  ],
+  "equipment": [
+   "CROSSOVER"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Ajuste as polias no alto e fique no centro do crossover, segurando um puxador em cada mão.",
+   "Braços abertos na linha dos ombros, palmas para cima.",
+   "Expire e flexione os cotovelos trazendo as mãos para perto da cabeça.",
+   "Inspire e estenda devagar."
+  ],
+  "tips": [
+   "Mantenha os cotovelos na altura dos ombros.",
+   "Pausa na contração."
+  ],
+  "mistakes": [
+   "Abaixar os cotovelos.",
+   "Inclinar o tronco."
+  ],
+  "aliases": [
+   "high cable curl",
+   "rosca polia alta",
+   "rosca crucifixo"
+  ],
+  "variationOf": "rosca-direta-polia",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "rosca-21",
+  "name": "Rosca 21",
+  "category": "MUSCULACAO",
+  "primary": [
+   "BICEPS"
+  ],
+  "secondary": [
+   "BRAQUIAL",
+   "ANTEBRACO"
+  ],
+  "equipment": [
+   "BARRA_W"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Segure a barra W com pegada supinada em pé.",
+   "Faça 7 repetições da posição estendida até a metade (cotovelos a 90°).",
+   "Faça 7 repetições da metade até o topo.",
+   "Faça 7 repetições completas, sem descanso entre as fases."
+  ],
+  "tips": [
+   "Use carga bem menor que na rosca direta.",
+   "Mantenha a técnica até a última repetição."
+  ],
+  "mistakes": [
+   "Balançar o corpo nas últimas repetições.",
+   "Perder a contagem das fases."
+  ],
+  "aliases": [
+   "21s",
+   "rosca 21"
+  ],
+  "variationOf": "rosca-direta-barra",
+  "defaultSets": 3,
+  "defaultReps": 21,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "rosca-spider",
+  "name": "Rosca spider",
+  "category": "MUSCULACAO",
+  "primary": [
+   "BICEPS"
+  ],
+  "secondary": [
+   "BRAQUIAL"
+  ],
+  "equipment": [
+   "HALTER",
+   "BANCO_INCLINADO"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Deite de bruços no banco inclinado (45°) com os braços pendurados para a frente, segurando halteres.",
+   "Expire e flexione os cotovelos até o final.",
+   "Contraia por 1 segundo.",
+   "Inspire e desça devagar."
+  ],
+  "tips": [
+   "Pico de contração muito forte: segure no topo.",
+   "Cotovelos sempre apontados para o chão."
+  ],
+  "mistakes": [
+   "Balançar os braços.",
+   "Usar carga pesada."
+  ],
+  "aliases": [
+   "spider curl",
+   "rosca aranha"
+  ],
+  "variationOf": "rosca-direta-barra",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "rosca-drag",
+  "name": "Rosca drag (arrastada)",
+  "category": "MUSCULACAO",
+  "primary": [
+   "BICEPS"
+  ],
+  "secondary": [
+   "BRAQUIAL"
+  ],
+  "equipment": [
+   "BARRA"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Segure a barra com pegada supinada na largura dos ombros.",
+   "Expire e suba a barra rente ao corpo levando os cotovelos para trás.",
+   "Suba até a parte baixa do peito.",
+   "Inspire e desça pelo mesmo caminho."
+  ],
+  "tips": [
+   "A barra deve arrastar no tronco.",
+   "Cotovelos vão para trás, não para frente."
+  ],
+  "mistakes": [
+   "Levar os cotovelos à frente.",
+   "Afastar a barra do corpo."
+  ],
+  "aliases": [
+   "drag curl",
+   "rosca arrastada"
+  ],
+  "variationOf": "rosca-direta-barra",
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "rosca-zottman",
+  "name": "Rosca Zottman",
+  "category": "MUSCULACAO",
+  "primary": [
+   "BICEPS",
+   "BRAQUIAL"
+  ],
+  "secondary": [
+   "ANTEBRACO"
+  ],
+  "equipment": [
+   "HALTER"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Segure os halteres com pegada supinada.",
+   "Expire e suba como numa rosca direta.",
+   "No topo, gire as palmas para baixo (pronada).",
+   "Inspire e desça devagar com pegada pronada; gire de volta embaixo."
+  ],
+  "tips": [
+   "A descida pronada fortalece o antebraço.",
+   "Controle a fase de descida."
+  ],
+  "mistakes": [
+   "Descer rápido.",
+   "Usar carga alta demais para a fase pronada."
+  ],
+  "aliases": [
+   "zottman curl",
+   "rosca zottman"
+  ],
+  "variationOf": "rosca-direta-barra",
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "rosca-maquina",
+  "name": "Rosca bíceps na máquina",
+  "category": "MUSCULACAO",
+  "primary": [
+   "BICEPS"
+  ],
+  "secondary": [
+   "BRAQUIAL"
+  ],
+  "equipment": [
+   "BICEPS_MAQUINA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Ajuste o assento para alinhar os cotovelos ao eixo da máquina.",
+   "Segure as pegadas com os braços estendidos.",
+   "Expire e flexione os cotovelos.",
+   "Inspire e retorne devagar."
+  ],
+  "tips": [
+   "Ótima para iniciantes.",
+   "Movimento controlado."
+  ],
+  "mistakes": [
+   "Levantar do assento.",
+   "Encurtar a amplitude."
+  ],
+  "aliases": [
+   "machine curl",
+   "rosca máquina"
+  ],
+  "variationOf": "rosca-scott-maquina",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "rosca-direta-elastico",
+  "name": "Rosca direta com elástico",
+  "category": "MUSCULACAO",
+  "primary": [
+   "BICEPS"
+  ],
+  "secondary": [
+   "BRAQUIAL"
+  ],
+  "equipment": [
+   "ELASTICO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Pise no meio do elástico e segure as pontas com pegada supinada.",
+   "Fique em pé com os cotovelos junto ao corpo.",
+   "Expire e flexione os cotovelos até os ombros.",
+   "Inspire e desça devagar."
+  ],
+  "tips": [
+   "A tensão aumenta no topo: segure a contração.",
+   "Ótimo para treinar em casa ou viagem."
+  ],
+  "mistakes": [
+   "Soltar o elástico rápido.",
+   "Balançar o corpo."
+  ],
+  "aliases": [
+   "band curl",
+   "rosca com elástico"
+  ],
+  "variationOf": "rosca-direta-barra",
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "triceps-pulley-barra",
+  "name": "Tríceps pulley com barra",
+  "category": "MUSCULACAO",
+  "primary": [
+   "TRICEPS"
+  ],
+  "secondary": [],
+  "equipment": [
+   "PUXADOR_ALTO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Encaixe a barra reta na polia alta e segure com pegada pronada na largura dos ombros.",
+   "Fique em pé, tronco levemente inclinado, cotovelos junto ao corpo a 90°.",
+   "Expire e estenda os cotovelos empurrando a barra até as coxas.",
+   "Inspire e retorne devagar até os cotovelos ficarem a cerca de 90°."
+  ],
+  "tips": [
+   "Mantenha os cotovelos parados ao lado do corpo; só o antebraço se move.",
+   "Estenda totalmente e contraia o tríceps por 1 segundo."
+  ],
+  "mistakes": [
+   "Abrir os cotovelos ou deixá-los ir para frente.",
+   "Inclinar o tronco sobre a carga para empurrar com o peso do corpo."
+  ],
+  "aliases": [
+   "triceps pushdown",
+   "tríceps pulley",
+   "tríceps na polia"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "triceps-corda",
+  "name": "Tríceps corda",
+  "category": "MUSCULACAO",
+  "primary": [
+   "TRICEPS"
+  ],
+  "secondary": [],
+  "equipment": [
+   "PUXADOR_ALTO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Encaixe a corda na polia alta e segure as pontas com pegada neutra.",
+   "Cotovelos junto ao corpo, tronco levemente inclinado.",
+   "Expire e estenda os cotovelos, abrindo as pontas da corda para os lados no final.",
+   "Inspire e retorne devagar."
+  ],
+  "tips": [
+   "Mantenha os cotovelos parados ao lado do corpo; só o antebraço se move.",
+   "Estenda totalmente e contraia o tríceps por 1 segundo."
+  ],
+  "mistakes": [
+   "Abrir os cotovelos ou deixá-los ir para frente.",
+   "Inclinar o tronco sobre a carga para empurrar com o peso do corpo."
+  ],
+  "aliases": [
+   "rope pushdown",
+   "tríceps corda",
+   "tríceps com corda"
+  ],
+  "variationOf": "triceps-pulley-barra",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "triceps-pulley-barra-v",
+  "name": "Tríceps pulley com barra V",
+  "category": "MUSCULACAO",
+  "primary": [
+   "TRICEPS"
+  ],
+  "secondary": [],
+  "equipment": [
+   "PUXADOR_ALTO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Encaixe a barra V na polia alta e segure com as mãos nas pegadas inclinadas.",
+   "Cotovelos junto ao corpo.",
+   "Expire e estenda os cotovelos até o final.",
+   "Inspire e retorne devagar."
+  ],
+  "tips": [
+   "Mantenha os cotovelos parados ao lado do corpo; só o antebraço se move.",
+   "Estenda totalmente e contraia o tríceps por 1 segundo."
+  ],
+  "mistakes": [
+   "Abrir os cotovelos ou deixá-los ir para frente.",
+   "Inclinar o tronco sobre a carga para empurrar com o peso do corpo."
+  ],
+  "aliases": [
+   "v bar pushdown",
+   "tríceps barra V"
+  ],
+  "variationOf": "triceps-pulley-barra",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "triceps-pulley-inverso",
+  "name": "Tríceps pulley inverso (supinado)",
+  "category": "MUSCULACAO",
+  "primary": [
+   "TRICEPS"
+  ],
+  "secondary": [
+   "ANTEBRACO"
+  ],
+  "equipment": [
+   "PUXADOR_ALTO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Encaixe a barra reta na polia alta e segure com pegada supinada (palmas para cima).",
+   "Cotovelos junto ao corpo.",
+   "Expire e estenda os cotovelos até o final.",
+   "Inspire e retorne devagar."
+  ],
+  "tips": [
+   "Mantenha os cotovelos parados ao lado do corpo; só o antebraço se move.",
+   "Estenda totalmente e contraia o tríceps por 1 segundo."
+  ],
+  "mistakes": [
+   "Abrir os cotovelos ou deixá-los ir para frente.",
+   "Inclinar o tronco sobre a carga para empurrar com o peso do corpo."
+  ],
+  "aliases": [
+   "reverse grip pushdown",
+   "tríceps invertido",
+   "tríceps supinado"
+  ],
+  "variationOf": "triceps-pulley-barra",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "triceps-unilateral-polia",
+  "name": "Tríceps unilateral na polia",
+  "category": "MUSCULACAO",
+  "primary": [
+   "TRICEPS"
+  ],
+  "secondary": [],
+  "equipment": [
+   "POLIA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": true,
+  "steps": [
+   "Ajuste a polia no alto com puxador simples e segure com uma mão.",
+   "Cotovelo junto ao corpo a 90°.",
+   "Expire e estenda o cotovelo até o final.",
+   "Inspire e retorne devagar; troque de lado."
+  ],
+  "tips": [
+   "Mantenha os cotovelos parados ao lado do corpo; só o antebraço se move.",
+   "Estenda totalmente e contraia o tríceps por 1 segundo."
+  ],
+  "mistakes": [
+   "Abrir os cotovelos ou deixá-los ir para frente.",
+   "Inclinar o tronco sobre a carga para empurrar com o peso do corpo."
+  ],
+  "aliases": [
+   "single arm pushdown",
+   "tríceps unilateral"
+  ],
+  "variationOf": "triceps-pulley-barra",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "triceps-cross-polia",
+  "name": "Tríceps cruzado na polia",
+  "category": "MUSCULACAO",
+  "primary": [
+   "TRICEPS"
+  ],
+  "secondary": [],
+  "equipment": [
+   "CROSSOVER"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": true,
+  "steps": [
+   "Ajuste a polia no alto e fique de lado, segurando o cabo com a mão oposta (cruzando à frente do corpo).",
+   "Cotovelo na altura do peito.",
+   "Expire e estenda o braço para o lado até estender o cotovelo.",
+   "Inspire e retorne devagar; troque de lado."
+  ],
+  "tips": [
+   "Trabalha muito bem a cabeça lateral.",
+   "Cotovelo fixo."
+  ],
+  "mistakes": [
+   "Mover o ombro.",
+   "Usar carga demais."
+  ],
+  "aliases": [
+   "cross body triceps extension",
+   "tríceps cruzado"
+  ],
+  "variationOf": "triceps-pulley-barra",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "triceps-frances-halter",
+  "name": "Tríceps francês com halter",
+  "category": "MUSCULACAO",
+  "primary": [
+   "TRICEPS"
+  ],
+  "secondary": [],
+  "equipment": [
+   "HALTER",
+   "BANCO_INCLINADO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Sente no banco com encosto a 90° e segure um halter com as duas mãos acima da cabeça.",
+   "Cotovelos apontados para cima e próximos à cabeça.",
+   "Inspire e desça o halter atrás da cabeça flexionando os cotovelos.",
+   "Expire e estenda os cotovelos até os braços ficarem retos."
+  ],
+  "tips": [
+   "Mantenha os cotovelos apontados para a frente/cima, sem abrir.",
+   "Desça até sentir o tríceps alongar."
+  ],
+  "mistakes": [
+   "Abrir os cotovelos para os lados.",
+   "Arquear a lombar para compensar."
+  ],
+  "aliases": [
+   "overhead triceps extension",
+   "tríceps francês",
+   "tríceps testa sentado halter"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "triceps-frances-unilateral",
+  "name": "Tríceps francês unilateral",
+  "category": "MUSCULACAO",
+  "primary": [
+   "TRICEPS"
+  ],
+  "secondary": [],
+  "equipment": [
+   "HALTER"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": true,
+  "steps": [
+   "Sente ou fique em pé segurando um halter acima da cabeça com uma mão.",
+   "Inspire e desça o halter atrás da cabeça.",
+   "Expire e estenda o cotovelo.",
+   "Troque de lado."
+  ],
+  "tips": [
+   "Mantenha os cotovelos apontados para a frente/cima, sem abrir.",
+   "Desça até sentir o tríceps alongar."
+  ],
+  "mistakes": [
+   "Abrir os cotovelos para os lados.",
+   "Arquear a lombar para compensar."
+  ],
+  "aliases": [
+   "single arm overhead extension",
+   "francês unilateral"
+  ],
+  "variationOf": "triceps-frances-halter",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "triceps-frances-barra-w",
+  "name": "Tríceps francês com barra W",
+  "category": "MUSCULACAO",
+  "primary": [
+   "TRICEPS"
+  ],
+  "secondary": [],
+  "equipment": [
+   "BARRA_W",
+   "BANCO_INCLINADO"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Sente no banco com encosto e segure a barra W acima da cabeça com pegada pronada fechada.",
+   "Inspire e desça a barra atrás da cabeça.",
+   "Expire e estenda os cotovelos.",
+   "Mantenha os cotovelos próximos à cabeça."
+  ],
+  "tips": [
+   "Mantenha os cotovelos apontados para a frente/cima, sem abrir.",
+   "Desça até sentir o tríceps alongar."
+  ],
+  "mistakes": [
+   "Abrir os cotovelos para os lados.",
+   "Arquear a lombar para compensar."
+  ],
+  "aliases": [
+   "ez bar overhead extension",
+   "francês barra W"
+  ],
+  "variationOf": "triceps-frances-halter",
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "triceps-overhead-corda",
+  "name": "Tríceps overhead com corda na polia",
+  "category": "MUSCULACAO",
+  "primary": [
+   "TRICEPS"
+  ],
+  "secondary": [],
+  "equipment": [
+   "POLIA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Encaixe a corda na polia e fique de costas para ela, segurando a corda atrás da cabeça.",
+   "Dê um passo à frente e incline levemente o tronco.",
+   "Expire e estenda os cotovelos à frente e para cima.",
+   "Inspire e retorne devagar."
+  ],
+  "tips": [
+   "Mantenha os cotovelos apontados para a frente/cima, sem abrir.",
+   "Desça até sentir o tríceps alongar."
+  ],
+  "mistakes": [
+   "Abrir os cotovelos para os lados.",
+   "Arquear a lombar para compensar."
+  ],
+  "aliases": [
+   "overhead cable extension",
+   "tríceps francês na polia",
+   "tríceps acima da cabeça corda"
+  ],
+  "variationOf": "triceps-frances-halter",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "triceps-testa-barra-w",
+  "name": "Tríceps testa com barra W",
+  "category": "MUSCULACAO",
+  "primary": [
+   "TRICEPS"
+  ],
+  "secondary": [],
+  "equipment": [
+   "BARRA_W",
+   "BANCO_RETO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Deite no banco reto segurando a barra W acima do peito com pegada pronada fechada.",
+   "Incline levemente os braços em direção à cabeça.",
+   "Inspire e flexione os cotovelos descendo a barra até perto da testa.",
+   "Expire e estenda os cotovelos."
+  ],
+  "tips": [
+   "Mantenha os cotovelos apontados para a frente/cima, sem abrir.",
+   "Desça até sentir o tríceps alongar."
+  ],
+  "mistakes": [
+   "Abrir os cotovelos para os lados.",
+   "Arquear a lombar para compensar.",
+   "Deixar os cotovelos se moverem para frente e para trás."
+  ],
+  "aliases": [
+   "skull crusher",
+   "tríceps testa",
+   "lying triceps extension"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "triceps-testa-halteres",
+  "name": "Tríceps testa com halteres",
+  "category": "MUSCULACAO",
+  "primary": [
+   "TRICEPS"
+  ],
+  "secondary": [],
+  "equipment": [
+   "HALTER",
+   "BANCO_RETO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Deite no banco reto com um halter em cada mão, pegada neutra, braços estendidos acima do peito.",
+   "Inspire e flexione os cotovelos levando os halteres ao lado da cabeça.",
+   "Expire e estenda os cotovelos.",
+   "Mantenha os cotovelos parados."
+  ],
+  "tips": [
+   "Mantenha os cotovelos apontados para a frente/cima, sem abrir.",
+   "Desça até sentir o tríceps alongar."
+  ],
+  "mistakes": [
+   "Abrir os cotovelos para os lados.",
+   "Arquear a lombar para compensar."
+  ],
+  "aliases": [
+   "dumbbell skull crusher",
+   "testa com halteres"
+  ],
+  "variationOf": "triceps-testa-barra-w",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "triceps-testa-polia",
+  "name": "Tríceps testa na polia",
+  "category": "MUSCULACAO",
+  "primary": [
+   "TRICEPS"
+  ],
+  "secondary": [],
+  "equipment": [
+   "POLIA",
+   "BANCO_RETO"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Coloque o banco reto de frente para a polia baixa com a barra W ou corda.",
+   "Deite com a cabeça perto da polia e segure a barra acima do peito.",
+   "Inspire e flexione os cotovelos levando a barra para trás da cabeça.",
+   "Expire e estenda os cotovelos."
+  ],
+  "tips": [
+   "Mantenha os cotovelos apontados para a frente/cima, sem abrir.",
+   "Desça até sentir o tríceps alongar."
+  ],
+  "mistakes": [
+   "Abrir os cotovelos para os lados.",
+   "Arquear a lombar para compensar."
+  ],
+  "aliases": [
+   "cable skull crusher",
+   "testa na polia"
+  ],
+  "variationOf": "triceps-testa-barra-w",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "triceps-testa-inclinado",
+  "name": "Tríceps testa no banco inclinado",
+  "category": "MUSCULACAO",
+  "primary": [
+   "TRICEPS"
+  ],
+  "secondary": [],
+  "equipment": [
+   "BARRA_W",
+   "BANCO_INCLINADO"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Ajuste o banco a 30°–45° e deite com a barra W acima da cabeça.",
+   "Inspire e flexione os cotovelos descendo a barra atrás da cabeça.",
+   "Expire e estenda os cotovelos.",
+   "Mantenha os cotovelos estáveis."
+  ],
+  "tips": [
+   "Mantenha os cotovelos apontados para a frente/cima, sem abrir.",
+   "Desça até sentir o tríceps alongar."
+  ],
+  "mistakes": [
+   "Abrir os cotovelos para os lados.",
+   "Arquear a lombar para compensar."
+  ],
+  "aliases": [
+   "incline skull crusher",
+   "testa inclinado"
+  ],
+  "variationOf": "triceps-testa-barra-w",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "triceps-tate-press",
+  "name": "Tate press com halteres",
+  "category": "MUSCULACAO",
+  "primary": [
+   "TRICEPS"
+  ],
+  "secondary": [],
+  "equipment": [
+   "HALTER",
+   "BANCO_RETO"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Deite no banco reto com os halteres acima do peito, palmas para os pés.",
+   "Inspire e flexione os cotovelos para fora, encostando os halteres no peito.",
+   "Expire e estenda os cotovelos de volta.",
+   "Movimento lento."
+  ],
+  "tips": [
+   "Use cargas moderadas.",
+   "Mantenha os punhos firmes."
+  ],
+  "mistakes": [
+   "Bater os halteres no peito.",
+   "Usar o peitoral para empurrar."
+  ],
+  "aliases": [
+   "tate press"
+  ],
+  "variationOf": "triceps-testa-barra-w",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "triceps-coice-halter",
+  "name": "Tríceps coice com halter",
+  "category": "MUSCULACAO",
+  "primary": [
+   "TRICEPS"
+  ],
+  "secondary": [],
+  "equipment": [
+   "HALTER",
+   "BANCO_RETO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": true,
+  "steps": [
+   "Apoie o joelho e a mão do mesmo lado no banco, tronco paralelo ao chão.",
+   "Segure o halter com o braço colado ao tronco e cotovelo a 90°.",
+   "Expire e estenda o cotovelo levando o halter para trás.",
+   "Inspire e retorne devagar; troque de lado."
+  ],
+  "tips": [
+   "Mantenha os cotovelos parados ao lado do corpo; só o antebraço se move.",
+   "Estenda totalmente e contraia o tríceps por 1 segundo."
+  ],
+  "mistakes": [
+   "Abrir os cotovelos ou deixá-los ir para frente.",
+   "Inclinar o tronco sobre a carga para empurrar com o peso do corpo.",
+   "Deixar o braço cair abaixo da linha do tronco."
+  ],
+  "aliases": [
+   "triceps kickback",
+   "tríceps coice",
+   "coice"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "triceps-coice-polia",
+  "name": "Tríceps coice na polia",
+  "category": "MUSCULACAO",
+  "primary": [
+   "TRICEPS"
+  ],
+  "secondary": [],
+  "equipment": [
+   "POLIA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": true,
+  "steps": [
+   "Ajuste a polia embaixo, incline o tronco e segure o cabo sem o puxador (ou com puxador simples).",
+   "Braço colado ao tronco, cotovelo a 90°.",
+   "Expire e estenda o cotovelo para trás.",
+   "Inspire e retorne devagar; troque de lado."
+  ],
+  "tips": [
+   "Mantenha os cotovelos parados ao lado do corpo; só o antebraço se move.",
+   "Estenda totalmente e contraia o tríceps por 1 segundo."
+  ],
+  "mistakes": [
+   "Abrir os cotovelos ou deixá-los ir para frente.",
+   "Inclinar o tronco sobre a carga para empurrar com o peso do corpo."
+  ],
+  "aliases": [
+   "cable kickback",
+   "coice na polia"
+  ],
+  "variationOf": "triceps-coice-halter",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "supino-fechado-barra",
+  "name": "Supino fechado com barra",
+  "category": "MUSCULACAO",
+  "primary": [
+   "TRICEPS"
+  ],
+  "secondary": [
+   "PEITORAL",
+   "DELTOIDE_ANTERIOR"
+  ],
+  "equipment": [
+   "BARRA",
+   "BANCO_RETO"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 6.0,
+  "unilateral": false,
+  "steps": [
+   "Deite no banco reto e segure a barra com pegada na largura dos ombros.",
+   "Tire a barra do suporte com os braços estendidos.",
+   "Inspire e desça a barra até a parte baixa do peito com os cotovelos junto ao corpo.",
+   "Expire e empurre até estender os braços."
+  ],
+  "tips": [
+   "Pegada muito fechada estressa os punhos: use a largura dos ombros.",
+   "Cotovelos rentes ao tronco."
+  ],
+  "mistakes": [
+   "Abrir os cotovelos.",
+   "Quicar a barra no peito."
+  ],
+  "aliases": [
+   "close grip bench press",
+   "supino fechado",
+   "supino pegada fechada"
+  ],
+  "variationOf": null,
+  "defaultSets": 4,
+  "defaultReps": 8,
+  "defaultSeconds": null,
+  "defaultRestSec": 120
+ },
+ {
+  "id": "supino-fechado-smith",
+  "name": "Supino fechado no Smith",
+  "category": "MUSCULACAO",
+  "primary": [
+   "TRICEPS"
+  ],
+  "secondary": [
+   "PEITORAL",
+   "DELTOIDE_ANTERIOR"
+  ],
+  "equipment": [
+   "SMITH",
+   "BANCO_RETO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Posicione o banco no Smith e segure a barra na largura dos ombros.",
+   "Destrave a barra.",
+   "Inspire e desça até a parte baixa do peito com cotovelos junto ao corpo.",
+   "Expire e empurre até estender os braços; trave ao final."
+  ],
+  "tips": [
+   "Ajuste as travas de segurança.",
+   "Cotovelos rentes ao tronco."
+  ],
+  "mistakes": [
+   "Abrir os cotovelos.",
+   "Posicionar mal o banco."
+  ],
+  "aliases": [
+   "smith close grip press",
+   "supino fechado guiado"
+  ],
+  "variationOf": "supino-fechado-barra",
+  "defaultSets": 4,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "jm-press",
+  "name": "JM press",
+  "category": "MUSCULACAO",
+  "primary": [
+   "TRICEPS"
+  ],
+  "secondary": [
+   "PEITORAL"
+  ],
+  "equipment": [
+   "BARRA",
+   "BANCO_RETO"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Deite no banco reto com pegada fechada como no supino fechado.",
+   "Inspire e desça a barra flexionando os cotovelos à frente, levando-a em direção ao queixo.",
+   "Pare quando os antebraços encostarem nos bíceps.",
+   "Expire e estenda os cotovelos voltando à posição inicial."
+  ],
+  "tips": [
+   "Híbrido de supino fechado e tríceps testa.",
+   "Use carga moderada até dominar a técnica."
+  ],
+  "mistakes": [
+   "Descer a barra no pescoço sem controle.",
+   "Abrir os cotovelos."
+  ],
+  "aliases": [
+   "jm press"
+  ],
+  "variationOf": "supino-fechado-barra",
+  "defaultSets": 4,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "triceps-maquina",
+  "name": "Tríceps na máquina",
+  "category": "MUSCULACAO",
+  "primary": [
+   "TRICEPS"
+  ],
+  "secondary": [],
+  "equipment": [
+   "TRICEPS_MAQUINA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Ajuste o assento para alinhar os cotovelos ao eixo da máquina.",
+   "Apoie os braços e segure as pegadas.",
+   "Expire e estenda os cotovelos até o final.",
+   "Inspire e retorne devagar."
+  ],
+  "tips": [
+   "Mantenha os cotovelos parados ao lado do corpo; só o antebraço se move.",
+   "Estenda totalmente e contraia o tríceps por 1 segundo."
+  ],
+  "mistakes": [
+   "Levantar do assento.",
+   "Bater a pilha de peso."
+  ],
+  "aliases": [
+   "triceps machine",
+   "tríceps máquina",
+   "triceps extension machine"
+  ],
+  "variationOf": "triceps-pulley-barra",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "mergulho-maquina",
+  "name": "Mergulho na máquina (paralela sentada)",
+  "category": "MUSCULACAO",
+  "primary": [
+   "TRICEPS"
+  ],
+  "secondary": [
+   "PEITORAL",
+   "DELTOIDE_ANTERIOR"
+  ],
+  "equipment": [
+   "TRICEPS_MAQUINA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Sente na máquina de mergulho com as costas apoiadas e segure as pegadas ao lado do corpo.",
+   "Expire e empurre as pegadas para baixo até estender os cotovelos.",
+   "Inspire e retorne devagar até os cotovelos chegarem a 90°.",
+   "Mantenha os ombros baixos."
+  ],
+  "tips": [
+   "Ótimo para quem ainda não faz paralelas.",
+   "Controle a volta."
+  ],
+  "mistakes": [
+   "Encolher os ombros.",
+   "Inclinar o tronco à frente."
+  ],
+  "aliases": [
+   "seated dip machine",
+   "dips máquina",
+   "paralela máquina"
+  ],
+  "variationOf": "paralelas-com-carga",
+  "defaultSets": 4,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "mergulho-banco-com-carga",
+  "name": "Mergulho no banco com carga",
+  "category": "MUSCULACAO",
+  "primary": [
+   "TRICEPS"
+  ],
+  "secondary": [
+   "PEITORAL",
+   "DELTOIDE_ANTERIOR"
+  ],
+  "equipment": [
+   "BANCO_RETO",
+   "ANILHA"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Apoie as mãos na borda de um banco atrás de você e os calcanhares em outro banco à frente.",
+   "Peça ajuda para colocar uma anilha sobre as coxas.",
+   "Inspire e desça flexionando os cotovelos até cerca de 90°.",
+   "Expire e empurre até estender os braços."
+  ],
+  "tips": [
+   "Mantenha as costas perto do banco.",
+   "Não desça além de 90° se sentir o ombro."
+  ],
+  "mistakes": [
+   "Abrir os cotovelos.",
+   "Descer demais e forçar o ombro."
+  ],
+  "aliases": [
+   "weighted bench dip",
+   "mergulho no banco",
+   "tríceps banco com anilha"
+  ],
+  "variationOf": "paralelas-com-carga",
+  "defaultSets": 4,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "rosca-punho-barra",
+  "name": "Rosca de punho com barra",
+  "category": "MUSCULACAO",
+  "primary": [
+   "ANTEBRACO"
+  ],
+  "secondary": [],
+  "equipment": [
+   "BARRA",
+   "BANCO_RETO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Sente na ponta do banco e apoie os antebraços nas coxas, punhos para fora dos joelhos.",
+   "Segure a barra com pegada supinada (palmas para cima).",
+   "Deixe a barra descer rolando até a ponta dos dedos.",
+   "Expire e flexione os punhos ao máximo.",
+   "Inspire e desça devagar."
+  ],
+  "tips": [
+   "Apoie bem o antebraço para isolar o punho.",
+   "Movimento lento e amplitude total."
+  ],
+  "mistakes": [
+   "Usar o braço todo para levantar o peso.",
+   "Carga alta demais e amplitude curta."
+  ],
+  "aliases": [
+   "wrist curl",
+   "flexão de punho",
+   "rosca punho"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "rosca-punho-halter",
+  "name": "Rosca de punho com halter",
+  "category": "MUSCULACAO",
+  "primary": [
+   "ANTEBRACO"
+  ],
+  "secondary": [],
+  "equipment": [
+   "HALTER",
+   "BANCO_RETO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": true,
+  "steps": [
+   "Sente no banco e apoie o antebraço na coxa com a palma para cima.",
+   "Segure o halter com o punho para fora do joelho.",
+   "Expire e flexione o punho.",
+   "Inspire e desça devagar; troque de lado."
+  ],
+  "tips": [
+   "Apoie bem o antebraço para isolar o punho.",
+   "Movimento lento e amplitude total."
+  ],
+  "mistakes": [
+   "Usar o braço todo para levantar o peso.",
+   "Carga alta demais e amplitude curta."
+  ],
+  "aliases": [
+   "dumbbell wrist curl",
+   "flexão de punho halter"
+  ],
+  "variationOf": "rosca-punho-barra",
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "rosca-punho-inversa-barra",
+  "name": "Rosca de punho inversa com barra",
+  "category": "MUSCULACAO",
+  "primary": [
+   "ANTEBRACO"
+  ],
+  "secondary": [],
+  "equipment": [
+   "BARRA",
+   "BANCO_RETO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Sente no banco com os antebraços apoiados nas coxas, palmas para baixo.",
+   "Segure a barra com pegada pronada e punhos para fora dos joelhos.",
+   "Expire e estenda os punhos para cima.",
+   "Inspire e desça devagar."
+  ],
+  "tips": [
+   "Apoie bem o antebraço para isolar o punho.",
+   "Movimento lento e amplitude total."
+  ],
+  "mistakes": [
+   "Usar o braço todo para levantar o peso.",
+   "Carga alta demais e amplitude curta."
+  ],
+  "aliases": [
+   "reverse wrist curl",
+   "extensão de punho"
+  ],
+  "variationOf": "rosca-punho-barra",
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "rosca-punho-atras-corpo",
+  "name": "Rosca de punho atrás do corpo",
+  "category": "MUSCULACAO",
+  "primary": [
+   "ANTEBRACO"
+  ],
+  "secondary": [],
+  "equipment": [
+   "BARRA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Fique em pé segurando a barra atrás do corpo com as palmas para trás.",
+   "Deixe a barra rolar até os dedos.",
+   "Expire e flexione os punhos levando a barra para cima.",
+   "Inspire e desça devagar."
+  ],
+  "tips": [
+   "Apoie bem o antebraço para isolar o punho.",
+   "Movimento lento e amplitude total."
+  ],
+  "mistakes": [
+   "Usar o braço todo para levantar o peso.",
+   "Carga alta demais e amplitude curta."
+  ],
+  "aliases": [
+   "behind the back wrist curl",
+   "rosca punho por trás"
+  ],
+  "variationOf": "rosca-punho-barra",
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "rosca-inversa-barra-w",
+  "name": "Rosca inversa com barra W",
+  "category": "MUSCULACAO",
+  "primary": [
+   "ANTEBRACO",
+   "BRAQUIAL"
+  ],
+  "secondary": [
+   "BICEPS"
+  ],
+  "equipment": [
+   "BARRA_W"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Segure a barra W com pegada pronada (palmas para baixo) na largura dos ombros.",
+   "Cotovelos junto ao corpo.",
+   "Expire e flexione os cotovelos até a barra chegar perto dos ombros.",
+   "Inspire e desça devagar."
+  ],
+  "tips": [
+   "Mantenha os punhos retos, alinhados ao antebraço.",
+   "Use carga menor que na rosca direta."
+  ],
+  "mistakes": [
+   "Deixar os punhos dobrarem.",
+   "Balançar o tronco."
+  ],
+  "aliases": [
+   "reverse curl",
+   "rosca inversa",
+   "rosca pronada"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "rosca-inversa-polia",
+  "name": "Rosca inversa na polia",
+  "category": "MUSCULACAO",
+  "primary": [
+   "ANTEBRACO",
+   "BRAQUIAL"
+  ],
+  "secondary": [
+   "BICEPS"
+  ],
+  "equipment": [
+   "POLIA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Encaixe a barra reta na polia baixa e segure com pegada pronada.",
+   "Cotovelos junto ao corpo.",
+   "Expire e flexione os cotovelos.",
+   "Inspire e desça devagar."
+  ],
+  "tips": [
+   "Punhos firmes e retos.",
+   "Tensão contínua."
+  ],
+  "mistakes": [
+   "Dobrar os punhos.",
+   "Levar os cotovelos à frente."
+  ],
+  "aliases": [
+   "cable reverse curl",
+   "rosca inversa cabo"
+  ],
+  "variationOf": "rosca-inversa-barra-w",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "rolo-de-punho",
+  "name": "Rolo de punho",
+  "category": "MUSCULACAO",
+  "primary": [
+   "ANTEBRACO"
+  ],
+  "secondary": [
+   "DELTOIDE_ANTERIOR"
+  ],
+  "equipment": [
+   "BASTAO",
+   "ANILHA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Prenda uma anilha leve a uma corda amarrada no centro de um bastão.",
+   "Segure o bastão com os braços estendidos à frente, na altura dos ombros.",
+   "Gire o bastão alternando as mãos para enrolar a corda até a anilha subir.",
+   "Desenrole devagar até a anilha descer.",
+   "Repita girando no sentido contrário."
+  ],
+  "tips": [
+   "Mantenha os braços estendidos durante todo o exercício.",
+   "Gire só com os punhos."
+  ],
+  "mistakes": [
+   "Abaixar os braços.",
+   "Deixar a anilha cair rápido."
+  ],
+  "aliases": [
+   "wrist roller",
+   "rolinho de punho"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 4,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "pinca-anilhas",
+  "name": "Pinça de anilhas",
+  "category": "MUSCULACAO",
+  "primary": [
+   "ANTEBRACO"
+  ],
+  "secondary": [],
+  "equipment": [
+   "ANILHA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "TEMPO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Junte duas anilhas lisas com os lados lisos para fora.",
+   "Segure-as pela borda com os dedos de um lado e o polegar do outro.",
+   "Fique em pé com o braço estendido ao lado do corpo.",
+   "Sustente pelo tempo definido; troque de mão."
+  ],
+  "tips": [
+   "Mantenha os ombros baixos e o tronco ereto.",
+   "Aumente o tempo antes de aumentar a carga."
+  ],
+  "mistakes": [
+   "Encostar as anilhas na perna.",
+   "Segurar pelo furo central."
+  ],
+  "aliases": [
+   "plate pinch",
+   "pinça",
+   "pegada de pinça"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "sustentacao-halteres",
+  "name": "Sustentação de halteres (pegada estática)",
+  "category": "MUSCULACAO",
+  "primary": [
+   "ANTEBRACO"
+  ],
+  "secondary": [
+   "TRAPEZIO"
+  ],
+  "equipment": [
+   "HALTER"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "TEMPO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Pegue halteres pesados, um em cada mão.",
+   "Fique em pé com os braços estendidos ao lado do corpo e o tronco ereto.",
+   "Aperte os halteres com força e sustente pelo tempo definido.",
+   "Apoie os halteres no chão com cuidado ao final."
+  ],
+  "tips": [
+   "Respire normalmente durante a sustentação.",
+   "Ombros para trás e para baixo."
+  ],
+  "mistakes": [
+   "Encolher os ombros.",
+   "Arredondar as costas ao pegar os halteres."
+  ],
+  "aliases": [
+   "dumbbell hold",
+   "grip hold",
+   "pegada estática"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "rotacao-punho-halter",
+  "name": "Pronação e supinação com halter",
+  "category": "MUSCULACAO",
+  "primary": [
+   "ANTEBRACO"
+  ],
+  "secondary": [],
+  "equipment": [
+   "HALTER",
+   "BANCO_RETO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": true,
+  "steps": [
+   "Sente com o antebraço apoiado na coxa e segure um halter leve pela ponta (só uma extremidade com peso).",
+   "Comece com o halter na vertical.",
+   "Gire o antebraço levando o halter para um lado, devagar.",
+   "Volte e gire para o outro lado; troque de lado ao final."
+  ],
+  "tips": [
+   "Segure mais longe do peso para aumentar a dificuldade.",
+   "Movimento lento."
+  ],
+  "mistakes": [
+   "Mover o cotovelo.",
+   "Usar impulso."
+  ],
+  "aliases": [
+   "pronation supination",
+   "rotação de punho"
+  ],
+  "variationOf": "rosca-punho-barra",
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ }
+]

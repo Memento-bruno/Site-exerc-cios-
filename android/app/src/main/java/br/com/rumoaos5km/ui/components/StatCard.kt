@@ -18,7 +18,7 @@ import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 
-/** Cartão de indicador do dashboard. `value == null` mostra "—". */
+/** Cartão de indicador antigo (mantido por compatibilidade). Em telas novas prefira [StatTile]. `value == null` mostra "—". */
 @Composable
 fun StatCard(
     icon: ImageVector,

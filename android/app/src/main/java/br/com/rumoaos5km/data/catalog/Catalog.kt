@@ -82,6 +82,7 @@ enum class Equipment(val label: String, val kind: EquipmentKind) {
     CADEIRA_EXTENSORA("Cadeira extensora", EquipmentKind.MAQUINA),
     MESA_FLEXORA("Mesa flexora", EquipmentKind.MAQUINA),
     CADEIRA_FLEXORA("Cadeira flexora", EquipmentKind.MAQUINA),
+    FLEXORA_EM_PE("Flexora em pé", EquipmentKind.MAQUINA),
     CADEIRA_ADUTORA("Cadeira adutora", EquipmentKind.MAQUINA),
     CADEIRA_ABDUTORA("Cadeira abdutora", EquipmentKind.MAQUINA),
     GLUTEO_MAQUINA("Máquina de glúteo (coice)", EquipmentKind.MAQUINA),
@@ -157,7 +158,10 @@ enum class Level(val label: String) {
     AVANCADO("Avançado"),
 }
 
-enum class Mechanic(val label: String) { COMPOSTO("Composto"), ISOLADO("Isolado") }
+enum class Mechanic(val label: String) {
+    COMPOSTO("Composto"),
+    ISOLADO("Isolado"),
+}
 
 /** Como as séries do exercício são registradas. */
 enum class Tracking(val label: String) {

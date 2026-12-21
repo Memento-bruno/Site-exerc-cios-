@@ -16,9 +16,10 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.unit.dp
+import br.com.rumoaos5km.ui.theme.BrandBlueLight
+import br.com.rumoaos5km.ui.theme.Spacing
 
-/** Cartão com título e uma lista de linhas. */
+/** Cartão com título e uma lista de linhas (ex.: Perfil/ajustes). Para títulos soltos use [SectionTitle]. */
 @Composable
 fun Section(title: String, content: @Composable () -> Unit) {
     Column {
@@ -26,15 +27,18 @@ fun Section(title: String, content: @Composable () -> Unit) {
             title,
             style = MaterialTheme.typography.titleSmall,
             fontWeight = FontWeight.Bold,
-            modifier = Modifier.padding(start = 4.dp, bottom = 6.dp),
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+            modifier = Modifier.padding(start = Spacing.xs, bottom = Spacing.sm),
         )
         Card(
             modifier = Modifier.fillMaxWidth(),
+            shape = MaterialTheme.shapes.medium,
             colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainer),
         ) { content() }
     }
 }
 
+/** Linha de [Section]: ícone azul, título, subtítulo e conteúdo à direita; clicável se `onClick`. */
 @Composable
 fun SectionRow(
     icon: ImageVector,
@@ -47,7 +51,7 @@ fun SectionRow(
         modifier = if (onClick != null) Modifier.clickable(onClick = onClick) else Modifier,
         headlineContent = { Text(title) },
         supportingContent = subtitle?.let { { Text(it) } },
-        leadingContent = { Icon(icon, contentDescription = null, tint = MaterialTheme.colorScheme.primary) },
+        leadingContent = { Icon(icon, contentDescription = null, tint = BrandBlueLight) },
         trailingContent = trailing,
         colors = ListItemDefaults.colors(containerColor = Color.Transparent),
     )
