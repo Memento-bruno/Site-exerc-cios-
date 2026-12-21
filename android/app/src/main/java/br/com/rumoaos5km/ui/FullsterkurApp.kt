@@ -99,7 +99,7 @@ object Routes {
  * descanso: com treino em andamento, o app vai direto para a tela do treino.
  */
 @Composable
-fun RumoApp(openSessionRequest: Int = 0) {
+fun FullsterkurApp(openSessionRequest: Int = 0) {
     val nav = rememberNavController()
     val backStack by nav.currentBackStackEntryAsState()
     val current = backStack?.destination
