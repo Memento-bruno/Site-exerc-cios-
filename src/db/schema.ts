@@ -129,7 +129,7 @@ export interface WeekReview {
   createdAt: string;
 }
 
-export class RumoDB extends Dexie {
+export class FullsterkurDB extends Dexie {
   settings!: EntityTable<Settings, 'id'>;
   sessions!: EntityTable<Session, 'id'>;
   runs!: EntityTable<Run, 'id'>;
@@ -154,7 +154,7 @@ export class RumoDB extends Dexie {
   }
 }
 
-export const db = new RumoDB();
+export const db = new FullsterkurDB();
 
 export const TABLE_NAMES = [
   'settings',

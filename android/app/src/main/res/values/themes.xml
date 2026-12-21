@@ -1,5 +1,5 @@
 <resources>
-    <style name="Theme.RumoAos5km" parent="android:Theme.Material.NoActionBar">
+    <style name="Theme.Fullsterkur" parent="android:Theme.Material.NoActionBar">
         <!-- Fundo preto desde o primeiro quadro, sem piscar branco antes da tela de início. -->
         <item name="android:windowBackground">@color/ic_launcher_background</item>
     </style>

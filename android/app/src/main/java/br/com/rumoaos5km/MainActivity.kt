@@ -17,9 +17,9 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import br.com.rumoaos5km.data.store.AppRepository
 import br.com.rumoaos5km.notify.RestAlarm
-import br.com.rumoaos5km.ui.RumoApp
+import br.com.rumoaos5km.ui.FullsterkurApp
 import br.com.rumoaos5km.ui.splash.SplashScreen
-import br.com.rumoaos5km.ui.theme.RumoTheme
+import br.com.rumoaos5km.ui.theme.FullsterkurTheme
 
 class MainActivity : ComponentActivity() {
 
@@ -36,13 +36,13 @@ class MainActivity : ComponentActivity() {
         // Com treino em andamento (ou vindo da notificação), a pessoa está no meio da série: sem splash.
         val startWithSplash = !fromNotification && AppRepository.active.value == null
         setContent {
-            RumoTheme {
+            FullsterkurTheme {
                 // A tela de início aparece ao abrir o app e some com um toque (igual ao site).
                 var showSplash by rememberSaveable { mutableStateOf(startWithSplash) }
                 val requests = openSessionRequests.intValue
                 LaunchedEffect(requests) { if (requests > 0) showSplash = false }
                 Box {
-                    RumoApp(openSessionRequest = requests)
+                    FullsterkurApp(openSessionRequest = requests)
                     AnimatedVisibility(visible = showSplash, exit = fadeOut(tween(350))) {
                         SplashScreen(onEnter = { showSplash = false })
                     }

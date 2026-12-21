@@ -308,7 +308,7 @@ fun muscleHeat(intensity: Float): Color {
 
 // ---------------------------------------------------------------- Tema
 @Composable
-fun RumoTheme(content: @Composable () -> Unit) {
+fun FullsterkurTheme(content: @Composable () -> Unit) {
     MaterialTheme(
         colorScheme = Scheme,
         typography = AppTypography,
