@@ -1,0 +1,6602 @@
+[
+ {
+  "id": "flexao-de-braco",
+  "name": "Flexão de braço",
+  "category": "CALISTENIA",
+  "primary": [
+   "PEITORAL"
+  ],
+  "secondary": [
+   "TRICEPS",
+   "DELTOIDE_ANTERIOR",
+   "ABDOMEN",
+   "SERRATIL"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.8,
+  "unilateral": false,
+  "steps": [
+   "Apoie as mãos no chão um pouco além da largura dos ombros, dedos apontando para a frente.",
+   "Estenda as pernas para trás e forme uma linha reta da cabeça aos calcanhares, contraindo abdômen e glúteos.",
+   "Desça o peito em direção ao chão dobrando os cotovelos a cerca de 45° do tronco.",
+   "Pare com o peito a poucos centímetros do chão.",
+   "Empurre o chão e estenda os braços, voltando à posição inicial sem perder o alinhamento."
+  ],
+  "tips": [
+   "Inspire na descida e solte o ar ao empurrar.",
+   "Pense em afastar o chão de você e manter as escápulas firmes.",
+   "Prefira amplitude completa a muitas repetições incompletas."
+  ],
+  "mistakes": [
+   "Deixar o quadril cair ou ficar empinado.",
+   "Abrir os cotovelos a 90° do tronco, sobrecarregando os ombros.",
+   "Descer só até a metade do movimento."
+  ],
+  "aliases": [
+   "push-up",
+   "apoio",
+   "flexão tradicional",
+   "press-up"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "flexao-de-joelhos",
+  "name": "Flexão de braço com joelhos apoiados",
+  "category": "CALISTENIA",
+  "primary": [
+   "PEITORAL"
+  ],
+  "secondary": [
+   "TRICEPS",
+   "DELTOIDE_ANTERIOR",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "PESO_CORPORAL",
+   "COLCHONETE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.8,
+  "unilateral": false,
+  "steps": [
+   "Ajoelhe-se no colchonete e apoie as mãos no chão um pouco além da largura dos ombros.",
+   "Leve as mãos à frente até formar uma linha reta dos joelhos à cabeça.",
+   "Contraia abdômen e glúteos para não arquear a lombar.",
+   "Desça o peito até perto do chão com os cotovelos a cerca de 45°.",
+   "Empurre o chão até estender os braços."
+  ],
+  "tips": [
+   "É a progressão ideal para quem ainda não faz a flexão completa.",
+   "Mantenha o quadril alinhado, sem dobrar o corpo ao meio."
+  ],
+  "mistakes": [
+   "Deixar o quadril para trás, transformando o exercício em um movimento de tronco.",
+   "Encurtar a amplitude."
+  ],
+  "aliases": [
+   "flexão ajoelhada",
+   "knee push-up",
+   "apoio de joelhos"
+  ],
+  "variationOf": "flexao-de-braco",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "flexao-inclinada",
+  "name": "Flexão inclinada (mãos elevadas)",
+  "category": "CALISTENIA",
+  "primary": [
+   "PEITORAL"
+  ],
+  "secondary": [
+   "TRICEPS",
+   "DELTOIDE_ANTERIOR",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "PESO_CORPORAL",
+   "BANCO_RETO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.8,
+  "unilateral": false,
+  "steps": [
+   "Apoie as mãos na borda de um banco, caixa ou barra do Smith, na largura dos ombros.",
+   "Afaste os pés para trás até o corpo ficar reto e inclinado.",
+   "Desça o peito em direção à borda dobrando os cotovelos.",
+   "Encoste quase o peito no apoio e empurre de volta.",
+   "Quanto mais alto o apoio, mais fácil o exercício."
+  ],
+  "tips": [
+   "Use a barra do Smith para ajustar a altura e progredir aos poucos.",
+   "Mantenha glúteos e abdômen contraídos."
+  ],
+  "mistakes": [
+   "Deixar a cabeça projetar à frente do corpo.",
+   "Arquear a lombar."
+  ],
+  "aliases": [
+   "incline push-up",
+   "flexão com mãos no banco",
+   "flexão elevada"
+  ],
+  "variationOf": "flexao-de-braco",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "flexao-declinada",
+  "name": "Flexão declinada (pés elevados)",
+  "category": "CALISTENIA",
+  "primary": [
+   "PEITORAL_SUPERIOR"
+  ],
+  "secondary": [
+   "PEITORAL",
+   "TRICEPS",
+   "DELTOIDE_ANTERIOR",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "PESO_CORPORAL",
+   "BANCO_RETO"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.8,
+  "unilateral": false,
+  "steps": [
+   "Apoie os pés sobre um banco ou caixa e as mãos no chão, um pouco além da largura dos ombros.",
+   "Alinhe o corpo dos calcanhares à cabeça, com o abdômen firme.",
+   "Desça o peito em direção ao chão dobrando os cotovelos a cerca de 45°.",
+   "Pare antes de encostar o rosto no chão.",
+   "Empurre de volta até estender os braços."
+  ],
+  "tips": [
+   "Quanto mais alto o apoio dos pés, mais o exercício trabalha a parte superior do peito e os ombros.",
+   "Olhe levemente à frente do corpo para manter o pescoço neutro."
+  ],
+  "mistakes": [
+   "Deixar o quadril cair e arquear a lombar.",
+   "Bater o queixo ou o nariz no chão."
+  ],
+  "aliases": [
+   "decline push-up",
+   "flexão com pés no banco"
+  ],
+  "variationOf": "flexao-de-braco",
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 75
+ },
+ {
+  "id": "flexao-diamante",
+  "name": "Flexão diamante",
+  "category": "CALISTENIA",
+  "primary": [
+   "TRICEPS"
+  ],
+  "secondary": [
+   "PEITORAL",
+   "DELTOIDE_ANTERIOR",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.8,
+  "unilateral": false,
+  "steps": [
+   "Apoie as mãos juntas sob o peito, unindo indicadores e polegares em forma de diamante.",
+   "Estenda as pernas e mantenha o corpo reto.",
+   "Desça o peito em direção às mãos com os cotovelos rentes ao corpo.",
+   "Encoste levemente o peito nas mãos.",
+   "Empurre até estender totalmente os cotovelos."
+  ],
+  "tips": [
+   "Se doer o punho, aproxime as mãos sem formar o diamante completo.",
+   "Mantenha os cotovelos apontando para trás, não para fora."
+  ],
+  "mistakes": [
+   "Abrir os cotovelos para os lados.",
+   "Perder a contração do abdômen e deixar o quadril cair."
+  ],
+  "aliases": [
+   "diamond push-up",
+   "flexão fechada",
+   "flexão triângulo"
+  ],
+  "variationOf": "flexao-de-braco",
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 75
+ },
+ {
+  "id": "flexao-aberta",
+  "name": "Flexão com pegada aberta",
+  "category": "CALISTENIA",
+  "primary": [
+   "PEITORAL"
+  ],
+  "secondary": [
+   "DELTOIDE_ANTERIOR",
+   "TRICEPS",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.8,
+  "unilateral": false,
+  "steps": [
+   "Apoie as mãos bem além da largura dos ombros, dedos levemente voltados para fora.",
+   "Alinhe o corpo da cabeça aos calcanhares.",
+   "Desça o peito entre as mãos mantendo os cotovelos sobre os punhos.",
+   "Pare com o peito perto do chão.",
+   "Empurre de volta à posição inicial."
+  ],
+  "tips": [
+   "A pegada aberta encurta a amplitude dos tríceps e coloca mais ênfase no peitoral.",
+   "Não exagere na largura para proteger os ombros."
+  ],
+  "mistakes": [
+   "Abrir demais as mãos e forçar a articulação do ombro.",
+   "Descer pouco."
+  ],
+  "aliases": [
+   "wide push-up",
+   "flexão aberta"
+  ],
+  "variationOf": "flexao-de-braco",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "flexao-arqueiro",
+  "name": "Flexão arqueiro",
+  "category": "CALISTENIA",
+  "primary": [
+   "PEITORAL"
+  ],
+  "secondary": [
+   "TRICEPS",
+   "DELTOIDE_ANTERIOR",
+   "ABDOMEN",
+   "OBLIQUOS"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.8,
+  "unilateral": true,
+  "steps": [
+   "Apoie as mãos bem afastadas, cerca do dobro da largura dos ombros.",
+   "Desça o corpo em direção a uma das mãos, dobrando esse cotovelo.",
+   "Mantenha o outro braço quase estendido, servindo apenas de apoio.",
+   "Empurre de volta ao centro.",
+   "Repita para o outro lado; conte as repetições por lado."
+  ],
+  "tips": [
+   "É uma ótima progressão para a flexão com uma mão.",
+   "Gire a mão do braço estendido para fora para poupar o cotovelo."
+  ],
+  "mistakes": [
+   "Girar o quadril para o lado do movimento.",
+   "Dobrar o braço de apoio e dividir a carga igualmente."
+  ],
+  "aliases": [
+   "archer push-up",
+   "flexão arqueira"
+  ],
+  "variationOf": "flexao-de-braco",
+  "defaultSets": 3,
+  "defaultReps": 6,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "flexao-explosiva",
+  "name": "Flexão explosiva (com palma)",
+  "category": "CALISTENIA",
+  "primary": [
+   "PEITORAL"
+  ],
+  "secondary": [
+   "TRICEPS",
+   "DELTOIDE_ANTERIOR",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 8.0,
+  "unilateral": false,
+  "steps": [
+   "Comece na posição de flexão com o corpo alinhado.",
+   "Desça de forma controlada até perto do chão.",
+   "Empurre o chão com o máximo de força para que as mãos saiam do solo.",
+   "Se conseguir, bata uma palma no ar.",
+   "Aterrisse com os cotovelos levemente flexionados e emende a próxima descida."
+  ],
+  "tips": [
+   "Foque na velocidade da subida, não na quantidade de repetições.",
+   "Comece só tirando as mãos do chão antes de tentar a palma."
+  ],
+  "mistakes": [
+   "Aterrissar com os braços travados.",
+   "Perder o alinhamento do quadril na aterrissagem."
+  ],
+  "aliases": [
+   "plyo push-up",
+   "clap push-up",
+   "flexão pliométrica",
+   "flexão com palmas"
+  ],
+  "variationOf": "flexao-de-braco",
+  "defaultSets": 3,
+  "defaultReps": 6,
+  "defaultSeconds": null,
+  "defaultRestSec": 120
+ },
+ {
+  "id": "flexao-pike",
+  "name": "Flexão pike",
+  "category": "CALISTENIA",
+  "primary": [
+   "DELTOIDE_ANTERIOR"
+  ],
+  "secondary": [
+   "TRICEPS",
+   "DELTOIDE_LATERAL",
+   "TRAPEZIO",
+   "PEITORAL_SUPERIOR"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.8,
+  "unilateral": false,
+  "steps": [
+   "Fique em posição de V invertido: mãos no chão na largura dos ombros e quadril alto.",
+   "Aproxime os pés das mãos até o tronco ficar quase vertical.",
+   "Dobre os cotovelos levando o topo da cabeça em direção ao chão, à frente das mãos.",
+   "Forme um triângulo entre a cabeça e as mãos.",
+   "Empurre o chão até estender os braços."
+  ],
+  "tips": [
+   "É a base para a flexão em parada de mão.",
+   "Mantenha os cotovelos apontando para trás, não para os lados."
+  ],
+  "mistakes": [
+   "Baixar o quadril e transformar em flexão comum.",
+   "Levar a cabeça para trás das mãos."
+  ],
+  "aliases": [
+   "pike push-up",
+   "flexão em V",
+   "flexão de ombro"
+  ],
+  "variationOf": "flexao-de-braco",
+  "defaultSets": 3,
+  "defaultReps": 8,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "flexao-pike-pes-elevados",
+  "name": "Flexão pike com pés elevados",
+  "category": "CALISTENIA",
+  "primary": [
+   "DELTOIDE_ANTERIOR"
+  ],
+  "secondary": [
+   "TRICEPS",
+   "DELTOIDE_LATERAL",
+   "TRAPEZIO"
+  ],
+  "equipment": [
+   "PESO_CORPORAL",
+   "CAIXA"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.8,
+  "unilateral": false,
+  "steps": [
+   "Apoie os pés em uma caixa ou banco e as mãos no chão, na largura dos ombros.",
+   "Caminhe com as mãos em direção à caixa até o quadril ficar sobre os ombros.",
+   "Desça o topo da cabeça em direção ao chão, levemente à frente das mãos.",
+   "Mantenha os cotovelos próximos ao corpo.",
+   "Empurre até estender os braços."
+  ],
+  "tips": [
+   "Quanto mais alto o apoio, mais perto da parada de mão.",
+   "Use uma almofada sob a cabeça no início."
+  ],
+  "mistakes": [
+   "Deixar o quadril cair para trás.",
+   "Perder o controle na descida e bater a cabeça."
+  ],
+  "aliases": [
+   "elevated pike push-up",
+   "pike com pés no banco"
+  ],
+  "variationOf": "flexao-pike",
+  "defaultSets": 3,
+  "defaultReps": 6,
+  "defaultSeconds": null,
+  "defaultRestSec": 120
+ },
+ {
+  "id": "flexao-pseudo-planche",
+  "name": "Flexão pseudo planche",
+  "category": "CALISTENIA",
+  "primary": [
+   "DELTOIDE_ANTERIOR"
+  ],
+  "secondary": [
+   "PEITORAL",
+   "TRICEPS",
+   "BICEPS",
+   "ABDOMEN",
+   "SERRATIL"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.8,
+  "unilateral": false,
+  "steps": [
+   "Apoie as mãos no chão na altura da cintura, dedos virados para fora ou para trás.",
+   "Incline o corpo à frente até os ombros passarem bem à frente das mãos.",
+   "Mantenha o corpo reto e as escápulas afastadas (protraídas).",
+   "Desça o peito mantendo a inclinação à frente.",
+   "Empurre de volta sem perder a inclinação."
+  ],
+  "tips": [
+   "Aqueça bem os punhos antes.",
+   "Quanto mais à frente estiverem os ombros, mais difícil."
+  ],
+  "mistakes": [
+   "Voltar os ombros para trás das mãos durante a subida.",
+   "Juntar as escápulas e perder a protração."
+  ],
+  "aliases": [
+   "pseudo planche push-up",
+   "PPPU",
+   "flexão planche"
+  ],
+  "variationOf": "flexao-de-braco",
+  "defaultSets": 3,
+  "defaultReps": 6,
+  "defaultSeconds": null,
+  "defaultRestSec": 120
+ },
+ {
+  "id": "flexao-uma-mao",
+  "name": "Flexão com uma mão",
+  "category": "CALISTENIA",
+  "primary": [
+   "PEITORAL"
+  ],
+  "secondary": [
+   "TRICEPS",
+   "DELTOIDE_ANTERIOR",
+   "OBLIQUOS",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.8,
+  "unilateral": true,
+  "steps": [
+   "Afaste bem os pés para ampliar a base de apoio.",
+   "Apoie uma mão sob o peito e leve a outra para as costas.",
+   "Contraia todo o corpo para evitar rotação do quadril.",
+   "Desça até o peito ficar perto do chão.",
+   "Empurre de volta; conte as repetições por lado."
+  ],
+  "tips": [
+   "Comece com a mão elevada em um banco para facilitar.",
+   "Pense em girar levemente o tronco para a mão de apoio, sem torcer o quadril."
+  ],
+  "mistakes": [
+   "Girar o quadril e o tronco para compensar.",
+   "Descer só alguns centímetros."
+  ],
+  "aliases": [
+   "one arm push-up",
+   "flexão unilateral"
+  ],
+  "variationOf": "flexao-arqueiro",
+  "defaultSets": 3,
+  "defaultReps": 4,
+  "defaultSeconds": null,
+  "defaultRestSec": 120
+ },
+ {
+  "id": "flexao-nas-paralettes",
+  "name": "Flexão nas paralettes (amplitude extra)",
+  "category": "CALISTENIA",
+  "primary": [
+   "PEITORAL"
+  ],
+  "secondary": [
+   "TRICEPS",
+   "DELTOIDE_ANTERIOR",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "PESO_CORPORAL",
+   "PARALETTES"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.8,
+  "unilateral": false,
+  "steps": [
+   "Segure as paralettes na largura dos ombros, punhos neutros.",
+   "Alinhe o corpo da cabeça aos calcanhares.",
+   "Desça o peito abaixo da linha das mãos, aproveitando a amplitude extra.",
+   "Sinta o alongamento do peitoral no fundo.",
+   "Empurre de volta até estender os braços."
+  ],
+  "tips": [
+   "As paralettes também aliviam os punhos de quem sente dor na flexão comum.",
+   "Controle a descida em 2 a 3 segundos."
+  ],
+  "mistakes": [
+   "Descer demais sem controle, forçando os ombros.",
+   "Deixar o quadril cair."
+  ],
+  "aliases": [
+   "deficit push-up",
+   "flexão com déficit",
+   "flexão em paralettes"
+  ],
+  "variationOf": "flexao-de-braco",
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 75
+ },
+ {
+  "id": "flexao-nas-argolas",
+  "name": "Flexão nas argolas",
+  "category": "CALISTENIA",
+  "primary": [
+   "PEITORAL"
+  ],
+  "secondary": [
+   "TRICEPS",
+   "DELTOIDE_ANTERIOR",
+   "ABDOMEN",
+   "SERRATIL"
+  ],
+  "equipment": [
+   "PESO_CORPORAL",
+   "ARGOLAS"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.8,
+  "unilateral": false,
+  "steps": [
+   "Ajuste as argolas a poucos centímetros do chão.",
+   "Segure-as e assuma a posição de flexão, braços estendidos e corpo reto.",
+   "Estabilize as argolas junto ao corpo.",
+   "Desça até as mãos ficarem ao lado do peito.",
+   "Empurre e, no topo, gire levemente as palmas para fora."
+  ],
+  "tips": [
+   "A instabilidade exige muito mais dos estabilizadores do ombro.",
+   "Também pode ser feita no TRX."
+  ],
+  "mistakes": [
+   "Deixar as argolas abrirem para os lados.",
+   "Perder o alinhamento do quadril."
+  ],
+  "aliases": [
+   "ring push-up",
+   "flexão nas argolas",
+   "flexão instável"
+  ],
+  "variationOf": "flexao-de-braco",
+  "defaultSets": 3,
+  "defaultReps": 8,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "flexao-hindu",
+  "name": "Flexão hindu",
+  "category": "CALISTENIA",
+  "primary": [
+   "PEITORAL"
+  ],
+  "secondary": [
+   "DELTOIDE_ANTERIOR",
+   "TRICEPS",
+   "LOMBAR",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.8,
+  "unilateral": false,
+  "steps": [
+   "Comece em V invertido, com o quadril alto e as mãos um pouco além dos ombros.",
+   "Dobre os cotovelos e leve o peito rente ao chão, deslizando para a frente.",
+   "Continue o arco até estender os braços com o quadril baixo e o peito aberto.",
+   "Volte empurrando o quadril para cima até o V invertido.",
+   "Faça o movimento de forma fluida."
+  ],
+  "tips": [
+   "Combina força com mobilidade de ombros e coluna.",
+   "Respire de forma contínua, sem prender o ar."
+  ],
+  "mistakes": [
+   "Afundar a lombar de forma brusca no final.",
+   "Fazer rápido demais e perder o controle."
+  ],
+  "aliases": [
+   "hindu push-up",
+   "dand",
+   "flexão de mergulho"
+  ],
+  "variationOf": "flexao-de-braco",
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "flexao-spiderman",
+  "name": "Flexão Spider-Man",
+  "category": "CALISTENIA",
+  "primary": [
+   "PEITORAL"
+  ],
+  "secondary": [
+   "TRICEPS",
+   "OBLIQUOS",
+   "FLEXORES_QUADRIL",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.8,
+  "unilateral": false,
+  "steps": [
+   "Comece na posição de flexão.",
+   "Enquanto desce, leve um joelho em direção ao cotovelo do mesmo lado.",
+   "Mantenha o quadril baixo e o abdômen firme.",
+   "Ao subir, retorne a perna à posição inicial.",
+   "Alterne os lados a cada repetição."
+  ],
+  "tips": [
+   "Ótima para integrar peito e core.",
+   "Mantenha o pé da perna que se move fora do chão."
+  ],
+  "mistakes": [
+   "Elevar demais o quadril ao trazer o joelho.",
+   "Encurtar a descida para conseguir levar o joelho."
+  ],
+  "aliases": [
+   "spiderman push-up",
+   "flexão homem-aranha"
+  ],
+  "variationOf": "flexao-de-braco",
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "barra-fixa-pronada",
+  "name": "Barra fixa pronada",
+  "category": "CALISTENIA",
+  "primary": [
+   "DORSAL"
+  ],
+  "secondary": [
+   "BICEPS",
+   "BRAQUIAL",
+   "ROMBOIDES",
+   "TRAPEZIO",
+   "DELTOIDE_POSTERIOR",
+   "ANTEBRACO"
+  ],
+  "equipment": [
+   "BARRA_FIXA"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 8.0,
+  "unilateral": false,
+  "steps": [
+   "Segure a barra com as palmas para a frente, mãos um pouco além da largura dos ombros.",
+   "Fique pendurado com os braços estendidos e o abdômen contraído.",
+   "Puxe as escápulas para baixo e para trás antes de dobrar os cotovelos.",
+   "Suba até o queixo passar da barra, levando o peito em direção a ela.",
+   "Desça de forma controlada até estender totalmente os braços."
+  ],
+  "tips": [
+   "Pense em levar os cotovelos em direção aos bolsos.",
+   "Se ainda não consegue, use o gravitron ou um elástico."
+  ],
+  "mistakes": [
+   "Balançar o corpo para ganhar impulso.",
+   "Não estender os braços no final da descida.",
+   "Esticar o pescoço para alcançar a barra com o queixo."
+  ],
+  "aliases": [
+   "pull-up",
+   "barra",
+   "barra fixa",
+   "puxada na barra"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 6,
+  "defaultSeconds": null,
+  "defaultRestSec": 120
+ },
+ {
+  "id": "barra-fixa-supinada",
+  "name": "Barra fixa supinada (chin-up)",
+  "category": "CALISTENIA",
+  "primary": [
+   "DORSAL"
+  ],
+  "secondary": [
+   "BICEPS",
+   "BRAQUIAL",
+   "ROMBOIDES",
+   "ANTEBRACO"
+  ],
+  "equipment": [
+   "BARRA_FIXA"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 8.0,
+  "unilateral": false,
+  "steps": [
+   "Segure a barra com as palmas voltadas para você, na largura dos ombros.",
+   "Fique pendurado com os braços estendidos e o corpo firme.",
+   "Inicie puxando as escápulas para baixo.",
+   "Suba até o queixo ultrapassar a barra.",
+   "Desça controlando até a extensão completa."
+  ],
+  "tips": [
+   "Geralmente é mais fácil que a pronada por envolver mais os bíceps.",
+   "Mantenha as pernas juntas e levemente à frente para evitar balanço."
+  ],
+  "mistakes": [
+   "Subir só até a metade.",
+   "Usar impulso das pernas."
+  ],
+  "aliases": [
+   "chin-up",
+   "barra supinada",
+   "barra com pegada invertida"
+  ],
+  "variationOf": "barra-fixa-pronada",
+  "defaultSets": 3,
+  "defaultReps": 6,
+  "defaultSeconds": null,
+  "defaultRestSec": 120
+ },
+ {
+  "id": "barra-fixa-neutra",
+  "name": "Barra fixa pegada neutra",
+  "category": "CALISTENIA",
+  "primary": [
+   "DORSAL"
+  ],
+  "secondary": [
+   "BICEPS",
+   "BRAQUIAL",
+   "ANTEBRACO",
+   "ROMBOIDES"
+  ],
+  "equipment": [
+   "BARRA_FIXA"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 8.0,
+  "unilateral": false,
+  "steps": [
+   "Segure as alças paralelas com as palmas voltadas uma para a outra.",
+   "Fique pendurado com os braços estendidos.",
+   "Puxe as escápulas para baixo e suba levando o peito em direção às alças.",
+   "Passe o queixo acima das mãos.",
+   "Desça de forma controlada."
+  ],
+  "tips": [
+   "É a pegada mais confortável para quem tem desconforto nos ombros ou punhos.",
+   "Mantenha os cotovelos à frente do corpo durante a subida."
+  ],
+  "mistakes": [
+   "Balançar o corpo.",
+   "Encolher os ombros em direção às orelhas."
+  ],
+  "aliases": [
+   "neutral grip pull-up",
+   "barra neutra",
+   "hammer pull-up"
+  ],
+  "variationOf": "barra-fixa-pronada",
+  "defaultSets": 3,
+  "defaultReps": 6,
+  "defaultSeconds": null,
+  "defaultRestSec": 120
+ },
+ {
+  "id": "barra-fixa-aberta",
+  "name": "Barra fixa pegada aberta",
+  "category": "CALISTENIA",
+  "primary": [
+   "DORSAL"
+  ],
+  "secondary": [
+   "ROMBOIDES",
+   "TRAPEZIO",
+   "BICEPS",
+   "DELTOIDE_POSTERIOR"
+  ],
+  "equipment": [
+   "BARRA_FIXA"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 8.0,
+  "unilateral": false,
+  "steps": [
+   "Segure a barra com as mãos bem afastadas, cerca de 1,5 vez a largura dos ombros.",
+   "Fique pendurado com o corpo firme.",
+   "Deprima as escápulas e puxe levando o peito em direção à barra.",
+   "Suba até o queixo passar da barra.",
+   "Desça controlando até a extensão total."
+  ],
+  "tips": [
+   "Dá ênfase à largura das costas.",
+   "Não exagere na abertura para não sobrecarregar os ombros."
+  ],
+  "mistakes": [
+   "Abrir demais a pegada e reduzir a amplitude.",
+   "Subir com o pescoço esticado."
+  ],
+  "aliases": [
+   "wide grip pull-up",
+   "barra aberta"
+  ],
+  "variationOf": "barra-fixa-pronada",
+  "defaultSets": 3,
+  "defaultReps": 5,
+  "defaultSeconds": null,
+  "defaultRestSec": 120
+ },
+ {
+  "id": "barra-fixa-negativa",
+  "name": "Barra fixa negativa",
+  "category": "CALISTENIA",
+  "primary": [
+   "DORSAL"
+  ],
+  "secondary": [
+   "BICEPS",
+   "BRAQUIAL",
+   "ROMBOIDES",
+   "ANTEBRACO"
+  ],
+  "equipment": [
+   "BARRA_FIXA",
+   "CAIXA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 8.0,
+  "unilateral": false,
+  "steps": [
+   "Suba em uma caixa ou banco até o queixo ficar acima da barra.",
+   "Segure a barra e tire os pés do apoio, mantendo os cotovelos dobrados.",
+   "Desça o mais devagar possível, contando de 3 a 5 segundos.",
+   "Estenda totalmente os braços no final.",
+   "Volte para o apoio e repita."
+  ],
+  "tips": [
+   "É a melhor progressão para conquistar a primeira barra.",
+   "Controle o movimento até o fim, sem desabar na última parte."
+  ],
+  "mistakes": [
+   "Descer rápido demais.",
+   "Pular para a barra em vez de usar um apoio."
+  ],
+  "aliases": [
+   "negative pull-up",
+   "barra excêntrica",
+   "descida na barra"
+  ],
+  "variationOf": "barra-fixa-pronada",
+  "defaultSets": 3,
+  "defaultReps": 5,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "barra-fixa-arqueiro",
+  "name": "Barra fixa arqueiro",
+  "category": "CALISTENIA",
+  "primary": [
+   "DORSAL"
+  ],
+  "secondary": [
+   "BICEPS",
+   "ROMBOIDES",
+   "ANTEBRACO",
+   "DELTOIDE_POSTERIOR"
+  ],
+  "equipment": [
+   "BARRA_FIXA"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 8.0,
+  "unilateral": true,
+  "steps": [
+   "Segure a barra com uma pegada bem aberta.",
+   "Puxe o corpo em direção a uma das mãos, dobrando esse cotovelo.",
+   "Mantenha o outro braço quase estendido, deslizando sobre a barra.",
+   "Suba até o queixo chegar perto da mão do lado que puxa.",
+   "Desça controlando e alterne os lados."
+  ],
+  "tips": [
+   "Progressão para a barra com um braço.",
+   "Mantenha o abdômen firme para não girar o corpo."
+  ],
+  "mistakes": [
+   "Dobrar o braço de apoio e dividir a carga.",
+   "Fazer meia repetição."
+  ],
+  "aliases": [
+   "archer pull-up",
+   "barra arqueira"
+  ],
+  "variationOf": "barra-fixa-pronada",
+  "defaultSets": 3,
+  "defaultReps": 4,
+  "defaultSeconds": null,
+  "defaultRestSec": 150
+ },
+ {
+  "id": "escapula-na-barra",
+  "name": "Retração escapular na barra",
+  "category": "CALISTENIA",
+  "primary": [
+   "TRAPEZIO"
+  ],
+  "secondary": [
+   "DORSAL",
+   "ROMBOIDES",
+   "ANTEBRACO"
+  ],
+  "equipment": [
+   "BARRA_FIXA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS",
+  "met": 3.8,
+  "unilateral": false,
+  "steps": [
+   "Fique pendurado na barra com os braços estendidos e pegada pronada.",
+   "Sem dobrar os cotovelos, puxe as escápulas para baixo e para trás.",
+   "O corpo sobe alguns centímetros.",
+   "Segure 1 segundo no topo.",
+   "Volte devagar à posição pendurada."
+  ],
+  "tips": [
+   "Ensina a iniciar a barra fixa com as costas, não com os braços.",
+   "Ótimo como aquecimento antes da barra."
+  ],
+  "mistakes": [
+   "Dobrar os cotovelos.",
+   "Fazer o movimento rápido, sem controle."
+  ],
+  "aliases": [
+   "scapular pull-up",
+   "scap pull",
+   "escápula na barra"
+  ],
+  "variationOf": "barra-fixa-pronada",
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "suspensao-na-barra",
+  "name": "Suspensão na barra (dead hang)",
+  "category": "CALISTENIA",
+  "primary": [
+   "ANTEBRACO"
+  ],
+  "secondary": [
+   "DORSAL",
+   "TRAPEZIO",
+   "MANGUITO_ROTADOR"
+  ],
+  "equipment": [
+   "BARRA_FIXA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "TEMPO",
+  "met": 3.8,
+  "unilateral": false,
+  "steps": [
+   "Segure a barra com pegada pronada na largura dos ombros.",
+   "Retire os pés do chão e fique pendurado com os braços estendidos.",
+   "Mantenha os ombros ativos, sem afundar completamente.",
+   "Respire de forma tranquila.",
+   "Segure pelo tempo programado e solte com cuidado."
+  ],
+  "tips": [
+   "Melhora a força de pegada e a saúde dos ombros.",
+   "Use magnésio se as mãos escorregarem."
+  ],
+  "mistakes": [
+   "Ficar com os ombros totalmente soltos por muito tempo.",
+   "Prender a respiração."
+  ],
+  "aliases": [
+   "dead hang",
+   "pendurar na barra",
+   "suspensão passiva"
+  ],
+  "variationOf": "barra-fixa-pronada",
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "remada-invertida",
+  "name": "Remada invertida (australiana)",
+  "category": "CALISTENIA",
+  "primary": [
+   "DORSAL"
+  ],
+  "secondary": [
+   "ROMBOIDES",
+   "BICEPS",
+   "DELTOIDE_POSTERIOR",
+   "TRAPEZIO"
+  ],
+  "equipment": [
+   "PESO_CORPORAL",
+   "SMITH"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.8,
+  "unilateral": false,
+  "steps": [
+   "Ajuste a barra do Smith ou do rack na altura da cintura.",
+   "Deite-se embaixo dela e segure com pegada pronada, mãos na largura dos ombros.",
+   "Estenda as pernas e alinhe o corpo dos calcanhares à cabeça.",
+   "Puxe o peito em direção à barra, juntando as escápulas.",
+   "Desça controlando até estender os braços."
+  ],
+  "tips": [
+   "Quanto mais horizontal o corpo, mais difícil.",
+   "Dobre os joelhos para facilitar."
+  ],
+  "mistakes": [
+   "Deixar o quadril cair.",
+   "Puxar com o pescoço projetado à frente."
+  ],
+  "aliases": [
+   "australian pull-up",
+   "inverted row",
+   "barra australiana",
+   "remada na barra baixa"
+  ],
+  "variationOf": "barra-fixa-pronada",
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 75
+ },
+ {
+  "id": "remada-invertida-trx",
+  "name": "Remada no TRX",
+  "category": "CALISTENIA",
+  "primary": [
+   "DORSAL"
+  ],
+  "secondary": [
+   "ROMBOIDES",
+   "BICEPS",
+   "DELTOIDE_POSTERIOR",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "TRX"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.8,
+  "unilateral": false,
+  "steps": [
+   "Segure as alças do TRX com as palmas voltadas uma para a outra.",
+   "Incline o corpo para trás com os braços estendidos e o corpo reto.",
+   "Puxe o peito em direção às mãos, levando os cotovelos para trás.",
+   "Junte as escápulas no topo.",
+   "Volte devagar à posição inicial."
+  ],
+  "tips": [
+   "Aproxime os pés do ponto de fixação para deixar mais difícil.",
+   "Também pode ser feita nas argolas."
+  ],
+  "mistakes": [
+   "Quebrar o quadril durante a puxada.",
+   "Encolher os ombros."
+  ],
+  "aliases": [
+   "TRX row",
+   "remada na fita",
+   "remada suspensa"
+  ],
+  "variationOf": "remada-invertida",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "muscle-up-na-barra",
+  "name": "Muscle-up na barra",
+  "category": "CALISTENIA",
+  "primary": [
+   "DORSAL"
+  ],
+  "secondary": [
+   "TRICEPS",
+   "PEITORAL",
+   "BICEPS",
+   "DELTOIDE_ANTERIOR",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "BARRA_FIXA"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 8.0,
+  "unilateral": false,
+  "steps": [
+   "Segure a barra com pegada pronada, um pouco mais fechada que a da barra fixa.",
+   "Faça um leve balanço e puxe de forma explosiva, levando a barra em direção ao quadril.",
+   "No ponto mais alto, incline o tronco à frente sobre a barra.",
+   "Passe os cotovelos por cima da barra.",
+   "Empurre até estender os braços e desça de forma controlada."
+  ],
+  "tips": [
+   "Requer pelo menos 8 a 10 barras fixas sólidas e uma boa paralela.",
+   "Treine a puxada explosiva até a altura do peito antes."
+  ],
+  "mistakes": [
+   "Passar um braço de cada vez (chicken wing).",
+   "Puxar a barra para o queixo em vez de para o quadril."
+  ],
+  "aliases": [
+   "muscle up",
+   "muscle-up",
+   "subida na barra"
+  ],
+  "variationOf": "barra-fixa-pronada",
+  "defaultSets": 3,
+  "defaultReps": 3,
+  "defaultSeconds": null,
+  "defaultRestSec": 180
+ },
+ {
+  "id": "muscle-up-nas-argolas",
+  "name": "Muscle-up nas argolas",
+  "category": "CALISTENIA",
+  "primary": [
+   "DORSAL"
+  ],
+  "secondary": [
+   "TRICEPS",
+   "PEITORAL",
+   "BICEPS",
+   "ANTEBRACO",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "ARGOLAS"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 8.0,
+  "unilateral": false,
+  "steps": [
+   "Segure as argolas com pegada falsa (punho por cima da argola).",
+   "Puxe de forma controlada levando as argolas em direção às costelas.",
+   "Mantenha as argolas junto ao corpo e incline o tronco à frente na transição.",
+   "Passe para o fundo da paralela nas argolas.",
+   "Empurre até estender os braços e desça controlando."
+  ],
+  "tips": [
+   "Treine a pegada falsa pendurado antes de tentar o movimento.",
+   "As argolas permitem uma transição mais natural que a barra."
+  ],
+  "mistakes": [
+   "Deixar as argolas se afastarem do corpo.",
+   "Perder a pegada falsa no meio da puxada."
+  ],
+  "aliases": [
+   "ring muscle up",
+   "muscle-up nas argolas"
+  ],
+  "variationOf": "muscle-up-na-barra",
+  "defaultSets": 3,
+  "defaultReps": 3,
+  "defaultSeconds": null,
+  "defaultRestSec": 180
+ },
+ {
+  "id": "skin-the-cat",
+  "name": "Skin the cat",
+  "category": "CALISTENIA",
+  "primary": [
+   "DORSAL"
+  ],
+  "secondary": [
+   "ABDOMEN",
+   "DELTOIDE_ANTERIOR",
+   "PEITORAL",
+   "BICEPS"
+  ],
+  "equipment": [
+   "ARGOLAS",
+   "BARRA_FIXA"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.8,
+  "unilateral": false,
+  "steps": [
+   "Pendure-se nas argolas ou na barra com os braços estendidos.",
+   "Eleve os joelhos e o quadril, passando as pernas entre os braços.",
+   "Continue girando até ficar de cabeça para baixo e depois com as pernas apontando para o chão atrás de você.",
+   "Desça só até onde os ombros permitem, sem dor.",
+   "Volte pelo mesmo caminho de forma controlada."
+  ],
+  "tips": [
+   "Excelente para a mobilidade dos ombros e como preparação para o back lever.",
+   "Comece com amplitude pequena."
+  ],
+  "mistakes": [
+   "Forçar a extensão dos ombros além do confortável.",
+   "Fazer o movimento com impulso."
+  ],
+  "aliases": [
+   "skin the cat",
+   "pele do gato",
+   "rotação nas argolas"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 5,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "paralelas-mergulho",
+  "name": "Mergulho nas paralelas",
+  "category": "CALISTENIA",
+  "primary": [
+   "TRICEPS"
+  ],
+  "secondary": [
+   "PEITORAL",
+   "DELTOIDE_ANTERIOR",
+   "PEITORAL_SUPERIOR"
+  ],
+  "equipment": [
+   "PARALELAS"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 8.0,
+  "unilateral": false,
+  "steps": [
+   "Segure as paralelas e suba até ficar com os braços estendidos e o corpo suspenso.",
+   "Incline levemente o tronco à frente e cruze os pés.",
+   "Desça dobrando os cotovelos até os ombros ficarem um pouco abaixo deles.",
+   "Mantenha os ombros longe das orelhas.",
+   "Empurre até estender os braços."
+  ],
+  "tips": [
+   "Tronco mais inclinado trabalha mais peito; mais vertical, mais tríceps.",
+   "Use o gravitron se ainda não consegue o peso todo."
+  ],
+  "mistakes": [
+   "Descer além do que o ombro aguenta.",
+   "Encolher os ombros no fundo do movimento."
+  ],
+  "aliases": [
+   "dips",
+   "paralela",
+   "mergulho",
+   "fundos nas paralelas"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 8,
+  "defaultSeconds": null,
+  "defaultRestSec": 120
+ },
+ {
+  "id": "paralelas-negativa",
+  "name": "Mergulho negativo nas paralelas",
+  "category": "CALISTENIA",
+  "primary": [
+   "TRICEPS"
+  ],
+  "secondary": [
+   "PEITORAL",
+   "DELTOIDE_ANTERIOR"
+  ],
+  "equipment": [
+   "PARALELAS",
+   "CAIXA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 8.0,
+  "unilateral": false,
+  "steps": [
+   "Use uma caixa para subir à posição de braços estendidos nas paralelas.",
+   "Incline levemente o tronco à frente.",
+   "Desça o mais devagar possível, em 3 a 5 segundos.",
+   "Pare quando os ombros ficarem um pouco abaixo dos cotovelos.",
+   "Apoie os pés e volte para o topo com ajuda da caixa."
+  ],
+  "tips": [
+   "Constrói força para os primeiros mergulhos completos.",
+   "Mantenha o controle até o fim da descida."
+  ],
+  "mistakes": [
+   "Despencar na parte final.",
+   "Afundar os ombros."
+  ],
+  "aliases": [
+   "negative dips",
+   "paralela excêntrica",
+   "mergulho negativo"
+  ],
+  "variationOf": "paralelas-mergulho",
+  "defaultSets": 3,
+  "defaultReps": 5,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "suporte-nas-paralelas",
+  "name": "Sustentação nas paralelas",
+  "category": "CALISTENIA",
+  "primary": [
+   "TRICEPS"
+  ],
+  "secondary": [
+   "DELTOIDE_ANTERIOR",
+   "PEITORAL",
+   "TRAPEZIO",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "PARALELAS"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "TEMPO",
+  "met": 3.8,
+  "unilateral": false,
+  "steps": [
+   "Segure as paralelas e suba até estender os braços.",
+   "Empurre os ombros para baixo, afastando-os das orelhas.",
+   "Mantenha o corpo firme, pernas juntas.",
+   "Respire de forma controlada.",
+   "Segure pelo tempo programado."
+  ],
+  "tips": [
+   "Base para mergulhos, L-sit e muscle-up.",
+   "Pense em ficar alto, com o pescoço longo."
+  ],
+  "mistakes": [
+   "Deixar os ombros subirem.",
+   "Dobrar os cotovelos."
+  ],
+  "aliases": [
+   "support hold",
+   "sustentação nas paralelas",
+   "apoio nas paralelas"
+  ],
+  "variationOf": "paralelas-mergulho",
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "mergulho-no-banco",
+  "name": "Mergulho no banco",
+  "category": "CALISTENIA",
+  "primary": [
+   "TRICEPS"
+  ],
+  "secondary": [
+   "DELTOIDE_ANTERIOR",
+   "PEITORAL"
+  ],
+  "equipment": [
+   "PESO_CORPORAL",
+   "BANCO_RETO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.8,
+  "unilateral": false,
+  "steps": [
+   "Sente-se na borda de um banco e apoie as mãos ao lado do quadril, dedos para a frente.",
+   "Deslize o quadril para fora do banco, com as pernas estendidas ou os joelhos dobrados.",
+   "Desça dobrando os cotovelos para trás até cerca de 90°.",
+   "Mantenha as costas próximas ao banco.",
+   "Empurre até estender os braços."
+  ],
+  "tips": [
+   "Com os joelhos dobrados fica mais fácil; com os pés em outro banco, mais difícil.",
+   "Não desça demais para proteger os ombros."
+  ],
+  "mistakes": [
+   "Abrir os cotovelos para os lados.",
+   "Descer muito abaixo de 90° e forçar a frente do ombro."
+  ],
+  "aliases": [
+   "bench dips",
+   "tríceps banco",
+   "mergulho entre bancos"
+  ],
+  "variationOf": "paralelas-mergulho",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "mergulho-nas-argolas",
+  "name": "Mergulho nas argolas",
+  "category": "CALISTENIA",
+  "primary": [
+   "TRICEPS"
+  ],
+  "secondary": [
+   "PEITORAL",
+   "DELTOIDE_ANTERIOR",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "ARGOLAS"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 8.0,
+  "unilateral": false,
+  "steps": [
+   "Suba nas argolas e estabilize com os braços estendidos, argolas junto ao corpo.",
+   "Gire levemente as palmas para fora no topo.",
+   "Desça dobrando os cotovelos e mantendo as argolas perto do tronco.",
+   "Pare quando os ombros passarem um pouco dos cotovelos.",
+   "Empurre até a extensão completa."
+  ],
+  "tips": [
+   "Domine a sustentação nas argolas antes.",
+   "Muito mais exigente que nas paralelas pela instabilidade."
+  ],
+  "mistakes": [
+   "Deixar as argolas abrirem.",
+   "Perder o controle no fundo."
+  ],
+  "aliases": [
+   "ring dips",
+   "paralela nas argolas"
+  ],
+  "variationOf": "paralelas-mergulho",
+  "defaultSets": 3,
+  "defaultReps": 6,
+  "defaultSeconds": null,
+  "defaultRestSec": 120
+ },
+ {
+  "id": "agachamento-livre-peso-corporal",
+  "name": "Agachamento livre (peso corporal)",
+  "category": "CALISTENIA",
+  "primary": [
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO",
+   "ADUTORES",
+   "POSTERIORES",
+   "PANTURRILHA"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.8,
+  "unilateral": false,
+  "steps": [
+   "Fique em pé com os pés na largura dos ombros, pontas levemente para fora.",
+   "Leve os braços à frente para equilibrar.",
+   "Desça empurrando o quadril para trás e dobrando os joelhos.",
+   "Vá até as coxas passarem da linha paralela ao chão, se a mobilidade permitir.",
+   "Empurre o chão e volte a ficar em pé."
+  ],
+  "tips": [
+   "Mantenha o peso distribuído no pé inteiro.",
+   "Os joelhos acompanham a direção das pontas dos pés."
+  ],
+  "mistakes": [
+   "Deixar os joelhos caírem para dentro.",
+   "Tirar os calcanhares do chão.",
+   "Arredondar a lombar no fundo."
+  ],
+  "aliases": [
+   "air squat",
+   "agachamento sem peso",
+   "bodyweight squat"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "agachamento-sumo-peso-corporal",
+  "name": "Agachamento sumô sem carga",
+  "category": "CALISTENIA",
+  "primary": [
+   "ADUTORES"
+  ],
+  "secondary": [
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.8,
+  "unilateral": false,
+  "steps": [
+   "Afaste bem os pés, além da largura dos ombros, com as pontas viradas para fora.",
+   "Mantenha o tronco ereto e as mãos à frente do peito.",
+   "Desça dobrando os joelhos na direção das pontas dos pés.",
+   "Vá até as coxas ficarem paralelas ao chão.",
+   "Suba contraindo glúteos e parte interna das coxas."
+  ],
+  "tips": [
+   "Bom para trabalhar a parte interna das coxas.",
+   "Mantenha o peito aberto durante todo o movimento."
+  ],
+  "mistakes": [
+   "Joelhos fechando para dentro.",
+   "Inclinar o tronco à frente demais."
+  ],
+  "aliases": [
+   "sumo squat",
+   "agachamento sumô",
+   "plié"
+  ],
+  "variationOf": "agachamento-livre-peso-corporal",
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "agachamento-pistol",
+  "name": "Agachamento pistol",
+  "category": "CALISTENIA",
+  "primary": [
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO",
+   "ADUTORES",
+   "ABDOMEN",
+   "FLEXORES_QUADRIL"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.8,
+  "unilateral": true,
+  "steps": [
+   "Fique apoiado em uma perna, com a outra estendida à frente.",
+   "Leve os braços à frente para contrabalançar.",
+   "Desça devagar sobre a perna de apoio até o quadril ficar abaixo do joelho.",
+   "Mantenha a perna livre elevada, sem tocar o chão.",
+   "Suba empurrando o chão com o pé inteiro; conte as repetições por lado."
+  ],
+  "tips": [
+   "Segure um peso leve à frente para ajudar no equilíbrio.",
+   "Trabalhe a mobilidade de tornozelo."
+  ],
+  "mistakes": [
+   "Tirar o calcanhar do chão.",
+   "Joelho caindo para dentro.",
+   "Despencar no fundo e subir com impulso."
+  ],
+  "aliases": [
+   "pistol squat",
+   "agachamento unilateral",
+   "agachamento pistola"
+  ],
+  "variationOf": "agachamento-livre-peso-corporal",
+  "defaultSets": 3,
+  "defaultReps": 5,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "pistol-no-banco",
+  "name": "Pistol até o banco",
+  "category": "CALISTENIA",
+  "primary": [
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO",
+   "ADUTORES",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "PESO_CORPORAL",
+   "BANCO_RETO"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.8,
+  "unilateral": true,
+  "steps": [
+   "Fique de costas para um banco, apoiado em uma perna.",
+   "Estenda a outra perna à frente.",
+   "Desça de forma controlada até sentar levemente no banco.",
+   "Sem relaxar, empurre o chão e suba.",
+   "Complete as repetições e troque de perna."
+  ],
+  "tips": [
+   "Diminua a altura do apoio aos poucos até chegar ao pistol completo.",
+   "Controle principalmente a descida."
+  ],
+  "mistakes": [
+   "Despencar no banco.",
+   "Usar balanço do tronco para subir."
+  ],
+  "aliases": [
+   "box pistol",
+   "pistol no caixote",
+   "agachamento unilateral no banco"
+  ],
+  "variationOf": "agachamento-pistol",
+  "defaultSets": 3,
+  "defaultReps": 6,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "agachamento-shrimp",
+  "name": "Agachamento shrimp",
+  "category": "CALISTENIA",
+  "primary": [
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO",
+   "POSTERIORES",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.8,
+  "unilateral": true,
+  "steps": [
+   "Fique em pé sobre uma perna e segure o pé da outra atrás do corpo, joelho dobrado.",
+   "Leve o braço livre à frente para equilibrar.",
+   "Desça dobrando a perna de apoio até o joelho de trás tocar levemente o chão.",
+   "Mantenha o tronco levemente inclinado à frente.",
+   "Suba empurrando o chão; conte as repetições por lado."
+  ],
+  "tips": [
+   "Use uma almofada sob o joelho de trás.",
+   "Se for difícil, não segure o pé, apenas mantenha a perna dobrada atrás."
+  ],
+  "mistakes": [
+   "Bater o joelho no chão.",
+   "Deixar o joelho da frente cair para dentro."
+  ],
+  "aliases": [
+   "shrimp squat",
+   "agachamento camarão"
+  ],
+  "variationOf": "agachamento-pistol",
+  "defaultSets": 3,
+  "defaultReps": 5,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "agachamento-cossaco",
+  "name": "Agachamento cossaco",
+  "category": "CALISTENIA",
+  "primary": [
+   "ADUTORES"
+  ],
+  "secondary": [
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO",
+   "POSTERIORES"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.8,
+  "unilateral": true,
+  "steps": [
+   "Afaste bem os pés, cerca de duas vezes a largura dos ombros.",
+   "Transfira o peso para uma perna e agache sobre ela.",
+   "Mantenha a outra perna estendida, com a ponta do pé para cima.",
+   "Desça até onde conseguir manter o calcanhar de apoio no chão.",
+   "Volte ao centro e alterne os lados."
+  ],
+  "tips": [
+   "Também melhora a mobilidade de quadril e adutores.",
+   "Segure uma anilha à frente para contrabalançar."
+  ],
+  "mistakes": [
+   "Tirar o calcanhar da perna de apoio do chão.",
+   "Arredondar as costas."
+  ],
+  "aliases": [
+   "cossack squat",
+   "agachamento lateral profundo"
+  ],
+  "variationOf": "agachamento-livre-peso-corporal",
+  "defaultSets": 3,
+  "defaultReps": 8,
+  "defaultSeconds": null,
+  "defaultRestSec": 75
+ },
+ {
+  "id": "agachamento-sissy",
+  "name": "Agachamento sissy",
+  "category": "CALISTENIA",
+  "primary": [
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "ABDOMEN",
+   "FLEXORES_QUADRIL"
+  ],
+  "equipment": [
+   "PESO_CORPORAL",
+   "ESPALDAR"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS",
+  "met": 3.8,
+  "unilateral": false,
+  "steps": [
+   "Fique em pé e segure um apoio firme, como o espaldar, com uma mão.",
+   "Fique na ponta dos pés.",
+   "Incline o corpo para trás enquanto dobra os joelhos, levando-os à frente.",
+   "Mantenha quadril e tronco alinhados, sem dobrar o quadril.",
+   "Desça até onde conseguir e volte usando o quadríceps."
+  ],
+  "tips": [
+   "Isola o quadríceps de forma intensa.",
+   "Comece com amplitude curta."
+  ],
+  "mistakes": [
+   "Dobrar o quadril e transformar em agachamento comum.",
+   "Descer rápido demais e forçar os joelhos."
+  ],
+  "aliases": [
+   "sissy squat",
+   "agachamento sissi"
+  ],
+  "variationOf": "agachamento-livre-peso-corporal",
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 75
+ },
+ {
+  "id": "agachamento-bulgaro-peso-corporal",
+  "name": "Agachamento búlgaro sem carga",
+  "category": "CALISTENIA",
+  "primary": [
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO",
+   "ADUTORES",
+   "POSTERIORES"
+  ],
+  "equipment": [
+   "PESO_CORPORAL",
+   "BANCO_RETO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.8,
+  "unilateral": true,
+  "steps": [
+   "Fique de costas para um banco e apoie o peito do pé de trás sobre ele.",
+   "Afaste o pé da frente o suficiente para descer com conforto.",
+   "Desça o joelho de trás em direção ao chão, mantendo o tronco firme.",
+   "Pare com a coxa da frente perto da paralela.",
+   "Suba empurrando com o pé da frente; conte por lado."
+  ],
+  "tips": [
+   "Inclinar o tronco à frente aumenta o trabalho do glúteo.",
+   "Mantenha o joelho da frente alinhado ao pé."
+  ],
+  "mistakes": [
+   "Colocar o pé da frente muito perto do banco.",
+   "Apoiar muito peso na perna de trás."
+  ],
+  "aliases": [
+   "bulgarian split squat",
+   "búlgaro",
+   "agachamento afundo no banco"
+  ],
+  "variationOf": "agachamento-livre-peso-corporal",
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 75
+ },
+ {
+  "id": "afundo-peso-corporal",
+  "name": "Afundo sem carga",
+  "category": "CALISTENIA",
+  "primary": [
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO",
+   "ADUTORES",
+   "POSTERIORES"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.8,
+  "unilateral": true,
+  "steps": [
+   "Fique em pé e dê um passo largo à frente.",
+   "Desça o joelho de trás em direção ao chão.",
+   "Forme cerca de 90° nos dois joelhos.",
+   "Mantenha o tronco ereto e o joelho da frente sobre o pé.",
+   "Suba e repita; conte as repetições por perna."
+  ],
+  "tips": [
+   "Olhe para a frente para manter o equilíbrio.",
+   "Distribua o peso no meio do pé da frente."
+  ],
+  "mistakes": [
+   "Bater o joelho de trás no chão.",
+   "Dar um passo curto demais e projetar o joelho muito à frente."
+  ],
+  "aliases": [
+   "lunge",
+   "avanço",
+   "afundo estático",
+   "passada"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "afundo-reverso-peso-corporal",
+  "name": "Afundo reverso sem carga",
+  "category": "CALISTENIA",
+  "primary": [
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "QUADRICEPS",
+   "POSTERIORES",
+   "ADUTORES"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.8,
+  "unilateral": true,
+  "steps": [
+   "Fique em pé com os pés na largura do quadril.",
+   "Dê um passo largo para trás.",
+   "Desça até os dois joelhos formarem cerca de 90°.",
+   "Empurre com o calcanhar da frente para voltar.",
+   "Alterne as pernas ou complete um lado de cada vez."
+  ],
+  "tips": [
+   "É mais confortável para os joelhos que o afundo à frente.",
+   "Mantenha o abdômen contraído."
+  ],
+  "mistakes": [
+   "Inclinar o tronco para os lados.",
+   "Perder o equilíbrio por pisar na mesma linha."
+  ],
+  "aliases": [
+   "reverse lunge",
+   "afundo para trás",
+   "recuo"
+  ],
+  "variationOf": "afundo-peso-corporal",
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "afundo-lateral-peso-corporal",
+  "name": "Afundo lateral sem carga",
+  "category": "CALISTENIA",
+  "primary": [
+   "ADUTORES"
+  ],
+  "secondary": [
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO",
+   "GLUTEO_MEDIO"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.8,
+  "unilateral": true,
+  "steps": [
+   "Fique em pé com os pés juntos.",
+   "Dê um passo largo para o lado.",
+   "Dobre o joelho da perna que deu o passo, levando o quadril para trás.",
+   "Mantenha a outra perna estendida e os dois pés apontando para a frente.",
+   "Empurre o chão para voltar ao centro."
+  ],
+  "tips": [
+   "Ótimo para quadril e parte interna das coxas.",
+   "Mantenha o peito aberto."
+  ],
+  "mistakes": [
+   "Tirar o calcanhar do chão.",
+   "Arredondar as costas."
+  ],
+  "aliases": [
+   "side lunge",
+   "lateral lunge",
+   "avanço lateral"
+  ],
+  "variationOf": "afundo-peso-corporal",
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "avanco-caminhando-peso-corporal",
+  "name": "Avanço caminhando sem carga",
+  "category": "CALISTENIA",
+  "primary": [
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO",
+   "POSTERIORES",
+   "ADUTORES",
+   "PANTURRILHA"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.8,
+  "unilateral": true,
+  "steps": [
+   "Fique em pé com espaço livre à frente.",
+   "Dê um passo largo e desça o joelho de trás perto do chão.",
+   "Empurre com a perna da frente e traga a de trás direto para o próximo passo.",
+   "Continue avançando, alternando as pernas.",
+   "Conte as repetições por perna."
+  ],
+  "tips": [
+   "Mantenha o tronco ereto e o olhar à frente.",
+   "Controle cada passo antes do próximo."
+  ],
+  "mistakes": [
+   "Passos curtos com joelho muito à frente.",
+   "Deixar o tronco cair à frente."
+  ],
+  "aliases": [
+   "walking lunge",
+   "passada caminhando",
+   "avanço andando"
+  ],
+  "variationOf": "afundo-peso-corporal",
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "flexao-nordica",
+  "name": "Flexão nórdica",
+  "category": "CALISTENIA",
+  "primary": [
+   "POSTERIORES"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO",
+   "PANTURRILHA"
+  ],
+  "equipment": [
+   "PESO_CORPORAL",
+   "ESPALDAR",
+   "COLCHONETE"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS",
+  "met": 3.8,
+  "unilateral": false,
+  "steps": [
+   "Ajoelhe-se no colchonete e prenda os calcanhares sob o espaldar ou peça ajuda.",
+   "Mantenha o corpo reto dos joelhos à cabeça e o quadril estendido.",
+   "Incline-se à frente o mais devagar possível, resistindo com os posteriores.",
+   "Quando não aguentar, apoie-se com as mãos.",
+   "Empurre o chão para ajudar a voltar e use os posteriores para subir."
+  ],
+  "tips": [
+   "Excelente para prevenir lesões nos posteriores da coxa.",
+   "Use um elástico preso atrás para ajudar no começo."
+  ],
+  "mistakes": [
+   "Dobrar o quadril em vez de manter o corpo reto.",
+   "Cair rápido sem resistir."
+  ],
+  "aliases": [
+   "nordic curl",
+   "nordic hamstring",
+   "nórdico"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 5,
+  "defaultSeconds": null,
+  "defaultRestSec": 120
+ },
+ {
+  "id": "panturrilha-unilateral-degrau",
+  "name": "Elevação de panturrilha unilateral no degrau",
+  "category": "CALISTENIA",
+  "primary": [
+   "PANTURRILHA"
+  ],
+  "secondary": [
+   "TIBIAL"
+  ],
+  "equipment": [
+   "PESO_CORPORAL",
+   "CAIXA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS",
+  "met": 3.8,
+  "unilateral": true,
+  "steps": [
+   "Apoie a ponta de um pé na borda de um degrau ou step.",
+   "Segure em algo para equilibrar e deixe o calcanhar descer abaixo do degrau.",
+   "Suba na ponta do pé o máximo possível.",
+   "Segure 1 segundo no topo.",
+   "Desça devagar e complete as repetições antes de trocar."
+  ],
+  "tips": [
+   "Amplitude completa vale mais do que repetições rápidas.",
+   "Mantenha o joelho estendido, mas não travado."
+  ],
+  "mistakes": [
+   "Quicar no fundo.",
+   "Fazer só meia amplitude."
+  ],
+  "aliases": [
+   "single leg calf raise",
+   "panturrilha unilateral",
+   "gêmeos no degrau"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "l-sit",
+  "name": "L-sit no solo / paralettes",
+  "category": "CALISTENIA",
+  "primary": [
+   "ABDOMEN"
+  ],
+  "secondary": [
+   "FLEXORES_QUADRIL",
+   "TRICEPS",
+   "QUADRICEPS",
+   "DELTOIDE_ANTERIOR"
+  ],
+  "equipment": [
+   "PESO_CORPORAL",
+   "PARALETTES"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 3.8,
+  "unilateral": false,
+  "steps": [
+   "Sente-se entre as paralettes e segure-as ao lado do quadril.",
+   "Empurre para baixo, estendendo os braços e afastando os ombros das orelhas.",
+   "Tire o quadril do chão.",
+   "Eleve as pernas estendidas e unidas até ficarem paralelas ao chão.",
+   "Segure pelo tempo programado."
+  ],
+  "tips": [
+   "Comece com os joelhos dobrados (tuck L-sit).",
+   "Aponte os pés e contraia as coxas."
+  ],
+  "mistakes": [
+   "Encolher os ombros.",
+   "Dobrar os joelhos sem perceber."
+  ],
+  "aliases": [
+   "l-sit",
+   "L sit",
+   "esquadro",
+   "L sentado"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 15,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "tuck-l-sit",
+  "name": "Tuck L-sit",
+  "category": "CALISTENIA",
+  "primary": [
+   "ABDOMEN"
+  ],
+  "secondary": [
+   "FLEXORES_QUADRIL",
+   "TRICEPS"
+  ],
+  "equipment": [
+   "PESO_CORPORAL",
+   "PARALETTES"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 3.8,
+  "unilateral": false,
+  "steps": [
+   "Sente-se entre as paralettes, nas paralelas ou entre dois bancos.",
+   "Estenda os braços e afaste os ombros das orelhas.",
+   "Tire o quadril do chão.",
+   "Leve os joelhos dobrados em direção ao peito.",
+   "Segure pelo tempo programado."
+  ],
+  "tips": [
+   "Progressão inicial para o L-sit.",
+   "Estenda uma perna de cada vez quando ficar fácil."
+  ],
+  "mistakes": [
+   "Encostar os pés no chão.",
+   "Dobrar os cotovelos."
+  ],
+  "aliases": [
+   "tuck l-sit",
+   "L-sit grupado"
+  ],
+  "variationOf": "l-sit",
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 20,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "l-sit-nas-paralelas",
+  "name": "L-sit nas paralelas",
+  "category": "CALISTENIA",
+  "primary": [
+   "ABDOMEN"
+  ],
+  "secondary": [
+   "FLEXORES_QUADRIL",
+   "TRICEPS",
+   "QUADRICEPS"
+  ],
+  "equipment": [
+   "PARALELAS"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 3.8,
+  "unilateral": false,
+  "steps": [
+   "Suba nas paralelas com os braços estendidos.",
+   "Deprima os ombros, ficando alto.",
+   "Eleve as pernas estendidas e unidas à frente.",
+   "Mantenha as pernas paralelas ao chão.",
+   "Segure pelo tempo programado."
+  ],
+  "tips": [
+   "Nas paralelas não há o chão como limite, permitindo trabalhar com mais liberdade.",
+   "Contraia o quadríceps para manter os joelhos estendidos."
+  ],
+  "mistakes": [
+   "Inclinar muito o tronco para trás.",
+   "Deixar as pernas caírem abaixo da linha do quadril."
+  ],
+  "aliases": [
+   "L-sit dips bar",
+   "L-sit em paralelas"
+  ],
+  "variationOf": "l-sit",
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 15,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "parada-do-sapo",
+  "name": "Parada do sapo (frog stand)",
+  "category": "CALISTENIA",
+  "primary": [
+   "DELTOIDE_ANTERIOR"
+  ],
+  "secondary": [
+   "TRICEPS",
+   "ABDOMEN",
+   "ANTEBRACO"
+  ],
+  "equipment": [
+   "PESO_CORPORAL",
+   "COLCHONETE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 3.8,
+  "unilateral": false,
+  "steps": [
+   "Agache e apoie as mãos no chão na largura dos ombros, dedos afastados.",
+   "Dobre levemente os cotovelos e apoie os joelhos na parte de trás deles.",
+   "Incline o corpo à frente, transferindo o peso para as mãos.",
+   "Tire os pés do chão e equilibre-se.",
+   "Segure pelo tempo programado."
+  ],
+  "tips": [
+   "Primeiro passo para o equilíbrio sobre as mãos.",
+   "Olhe levemente à frente, não entre as mãos."
+  ],
+  "mistakes": [
+   "Inclinar à frente sem controle e cair.",
+   "Deixar todo o peso nos punhos sem usar os dedos."
+  ],
+  "aliases": [
+   "frog stand",
+   "crow",
+   "corvo",
+   "bakasana"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 20,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "planche-lean",
+  "name": "Inclinação de planche (planche lean)",
+  "category": "CALISTENIA",
+  "primary": [
+   "DELTOIDE_ANTERIOR"
+  ],
+  "secondary": [
+   "PEITORAL",
+   "BICEPS",
+   "SERRATIL",
+   "ABDOMEN",
+   "ANTEBRACO"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 3.8,
+  "unilateral": false,
+  "steps": [
+   "Comece na posição de flexão com os braços estendidos.",
+   "Gire os dedos para fora ou para trás.",
+   "Incline o corpo à frente até os ombros passarem das mãos.",
+   "Mantenha os cotovelos travados e as escápulas protraídas.",
+   "Segure pelo tempo programado."
+  ],
+  "tips": [
+   "Base da planche: avance a inclinação aos poucos.",
+   "Aqueça bem os punhos."
+  ],
+  "mistakes": [
+   "Dobrar os cotovelos.",
+   "Afundar entre as escápulas."
+  ],
+  "aliases": [
+   "planche lean",
+   "inclinação planche"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 20,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "tuck-planche",
+  "name": "Tuck planche",
+  "category": "CALISTENIA",
+  "primary": [
+   "DELTOIDE_ANTERIOR"
+  ],
+  "secondary": [
+   "PEITORAL",
+   "TRICEPS",
+   "SERRATIL",
+   "ABDOMEN",
+   "BICEPS"
+  ],
+  "equipment": [
+   "PESO_CORPORAL",
+   "PARALETTES"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 3.8,
+  "unilateral": false,
+  "steps": [
+   "Apoie as mãos no chão ou nas paralettes, na largura dos ombros.",
+   "Recolha os joelhos junto ao peito.",
+   "Incline o corpo à frente até tirar os pés do chão.",
+   "Mantenha os braços estendidos, as escápulas afastadas e as costas arredondadas.",
+   "Segure pelo tempo programado."
+  ],
+  "tips": [
+   "Paralettes facilitam o trabalho do punho.",
+   "Treine em séries curtas de alta qualidade."
+  ],
+  "mistakes": [
+   "Dobrar os cotovelos para equilibrar.",
+   "Deixar o quadril cair abaixo da linha dos ombros."
+  ],
+  "aliases": [
+   "tuck planche",
+   "planche grupada"
+  ],
+  "variationOf": "planche-lean",
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 10,
+  "defaultRestSec": 120
+ },
+ {
+  "id": "straddle-planche",
+  "name": "Straddle planche",
+  "category": "CALISTENIA",
+  "primary": [
+   "DELTOIDE_ANTERIOR"
+  ],
+  "secondary": [
+   "PEITORAL",
+   "TRICEPS",
+   "SERRATIL",
+   "ABDOMEN",
+   "LOMBAR",
+   "GLUTEO_MAXIMO"
+  ],
+  "equipment": [
+   "PESO_CORPORAL",
+   "PARALETTES"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 3.8,
+  "unilateral": false,
+  "steps": [
+   "Apoie as mãos no chão ou nas paralettes.",
+   "Incline bastante o corpo à frente com os braços estendidos.",
+   "Tire os pés do chão e estenda as pernas abertas para os lados.",
+   "Mantenha o corpo paralelo ao chão.",
+   "Segure pelo tempo programado."
+  ],
+  "tips": [
+   "Passe antes pela tuck planche e pela advanced tuck.",
+   "Contraia glúteos e pernas para manter a linha."
+  ],
+  "mistakes": [
+   "Arquear demais a lombar.",
+   "Dobrar os cotovelos."
+  ],
+  "aliases": [
+   "straddle planche",
+   "planche aberta"
+  ],
+  "variationOf": "tuck-planche",
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 8,
+  "defaultRestSec": 150
+ },
+ {
+  "id": "tuck-front-lever",
+  "name": "Tuck front lever",
+  "category": "CALISTENIA",
+  "primary": [
+   "DORSAL"
+  ],
+  "secondary": [
+   "ABDOMEN",
+   "ROMBOIDES",
+   "DELTOIDE_POSTERIOR",
+   "TRAPEZIO"
+  ],
+  "equipment": [
+   "BARRA_FIXA"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 3.8,
+  "unilateral": false,
+  "steps": [
+   "Pendure-se na barra com pegada pronada na largura dos ombros.",
+   "Puxe as escápulas para baixo e mantenha os braços estendidos.",
+   "Recolha os joelhos junto ao peito.",
+   "Eleve o quadril até o tronco ficar paralelo ao chão.",
+   "Segure pelo tempo programado."
+  ],
+  "tips": [
+   "Primeira progressão do front lever.",
+   "Pense em empurrar a barra em direção ao quadril."
+  ],
+  "mistakes": [
+   "Dobrar os cotovelos.",
+   "Deixar o quadril abaixo da linha dos ombros."
+  ],
+  "aliases": [
+   "tuck front lever",
+   "front lever grupado"
+  ],
+  "variationOf": "front-lever",
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 15,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "front-lever-avancado-tuck",
+  "name": "Front lever advanced tuck",
+  "category": "CALISTENIA",
+  "primary": [
+   "DORSAL"
+  ],
+  "secondary": [
+   "ABDOMEN",
+   "ROMBOIDES",
+   "DELTOIDE_POSTERIOR",
+   "LOMBAR"
+  ],
+  "equipment": [
+   "BARRA_FIXA"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 3.8,
+  "unilateral": false,
+  "steps": [
+   "Pendure-se na barra com os braços estendidos.",
+   "Puxe o corpo até a posição horizontal com os joelhos dobrados.",
+   "Afaste os joelhos do peito, deixando as costas retas.",
+   "Mantenha o quadril alinhado aos ombros.",
+   "Segure pelo tempo programado."
+  ],
+  "tips": [
+   "A diferença para o tuck é a coluna reta.",
+   "Faça séries curtas e com boa forma."
+  ],
+  "mistakes": [
+   "Arredondar as costas para facilitar.",
+   "Dobrar os braços."
+  ],
+  "aliases": [
+   "advanced tuck front lever",
+   "front lever avançado grupado"
+  ],
+  "variationOf": "front-lever",
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 10,
+  "defaultRestSec": 120
+ },
+ {
+  "id": "front-lever-straddle",
+  "name": "Front lever straddle",
+  "category": "CALISTENIA",
+  "primary": [
+   "DORSAL"
+  ],
+  "secondary": [
+   "ABDOMEN",
+   "ROMBOIDES",
+   "LOMBAR",
+   "GLUTEO_MAXIMO"
+  ],
+  "equipment": [
+   "BARRA_FIXA"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 3.8,
+  "unilateral": false,
+  "steps": [
+   "Pendure-se na barra com os braços estendidos.",
+   "Eleve o corpo até ficar horizontal.",
+   "Estenda as pernas afastadas para os lados.",
+   "Mantenha o corpo em linha reta dos ombros aos pés.",
+   "Segure pelo tempo programado."
+  ],
+  "tips": [
+   "Afastar as pernas encurta a alavanca em relação ao front lever completo.",
+   "Contraia glúteos e abdômen juntos."
+  ],
+  "mistakes": [
+   "Deixar o quadril cair.",
+   "Dobrar os joelhos."
+  ],
+  "aliases": [
+   "straddle front lever",
+   "front lever aberto"
+  ],
+  "variationOf": "front-lever",
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 8,
+  "defaultRestSec": 150
+ },
+ {
+  "id": "front-lever",
+  "name": "Front lever",
+  "category": "CALISTENIA",
+  "primary": [
+   "DORSAL"
+  ],
+  "secondary": [
+   "ABDOMEN",
+   "ROMBOIDES",
+   "DELTOIDE_POSTERIOR",
+   "LOMBAR",
+   "GLUTEO_MAXIMO"
+  ],
+  "equipment": [
+   "BARRA_FIXA",
+   "ARGOLAS"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 3.8,
+  "unilateral": false,
+  "steps": [
+   "Pendure-se na barra ou nas argolas com os braços estendidos.",
+   "Deprima e retraia as escápulas.",
+   "Eleve o corpo inteiro, reto, até ficar paralelo ao chão.",
+   "Mantenha pernas unidas, quadril estendido e olhar para cima.",
+   "Segure pelo tempo programado."
+  ],
+  "tips": [
+   "Use tuck, advanced tuck e straddle como progressões.",
+   "Contraia glúteos e aponte os pés."
+  ],
+  "mistakes": [
+   "Dobrar os cotovelos.",
+   "Quebrar o quadril."
+  ],
+  "aliases": [
+   "front lever",
+   "alavanca frontal"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 5,
+  "defaultRestSec": 180
+ },
+ {
+  "id": "back-lever",
+  "name": "Back lever",
+  "category": "CALISTENIA",
+  "primary": [
+   "DORSAL"
+  ],
+  "secondary": [
+   "PEITORAL",
+   "BICEPS",
+   "DELTOIDE_ANTERIOR",
+   "LOMBAR",
+   "GLUTEO_MAXIMO"
+  ],
+  "equipment": [
+   "ARGOLAS",
+   "BARRA_FIXA"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 3.8,
+  "unilateral": false,
+  "steps": [
+   "Pendure-se nas argolas e faça o skin the cat até ficar de cabeça para baixo.",
+   "Continue o movimento levando o corpo para trás com os braços estendidos.",
+   "Pare quando o corpo ficar paralelo ao chão, de barriga para baixo.",
+   "Mantenha o corpo reto e os glúteos contraídos.",
+   "Segure pelo tempo programado e volte pelo mesmo caminho."
+  ],
+  "tips": [
+   "Comece com a versão grupada (tuck back lever).",
+   "Exige mobilidade e força nos bíceps: progrida com calma."
+  ],
+  "mistakes": [
+   "Dobrar os cotovelos.",
+   "Arquear a lombar para compensar."
+  ],
+  "aliases": [
+   "back lever",
+   "alavanca dorsal"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 5,
+  "defaultRestSec": 180
+ },
+ {
+  "id": "tuck-back-lever",
+  "name": "Tuck back lever",
+  "category": "CALISTENIA",
+  "primary": [
+   "DORSAL"
+  ],
+  "secondary": [
+   "PEITORAL",
+   "BICEPS",
+   "DELTOIDE_ANTERIOR",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "ARGOLAS",
+   "BARRA_FIXA"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 3.8,
+  "unilateral": false,
+  "steps": [
+   "Pendure-se nas argolas e passe as pernas entre os braços.",
+   "Gire até ficar de costas para cima.",
+   "Mantenha os joelhos junto ao peito.",
+   "Deixe o tronco paralelo ao chão com os braços estendidos.",
+   "Segure e volte pelo mesmo caminho."
+  ],
+  "tips": [
+   "Ótimo primeiro passo para o back lever.",
+   "Controle a entrada e a saída da posição."
+  ],
+  "mistakes": [
+   "Dobrar os braços.",
+   "Deixar o quadril cair abaixo dos ombros."
+  ],
+  "aliases": [
+   "tuck back lever",
+   "back lever grupado"
+  ],
+  "variationOf": "back-lever",
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 10,
+  "defaultRestSec": 120
+ },
+ {
+  "id": "parada-de-mao-na-parede",
+  "name": "Parada de mão na parede",
+  "category": "CALISTENIA",
+  "primary": [
+   "DELTOIDE_ANTERIOR"
+  ],
+  "secondary": [
+   "TRICEPS",
+   "TRAPEZIO",
+   "ABDOMEN",
+   "SERRATIL"
+  ],
+  "equipment": [
+   "PESO_CORPORAL",
+   "COLCHONETE"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 3.8,
+  "unilateral": false,
+  "steps": [
+   "Apoie as mãos no chão a um palmo da parede, na largura dos ombros.",
+   "Suba uma perna de cada vez até apoiar os calcanhares na parede.",
+   "Estenda totalmente os braços e empurre o chão, elevando os ombros.",
+   "Contraia abdômen e glúteos para reduzir o arco das costas.",
+   "Segure pelo tempo programado e desça com uma perna de cada vez."
+  ],
+  "tips": [
+   "Alternativa: entrar de frente para a parede, caminhando com os pés por ela.",
+   "Distribua o peso pelos dedos."
+  ],
+  "mistakes": [
+   "Deixar a lombar muito arqueada.",
+   "Afundar os ombros."
+  ],
+  "aliases": [
+   "wall handstand",
+   "parada de mão",
+   "bananeira na parede",
+   "vertical na parede"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "parada-de-mao-livre",
+  "name": "Parada de mão livre",
+  "category": "CALISTENIA",
+  "primary": [
+   "DELTOIDE_ANTERIOR"
+  ],
+  "secondary": [
+   "TRICEPS",
+   "TRAPEZIO",
+   "ABDOMEN",
+   "ANTEBRACO"
+  ],
+  "equipment": [
+   "PESO_CORPORAL",
+   "COLCHONETE"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 3.8,
+  "unilateral": false,
+  "steps": [
+   "Apoie as mãos no chão na largura dos ombros e chute uma perna para cima.",
+   "Junte as pernas na vertical.",
+   "Empurre o chão com os ombros e mantenha o corpo em linha reta.",
+   "Corrija o equilíbrio com a pressão dos dedos e da base da mão.",
+   "Segure pelo tempo programado e saia com segurança."
+  ],
+  "tips": [
+   "Aprenda antes a sair da parada girando ou rolando.",
+   "Treine com frequência e em séries curtas."
+  ],
+  "mistakes": [
+   "Usar força demais no chute e cair para o outro lado.",
+   "Dobrar os cotovelos para corrigir o equilíbrio."
+  ],
+  "aliases": [
+   "handstand",
+   "parada de mão livre",
+   "bananeira",
+   "vertical"
+  ],
+  "variationOf": "parada-de-mao-na-parede",
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 15,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "flexao-parada-de-mao",
+  "name": "Flexão em parada de mão na parede",
+  "category": "CALISTENIA",
+  "primary": [
+   "DELTOIDE_ANTERIOR"
+  ],
+  "secondary": [
+   "TRICEPS",
+   "DELTOIDE_LATERAL",
+   "TRAPEZIO",
+   "PEITORAL_SUPERIOR"
+  ],
+  "equipment": [
+   "PESO_CORPORAL",
+   "COLCHONETE"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.8,
+  "unilateral": false,
+  "steps": [
+   "Entre na parada de mão de costas para a parede.",
+   "Desça dobrando os cotovelos e levando a cabeça em direção ao chão, levemente à frente das mãos.",
+   "Toque levemente a cabeça no colchonete.",
+   "Empurre o chão até estender os braços.",
+   "Mantenha o abdômen contraído o tempo todo."
+  ],
+  "tips": [
+   "Domine a flexão pike com pés elevados antes.",
+   "Use uma almofada para proteger a cabeça."
+  ],
+  "mistakes": [
+   "Despencar na descida.",
+   "Abrir demais os cotovelos."
+  ],
+  "aliases": [
+   "handstand push-up",
+   "HSPU",
+   "flexão invertida"
+  ],
+  "variationOf": "flexao-pike-pes-elevados",
+  "defaultSets": 3,
+  "defaultReps": 5,
+  "defaultSeconds": null,
+  "defaultRestSec": 150
+ },
+ {
+  "id": "bandeira-humana",
+  "name": "Bandeira humana",
+  "category": "CALISTENIA",
+  "primary": [
+   "OBLIQUOS"
+  ],
+  "secondary": [
+   "DORSAL",
+   "DELTOIDE_LATERAL",
+   "ABDOMEN",
+   "TRICEPS"
+  ],
+  "equipment": [
+   "ESPALDAR"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 3.8,
+  "unilateral": true,
+  "steps": [
+   "Segure o espaldar ou um poste vertical com as duas mãos bem afastadas, a de cima com pegada pronada e a de baixo supinada.",
+   "Empurre com o braço de baixo e puxe com o de cima.",
+   "Tire os pés do chão levando as pernas para o lado.",
+   "Mantenha o corpo o mais horizontal possível.",
+   "Segure pelo tempo programado e troque de lado."
+  ],
+  "tips": [
+   "Comece com as pernas dobradas ou com pernas abertas.",
+   "Mantenha o braço de baixo travado."
+  ],
+  "mistakes": [
+   "Dobrar o braço de baixo.",
+   "Deixar o quadril cair."
+  ],
+  "aliases": [
+   "human flag",
+   "bandeira",
+   "flag"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 5,
+  "defaultRestSec": 150
+ },
+ {
+  "id": "dragon-flag",
+  "name": "Dragon flag",
+  "category": "CALISTENIA",
+  "primary": [
+   "ABDOMEN"
+  ],
+  "secondary": [
+   "OBLIQUOS",
+   "FLEXORES_QUADRIL",
+   "DORSAL",
+   "TRANSVERSO"
+  ],
+  "equipment": [
+   "BANCO_RETO"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.8,
+  "unilateral": false,
+  "steps": [
+   "Deite-se no banco e segure firme a borda atrás da cabeça.",
+   "Eleve o corpo inteiro, apoiando-se só na parte alta das costas.",
+   "Mantenha o corpo reto dos ombros aos pés.",
+   "Desça devagar, sem dobrar o quadril, até quase encostar no banco.",
+   "Suba novamente mantendo a linha."
+  ],
+  "tips": [
+   "Comece com as negativas: só a descida lenta.",
+   "Dobrar os joelhos facilita."
+  ],
+  "mistakes": [
+   "Dobrar o quadril durante a descida.",
+   "Apoiar o pescoço no banco."
+  ],
+  "aliases": [
+   "dragon flag",
+   "bandeira do dragão"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 5,
+  "defaultSeconds": null,
+  "defaultRestSec": 120
+ },
+ {
+  "id": "hollow-body-hold",
+  "name": "Hollow body (canoa)",
+  "category": "CALISTENIA",
+  "primary": [
+   "ABDOMEN"
+  ],
+  "secondary": [
+   "TRANSVERSO",
+   "FLEXORES_QUADRIL",
+   "OBLIQUOS"
+  ],
+  "equipment": [
+   "PESO_CORPORAL",
+   "COLCHONETE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 3.8,
+  "unilateral": false,
+  "steps": [
+   "Deite-se de barriga para cima no colchonete.",
+   "Cole a lombar no chão contraindo o abdômen.",
+   "Eleve ombros e pernas estendidas do chão.",
+   "Estenda os braços acima da cabeça, ao lado das orelhas.",
+   "Segure pelo tempo programado."
+  ],
+  "tips": [
+   "Base de quase todas as skills da calistenia.",
+   "Se a lombar descolar, dobre os joelhos ou leve os braços para a frente."
+  ],
+  "mistakes": [
+   "Lombar descolando do chão.",
+   "Prender a respiração."
+  ],
+  "aliases": [
+   "hollow hold",
+   "hollow body",
+   "canoa",
+   "banana"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "arch-hold",
+  "name": "Arch hold (super-homem)",
+  "category": "CALISTENIA",
+  "primary": [
+   "LOMBAR"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO",
+   "TRAPEZIO",
+   "DELTOIDE_POSTERIOR",
+   "POSTERIORES"
+  ],
+  "equipment": [
+   "PESO_CORPORAL",
+   "COLCHONETE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 3.8,
+  "unilateral": false,
+  "steps": [
+   "Deite-se de barriga para baixo no colchonete.",
+   "Estenda os braços acima da cabeça.",
+   "Contraia glúteos e lombar e eleve braços, peito e pernas do chão.",
+   "Mantenha o pescoço alinhado, olhando para o chão.",
+   "Segure pelo tempo programado."
+  ],
+  "tips": [
+   "É o complemento do hollow body.",
+   "Pense em alongar o corpo para as duas pontas."
+  ],
+  "mistakes": [
+   "Jogar a cabeça para trás.",
+   "Dobrar os joelhos."
+  ],
+  "aliases": [
+   "arch hold",
+   "superman",
+   "super-homem",
+   "arqueado"
+  ],
+  "variationOf": "hollow-body-hold",
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "elevacao-de-pernas-na-barra",
+  "name": "Elevação de pernas na barra",
+  "category": "CALISTENIA",
+  "primary": [
+   "ABDOMEN"
+  ],
+  "secondary": [
+   "FLEXORES_QUADRIL",
+   "OBLIQUOS",
+   "ANTEBRACO"
+  ],
+  "equipment": [
+   "BARRA_FIXA"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.8,
+  "unilateral": false,
+  "steps": [
+   "Pendure-se na barra com pegada pronada e braços estendidos.",
+   "Ative as escápulas para estabilizar o corpo.",
+   "Eleve as pernas estendidas até ficarem paralelas ao chão ou acima.",
+   "Enrole levemente a pelve no topo.",
+   "Desça controlando, sem balançar."
+  ],
+  "tips": [
+   "Controle a descida para evitar o balanço.",
+   "Dobre os joelhos se ainda não conseguir com as pernas estendidas."
+  ],
+  "mistakes": [
+   "Usar balanço do corpo.",
+   "Subir só com os flexores do quadril, sem enrolar a pelve."
+  ],
+  "aliases": [
+   "hanging leg raise",
+   "elevação de pernas suspenso",
+   "abdominal na barra"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 75
+ },
+ {
+  "id": "elevacao-de-joelhos-na-barra",
+  "name": "Elevação de joelhos na barra",
+  "category": "CALISTENIA",
+  "primary": [
+   "ABDOMEN"
+  ],
+  "secondary": [
+   "FLEXORES_QUADRIL",
+   "OBLIQUOS",
+   "ANTEBRACO"
+  ],
+  "equipment": [
+   "BARRA_FIXA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.8,
+  "unilateral": false,
+  "steps": [
+   "Pendure-se na barra com os braços estendidos.",
+   "Contraia o abdômen.",
+   "Leve os joelhos em direção ao peito.",
+   "Enrole a pelve no topo.",
+   "Desça as pernas devagar."
+  ],
+  "tips": [
+   "Progressão para a elevação de pernas estendidas.",
+   "Expire ao subir os joelhos."
+  ],
+  "mistakes": [
+   "Balançar o corpo.",
+   "Descer as pernas sem controle."
+  ],
+  "aliases": [
+   "hanging knee raise",
+   "joelho ao peito na barra"
+  ],
+  "variationOf": "elevacao-de-pernas-na-barra",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "elevacao-de-pernas-no-espaldar",
+  "name": "Elevação de pernas no espaldar",
+  "category": "CALISTENIA",
+  "primary": [
+   "ABDOMEN"
+  ],
+  "secondary": [
+   "FLEXORES_QUADRIL",
+   "OBLIQUOS"
+  ],
+  "equipment": [
+   "ESPALDAR"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.8,
+  "unilateral": false,
+  "steps": [
+   "Pendure-se no espaldar de costas para ele, segurando a barra mais alta.",
+   "Mantenha as costas apoiadas.",
+   "Eleve as pernas estendidas ou os joelhos à frente.",
+   "Enrole levemente a pelve no topo.",
+   "Desça devagar."
+  ],
+  "tips": [
+   "O apoio das costas evita o balanço.",
+   "Mantenha a lombar encostada no espaldar."
+  ],
+  "mistakes": [
+   "Afastar a lombar do espaldar.",
+   "Descer as pernas de uma vez."
+  ],
+  "aliases": [
+   "wall bar leg raise",
+   "elevação de pernas na espaldeira"
+  ],
+  "variationOf": "elevacao-de-pernas-na-barra",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "toes-to-bar",
+  "name": "Pés na barra (toes to bar)",
+  "category": "CALISTENIA",
+  "primary": [
+   "ABDOMEN"
+  ],
+  "secondary": [
+   "FLEXORES_QUADRIL",
+   "DORSAL",
+   "OBLIQUOS",
+   "ANTEBRACO"
+  ],
+  "equipment": [
+   "BARRA_FIXA"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 8.0,
+  "unilateral": false,
+  "steps": [
+   "Pendure-se na barra com pegada pronada.",
+   "Puxe a barra levemente para baixo com os braços estendidos.",
+   "Eleve as pernas estendidas até os pés tocarem a barra.",
+   "Enrole o tronco no topo.",
+   "Desça controlando e repita."
+  ],
+  "tips": [
+   "Mantenha os braços quase estendidos e use o dorsal para ajudar.",
+   "Comece com repetições controladas antes de usar ritmo."
+  ],
+  "mistakes": [
+   "Balançar demais e perder o controle.",
+   "Dobrar os joelhos sem necessidade."
+  ],
+  "aliases": [
+   "toes to bar",
+   "T2B",
+   "pés na barra"
+  ],
+  "variationOf": "elevacao-de-pernas-na-barra",
+  "defaultSets": 3,
+  "defaultReps": 8,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "limpador-de-para-brisa",
+  "name": "Limpador de para-brisa na barra",
+  "category": "CALISTENIA",
+  "primary": [
+   "OBLIQUOS"
+  ],
+  "secondary": [
+   "ABDOMEN",
+   "FLEXORES_QUADRIL",
+   "DORSAL",
+   "ANTEBRACO"
+  ],
+  "equipment": [
+   "BARRA_FIXA"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.8,
+  "unilateral": false,
+  "steps": [
+   "Pendure-se na barra e eleve as pernas até os pés ficarem perto dela.",
+   "Mantenha as pernas unidas e estendidas.",
+   "Gire as pernas para um lado, como um limpador de para-brisa.",
+   "Volte ao centro e gire para o outro lado.",
+   "Cada ida e volta conta como uma repetição."
+  ],
+  "tips": [
+   "Faça devagar e com amplitude que você controle.",
+   "Mantenha os braços estendidos."
+  ],
+  "mistakes": [
+   "Usar impulso para girar.",
+   "Deixar as pernas caírem durante o giro."
+  ],
+  "aliases": [
+   "windshield wipers",
+   "limpador",
+   "para-brisa na barra"
+  ],
+  "variationOf": "elevacao-de-pernas-na-barra",
+  "defaultSets": 3,
+  "defaultReps": 8,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "agachamento-com-salto",
+  "name": "Agachamento com salto",
+  "category": "PLIOMETRIA",
+  "primary": [
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO",
+   "PANTURRILHA",
+   "POSTERIORES"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 8.0,
+  "unilateral": false,
+  "steps": [
+   "Fique em pé com os pés na largura dos ombros.",
+   "Agache até as coxas ficarem perto da paralela.",
+   "Salte o mais alto possível, estendendo quadril, joelhos e tornozelos.",
+   "Use os braços para ganhar impulso.",
+   "Aterrisse suavemente e emende o próximo agachamento."
+  ],
+  "tips": [
+   "Aterrisse na ponta e depois no pé inteiro, amortecendo com os joelhos.",
+   "Qualidade e altura valem mais que quantidade."
+  ],
+  "mistakes": [
+   "Aterrissar com os joelhos travados.",
+   "Joelhos caindo para dentro na aterrissagem."
+  ],
+  "aliases": [
+   "jump squat",
+   "agachamento saltado",
+   "squat jump"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "salto-na-caixa",
+  "name": "Salto na caixa",
+  "category": "PLIOMETRIA",
+  "primary": [
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO",
+   "PANTURRILHA",
+   "POSTERIORES"
+  ],
+  "equipment": [
+   "CAIXA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 8.0,
+  "unilateral": false,
+  "steps": [
+   "Fique de frente para a caixa, a cerca de um passo de distância.",
+   "Faça um contramovimento rápido, levando os braços para trás.",
+   "Salte balançando os braços para a frente.",
+   "Aterrisse sobre a caixa com os dois pés, em posição de meio agachamento.",
+   "Fique em pé e desça da caixa com um passo, não pulando."
+  ],
+  "tips": [
+   "Escolha uma altura que permita aterrissar com segurança.",
+   "Desça da caixa caminhando para poupar os tendões."
+  ],
+  "mistakes": [
+   "Usar uma caixa alta demais e aterrissar em agachamento profundo.",
+   "Pular para trás para descer."
+  ],
+  "aliases": [
+   "box jump",
+   "salto no caixote",
+   "salto na plataforma"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 8,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "afundo-com-salto",
+  "name": "Afundo com salto",
+  "category": "PLIOMETRIA",
+  "primary": [
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO",
+   "POSTERIORES",
+   "PANTURRILHA",
+   "ADUTORES"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 8.0,
+  "unilateral": true,
+  "steps": [
+   "Comece na posição de afundo, com uma perna à frente.",
+   "Desça um pouco e salte de forma explosiva.",
+   "No ar, troque a posição das pernas.",
+   "Aterrisse suavemente já na posição de afundo invertida.",
+   "Continue alternando; conte as repetições por perna."
+  ],
+  "tips": [
+   "Mantenha o tronco ereto.",
+   "Aterrisse com controle antes de saltar de novo."
+  ],
+  "mistakes": [
+   "Bater o joelho de trás no chão.",
+   "Aterrissar com o joelho da frente para dentro."
+  ],
+  "aliases": [
+   "jumping lunge",
+   "split jump",
+   "afundo saltado",
+   "tesoura"
+  ],
+  "variationOf": "afundo-peso-corporal",
+  "defaultSets": 3,
+  "defaultReps": 8,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "tuck-jump",
+  "name": "Salto grupado (tuck jump)",
+  "category": "PLIOMETRIA",
+  "primary": [
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "FLEXORES_QUADRIL",
+   "ABDOMEN",
+   "PANTURRILHA",
+   "GLUTEO_MAXIMO"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 8.0,
+  "unilateral": false,
+  "steps": [
+   "Fique em pé com os pés na largura do quadril.",
+   "Faça um contramovimento curto.",
+   "Salte e leve os joelhos em direção ao peito.",
+   "Estenda as pernas antes de tocar o chão.",
+   "Aterrisse suavemente e repita."
+  ],
+  "tips": [
+   "Use os braços para ganhar altura.",
+   "Mantenha o tronco ereto no ar."
+  ],
+  "mistakes": [
+   "Dobrar o tronco em vez de subir os joelhos.",
+   "Aterrissar pesado."
+  ],
+  "aliases": [
+   "tuck jump",
+   "salto joelhos ao peito",
+   "salto grupado"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 8,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "salto-horizontal",
+  "name": "Salto horizontal (salto em distância)",
+  "category": "PLIOMETRIA",
+  "primary": [
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "QUADRICEPS",
+   "POSTERIORES",
+   "PANTURRILHA"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 8.0,
+  "unilateral": false,
+  "steps": [
+   "Fique com os pés na largura do quadril.",
+   "Leve os braços para trás e flexione o quadril.",
+   "Salte para a frente o mais longe possível, balançando os braços.",
+   "Aterrisse com os dois pés, amortecendo em meio agachamento.",
+   "Volte caminhando e repita."
+  ],
+  "tips": [
+   "Estabilize a aterrissagem antes do próximo salto.",
+   "Projete o quadril à frente no impulso."
+  ],
+  "mistakes": [
+   "Aterrissar com o tronco caído à frente.",
+   "Joelhos colapsando para dentro."
+  ],
+  "aliases": [
+   "broad jump",
+   "standing long jump",
+   "salto em distância parado"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 6,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "skipping-alto",
+  "name": "Skipping alto",
+  "category": "PLIOMETRIA",
+  "primary": [
+   "FLEXORES_QUADRIL"
+  ],
+  "secondary": [
+   "QUADRICEPS",
+   "PANTURRILHA",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 8.0,
+  "unilateral": false,
+  "steps": [
+   "Fique em pé com o tronco ereto.",
+   "Corra no lugar elevando os joelhos até a altura do quadril.",
+   "Pise com a ponta dos pés.",
+   "Movimente os braços de forma coordenada com as pernas.",
+   "Mantenha o ritmo pelo tempo programado."
+  ],
+  "tips": [
+   "Pense em pisar rápido e leve.",
+   "Mantenha o abdômen firme."
+  ],
+  "mistakes": [
+   "Inclinar o tronco para trás.",
+   "Subir pouco os joelhos."
+  ],
+  "aliases": [
+   "high knees",
+   "skipping",
+   "corrida com joelhos altos"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "salto-patinador",
+  "name": "Salto patinador (lateral)",
+  "category": "PLIOMETRIA",
+  "primary": [
+   "GLUTEO_MEDIO"
+  ],
+  "secondary": [
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO",
+   "ADUTORES",
+   "PANTURRILHA"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 8.0,
+  "unilateral": true,
+  "steps": [
+   "Fique apoiado em uma perna.",
+   "Salte lateralmente para o outro lado.",
+   "Aterrisse sobre a outra perna, levando a perna livre atrás do corpo.",
+   "Estabilize e salte de volta.",
+   "Conte as repetições por lado."
+  ],
+  "tips": [
+   "Amorteça a aterrissagem dobrando joelho e quadril.",
+   "Aumente a distância aos poucos."
+  ],
+  "mistakes": [
+   "Joelho entrando na aterrissagem.",
+   "Apoiar o pé livre no chão para equilibrar."
+  ],
+  "aliases": [
+   "skater jump",
+   "skater",
+   "salto lateral patinador"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "saltos-laterais-sobre-linha",
+  "name": "Saltos laterais sobre linha",
+  "category": "PLIOMETRIA",
+  "primary": [
+   "PANTURRILHA"
+  ],
+  "secondary": [
+   "QUADRICEPS",
+   "ADUTORES",
+   "ABDUTORES"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 8.0,
+  "unilateral": false,
+  "steps": [
+   "Fique ao lado de uma linha no chão com os pés juntos.",
+   "Salte lateralmente sobre a linha.",
+   "Salte de volta imediatamente.",
+   "Mantenha os saltos baixos e rápidos.",
+   "Continue pelo tempo programado."
+  ],
+  "tips": [
+   "Use os tornozelos como molas.",
+   "Mantenha o tronco estável."
+  ],
+  "mistakes": [
+   "Saltar alto e devagar demais.",
+   "Aterrissar com o calcanhar."
+  ],
+  "aliases": [
+   "lateral hops",
+   "saltitos laterais",
+   "line hops"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "salto-lateral-na-caixa",
+  "name": "Salto lateral sobre o step",
+  "category": "PLIOMETRIA",
+  "primary": [
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "PANTURRILHA",
+   "GLUTEO_MEDIO",
+   "ADUTORES"
+  ],
+  "equipment": [
+   "CAIXA"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 8.0,
+  "unilateral": false,
+  "steps": [
+   "Fique ao lado de um step baixo com os pés juntos.",
+   "Salte lateralmente por cima do step.",
+   "Aterrisse suavemente do outro lado.",
+   "Salte de volta sem pausas longas.",
+   "Cada passagem conta uma repetição."
+  ],
+  "tips": [
+   "Comece com obstáculos baixos.",
+   "Mantenha os joelhos alinhados aos pés."
+  ],
+  "mistakes": [
+   "Arrastar o pé no step.",
+   "Perder o equilíbrio na aterrissagem."
+  ],
+  "aliases": [
+   "lateral box jump",
+   "salto lateral sobre obstáculo"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "salto-em-profundidade",
+  "name": "Salto em profundidade (depth jump)",
+  "category": "PLIOMETRIA",
+  "primary": [
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO",
+   "PANTURRILHA",
+   "POSTERIORES"
+  ],
+  "equipment": [
+   "CAIXA"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 8.0,
+  "unilateral": false,
+  "steps": [
+   "Suba em uma caixa baixa (30 a 45 cm).",
+   "Dê um passo para fora, sem pular.",
+   "Ao tocar o chão, salte imediatamente o mais alto possível.",
+   "Minimize o tempo de contato com o solo.",
+   "Aterrisse suavemente."
+  ],
+  "tips": [
+   "Exercício avançado: tenha boa base de força antes.",
+   "Poucas repetições, com recuperação completa."
+  ],
+  "mistakes": [
+   "Usar caixa alta demais.",
+   "Ficar muito tempo no chão antes de saltar."
+  ],
+  "aliases": [
+   "depth jump",
+   "drop jump",
+   "salto de profundidade"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 5,
+  "defaultSeconds": null,
+  "defaultRestSec": 120
+ },
+ {
+  "id": "salto-unipodal",
+  "name": "Saltos unipodais",
+  "category": "PLIOMETRIA",
+  "primary": [
+   "PANTURRILHA"
+  ],
+  "secondary": [
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO",
+   "GLUTEO_MEDIO"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 8.0,
+  "unilateral": true,
+  "steps": [
+   "Fique apoiado em uma perna.",
+   "Salte para a frente com a mesma perna.",
+   "Aterrisse na mesma perna, amortecendo com joelho e quadril.",
+   "Estabilize por um instante e salte novamente.",
+   "Complete as repetições e troque de perna."
+  ],
+  "tips": [
+   "Ótimo para corredores.",
+   "Comece com saltos curtos."
+  ],
+  "mistakes": [
+   "Joelho caindo para dentro.",
+   "Aterrissar com a perna rígida."
+  ],
+  "aliases": [
+   "single leg hop",
+   "saltos em um pé",
+   "saci"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 8,
+  "defaultSeconds": null,
+  "defaultRestSec": 75
+ },
+ {
+  "id": "pogo-jumps",
+  "name": "Saltitos de tornozelo (pogo)",
+  "category": "PLIOMETRIA",
+  "primary": [
+   "PANTURRILHA"
+  ],
+  "secondary": [
+   "TIBIAL",
+   "QUADRICEPS"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "TEMPO",
+  "met": 8.0,
+  "unilateral": false,
+  "steps": [
+   "Fique em pé com os pés na largura do quadril.",
+   "Mantenha os joelhos quase estendidos.",
+   "Salte usando principalmente os tornozelos, como uma mola.",
+   "Toque o chão com a ponta dos pés e saia rápido.",
+   "Continue pelo tempo programado."
+  ],
+  "tips": [
+   "Rigidez de tornozelo e pouco tempo de contato.",
+   "Excelente aquecimento para corrida."
+  ],
+  "mistakes": [
+   "Dobrar muito os joelhos.",
+   "Apoiar o calcanhar."
+  ],
+  "aliases": [
+   "pogo jumps",
+   "pogo hops",
+   "saltitos"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "polichinelo-estrela",
+  "name": "Salto estrela",
+  "category": "PLIOMETRIA",
+  "primary": [
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO",
+   "DELTOIDE_LATERAL",
+   "PANTURRILHA",
+   "ADUTORES"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 8.0,
+  "unilateral": false,
+  "steps": [
+   "Agache levemente com os braços junto ao corpo.",
+   "Salte de forma explosiva abrindo braços e pernas em forma de estrela.",
+   "Feche braços e pernas antes de aterrissar.",
+   "Aterrisse suavemente em meio agachamento.",
+   "Repita em sequência."
+  ],
+  "tips": [
+   "Busque altura em cada salto.",
+   "Mantenha o abdômen firme no ar."
+  ],
+  "mistakes": [
+   "Aterrissar com as pernas abertas.",
+   "Perder a postura na aterrissagem."
+  ],
+  "aliases": [
+   "star jump",
+   "salto estrela"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "salto-vertical",
+  "name": "Salto vertical com contramovimento",
+  "category": "PLIOMETRIA",
+  "primary": [
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO",
+   "PANTURRILHA",
+   "POSTERIORES"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 8.0,
+  "unilateral": false,
+  "steps": [
+   "Fique com os pés na largura do quadril.",
+   "Desça rapidamente até um quarto de agachamento, levando os braços para trás.",
+   "Salte o mais alto possível balançando os braços para cima.",
+   "Estenda completamente o corpo no ar.",
+   "Aterrisse suavemente e reinicie com calma."
+  ],
+  "tips": [
+   "Cada salto é máximo: descanse um pouco entre eles.",
+   "Pode marcar a altura numa parede para acompanhar a evolução."
+  ],
+  "mistakes": [
+   "Agachar demais no contramovimento.",
+   "Aterrissar com os joelhos estendidos."
+  ],
+  "aliases": [
+   "vertical jump",
+   "countermovement jump",
+   "CMJ",
+   "impulsão"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 6,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "passadas-saltadas",
+  "name": "Passadas saltadas (bounding)",
+  "category": "PLIOMETRIA",
+  "primary": [
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "QUADRICEPS",
+   "POSTERIORES",
+   "PANTURRILHA",
+   "FLEXORES_QUADRIL"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 8.0,
+  "unilateral": true,
+  "steps": [
+   "Comece com uma corrida leve.",
+   "Impulsione com uma perna, projetando o corpo para a frente e para cima.",
+   "Leve o joelho da outra perna alto à frente.",
+   "Aterrisse sobre a perna oposta e emende a próxima passada.",
+   "Conte as passadas por perna."
+  ],
+  "tips": [
+   "Use os braços de forma coordenada.",
+   "Precisa de espaço livre, como um corredor ou área externa."
+  ],
+  "mistakes": [
+   "Passadas curtas e sem fase aérea.",
+   "Aterrissar com o calcanhar à frente do corpo."
+  ],
+  "aliases": [
+   "bounding",
+   "passada saltada",
+   "saltos alternados"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 8,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "arremesso-de-medicine-ball-no-peito",
+  "name": "Arremesso de medicine ball no peito",
+  "category": "PLIOMETRIA",
+  "primary": [
+   "PEITORAL"
+  ],
+  "secondary": [
+   "TRICEPS",
+   "DELTOIDE_ANTERIOR",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "MEDICINE_BALL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 8.0,
+  "unilateral": false,
+  "steps": [
+   "Fique de frente para uma parede, a cerca de 2 metros, segurando a bola junto ao peito.",
+   "Afaste os pés na largura dos ombros.",
+   "Empurre a bola com força e rapidez contra a parede, estendendo os braços.",
+   "Pegue a bola no rebote com os cotovelos flexionados.",
+   "Repita em ritmo rápido."
+  ],
+  "tips": [
+   "Use uma bola leve para manter a velocidade.",
+   "Pode ser feito com um parceiro."
+  ],
+  "mistakes": [
+   "Usar bola pesada demais e perder a explosão.",
+   "Arremessar só com os braços, sem firmar o corpo."
+  ],
+  "aliases": [
+   "chest pass",
+   "medicine ball chest throw",
+   "passe de peito"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "arremesso-de-medicine-ball-lateral",
+  "name": "Arremesso rotacional de medicine ball na parede",
+  "category": "PLIOMETRIA",
+  "primary": [
+   "OBLIQUOS"
+  ],
+  "secondary": [
+   "ABDOMEN",
+   "GLUTEO_MAXIMO",
+   "DELTOIDE_ANTERIOR"
+  ],
+  "equipment": [
+   "MEDICINE_BALL"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 8.0,
+  "unilateral": true,
+  "steps": [
+   "Fique de lado para a parede, a cerca de 1 metro, segurando a medicine ball na altura do quadril.",
+   "Gire o tronco para longe da parede.",
+   "Gire de forma explosiva, partindo do quadril, e arremesse a bola na parede.",
+   "Pegue o rebote e repita.",
+   "Complete as repetições e troque de lado."
+  ],
+  "tips": [
+   "O giro começa no pé de trás e no quadril.",
+   "Use bola de 3 a 6 kg."
+  ],
+  "mistakes": [
+   "Girar só com os braços.",
+   "Arredondar as costas."
+  ],
+  "aliases": [
+   "rotational med ball throw",
+   "arremesso lateral",
+   "scoop toss"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 8,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "burpee",
+  "name": "Burpee",
+  "category": "FUNCIONAL",
+  "primary": [
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "PEITORAL",
+   "TRICEPS",
+   "GLUTEO_MAXIMO",
+   "DELTOIDE_ANTERIOR",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 8.0,
+  "unilateral": false,
+  "steps": [
+   "Fique em pé com os pés na largura dos ombros.",
+   "Agache e apoie as mãos no chão.",
+   "Salte com os pés para trás, ficando em posição de prancha.",
+   "Faça uma flexão (opcional) e traga os pés de volta perto das mãos.",
+   "Salte para cima estendendo o corpo e bata palmas acima da cabeça."
+  ],
+  "tips": [
+   "Ritmo constante vale mais do que começar rápido e quebrar.",
+   "Sem a flexão, a versão fica mais acessível."
+  ],
+  "mistakes": [
+   "Deixar o quadril cair na prancha.",
+   "Aterrissar pesado no salto final."
+  ],
+  "aliases": [
+   "burpee",
+   "burpees",
+   "sapinho"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "burpee-sem-salto",
+  "name": "Burpee sem salto (adaptado)",
+  "category": "FUNCIONAL",
+  "primary": [
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "PEITORAL",
+   "GLUTEO_MAXIMO",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 6.0,
+  "unilateral": false,
+  "steps": [
+   "Fique em pé e agache apoiando as mãos no chão.",
+   "Leve um pé de cada vez para trás até a posição de prancha.",
+   "Volte um pé de cada vez para perto das mãos.",
+   "Fique em pé, sem saltar.",
+   "Repita em ritmo confortável."
+  ],
+  "tips": [
+   "Versão de baixo impacto, boa para iniciantes ou quem tem dor nos joelhos.",
+   "Mantenha o abdômen ativo na prancha."
+  ],
+  "mistakes": [
+   "Arredondar as costas ao agachar.",
+   "Deixar o quadril cair na prancha."
+  ],
+  "aliases": [
+   "step-back burpee",
+   "burpee adaptado",
+   "burpee de baixo impacto"
+  ],
+  "variationOf": "burpee",
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "burpee-sobre-caixa",
+  "name": "Burpee com salto na caixa",
+  "category": "FUNCIONAL",
+  "primary": [
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO",
+   "PEITORAL",
+   "PANTURRILHA",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "PESO_CORPORAL",
+   "CAIXA"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 10.0,
+  "unilateral": false,
+  "steps": [
+   "Fique de frente para a caixa.",
+   "Faça um burpee: mãos no chão, pés para trás, peito ao chão e pés de volta.",
+   "Ao levantar, salte sobre a caixa.",
+   "Estenda o quadril em cima da caixa.",
+   "Desça com um passo e repita."
+  ],
+  "tips": [
+   "Use uma caixa baixa para manter o ritmo.",
+   "Respire ao descer da caixa."
+  ],
+  "mistakes": [
+   "Tropeçar por cansaço: reduza a altura.",
+   "Pular para trás para descer da caixa."
+  ],
+  "aliases": [
+   "burpee box jump",
+   "burpee com caixote"
+  ],
+  "variationOf": "burpee",
+  "defaultSets": 3,
+  "defaultReps": 8,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "mountain-climber",
+  "name": "Escalador (mountain climber)",
+  "category": "FUNCIONAL",
+  "primary": [
+   "ABDOMEN"
+  ],
+  "secondary": [
+   "FLEXORES_QUADRIL",
+   "DELTOIDE_ANTERIOR",
+   "QUADRICEPS",
+   "OBLIQUOS"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 8.0,
+  "unilateral": false,
+  "steps": [
+   "Fique em posição de prancha alta, mãos sob os ombros.",
+   "Contraia o abdômen.",
+   "Leve um joelho em direção ao peito.",
+   "Troque as pernas rapidamente, como se estivesse correndo.",
+   "Continue pelo tempo programado."
+  ],
+  "tips": [
+   "Mantenha os ombros sobre as mãos.",
+   "Comece devagar e aumente a velocidade sem perder a postura."
+  ],
+  "mistakes": [
+   "Quadril muito alto.",
+   "Balançar o quadril de um lado para o outro."
+  ],
+  "aliases": [
+   "mountain climber",
+   "escalador",
+   "alpinista"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "kettlebell-swing",
+  "name": "Kettlebell swing",
+  "category": "FUNCIONAL",
+  "primary": [
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "POSTERIORES",
+   "LOMBAR",
+   "DELTOIDE_ANTERIOR",
+   "ABDOMEN",
+   "ANTEBRACO"
+  ],
+  "equipment": [
+   "KETTLEBELL"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 9.8,
+  "unilateral": false,
+  "steps": [
+   "Fique com os pés um pouco além da largura dos ombros e o kettlebell à frente.",
+   "Incline o quadril para trás e segure o kettlebell com as duas mãos.",
+   "Puxe-o entre as pernas, como um passe de futebol americano.",
+   "Estenda o quadril de forma explosiva, levando o kettlebell até a altura do peito.",
+   "Deixe-o descer e emende o próximo movimento com o quadril."
+  ],
+  "tips": [
+   "A força vem do quadril, não dos braços.",
+   "Contraia glúteos e abdômen no topo."
+  ],
+  "mistakes": [
+   "Agachar em vez de dobrar o quadril.",
+   "Levantar o kettlebell com os ombros.",
+   "Arredondar a lombar."
+  ],
+  "aliases": [
+   "kettlebell swing",
+   "KB swing",
+   "balanço com kettlebell"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "kettlebell-swing-americano",
+  "name": "Kettlebell swing americano",
+  "category": "FUNCIONAL",
+  "primary": [
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "POSTERIORES",
+   "DELTOIDE_ANTERIOR",
+   "TRAPEZIO",
+   "LOMBAR",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "KETTLEBELL"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 9.8,
+  "unilateral": false,
+  "steps": [
+   "Faça o swing normal, impulsionando com o quadril.",
+   "Continue o movimento até o kettlebell ficar acima da cabeça.",
+   "Mantenha os braços estendidos e o fundo do kettlebell apontando para cima.",
+   "Deixe descer controlando.",
+   "Emende a próxima repetição."
+  ],
+  "tips": [
+   "Exige boa mobilidade de ombro.",
+   "Use carga menor que no swing russo."
+  ],
+  "mistakes": [
+   "Arquear a lombar no topo.",
+   "Puxar com os braços."
+  ],
+  "aliases": [
+   "american swing",
+   "swing acima da cabeça"
+  ],
+  "variationOf": "kettlebell-swing",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 75
+ },
+ {
+  "id": "turkish-get-up",
+  "name": "Levantamento turco (turkish get-up)",
+  "category": "FUNCIONAL",
+  "primary": [
+   "DELTOIDE_ANTERIOR"
+  ],
+  "secondary": [
+   "ABDOMEN",
+   "OBLIQUOS",
+   "GLUTEO_MAXIMO",
+   "MANGUITO_ROTADOR",
+   "TRICEPS",
+   "QUADRICEPS"
+  ],
+  "equipment": [
+   "KETTLEBELL"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 5.0,
+  "unilateral": true,
+  "steps": [
+   "Deite-se segurando o kettlebell com o braço estendido acima do peito, joelho do mesmo lado dobrado.",
+   "Apoie-se no cotovelo oposto e depois na mão, mantendo o olhar no kettlebell.",
+   "Eleve o quadril e passe a perna estendida para trás, ficando ajoelhado.",
+   "Endireite o tronco e fique em pé.",
+   "Desfaça o caminho de forma controlada; conte por lado."
+  ],
+  "tips": [
+   "Aprenda primeiro sem peso ou com um sapato equilibrado no punho.",
+   "Mantenha o braço com o peso sempre vertical."
+  ],
+  "mistakes": [
+   "Dobrar o cotovelo do braço com peso.",
+   "Apressar as etapas."
+  ],
+  "aliases": [
+   "turkish get up",
+   "TGU",
+   "levantamento turco"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 3,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "arremesso-slam-ball",
+  "name": "Arremesso de slam ball no chão",
+  "category": "FUNCIONAL",
+  "primary": [
+   "DORSAL"
+  ],
+  "secondary": [
+   "ABDOMEN",
+   "DELTOIDE_ANTERIOR",
+   "TRICEPS",
+   "GLUTEO_MAXIMO",
+   "QUADRICEPS"
+  ],
+  "equipment": [
+   "SLAM_BALL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 8.0,
+  "unilateral": false,
+  "steps": [
+   "Fique com os pés na largura dos ombros, segurando a bola.",
+   "Eleve a bola acima da cabeça, ficando na ponta dos pés.",
+   "Arremesse a bola com força no chão à sua frente, dobrando o quadril.",
+   "Agache para pegar a bola.",
+   "Repita em sequência."
+  ],
+  "tips": [
+   "Use o abdômen e o dorsal para arremessar.",
+   "Pegue a bola agachando, com as costas retas."
+  ],
+  "mistakes": [
+   "Arredondar as costas ao pegar a bola.",
+   "Arremessar perto demais dos pés."
+  ],
+  "aliases": [
+   "ball slam",
+   "slam ball",
+   "arremesso de bola"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "corda-naval-ondas-alternadas",
+  "name": "Corda naval: ondas alternadas",
+  "category": "FUNCIONAL",
+  "primary": [
+   "DELTOIDE_ANTERIOR"
+  ],
+  "secondary": [
+   "ANTEBRACO",
+   "BICEPS",
+   "ABDOMEN",
+   "QUADRICEPS",
+   "TRAPEZIO"
+  ],
+  "equipment": [
+   "CORDA_NAVAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 10.0,
+  "unilateral": false,
+  "steps": [
+   "Segure uma ponta da corda em cada mão.",
+   "Fique em meio agachamento, com o abdômen contraído.",
+   "Movimente os braços para cima e para baixo alternadamente.",
+   "Crie ondas contínuas até a ancoragem.",
+   "Mantenha o ritmo pelo tempo programado."
+  ],
+  "tips": [
+   "Use as pernas como base estável.",
+   "Respire de forma ritmada."
+  ],
+  "mistakes": [
+   "Ficar com as pernas estendidas.",
+   "Fazer movimentos tão pequenos que as ondas morrem no meio."
+  ],
+  "aliases": [
+   "battle rope",
+   "corda naval",
+   "ondas alternadas"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "corda-naval-slam",
+  "name": "Corda naval: batida dupla",
+  "category": "FUNCIONAL",
+  "primary": [
+   "DELTOIDE_ANTERIOR"
+  ],
+  "secondary": [
+   "DORSAL",
+   "ABDOMEN",
+   "TRAPEZIO",
+   "GLUTEO_MAXIMO"
+  ],
+  "equipment": [
+   "CORDA_NAVAL"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 10.0,
+  "unilateral": false,
+  "steps": [
+   "Segure as pontas da corda com as duas mãos.",
+   "Eleve as duas mãos juntas acima da cabeça.",
+   "Bata a corda com força no chão.",
+   "Use o quadril e o abdômen para gerar força.",
+   "Repita sem pausa pelo tempo programado."
+  ],
+  "tips": [
+   "Variação mais intensa e de maior potência.",
+   "Agache levemente a cada batida."
+  ],
+  "mistakes": [
+   "Arquear a lombar ao levantar os braços.",
+   "Usar só os braços."
+  ],
+  "aliases": [
+   "battle rope slam",
+   "double wave",
+   "batida dupla"
+  ],
+  "variationOf": "corda-naval-ondas-alternadas",
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "wall-ball",
+  "name": "Wall ball",
+  "category": "FUNCIONAL",
+  "primary": [
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO",
+   "DELTOIDE_ANTERIOR",
+   "TRICEPS",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "MEDICINE_BALL"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 8.0,
+  "unilateral": false,
+  "steps": [
+   "Fique de frente para uma parede, segurando a medicine ball junto ao peito.",
+   "Agache até as coxas passarem da paralela.",
+   "Suba de forma explosiva e arremesse a bola para um alvo alto na parede.",
+   "Pegue a bola na descida.",
+   "Emende diretamente no próximo agachamento."
+  ],
+  "tips": [
+   "Use a força das pernas para lançar a bola.",
+   "Mantenha os cotovelos sob a bola."
+  ],
+  "mistakes": [
+   "Agachar pouco.",
+   "Arremessar só com os braços."
+  ],
+  "aliases": [
+   "wall ball",
+   "wall ball shot",
+   "arremesso na parede"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "caminhada-do-fazendeiro",
+  "name": "Caminhada do fazendeiro",
+  "category": "FUNCIONAL",
+  "primary": [
+   "ANTEBRACO"
+  ],
+  "secondary": [
+   "TRAPEZIO",
+   "ABDOMEN",
+   "OBLIQUOS",
+   "GLUTEO_MEDIO",
+   "QUADRICEPS"
+  ],
+  "equipment": [
+   "HALTER",
+   "KETTLEBELL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 6.0,
+  "unilateral": false,
+  "steps": [
+   "Pegue um halter ou kettlebell pesado em cada mão.",
+   "Fique ereto, com os ombros para trás e abdômen firme.",
+   "Caminhe em passos curtos e firmes.",
+   "Mantenha os pesos ao lado do corpo, sem deixar balançar.",
+   "Continue pelo tempo ou distância programados."
+  ],
+  "tips": [
+   "Clássico do strongman: ótimo para pegada e postura.",
+   "Olhe para a frente, não para o chão."
+  ],
+  "mistakes": [
+   "Inclinar o tronco para um dos lados.",
+   "Encolher os ombros."
+  ],
+  "aliases": [
+   "farmer walk",
+   "farmer's carry",
+   "caminhada do fazendeiro"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 40,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "caminhada-com-peso-unilateral",
+  "name": "Caminhada com peso unilateral (mala)",
+  "category": "FUNCIONAL",
+  "primary": [
+   "OBLIQUOS"
+  ],
+  "secondary": [
+   "ANTEBRACO",
+   "TRAPEZIO",
+   "GLUTEO_MEDIO",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "HALTER",
+   "KETTLEBELL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 5.0,
+  "unilateral": true,
+  "steps": [
+   "Pegue um halter ou kettlebell em apenas uma mão.",
+   "Fique ereto e mantenha os ombros nivelados.",
+   "Caminhe em linha reta, sem inclinar para o lado do peso.",
+   "Troque de mão ao fim do tempo.",
+   "Complete o tempo dos dois lados."
+  ],
+  "tips": [
+   "Desafia muito os oblíquos e a estabilidade.",
+   "Mantenha o braço livre relaxado ou levemente afastado."
+  ],
+  "mistakes": [
+   "Inclinar o tronco para o lado do peso.",
+   "Deixar o peso encostar na perna."
+  ],
+  "aliases": [
+   "suitcase carry",
+   "caminhada da mala",
+   "carregamento unilateral"
+  ],
+  "variationOf": "caminhada-do-fazendeiro",
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "empurrar-treno",
+  "name": "Empurrar trenó",
+  "category": "FUNCIONAL",
+  "primary": [
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO",
+   "PANTURRILHA",
+   "DELTOIDE_ANTERIOR",
+   "TRICEPS",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "TRENO"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 8.0,
+  "unilateral": false,
+  "steps": [
+   "Segure as hastes do trenó com os braços estendidos ou dobrados.",
+   "Incline o corpo à frente, formando uma linha reta.",
+   "Empurre com passos curtos e fortes, usando a parte da frente dos pés.",
+   "Mantenha o abdômen firme e as costas retas.",
+   "Continue pela distância ou tempo programados."
+  ],
+  "tips": [
+   "Carga moderada para manter a velocidade.",
+   "Pés empurrando o chão para trás."
+  ],
+  "mistakes": [
+   "Arredondar as costas.",
+   "Passos longos demais."
+  ],
+  "aliases": [
+   "sled push",
+   "empurrar trenó",
+   "prowler"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "puxar-treno",
+  "name": "Puxar trenó de costas",
+  "category": "FUNCIONAL",
+  "primary": [
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO",
+   "POSTERIORES",
+   "DORSAL",
+   "ANTEBRACO"
+  ],
+  "equipment": [
+   "TRENO"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 8.0,
+  "unilateral": false,
+  "steps": [
+   "Prenda uma corda ou alça ao trenó e segure-a com as duas mãos.",
+   "Fique de frente para o trenó com os braços estendidos.",
+   "Caminhe para trás em meio agachamento, puxando o trenó.",
+   "Mantenha o peito aberto e os passos curtos.",
+   "Continue pela distância ou tempo programados."
+  ],
+  "tips": [
+   "Ótimo para o quadríceps e com baixo impacto nos joelhos.",
+   "Olhe por cima do ombro para ver o caminho."
+  ],
+  "mistakes": [
+   "Puxar com as costas arredondadas.",
+   "Ficar com as pernas estendidas."
+  ],
+  "aliases": [
+   "sled drag",
+   "backward sled drag",
+   "arrasto de trenó"
+  ],
+  "variationOf": "empurrar-treno",
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "thruster-com-halter",
+  "name": "Thruster com halteres",
+  "category": "FUNCIONAL",
+  "primary": [
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO",
+   "DELTOIDE_ANTERIOR",
+   "TRICEPS",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "HALTER"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 8.0,
+  "unilateral": false,
+  "steps": [
+   "Segure um halter em cada mão na altura dos ombros.",
+   "Fique com os pés na largura dos ombros.",
+   "Agache até as coxas ficarem paralelas ao chão.",
+   "Suba de forma explosiva e use o impulso para empurrar os halteres acima da cabeça.",
+   "Volte os halteres aos ombros e emende o próximo agachamento."
+  ],
+  "tips": [
+   "O movimento é contínuo: agachamento e desenvolvimento em um só.",
+   "Expire ao empurrar."
+  ],
+  "mistakes": [
+   "Empurrar só com os braços, sem usar as pernas.",
+   "Arquear a lombar no topo."
+  ],
+  "aliases": [
+   "dumbbell thruster",
+   "thruster",
+   "agachamento com desenvolvimento"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 75
+ },
+ {
+  "id": "bear-crawl",
+  "name": "Caminhada do urso (bear crawl)",
+  "category": "FUNCIONAL",
+  "primary": [
+   "DELTOIDE_ANTERIOR"
+  ],
+  "secondary": [
+   "ABDOMEN",
+   "QUADRICEPS",
+   "TRICEPS",
+   "OBLIQUOS"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Fique de quatro apoios, mãos sob os ombros e joelhos sob o quadril.",
+   "Eleve os joelhos cerca de 5 cm do chão.",
+   "Avance mão e pé opostos ao mesmo tempo.",
+   "Mantenha as costas paralelas ao chão.",
+   "Continue pelo tempo ou distância programados."
+  ],
+  "tips": [
+   "Passos curtos ajudam a manter o controle.",
+   "Também pode ser feito para trás ou para os lados."
+  ],
+  "mistakes": [
+   "Elevar demais o quadril.",
+   "Balançar o tronco a cada passo."
+  ],
+  "aliases": [
+   "bear crawl",
+   "engatinhar",
+   "urso"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "caminhada-do-caranguejo",
+  "name": "Caminhada do caranguejo",
+  "category": "FUNCIONAL",
+  "primary": [
+   "TRICEPS"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO",
+   "DELTOIDE_POSTERIOR",
+   "ABDOMEN",
+   "POSTERIORES"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Sente-se no chão com os joelhos dobrados e as mãos atrás do corpo, dedos para a frente.",
+   "Eleve o quadril do chão.",
+   "Caminhe para a frente ou para trás alternando mãos e pés.",
+   "Mantenha o quadril elevado.",
+   "Continue pelo tempo programado."
+  ],
+  "tips": [
+   "Bom para ombros, tríceps e glúteos.",
+   "Mantenha o pescoço neutro."
+  ],
+  "mistakes": [
+   "Deixar o quadril cair.",
+   "Apoiar os dedos para trás, forçando o punho."
+  ],
+  "aliases": [
+   "crab walk",
+   "caranguejo"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "polichinelo",
+  "name": "Polichinelo",
+  "category": "FUNCIONAL",
+  "primary": [
+   "PANTURRILHA"
+  ],
+  "secondary": [
+   "DELTOIDE_LATERAL",
+   "ADUTORES",
+   "ABDUTORES",
+   "QUADRICEPS"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 7.7,
+  "unilateral": false,
+  "steps": [
+   "Fique em pé com os pés juntos e os braços ao lado do corpo.",
+   "Salte afastando as pernas e elevando os braços acima da cabeça.",
+   "Salte novamente voltando à posição inicial.",
+   "Mantenha um ritmo constante.",
+   "Continue pelo tempo programado."
+  ],
+  "tips": [
+   "Ótimo para aquecer.",
+   "Aterrisse com a ponta dos pés."
+  ],
+  "mistakes": [
+   "Aterrissar com os calcanhares.",
+   "Braços dobrados e movimentos curtos."
+  ],
+  "aliases": [
+   "jumping jack",
+   "polichinelo",
+   "abre e fecha"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 45,
+  "defaultRestSec": 30
+ },
+ {
+  "id": "kettlebell-clean",
+  "name": "Clean com kettlebell",
+  "category": "FUNCIONAL",
+  "primary": [
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "POSTERIORES",
+   "BICEPS",
+   "DELTOIDE_ANTERIOR",
+   "ANTEBRACO",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "KETTLEBELL"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 8.0,
+  "unilateral": true,
+  "steps": [
+   "Fique com o kettlebell entre os pés.",
+   "Dobre o quadril, pegue o kettlebell com uma mão e faça um balanço entre as pernas.",
+   "Estenda o quadril e puxe o kettlebell próximo ao corpo.",
+   "Gire a mão para receber o kettlebell na posição de rack, apoiado no antebraço.",
+   "Desça e repita; conte por lado."
+  ],
+  "tips": [
+   "Mantenha o cotovelo perto do corpo para o peso não bater no braço.",
+   "Movimento fluido, sem pancada."
+  ],
+  "mistakes": [
+   "Deixar o kettlebell girar longe do corpo e bater no punho.",
+   "Puxar só com o bíceps."
+  ],
+  "aliases": [
+   "kettlebell clean",
+   "clean com KB"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 8,
+  "defaultSeconds": null,
+  "defaultRestSec": 75
+ },
+ {
+  "id": "kettlebell-snatch",
+  "name": "Snatch com kettlebell",
+  "category": "FUNCIONAL",
+  "primary": [
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "POSTERIORES",
+   "DELTOIDE_ANTERIOR",
+   "TRAPEZIO",
+   "ABDOMEN",
+   "ANTEBRACO"
+  ],
+  "equipment": [
+   "KETTLEBELL"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 9.8,
+  "unilateral": true,
+  "steps": [
+   "Comece como no swing unilateral.",
+   "Estenda o quadril com força e puxe o kettlebell junto ao corpo.",
+   "Gire a mão por baixo e soque para cima.",
+   "Receba o kettlebell acima da cabeça com o braço estendido.",
+   "Desça e emende a próxima; conte por lado."
+  ],
+  "tips": [
+   "Domine o swing e o clean antes.",
+   "Receba o peso suavemente, sem pancada no antebraço."
+  ],
+  "mistakes": [
+   "Puxar com o braço em vez do quadril.",
+   "Arquear a lombar no topo."
+  ],
+  "aliases": [
+   "kettlebell snatch",
+   "arranco com kettlebell"
+  ],
+  "variationOf": "kettlebell-clean",
+  "defaultSets": 3,
+  "defaultReps": 6,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "devil-press",
+  "name": "Devil press com halteres",
+  "category": "FUNCIONAL",
+  "primary": [
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "PEITORAL",
+   "DELTOIDE_ANTERIOR",
+   "POSTERIORES",
+   "TRICEPS",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "HALTER"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 10.0,
+  "unilateral": false,
+  "steps": [
+   "Fique com um halter em cada mão, apoiados no chão.",
+   "Faça um burpee com o peito nos halteres.",
+   "Volte os pés para perto das mãos.",
+   "Balance os halteres entre as pernas e leve-os acima da cabeça em um só movimento.",
+   "Desça os halteres ao chão e repita."
+  ],
+  "tips": [
+   "A força vem da extensão do quadril.",
+   "Use halteres leves no início."
+  ],
+  "mistakes": [
+   "Arredondar as costas ao puxar.",
+   "Desenvolver só com os ombros."
+  ],
+  "aliases": [
+   "devil press",
+   "devil's press"
+  ],
+  "variationOf": "burpee",
+  "defaultSets": 3,
+  "defaultReps": 8,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "man-maker",
+  "name": "Man maker com halteres",
+  "category": "FUNCIONAL",
+  "primary": [
+   "DELTOIDE_ANTERIOR"
+  ],
+  "secondary": [
+   "PEITORAL",
+   "DORSAL",
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO",
+   "ABDOMEN",
+   "TRICEPS"
+  ],
+  "equipment": [
+   "HALTER"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 10.0,
+  "unilateral": false,
+  "steps": [
+   "Fique em prancha alta segurando um halter em cada mão.",
+   "Faça uma flexão e depois uma remada com cada braço.",
+   "Salte os pés para perto das mãos.",
+   "Faça uma puxada até os ombros e fique em pé.",
+   "Empurre os halteres acima da cabeça e volte ao chão."
+  ],
+  "tips": [
+   "Exercício de corpo inteiro e muito intenso: comece com pouco peso.",
+   "Abra os pés para mais estabilidade nas remadas."
+  ],
+  "mistakes": [
+   "Girar o quadril nas remadas.",
+   "Arredondar as costas para pegar os halteres."
+  ],
+  "aliases": [
+   "man maker",
+   "man-maker"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 6,
+  "defaultSeconds": null,
+  "defaultRestSec": 120
+ },
+ {
+  "id": "sprawl",
+  "name": "Sprawl",
+  "category": "FUNCIONAL",
+  "primary": [
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "PEITORAL",
+   "ABDOMEN",
+   "GLUTEO_MAXIMO",
+   "FLEXORES_QUADRIL"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 8.0,
+  "unilateral": false,
+  "steps": [
+   "Fique em pé com os joelhos levemente dobrados.",
+   "Apoie as mãos no chão e lance as pernas para trás.",
+   "Deixe o quadril descer próximo ao chão.",
+   "Traga os pés de volta rapidamente e fique em pé.",
+   "Repita em ritmo acelerado."
+  ],
+  "tips": [
+   "Movimento de origem nas lutas.",
+   "Mais rápido que o burpee por não ter flexão nem salto."
+  ],
+  "mistakes": [
+   "Bater o quadril no chão.",
+   "Arredondar as costas."
+  ],
+  "aliases": [
+   "sprawl",
+   "sprawl de luta"
+  ],
+  "variationOf": "burpee",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "rotacao-landmine",
+  "name": "Rotação no landmine",
+  "category": "FUNCIONAL",
+  "primary": [
+   "OBLIQUOS"
+  ],
+  "secondary": [
+   "ABDOMEN",
+   "DELTOIDE_ANTERIOR",
+   "GLUTEO_MAXIMO"
+  ],
+  "equipment": [
+   "LANDMINE",
+   "BARRA"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Encaixe uma ponta da barra no landmine e segure a outra com as duas mãos acima da cabeça.",
+   "Fique com os pés na largura dos ombros e os braços estendidos.",
+   "Gire a barra em arco em direção a um quadril.",
+   "Volte pelo mesmo caminho e leve para o outro lado.",
+   "Cada lado conta uma repetição."
+  ],
+  "tips": [
+   "O movimento sai do quadril e do tronco, com os braços firmes.",
+   "Gire levemente o pé de trás."
+  ],
+  "mistakes": [
+   "Dobrar os braços.",
+   "Movimentos bruscos sem controle."
+  ],
+  "aliases": [
+   "landmine rotation",
+   "landmine 180",
+   "arco com landmine"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "caminhada-na-esteira",
+  "name": "Caminhada na esteira",
+  "category": "CARDIO",
+  "primary": [
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO",
+   "PANTURRILHA",
+   "POSTERIORES"
+  ],
+  "equipment": [
+   "ESTEIRA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "DISTANCIA_TEMPO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Suba na esteira parada e prenda a chave de segurança na roupa.",
+   "Inicie em velocidade baixa, entre 4 e 5 km/h.",
+   "Caminhe com o tronco ereto e o olhar à frente.",
+   "Balance os braços naturalmente, sem segurar no apoio.",
+   "Reduza a velocidade nos últimos minutos para desacelerar."
+  ],
+  "tips": [
+   "Ótima para aquecimento e recuperação ativa.",
+   "Use tênis confortável."
+  ],
+  "mistakes": [
+   "Segurar no painel o tempo todo.",
+   "Olhar para os pés."
+  ],
+  "aliases": [
+   "treadmill walk",
+   "caminhada",
+   "andar na esteira"
+  ],
+  "variationOf": null,
+  "defaultSets": 1,
+  "defaultReps": null,
+  "defaultSeconds": 1200,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "caminhada-rapida-na-esteira",
+  "name": "Caminhada rápida na esteira",
+  "category": "CARDIO",
+  "primary": [
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO",
+   "PANTURRILHA",
+   "POSTERIORES"
+  ],
+  "equipment": [
+   "ESTEIRA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "DISTANCIA_TEMPO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Comece com 3 minutos de caminhada leve.",
+   "Aumente para 6 a 7 km/h.",
+   "Dê passos curtos e rápidos, apoiando o calcanhar e rolando até a ponta.",
+   "Balance os braços dobrados a 90°.",
+   "Desacelere nos 2 últimos minutos."
+  ],
+  "tips": [
+   "Você deve conseguir falar, mas com algum esforço.",
+   "Mantenha o abdômen levemente contraído."
+  ],
+  "mistakes": [
+   "Passos longos demais.",
+   "Inclinar o tronco à frente."
+  ],
+  "aliases": [
+   "brisk walk",
+   "caminhada acelerada",
+   "power walk"
+  ],
+  "variationOf": "caminhada-na-esteira",
+  "defaultSets": 1,
+  "defaultReps": null,
+  "defaultSeconds": 1200,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "caminhada-inclinada-na-esteira",
+  "name": "Caminhada inclinada na esteira",
+  "category": "CARDIO",
+  "primary": [
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "QUADRICEPS",
+   "PANTURRILHA",
+   "POSTERIORES"
+  ],
+  "equipment": [
+   "ESTEIRA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "DISTANCIA_TEMPO",
+  "met": 6.0,
+  "unilateral": false,
+  "steps": [
+   "Comece caminhando no plano por alguns minutos.",
+   "Aumente a inclinação aos poucos, entre 8% e 15%.",
+   "Mantenha velocidade entre 4,5 e 5,5 km/h.",
+   "Caminhe com o tronco ereto, sem se pendurar no apoio.",
+   "Reduza a inclinação no final para desacelerar."
+  ],
+  "tips": [
+   "Alto gasto calórico com baixo impacto.",
+   "Segure no apoio só se precisar de equilíbrio, sem apoiar o peso."
+  ],
+  "mistakes": [
+   "Segurar no apoio e se inclinar para trás.",
+   "Aumentar a inclinação de uma vez."
+  ],
+  "aliases": [
+   "incline walk",
+   "12-3-30",
+   "caminhada na subida"
+  ],
+  "variationOf": "caminhada-na-esteira",
+  "defaultSets": 1,
+  "defaultReps": null,
+  "defaultSeconds": 1200,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "trote-na-esteira",
+  "name": "Trote na esteira",
+  "category": "CARDIO",
+  "primary": [
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO",
+   "PANTURRILHA",
+   "POSTERIORES"
+  ],
+  "equipment": [
+   "ESTEIRA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "DISTANCIA_TEMPO",
+  "met": 7.0,
+  "unilateral": false,
+  "steps": [
+   "Aqueça com 5 minutos de caminhada.",
+   "Aumente para um trote leve, entre 7 e 8 km/h.",
+   "Pise abaixo do corpo, com passadas curtas.",
+   "Mantenha os ombros relaxados e os braços a 90°.",
+   "Volte a caminhar nos últimos minutos."
+  ],
+  "tips": [
+   "Ritmo em que você ainda consegue conversar.",
+   "Coloque 1% de inclinação para simular a rua."
+  ],
+  "mistakes": [
+   "Passadas longas batendo o calcanhar à frente do corpo.",
+   "Tensionar os ombros."
+  ],
+  "aliases": [
+   "jogging",
+   "trote",
+   "corrida leve na esteira"
+  ],
+  "variationOf": null,
+  "defaultSets": 1,
+  "defaultReps": null,
+  "defaultSeconds": 1200,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "corrida-na-esteira",
+  "name": "Corrida na esteira",
+  "category": "CARDIO",
+  "primary": [
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO",
+   "PANTURRILHA",
+   "POSTERIORES",
+   "FLEXORES_QUADRIL"
+  ],
+  "equipment": [
+   "ESTEIRA"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": null,
+  "tracking": "DISTANCIA_TEMPO",
+  "met": 9.8,
+  "unilateral": false,
+  "steps": [
+   "Aqueça com caminhada e trote leve.",
+   "Aumente para o ritmo de corrida, entre 9 e 11 km/h.",
+   "Mantenha a cadência alta e as passadas abaixo do quadril.",
+   "Respire de forma ritmada.",
+   "Desacelere gradualmente no final."
+  ],
+  "tips": [
+   "Use a chave de segurança.",
+   "Hidrate-se antes e depois."
+  ],
+  "mistakes": [
+   "Correr sem aquecer.",
+   "Ficar muito perto da frente da esteira."
+  ],
+  "aliases": [
+   "treadmill run",
+   "corrida",
+   "running"
+  ],
+  "variationOf": "trote-na-esteira",
+  "defaultSets": 1,
+  "defaultReps": null,
+  "defaultSeconds": 1200,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "tiros-na-esteira",
+  "name": "Tiros na esteira (HIIT)",
+  "category": "CARDIO",
+  "primary": [
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO",
+   "PANTURRILHA",
+   "POSTERIORES",
+   "FLEXORES_QUADRIL"
+  ],
+  "equipment": [
+   "ESTEIRA"
+  ],
+  "level": "AVANCADO",
+  "mechanic": null,
+  "tracking": "DISTANCIA_TEMPO",
+  "met": 11.5,
+  "unilateral": false,
+  "steps": [
+   "Aqueça por 5 minutos com trote leve.",
+   "Faça um tiro de 30 a 60 segundos em velocidade alta.",
+   "Recupere caminhando ou trotando por 1 a 2 minutos.",
+   "Repita de 6 a 10 vezes.",
+   "Termine com 5 minutos de caminhada."
+  ],
+  "tips": [
+   "Para trocar a velocidade, apoie os pés nas laterais com segurança.",
+   "Mantenha a forma mesmo cansado."
+  ],
+  "mistakes": [
+   "Pular na esteira em alta velocidade sem cuidado.",
+   "Fazer tiros sem aquecimento."
+  ],
+  "aliases": [
+   "HIIT treadmill",
+   "sprints",
+   "intervalado na esteira",
+   "tiros"
+  ],
+  "variationOf": "corrida-na-esteira",
+  "defaultSets": 1,
+  "defaultReps": null,
+  "defaultSeconds": 1200,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "bicicleta-ergometrica-leve",
+  "name": "Bicicleta ergométrica leve",
+  "category": "CARDIO",
+  "primary": [
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO",
+   "PANTURRILHA",
+   "POSTERIORES"
+  ],
+  "equipment": [
+   "BICICLETA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "DISTANCIA_TEMPO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Ajuste o banco: com o pedal embaixo, o joelho fica levemente dobrado.",
+   "Comece a pedalar com carga baixa.",
+   "Mantenha 60 a 80 rotações por minuto.",
+   "Fique com as costas apoiadas ou o tronco estável.",
+   "Mantenha o ritmo pelo tempo programado."
+  ],
+  "tips": [
+   "Ótima para aquecer e para recuperação.",
+   "Baixo impacto nas articulações."
+  ],
+  "mistakes": [
+   "Banco baixo demais, forçando os joelhos.",
+   "Balançar o quadril no banco."
+  ],
+  "aliases": [
+   "stationary bike",
+   "bike leve",
+   "bicicleta"
+  ],
+  "variationOf": null,
+  "defaultSets": 1,
+  "defaultReps": null,
+  "defaultSeconds": 1200,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "bicicleta-ergometrica-moderada",
+  "name": "Bicicleta ergométrica moderada",
+  "category": "CARDIO",
+  "primary": [
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO",
+   "PANTURRILHA",
+   "POSTERIORES"
+  ],
+  "equipment": [
+   "BICICLETA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "DISTANCIA_TEMPO",
+  "met": 6.8,
+  "unilateral": false,
+  "steps": [
+   "Aqueça 3 minutos com carga leve.",
+   "Aumente a carga até sentir esforço moderado.",
+   "Mantenha cerca de 80 a 90 rotações por minuto.",
+   "Respire de forma ritmada.",
+   "Reduza a carga nos últimos minutos."
+  ],
+  "tips": [
+   "Você deve conseguir falar frases curtas.",
+   "Empurre e puxe o pedal se ele tiver presilha."
+  ],
+  "mistakes": [
+   "Carga alta demais com cadência muito baixa.",
+   "Ombros tensos no guidão."
+  ],
+  "aliases": [
+   "bike moderada",
+   "bicicleta moderada"
+  ],
+  "variationOf": "bicicleta-ergometrica-leve",
+  "defaultSets": 1,
+  "defaultReps": null,
+  "defaultSeconds": 1200,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "bicicleta-ergometrica-intensa",
+  "name": "Bicicleta ergométrica intensa",
+  "category": "CARDIO",
+  "primary": [
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO",
+   "PANTURRILHA",
+   "POSTERIORES"
+  ],
+  "equipment": [
+   "BICICLETA"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": null,
+  "tracking": "DISTANCIA_TEMPO",
+  "met": 8.5,
+  "unilateral": false,
+  "steps": [
+   "Aqueça por 5 minutos.",
+   "Suba a carga até um esforço forte e sustentável.",
+   "Mantenha cadência acima de 80 rotações por minuto.",
+   "Concentre-se na respiração.",
+   "Desacelere por 3 a 5 minutos no final."
+  ],
+  "tips": [
+   "Leve uma toalha e água.",
+   "Prefira blocos de 10 a 20 minutos nessa intensidade."
+  ],
+  "mistakes": [
+   "Começar forte sem aquecimento.",
+   "Perder a postura no banco."
+  ],
+  "aliases": [
+   "bike intensa",
+   "bicicleta vigorosa"
+  ],
+  "variationOf": "bicicleta-ergometrica-leve",
+  "defaultSets": 1,
+  "defaultReps": null,
+  "defaultSeconds": 1200,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "bicicleta-ergometrica-intervalada",
+  "name": "Bicicleta intervalada (HIIT)",
+  "category": "CARDIO",
+  "primary": [
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO",
+   "PANTURRILHA",
+   "POSTERIORES"
+  ],
+  "equipment": [
+   "BICICLETA"
+  ],
+  "level": "AVANCADO",
+  "mechanic": null,
+  "tracking": "DISTANCIA_TEMPO",
+  "met": 8.5,
+  "unilateral": false,
+  "steps": [
+   "Aqueça por 5 minutos.",
+   "Faça 20 a 30 segundos de esforço máximo com carga alta.",
+   "Recupere 1 a 2 minutos com carga leve.",
+   "Repita de 6 a 10 vezes.",
+   "Termine com 5 minutos leves."
+  ],
+  "tips": [
+   "Força máxima nos tiros, recuperação de verdade nos intervalos.",
+   "Fique de pé nos pedais se a bike permitir."
+  ],
+  "mistakes": [
+   "Recuperação curta demais e tiros fracos.",
+   "Pular o aquecimento."
+  ],
+  "aliases": [
+   "HIIT bike",
+   "bike intervalada",
+   "tiros na bike"
+  ],
+  "variationOf": "bicicleta-ergometrica-leve",
+  "defaultSets": 1,
+  "defaultReps": null,
+  "defaultSeconds": 1200,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "spinning-moderado",
+  "name": "Spinning moderado",
+  "category": "CARDIO",
+  "primary": [
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO",
+   "PANTURRILHA",
+   "POSTERIORES"
+  ],
+  "equipment": [
+   "BIKE_SPINNING"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "DISTANCIA_TEMPO",
+  "met": 7.0,
+  "unilateral": false,
+  "steps": [
+   "Ajuste a altura do banco na linha do quadril e a distância do guidão.",
+   "Comece pedalando sentado com carga leve.",
+   "Alterne entre pedalada sentado e em pé com carga moderada.",
+   "Mantenha o abdômen ativo e os ombros relaxados.",
+   "Reduza a carga no final para desacelerar."
+  ],
+  "tips": [
+   "Nunca pedale em pé sem carga, para não perder o controle.",
+   "Use o freio de emergência para parar."
+  ],
+  "mistakes": [
+   "Pedalar rápido demais sem resistência.",
+   "Pressionar o guidão com o peso do corpo."
+  ],
+  "aliases": [
+   "spinning",
+   "indoor cycling",
+   "ciclismo indoor"
+  ],
+  "variationOf": null,
+  "defaultSets": 1,
+  "defaultReps": null,
+  "defaultSeconds": 1200,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "spinning-intenso",
+  "name": "Spinning intenso",
+  "category": "CARDIO",
+  "primary": [
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO",
+   "PANTURRILHA",
+   "POSTERIORES",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "BIKE_SPINNING"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": null,
+  "tracking": "DISTANCIA_TEMPO",
+  "met": 8.5,
+  "unilateral": false,
+  "steps": [
+   "Aqueça 5 minutos com carga leve.",
+   "Faça blocos de subida em pé com carga alta.",
+   "Intercale com sprints sentado com carga média.",
+   "Recupere entre os blocos.",
+   "Faça 5 minutos de volta à calma."
+  ],
+  "tips": [
+   "Leve água e toalha.",
+   "Ajuste a carga para manter a técnica."
+  ],
+  "mistakes": [
+   "Pedalar em pé sem carga suficiente.",
+   "Joelhos abrindo para fora."
+  ],
+  "aliases": [
+   "spinning intenso",
+   "spinning HIIT",
+   "aula de bike"
+  ],
+  "variationOf": "spinning-moderado",
+  "defaultSets": 1,
+  "defaultReps": null,
+  "defaultSeconds": 1200,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "eliptico-moderado",
+  "name": "Elíptico moderado",
+  "category": "CARDIO",
+  "primary": [
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO",
+   "POSTERIORES",
+   "DELTOIDE_ANTERIOR",
+   "DORSAL"
+  ],
+  "equipment": [
+   "ELIPTICO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "DISTANCIA_TEMPO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Suba no aparelho segurando os braços móveis.",
+   "Comece a pedalar com carga baixa.",
+   "Empurre e puxe os braços em coordenação com as pernas.",
+   "Mantenha o tronco ereto e os pés inteiros nos pedais.",
+   "Siga em ritmo moderado pelo tempo programado."
+  ],
+  "tips": [
+   "Excelente opção de baixo impacto.",
+   "Pedale também para trás para variar o estímulo."
+  ],
+  "mistakes": [
+   "Apoiar o peso nos braços.",
+   "Levantar os calcanhares o tempo todo."
+  ],
+  "aliases": [
+   "elliptical",
+   "transport",
+   "elíptico"
+  ],
+  "variationOf": null,
+  "defaultSets": 1,
+  "defaultReps": null,
+  "defaultSeconds": 1200,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "eliptico-intenso",
+  "name": "Elíptico intenso",
+  "category": "CARDIO",
+  "primary": [
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO",
+   "POSTERIORES",
+   "DELTOIDE_ANTERIOR",
+   "DORSAL"
+  ],
+  "equipment": [
+   "ELIPTICO"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": null,
+  "tracking": "DISTANCIA_TEMPO",
+  "met": 7.0,
+  "unilateral": false,
+  "steps": [
+   "Aqueça por 5 minutos em carga leve.",
+   "Aumente carga e inclinação até um esforço forte.",
+   "Use bastante os braços para empurrar e puxar.",
+   "Mantenha a postura ereta.",
+   "Desacelere nos últimos minutos."
+  ],
+  "tips": [
+   "Pode alternar 1 minuto forte e 1 minuto leve.",
+   "Mantenha os pés inteiros nos pedais."
+  ],
+  "mistakes": [
+   "Pedalar rápido sem resistência.",
+   "Curvar o tronco sobre o aparelho."
+  ],
+  "aliases": [
+   "elíptico forte",
+   "elliptical HIIT"
+  ],
+  "variationOf": "eliptico-moderado",
+  "defaultSets": 1,
+  "defaultReps": null,
+  "defaultSeconds": 1200,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "remo-ergometro-moderado",
+  "name": "Remo ergômetro moderado",
+  "category": "CARDIO",
+  "primary": [
+   "DORSAL"
+  ],
+  "secondary": [
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO",
+   "POSTERIORES",
+   "BICEPS",
+   "ROMBOIDES"
+  ],
+  "equipment": [
+   "REMO_ERGOMETRO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "DISTANCIA_TEMPO",
+  "met": 7.0,
+  "unilateral": false,
+  "steps": [
+   "Prenda os pés nas fitas e segure o puxador com as mãos.",
+   "Comece com as pernas dobradas e os braços estendidos.",
+   "Empurre com as pernas, depois incline levemente o tronco para trás e puxe o puxador até abaixo do peito.",
+   "Volte na ordem inversa: braços, tronco e pernas.",
+   "Mantenha um ritmo de 20 a 26 remadas por minuto."
+  ],
+  "tips": [
+   "A força vem 60% das pernas.",
+   "Mantenha as costas retas."
+  ],
+  "mistakes": [
+   "Puxar com os braços antes de empurrar com as pernas.",
+   "Arredondar as costas."
+  ],
+  "aliases": [
+   "rowing",
+   "remo",
+   "rower",
+   "concept2"
+  ],
+  "variationOf": null,
+  "defaultSets": 1,
+  "defaultReps": null,
+  "defaultSeconds": 1200,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "remo-ergometro-intenso",
+  "name": "Remo ergômetro intenso (intervalado)",
+  "category": "CARDIO",
+  "primary": [
+   "DORSAL"
+  ],
+  "secondary": [
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO",
+   "POSTERIORES",
+   "BICEPS",
+   "ROMBOIDES"
+  ],
+  "equipment": [
+   "REMO_ERGOMETRO"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": null,
+  "tracking": "DISTANCIA_TEMPO",
+  "met": 8.5,
+  "unilateral": false,
+  "steps": [
+   "Aqueça 5 minutos com remadas leves.",
+   "Faça intervalos de 250 a 500 metros em ritmo forte.",
+   "Recupere 1 a 2 minutos em ritmo leve.",
+   "Repita de 4 a 8 vezes.",
+   "Termine com 5 minutos leves."
+  ],
+  "tips": [
+   "Mantenha a técnica mesmo cansado.",
+   "Acompanhe o tempo por 500 m no painel."
+  ],
+  "mistakes": [
+   "Aumentar o ritmo encurtando a remada.",
+   "Encolher os ombros."
+  ],
+  "aliases": [
+   "rowing intervals",
+   "remo intervalado",
+   "tiros no remo"
+  ],
+  "variationOf": "remo-ergometro-moderado",
+  "defaultSets": 1,
+  "defaultReps": null,
+  "defaultSeconds": 1200,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "simulador-de-escada",
+  "name": "Simulador de escada",
+  "category": "CARDIO",
+  "primary": [
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "QUADRICEPS",
+   "POSTERIORES",
+   "PANTURRILHA"
+  ],
+  "equipment": [
+   "ESCADA"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": null,
+  "tracking": "DISTANCIA_TEMPO",
+  "met": 9.0,
+  "unilateral": false,
+  "steps": [
+   "Suba no aparelho e segure levemente os apoios.",
+   "Comece em velocidade baixa.",
+   "Pise o degrau inteiro com o pé.",
+   "Mantenha o tronco ereto, sem se apoiar nos braços.",
+   "Ajuste a velocidade para um esforço moderado a forte."
+  ],
+  "tips": [
+   "Excelente para glúteos e condicionamento.",
+   "Solte as mãos quando ganhar equilíbrio."
+  ],
+  "mistakes": [
+   "Apoiar o peso nos braços.",
+   "Pisar só com a ponta dos pés."
+  ],
+  "aliases": [
+   "stair climber",
+   "stairmaster",
+   "escada",
+   "escadinha"
+  ],
+  "variationOf": null,
+  "defaultSets": 1,
+  "defaultReps": null,
+  "defaultSeconds": 1200,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "simulador-de-escada-intervalado",
+  "name": "Simulador de escada intervalado",
+  "category": "CARDIO",
+  "primary": [
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "QUADRICEPS",
+   "POSTERIORES",
+   "PANTURRILHA"
+  ],
+  "equipment": [
+   "ESCADA"
+  ],
+  "level": "AVANCADO",
+  "mechanic": null,
+  "tracking": "DISTANCIA_TEMPO",
+  "met": 10.0,
+  "unilateral": false,
+  "steps": [
+   "Aqueça 3 minutos em ritmo leve.",
+   "Faça 1 minuto em velocidade alta.",
+   "Recupere 1 a 2 minutos em ritmo leve.",
+   "Repita de 6 a 8 vezes.",
+   "Desacelere nos últimos minutos."
+  ],
+  "tips": [
+   "Pode subir pulando um degrau para mais glúteo.",
+   "Mantenha o tronco firme."
+  ],
+  "mistakes": [
+   "Pendurar-se nos apoios.",
+   "Inclinar demais o tronco."
+  ],
+  "aliases": [
+   "stair climber HIIT",
+   "escada intervalada"
+  ],
+  "variationOf": "simulador-de-escada",
+  "defaultSets": 1,
+  "defaultReps": null,
+  "defaultSeconds": 1200,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "air-bike",
+  "name": "Air bike moderada",
+  "category": "CARDIO",
+  "primary": [
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "DELTOIDE_ANTERIOR",
+   "DORSAL",
+   "GLUTEO_MAXIMO",
+   "TRICEPS"
+  ],
+  "equipment": [
+   "AIR_BIKE"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": null,
+  "tracking": "DISTANCIA_TEMPO",
+  "met": 10.0,
+  "unilateral": false,
+  "steps": [
+   "Ajuste o banco para o joelho ficar levemente dobrado com o pedal embaixo.",
+   "Segure os braços móveis.",
+   "Pedale e movimente os braços em coordenação, empurrando e puxando.",
+   "Lembre que a resistência aumenta com a velocidade.",
+   "Mantenha um ritmo constante pelo tempo programado."
+  ],
+  "tips": [
+   "Trabalha o corpo inteiro.",
+   "Comece mais devagar do que acha que precisa."
+  ],
+  "mistakes": [
+   "Começar forte demais e quebrar no meio.",
+   "Usar só as pernas."
+  ],
+  "aliases": [
+   "air bike",
+   "assault bike",
+   "echo bike",
+   "bike de ar"
+  ],
+  "variationOf": null,
+  "defaultSets": 1,
+  "defaultReps": null,
+  "defaultSeconds": 1200,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "air-bike-tiros",
+  "name": "Air bike tiros (HIIT)",
+  "category": "CARDIO",
+  "primary": [
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "DELTOIDE_ANTERIOR",
+   "DORSAL",
+   "GLUTEO_MAXIMO",
+   "TRICEPS"
+  ],
+  "equipment": [
+   "AIR_BIKE"
+  ],
+  "level": "AVANCADO",
+  "mechanic": null,
+  "tracking": "DISTANCIA_TEMPO",
+  "met": 12.0,
+  "unilateral": false,
+  "steps": [
+   "Aqueça 3 a 5 minutos.",
+   "Faça 15 a 30 segundos com esforço máximo.",
+   "Recupere 1 a 2 minutos pedalando leve.",
+   "Repita de 6 a 10 vezes.",
+   "Termine com 5 minutos leves."
+  ],
+  "tips": [
+   "Um dos exercícios mais intensos da academia.",
+   "Use braços e pernas com força total nos tiros."
+  ],
+  "mistakes": [
+   "Encurtar a recuperação e perder a qualidade.",
+   "Segurar a respiração."
+  ],
+  "aliases": [
+   "assault bike sprints",
+   "tabata air bike",
+   "tiros na air bike"
+  ],
+  "variationOf": "air-bike",
+  "defaultSets": 1,
+  "defaultReps": null,
+  "defaultSeconds": 900,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "ski-erg",
+  "name": "Ski erg moderado",
+  "category": "CARDIO",
+  "primary": [
+   "DORSAL"
+  ],
+  "secondary": [
+   "TRICEPS",
+   "ABDOMEN",
+   "GLUTEO_MAXIMO",
+   "DELTOIDE_POSTERIOR"
+  ],
+  "equipment": [
+   "SKI_ERG"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "DISTANCIA_TEMPO",
+  "met": 7.0,
+  "unilateral": false,
+  "steps": [
+   "Fique de frente para o aparelho segurando as alças acima da cabeça.",
+   "Puxe as alças para baixo, dobrando o quadril e levemente os joelhos.",
+   "Termine com as mãos perto das coxas.",
+   "Volte estendendo o corpo e levando os braços acima da cabeça.",
+   "Mantenha um ritmo constante."
+  ],
+  "tips": [
+   "O movimento lembra o empurrão dos bastões no esqui.",
+   "Use o peso do corpo para puxar."
+  ],
+  "mistakes": [
+   "Puxar só com os braços.",
+   "Agachar demais em vez de dobrar o quadril."
+  ],
+  "aliases": [
+   "ski erg",
+   "skierg",
+   "esqui erg"
+  ],
+  "variationOf": null,
+  "defaultSets": 1,
+  "defaultReps": null,
+  "defaultSeconds": 1200,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "ski-erg-tiros",
+  "name": "Ski erg tiros (HIIT)",
+  "category": "CARDIO",
+  "primary": [
+   "DORSAL"
+  ],
+  "secondary": [
+   "TRICEPS",
+   "ABDOMEN",
+   "GLUTEO_MAXIMO"
+  ],
+  "equipment": [
+   "SKI_ERG"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": null,
+  "tracking": "DISTANCIA_TEMPO",
+  "met": 10.0,
+  "unilateral": false,
+  "steps": [
+   "Aqueça 3 a 5 minutos.",
+   "Faça 30 segundos em esforço forte.",
+   "Recupere 1 minuto em ritmo leve.",
+   "Repita de 6 a 10 vezes.",
+   "Volte à calma por 3 minutos."
+  ],
+  "tips": [
+   "Mantenha a técnica do quadril mesmo cansado.",
+   "Acompanhe o ritmo por 500 m no painel."
+  ],
+  "mistakes": [
+   "Arredondar as costas.",
+   "Puxadas curtas e sem força."
+  ],
+  "aliases": [
+   "ski erg sprints",
+   "ski erg intervalado"
+  ],
+  "variationOf": "ski-erg",
+  "defaultSets": 1,
+  "defaultReps": null,
+  "defaultSeconds": 900,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "corda-de-pular",
+  "name": "Corda de pular",
+  "category": "CARDIO",
+  "primary": [
+   "PANTURRILHA"
+  ],
+  "secondary": [
+   "QUADRICEPS",
+   "DELTOIDE_ANTERIOR",
+   "ANTEBRACO"
+  ],
+  "equipment": [
+   "CORDA_PULAR"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 11.8,
+  "unilateral": false,
+  "steps": [
+   "Ajuste o tamanho: pisando no meio, as alças chegam perto das axilas.",
+   "Segure as alças com os cotovelos perto do corpo.",
+   "Gire a corda com os punhos, não com os braços.",
+   "Salte baixo, apenas o suficiente para a corda passar, na ponta dos pés.",
+   "Mantenha o ritmo pelo tempo programado."
+  ],
+  "tips": [
+   "Faça blocos de 30 a 60 segundos se estiver começando.",
+   "Use piso com algum amortecimento."
+  ],
+  "mistakes": [
+   "Saltar alto demais.",
+   "Girar a corda com os ombros."
+  ],
+  "aliases": [
+   "jump rope",
+   "pular corda",
+   "corda"
+  ],
+  "variationOf": null,
+  "defaultSets": 1,
+  "defaultReps": null,
+  "defaultSeconds": 300,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "corda-de-pular-alternada",
+  "name": "Corda de pular alternando os pés",
+  "category": "CARDIO",
+  "primary": [
+   "PANTURRILHA"
+  ],
+  "secondary": [
+   "QUADRICEPS",
+   "FLEXORES_QUADRIL",
+   "ANTEBRACO"
+  ],
+  "equipment": [
+   "CORDA_PULAR"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 11.0,
+  "unilateral": false,
+  "steps": [
+   "Gire a corda com os punhos.",
+   "Salte apoiando um pé de cada vez, como se corresse no lugar.",
+   "Mantenha os saltos baixos.",
+   "Mantenha o tronco ereto.",
+   "Siga pelo tempo programado."
+  ],
+  "tips": [
+   "Permite ritmos mais longos que o salto com os dois pés.",
+   "Respire de forma ritmada."
+  ],
+  "mistakes": [
+   "Levantar os joelhos alto demais.",
+   "Olhar para os pés."
+  ],
+  "aliases": [
+   "alternate foot jump rope",
+   "corrida na corda",
+   "running step"
+  ],
+  "variationOf": "corda-de-pular",
+  "defaultSets": 1,
+  "defaultReps": null,
+  "defaultSeconds": 300,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "corda-de-pular-dupla",
+  "name": "Corda de pular dupla (double under)",
+  "category": "CARDIO",
+  "primary": [
+   "PANTURRILHA"
+  ],
+  "secondary": [
+   "QUADRICEPS",
+   "ANTEBRACO",
+   "DELTOIDE_ANTERIOR",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "CORDA_PULAR"
+  ],
+  "level": "AVANCADO",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 12.3,
+  "unilateral": false,
+  "steps": [
+   "Comece com alguns saltos simples para pegar o ritmo.",
+   "Salte um pouco mais alto que o normal.",
+   "Gire a corda com mais velocidade pelos punhos.",
+   "Faça a corda passar duas vezes sob os pés em um único salto.",
+   "Volte aos saltos simples quando perder o ritmo."
+  ],
+  "tips": [
+   "Use corda de velocidade, mais fina.",
+   "Mantenha o corpo reto, sem dobrar os joelhos ao saltar."
+  ],
+  "mistakes": [
+   "Dobrar os joelhos à frente (salto grupado).",
+   "Girar com os braços abertos."
+  ],
+  "aliases": [
+   "double unders",
+   "DU",
+   "corda dupla"
+  ],
+  "variationOf": "corda-de-pular",
+  "defaultSets": 1,
+  "defaultReps": null,
+  "defaultSeconds": 180,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "subida-no-step",
+  "name": "Subida no step contínua",
+  "category": "CARDIO",
+  "primary": [
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO",
+   "PANTURRILHA",
+   "POSTERIORES"
+  ],
+  "equipment": [
+   "CAIXA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 7.0,
+  "unilateral": false,
+  "steps": [
+   "Fique de frente para um step de 15 a 30 cm.",
+   "Suba com um pé e depois com o outro.",
+   "Desça na mesma ordem.",
+   "Mantenha um ritmo constante, alternando a perna que começa.",
+   "Siga pelo tempo programado."
+  ],
+  "tips": [
+   "Pise com o pé inteiro no step.",
+   "Mantenha o tronco ereto."
+  ],
+  "mistakes": [
+   "Pisar só com a ponta do pé.",
+   "Bater o pé com força ao descer."
+  ],
+  "aliases": [
+   "step up cardio",
+   "step",
+   "subida no banco"
+  ],
+  "variationOf": null,
+  "defaultSets": 1,
+  "defaultReps": null,
+  "defaultSeconds": 600,
+  "defaultRestSec": 60
+ }
+]

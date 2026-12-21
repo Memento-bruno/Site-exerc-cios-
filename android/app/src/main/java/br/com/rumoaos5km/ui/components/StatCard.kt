@@ -17,8 +17,9 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
+import br.com.rumoaos5km.ui.theme.legibleAccent
 
-/** Cartão de indicador do dashboard. `value == null` mostra "—". */
+/** Cartão de indicador antigo (mantido por compatibilidade). Em telas novas prefira [StatTile]. `value == null` mostra "—". */
 @Composable
 fun StatCard(
     icon: ImageVector,
@@ -34,8 +35,8 @@ fun StatCard(
     ) {
         Column(Modifier.padding(16.dp)) {
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                Icon(icon, contentDescription = null, tint = accent, modifier = Modifier.size(20.dp))
-                Text(label.uppercase(), style = MaterialTheme.typography.labelSmall, color = accent, fontWeight = FontWeight.SemiBold)
+                Icon(icon, contentDescription = null, tint = legibleAccent(accent), modifier = Modifier.size(20.dp))
+                Text(label.uppercase(), style = MaterialTheme.typography.labelSmall, color = legibleAccent(accent), fontWeight = FontWeight.SemiBold)
             }
             Text(
                 value ?: "—",

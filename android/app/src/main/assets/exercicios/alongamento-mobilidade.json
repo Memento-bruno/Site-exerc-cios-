@@ -1,0 +1,5090 @@
+[
+ {
+  "id": "alongamento-pescoco-lateral",
+  "name": "Alongamento lateral do pescoço",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "PESCOCO"
+  ],
+  "secondary": [
+   "TRAPEZIO"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.3,
+  "unilateral": true,
+  "steps": [
+   "Sente ou fique em pé com a coluna alta e os ombros relaxados.",
+   "Incline a orelha direita em direção ao ombro direito, sem girar o rosto.",
+   "Se quiser intensificar, apoie a mão direita levemente sobre a cabeça, sem puxar.",
+   "Sustente o tempo indicado respirando devagar pelo nariz.",
+   "Saia da posição devagar, sem movimentos bruscos, e repita do outro lado."
+  ],
+  "tips": [
+   "Busque uma tensão leve a moderada (nota 3 a 5 de 10); dor aguda é sinal para aliviar.",
+   "Deixe o ombro do lado alongado pesar para baixo, como se segurasse uma sacola."
+  ],
+  "mistakes": [
+   "Elevar o ombro em direção à orelha.",
+   "Puxar a cabeça com força usando a mão."
+  ],
+  "aliases": [
+   "inclinação cervical",
+   "neck side stretch",
+   "lateral neck stretch"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "alongamento-pescoco-flexao",
+  "name": "Alongamento do pescoço em flexão (queixo ao peito)",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "PESCOCO"
+  ],
+  "secondary": [
+   "TRAPEZIO"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.3,
+  "unilateral": false,
+  "steps": [
+   "Sente com a coluna ereta e os pés apoiados no chão.",
+   "Leve o queixo em direção ao peito lentamente.",
+   "Entrelace as mãos atrás da cabeça e deixe apenas o peso dos braços aprofundar.",
+   "Respire de forma lenta e profunda; a cada expiração, deixe o corpo ceder um pouco mais.",
+   "Solte as mãos e volte a cabeça devagar à posição neutra."
+  ],
+  "tips": [
+   "Busque uma tensão leve a moderada (nota 3 a 5 de 10); dor aguda é sinal para aliviar.",
+   "Mantenha os ombros longe das orelhas durante todo o tempo."
+  ],
+  "mistakes": [
+   "Arredondar toda a coluna em vez de flexionar só o pescoço.",
+   "Forçar com as mãos."
+  ],
+  "aliases": [
+   "queixo no peito",
+   "neck flexion stretch",
+   "chin to chest"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "alongamento-trapezio-superior",
+  "name": "Alongamento do trapézio superior",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "TRAPEZIO"
+  ],
+  "secondary": [
+   "PESCOCO"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.3,
+  "unilateral": true,
+  "steps": [
+   "Sente-se e segure a lateral do banco com a mão esquerda para fixar o ombro para baixo.",
+   "Incline a cabeça para a direita e gire levemente o queixo para a direita.",
+   "Com a mão direita, aplique uma leve pressão na cabeça para aprofundar.",
+   "Sustente respirando calmamente.",
+   "Saia da posição devagar, sem movimentos bruscos, e repita do outro lado."
+  ],
+  "tips": [
+   "Segurar no banco impede o ombro de subir e melhora o alongamento.",
+   "Busque uma tensão leve a moderada (nota 3 a 5 de 10); dor aguda é sinal para aliviar."
+  ],
+  "mistakes": [
+   "Encolher o ombro do lado alongado.",
+   "Fazer movimentos rápidos com a cabeça."
+  ],
+  "aliases": [
+   "trapezius stretch",
+   "alongamento de trapézio",
+   "upper trap stretch"
+  ],
+  "variationOf": "alongamento-pescoco-lateral",
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "alongamento-levantador-escapula",
+  "name": "Alongamento do levantador da escápula",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "PESCOCO",
+   "TRAPEZIO"
+  ],
+  "secondary": [],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.3,
+  "unilateral": true,
+  "steps": [
+   "Sente com a coluna alta e o braço esquerdo relaxado ao lado do corpo.",
+   "Gire a cabeça cerca de 45° para a direita e olhe para o bolso da calça direito.",
+   "Coloque a mão direita atrás da cabeça e deixe o peso do braço aprofundar.",
+   "Sustente sentindo o alongamento entre o pescoço e a escápula esquerda.",
+   "Saia da posição devagar, sem movimentos bruscos, e repita do outro lado."
+  ],
+  "tips": [
+   "Busque uma tensão leve a moderada (nota 3 a 5 de 10); dor aguda é sinal para aliviar.",
+   "Levar o braço esquerdo para trás das costas aumenta a intensidade."
+  ],
+  "mistakes": [
+   "Puxar a cabeça com força.",
+   "Deixar o ombro esquerdo subir."
+  ],
+  "aliases": [
+   "levator scapulae stretch",
+   "olhar para o bolso"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "alongamento-peitoral-parede",
+  "name": "Alongamento de peitoral na parede",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "PEITORAL"
+  ],
+  "secondary": [
+   "DELTOIDE_ANTERIOR",
+   "BICEPS"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.3,
+  "unilateral": true,
+  "steps": [
+   "Fique de lado para a parede e apoie o antebraço nela com o cotovelo na altura do ombro.",
+   "Dê um pequeno passo à frente com a perna do mesmo lado.",
+   "Gire o tronco suavemente para o lado oposto até sentir o peito alongar.",
+   "Sustente respirando fundo e mantendo o ombro baixo.",
+   "Saia da posição devagar, sem movimentos bruscos, e repita do outro lado."
+  ],
+  "tips": [
+   "Busque uma tensão leve a moderada (nota 3 a 5 de 10); dor aguda é sinal para aliviar.",
+   "Varie a altura do cotovelo (mais alto ou mais baixo) para atingir fibras diferentes do peitoral."
+  ],
+  "mistakes": [
+   "Deixar o ombro subir ou projetar para frente.",
+   "Girar demais e sentir dor na frente do ombro."
+  ],
+  "aliases": [
+   "pec stretch",
+   "alongamento de peito na parede",
+   "doorway stretch"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "alongamento-peitoral-porta",
+  "name": "Alongamento de peitoral no batente da porta",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "PEITORAL"
+  ],
+  "secondary": [
+   "DELTOIDE_ANTERIOR",
+   "PEITORAL_SUPERIOR"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.3,
+  "unilateral": false,
+  "steps": [
+   "Fique no vão de uma porta e apoie os dois antebraços nos batentes, cotovelos na altura dos ombros.",
+   "Coloque um pé à frente do outro para ter estabilidade.",
+   "Transfira o peso do corpo para frente até sentir o peito abrir.",
+   "Respire de forma lenta e profunda; a cada expiração, deixe o corpo ceder um pouco mais.",
+   "Volte o peso para trás e solte os braços devagar."
+  ],
+  "tips": [
+   "Busque uma tensão leve a moderada (nota 3 a 5 de 10); dor aguda é sinal para aliviar.",
+   "Mantenha o abdômen firme para não arquear a lombar."
+  ],
+  "mistakes": [
+   "Arquear a lombar para ir mais longe.",
+   "Deixar a cabeça projetar para frente."
+  ],
+  "aliases": [
+   "doorway pec stretch",
+   "alongamento na porta"
+  ],
+  "variationOf": "alongamento-peitoral-parede",
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "alongamento-peitoral-maos-atras",
+  "name": "Alongamento de peitoral com mãos entrelaçadas atrás",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "PEITORAL",
+   "DELTOIDE_ANTERIOR"
+  ],
+  "secondary": [
+   "BICEPS"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.3,
+  "unilateral": false,
+  "steps": [
+   "Fique em pé com os pés na largura do quadril.",
+   "Entrelace as mãos atrás das costas com os braços estendidos.",
+   "Aproxime as escápulas e eleve levemente as mãos, abrindo o peito.",
+   "Sustente olhando para frente e respirando fundo.",
+   "Solte as mãos devagar."
+  ],
+  "tips": [
+   "Busque uma tensão leve a moderada (nota 3 a 5 de 10); dor aguda é sinal para aliviar.",
+   "Se não conseguir entrelaçar as mãos, segure uma toalha ou bastão."
+  ],
+  "mistakes": [
+   "Inclinar o tronco para frente.",
+   "Arquear a lombar excessivamente."
+  ],
+  "aliases": [
+   "chest opener",
+   "behind back chest stretch"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "alongamento-peitoral-bola-suica",
+  "name": "Alongamento de peitoral na bola suíça",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "PEITORAL"
+  ],
+  "secondary": [
+   "DELTOIDE_ANTERIOR",
+   "DORSAL"
+  ],
+  "equipment": [
+   "BOLA_SUICA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.3,
+  "unilateral": true,
+  "steps": [
+   "Ajoelhe-se ao lado da bola suíça e apoie o antebraço sobre ela, com o braço aberto lateralmente.",
+   "Apoie a outra mão no chão para estabilizar.",
+   "Leve o peito em direção ao chão até sentir o alongamento no peitoral.",
+   "Sustente respirando devagar.",
+   "Saia da posição devagar, sem movimentos bruscos, e repita do outro lado."
+  ],
+  "tips": [
+   "Busque uma tensão leve a moderada (nota 3 a 5 de 10); dor aguda é sinal para aliviar.",
+   "Role a bola um pouco para frente para incluir mais dorsal no alongamento."
+  ],
+  "mistakes": [
+   "Deixar a bola escapar por falta de controle.",
+   "Forçar o ombro em amplitude dolorosa."
+  ],
+  "aliases": [
+   "swiss ball chest stretch",
+   "alongamento de peito na bola"
+  ],
+  "variationOf": "alongamento-peitoral-parede",
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "alongamento-peitoral-espaldar",
+  "name": "Alongamento de peitoral no espaldar",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "PEITORAL",
+   "DELTOIDE_ANTERIOR"
+  ],
+  "secondary": [
+   "BICEPS"
+  ],
+  "equipment": [
+   "ESPALDAR"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.3,
+  "unilateral": false,
+  "steps": [
+   "Fique de costas para o espaldar e segure uma barra com as duas mãos na altura do quadril.",
+   "Dê um passo à frente mantendo os braços estendidos.",
+   "Flexione levemente os joelhos e deixe o corpo descer até sentir o peito abrir.",
+   "Sustente respirando fundo.",
+   "Volte com os pés para perto do espaldar e solte as mãos."
+  ],
+  "tips": [
+   "Comece com pouca amplitude: este alongamento é intenso para os ombros.",
+   "Busque uma tensão leve a moderada (nota 3 a 5 de 10); dor aguda é sinal para aliviar."
+  ],
+  "mistakes": [
+   "Descer rápido demais.",
+   "Deixar os ombros rolarem para frente."
+  ],
+  "aliases": [
+   "wall bar chest stretch",
+   "alongamento de peito no espaldar"
+  ],
+  "variationOf": "alongamento-peitoral-maos-atras",
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "alongamento-deltoide-posterior-cruzado",
+  "name": "Alongamento de ombro com braço cruzado",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "DELTOIDE_POSTERIOR"
+  ],
+  "secondary": [
+   "ROMBOIDES",
+   "TRAPEZIO"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.3,
+  "unilateral": true,
+  "steps": [
+   "Fique em pé ou sentado com a coluna alta.",
+   "Leve o braço direito estendido à frente do peito.",
+   "Com a mão esquerda, puxe o braço direito pelo cotovelo em direção ao peito.",
+   "Sustente mantendo o ombro direito baixo.",
+   "Saia da posição devagar, sem movimentos bruscos, e repita do outro lado."
+  ],
+  "tips": [
+   "Busque uma tensão leve a moderada (nota 3 a 5 de 10); dor aguda é sinal para aliviar.",
+   "Segure acima do cotovelo, não na articulação."
+  ],
+  "mistakes": [
+   "Girar o tronco junto com o braço.",
+   "Elevar o ombro em direção à orelha."
+  ],
+  "aliases": [
+   "cross body stretch",
+   "alongamento de deltoide posterior"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "alongamento-deltoide-anterior-bastao",
+  "name": "Alongamento de ombro anterior com bastão",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "DELTOIDE_ANTERIOR"
+  ],
+  "secondary": [
+   "PEITORAL",
+   "BICEPS"
+  ],
+  "equipment": [
+   "BASTAO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.3,
+  "unilateral": false,
+  "steps": [
+   "Fique em pé e segure o bastão atrás do corpo com as mãos na largura dos ombros e palmas para trás.",
+   "Mantenha os braços estendidos e o peito aberto.",
+   "Eleve o bastão para trás e para cima até sentir a frente dos ombros alongar.",
+   "Sustente sem inclinar o tronco.",
+   "Abaixe o bastão devagar."
+  ],
+  "tips": [
+   "Busque uma tensão leve a moderada (nota 3 a 5 de 10); dor aguda é sinal para aliviar.",
+   "Afaste mais as mãos se sentir desconforto articular."
+  ],
+  "mistakes": [
+   "Inclinar o tronco para frente para subir o bastão.",
+   "Dobrar os cotovelos."
+  ],
+  "aliases": [
+   "front delt stretch",
+   "stick shoulder stretch"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "alongamento-sleeper",
+  "name": "Alongamento do dorminhoco (sleeper stretch)",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "MANGUITO_ROTADOR"
+  ],
+  "secondary": [
+   "DELTOIDE_POSTERIOR"
+  ],
+  "equipment": [
+   "COLCHONETE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.3,
+  "unilateral": true,
+  "steps": [
+   "Deite de lado sobre o ombro que será alongado, com um travesseiro sob a cabeça.",
+   "Posicione o braço de baixo a 90° do corpo e o cotovelo dobrado a 90°.",
+   "Com a outra mão, empurre suavemente o antebraço em direção ao chão (rotação interna).",
+   "Sustente respirando devagar.",
+   "Saia da posição devagar, sem movimentos bruscos, e repita do outro lado."
+  ],
+  "tips": [
+   "Movimento delicado: a sensação deve ser na parte de trás do ombro, nunca na frente.",
+   "Role levemente o tronco para trás se sentir pinçamento."
+  ],
+  "mistakes": [
+   "Empurrar com força.",
+   "Deixar o ombro de baixo rolar para frente."
+  ],
+  "aliases": [
+   "sleeper stretch",
+   "rotação interna deitado"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "alongamento-rotadores-toalha",
+  "name": "Alongamento de manguito rotador com toalha",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "MANGUITO_ROTADOR"
+  ],
+  "secondary": [
+   "TRICEPS",
+   "DELTOIDE_ANTERIOR"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.3,
+  "unilateral": true,
+  "steps": [
+   "Segure uma toalha com a mão direita acima da cabeça, deixando-a pender pelas costas.",
+   "Segure a ponta de baixo com a mão esquerda, atrás da lombar.",
+   "Puxe a toalha para baixo com a mão esquerda até sentir alongar o ombro direito.",
+   "Sustente e depois puxe para cima para alongar o ombro esquerdo.",
+   "Saia da posição devagar, sem movimentos bruscos, e repita do outro lado."
+  ],
+  "tips": [
+   "Busque uma tensão leve a moderada (nota 3 a 5 de 10); dor aguda é sinal para aliviar.",
+   "Aproxime as mãos aos poucos ao longo das semanas."
+  ],
+  "mistakes": [
+   "Arquear a lombar.",
+   "Puxar com movimentos bruscos."
+  ],
+  "aliases": [
+   "towel shoulder stretch",
+   "alongamento com toalha"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "alongamento-ombro-rotacao-externa-parede",
+  "name": "Alongamento de rotação externa na parede",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "MANGUITO_ROTADOR",
+   "PEITORAL"
+  ],
+  "secondary": [
+   "DELTOIDE_ANTERIOR"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.3,
+  "unilateral": true,
+  "steps": [
+   "Fique de frente para o batente ou quina da parede.",
+   "Apoie a palma com o cotovelo dobrado a 90° e colado ao corpo.",
+   "Gire o tronco para o lado oposto, mantendo a mão parada.",
+   "Sustente sentindo a frente do ombro alongar.",
+   "Saia da posição devagar, sem movimentos bruscos, e repita do outro lado."
+  ],
+  "tips": [
+   "Busque uma tensão leve a moderada (nota 3 a 5 de 10); dor aguda é sinal para aliviar.",
+   "Mantenha o cotovelo encostado na lateral do corpo."
+  ],
+  "mistakes": [
+   "Afastar o cotovelo do corpo.",
+   "Forçar além do confortável."
+  ],
+  "aliases": [
+   "external rotation stretch",
+   "doorway external rotation"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "alongamento-triceps-acima-cabeca",
+  "name": "Alongamento de tríceps acima da cabeça",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "TRICEPS"
+  ],
+  "secondary": [
+   "DORSAL"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.3,
+  "unilateral": true,
+  "steps": [
+   "Eleve o braço direito e dobre o cotovelo, levando a mão às costas.",
+   "Com a mão esquerda, segure o cotovelo direito.",
+   "Puxe suavemente o cotovelo para trás da cabeça.",
+   "Sustente com o abdômen firme.",
+   "Saia da posição devagar, sem movimentos bruscos, e repita do outro lado."
+  ],
+  "tips": [
+   "Busque uma tensão leve a moderada (nota 3 a 5 de 10); dor aguda é sinal para aliviar.",
+   "Mantenha a cabeça alinhada, sem empurrá-la para frente."
+  ],
+  "mistakes": [
+   "Arquear a lombar.",
+   "Inclinar o tronco para o lado."
+  ],
+  "aliases": [
+   "overhead triceps stretch",
+   "alongamento de tríceps"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "alongamento-triceps-parede",
+  "name": "Alongamento de tríceps na parede",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "TRICEPS"
+  ],
+  "secondary": [
+   "DORSAL"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.3,
+  "unilateral": true,
+  "steps": [
+   "Fique de frente para a parede.",
+   "Dobre o cotovelo direito ao máximo e apoie-o na parede acima da cabeça.",
+   "Aproxime o peito da parede devagar.",
+   "Respire de forma lenta e profunda; a cada expiração, deixe o corpo ceder um pouco mais.",
+   "Saia da posição devagar, sem movimentos bruscos, e repita do outro lado."
+  ],
+  "tips": [
+   "Busque uma tensão leve a moderada (nota 3 a 5 de 10); dor aguda é sinal para aliviar.",
+   "Excelente opção para quem não alcança o cotovelo com a outra mão."
+  ],
+  "mistakes": [
+   "Deixar a lombar afundar.",
+   "Encolher os ombros."
+  ],
+  "aliases": [
+   "wall triceps stretch"
+  ],
+  "variationOf": "alongamento-triceps-acima-cabeca",
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "alongamento-biceps-parede",
+  "name": "Alongamento de bíceps na parede",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "BICEPS"
+  ],
+  "secondary": [
+   "DELTOIDE_ANTERIOR",
+   "PEITORAL",
+   "ANTEBRACO"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.3,
+  "unilateral": true,
+  "steps": [
+   "Fique de lado para a parede e apoie a palma nela, um pouco abaixo da altura do ombro, com o polegar para cima.",
+   "Estenda totalmente o cotovelo.",
+   "Gire o tronco para o lado oposto até sentir o bíceps alongar.",
+   "Sustente respirando devagar.",
+   "Saia da posição devagar, sem movimentos bruscos, e repita do outro lado."
+  ],
+  "tips": [
+   "Busque uma tensão leve a moderada (nota 3 a 5 de 10); dor aguda é sinal para aliviar.",
+   "Virar a palma para baixo muda o foco para o antebraço."
+  ],
+  "mistakes": [
+   "Dobrar o cotovelo.",
+   "Projetar o ombro para frente."
+  ],
+  "aliases": [
+   "wall biceps stretch",
+   "alongamento de bíceps"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "alongamento-biceps-sentado",
+  "name": "Alongamento de bíceps sentado com mãos atrás",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "BICEPS",
+   "DELTOIDE_ANTERIOR"
+  ],
+  "secondary": [
+   "PEITORAL"
+  ],
+  "equipment": [
+   "COLCHONETE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.3,
+  "unilateral": false,
+  "steps": [
+   "Sente no chão com os joelhos dobrados e os pés apoiados.",
+   "Coloque as mãos no chão atrás do corpo, dedos apontando para trás.",
+   "Deslize o quadril para frente, afastando-o das mãos, mantendo os cotovelos estendidos.",
+   "Sustente com o peito aberto.",
+   "Traga o quadril de volta e solte as mãos."
+  ],
+  "tips": [
+   "Busque uma tensão leve a moderada (nota 3 a 5 de 10); dor aguda é sinal para aliviar.",
+   "Afaste pouco a pouco: a tensão cresce rápido."
+  ],
+  "mistakes": [
+   "Dobrar os cotovelos.",
+   "Encolher os ombros."
+  ],
+  "aliases": [
+   "seated biceps stretch"
+  ],
+  "variationOf": "alongamento-biceps-parede",
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "alongamento-flexores-punho",
+  "name": "Alongamento de flexores do punho",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "ANTEBRACO"
+  ],
+  "secondary": [
+   "BICEPS"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.3,
+  "unilateral": true,
+  "steps": [
+   "Estenda o braço à frente com a palma para cima.",
+   "Com a outra mão, puxe os dedos para baixo e para trás.",
+   "Mantenha o cotovelo estendido.",
+   "Sustente sentindo a parte interna do antebraço.",
+   "Saia da posição devagar, sem movimentos bruscos, e repita do outro lado."
+  ],
+  "tips": [
+   "Busque uma tensão leve a moderada (nota 3 a 5 de 10); dor aguda é sinal para aliviar.",
+   "Ótimo após treinos de pegada pesada ou uso intenso do celular."
+  ],
+  "mistakes": [
+   "Dobrar o cotovelo.",
+   "Puxar os dedos com força excessiva."
+  ],
+  "aliases": [
+   "wrist flexor stretch",
+   "alongamento de antebraço"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "alongamento-extensores-punho",
+  "name": "Alongamento de extensores do punho",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "ANTEBRACO"
+  ],
+  "secondary": [],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.3,
+  "unilateral": true,
+  "steps": [
+   "Estenda o braço à frente com a palma para baixo.",
+   "Flexione o punho apontando os dedos para o chão.",
+   "Com a outra mão, puxe suavemente o dorso da mão em sua direção.",
+   "Sustente com o cotovelo estendido.",
+   "Saia da posição devagar, sem movimentos bruscos, e repita do outro lado."
+  ],
+  "tips": [
+   "Busque uma tensão leve a moderada (nota 3 a 5 de 10); dor aguda é sinal para aliviar.",
+   "Fechar a mão em punho aumenta a intensidade."
+  ],
+  "mistakes": [
+   "Elevar o ombro.",
+   "Fazer movimentos rápidos."
+  ],
+  "aliases": [
+   "wrist extensor stretch",
+   "tennis elbow stretch"
+  ],
+  "variationOf": "alongamento-flexores-punho",
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "alongamento-punhos-quatro-apoios",
+  "name": "Alongamento de punhos em quatro apoios",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "ANTEBRACO"
+  ],
+  "secondary": [],
+  "equipment": [
+   "COLCHONETE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.3,
+  "unilateral": false,
+  "steps": [
+   "Fique em quatro apoios com as mãos sob os ombros.",
+   "Gire as mãos para que os dedos apontem para os joelhos.",
+   "Leve o quadril para trás devagar até sentir o antebraço alongar.",
+   "Sustente e depois vire o dorso das mãos para o chão e repita.",
+   "Volte o peso para frente e desfaça a posição."
+  ],
+  "tips": [
+   "Essencial antes de calistenia e exercícios de apoio.",
+   "Busque uma tensão leve a moderada (nota 3 a 5 de 10); dor aguda é sinal para aliviar."
+  ],
+  "mistakes": [
+   "Levar o quadril para trás rápido demais.",
+   "Tirar a palma do chão."
+  ],
+  "aliases": [
+   "wrist stretch on knees",
+   "alongamento de punho no chão"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "alongamento-dorsal-barra-fixa",
+  "name": "Alongamento de dorsal pendurado na barra",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "DORSAL"
+  ],
+  "secondary": [
+   "ANTEBRACO",
+   "PEITORAL"
+  ],
+  "equipment": [
+   "BARRA_FIXA"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.3,
+  "unilateral": false,
+  "steps": [
+   "Segure a barra fixa com pegada pronada na largura dos ombros.",
+   "Tire os pés do chão (ou mantenha-os apoiados em um banco para reduzir a carga).",
+   "Relaxe os ombros e deixe o corpo pender.",
+   "Sustente respirando calmamente.",
+   "Apoie os pés antes de soltar a barra."
+  ],
+  "tips": [
+   "Se sentir desconforto nos ombros, mantenha parte do peso nos pés.",
+   "Ótimo para descomprimir a coluna."
+  ],
+  "mistakes": [
+   "Soltar a barra de uma vez.",
+   "Balançar o corpo."
+  ],
+  "aliases": [
+   "dead hang",
+   "pendurar na barra",
+   "suspensão passiva"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 20,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "alongamento-dorsal-lateral-em-pe",
+  "name": "Alongamento lateral de dorsal em pé",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "DORSAL",
+   "OBLIQUOS"
+  ],
+  "secondary": [
+   "TRICEPS"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.3,
+  "unilateral": true,
+  "steps": [
+   "Fique em pé com os pés juntos e eleve o braço direito.",
+   "Segure o punho direito com a mão esquerda.",
+   "Incline o tronco para a esquerda, alongando todo o lado direito.",
+   "Sustente mantendo o quadril parado.",
+   "Saia da posição devagar, sem movimentos bruscos, e repita do outro lado."
+  ],
+  "tips": [
+   "Busque uma tensão leve a moderada (nota 3 a 5 de 10); dor aguda é sinal para aliviar.",
+   "Imagine o tronco entre duas paredes: não incline para frente."
+  ],
+  "mistakes": [
+   "Rodar o tronco para frente.",
+   "Deslocar o quadril demais."
+  ],
+  "aliases": [
+   "standing side bend",
+   "lat side stretch"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "alongamento-dorsal-espaldar",
+  "name": "Alongamento de dorsal no espaldar",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "DORSAL"
+  ],
+  "secondary": [
+   "TRICEPS",
+   "POSTERIORES"
+  ],
+  "equipment": [
+   "ESPALDAR"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.3,
+  "unilateral": false,
+  "steps": [
+   "Fique de frente para o espaldar e segure uma barra na altura do quadril.",
+   "Dê passos para trás estendendo os braços.",
+   "Leve o quadril para trás e afunde o peito em direção ao chão, coluna alongada.",
+   "Sustente respirando fundo.",
+   "Caminhe de volta até o espaldar."
+  ],
+  "tips": [
+   "Busque uma tensão leve a moderada (nota 3 a 5 de 10); dor aguda é sinal para aliviar.",
+   "Segure com uma só mão e leve o quadril para o lado oposto para focar em um lado."
+  ],
+  "mistakes": [
+   "Arredondar a coluna.",
+   "Travar os joelhos com força."
+  ],
+  "aliases": [
+   "wall bar lat stretch",
+   "alongamento de costas no espaldar"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "alongamento-dorsal-bola-suica",
+  "name": "Alongamento de dorsal na bola suíça",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "DORSAL"
+  ],
+  "secondary": [
+   "TRICEPS",
+   "PEITORAL"
+  ],
+  "equipment": [
+   "BOLA_SUICA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.3,
+  "unilateral": false,
+  "steps": [
+   "Ajoelhe-se de frente para a bola e apoie as mãos sobre ela.",
+   "Role a bola para frente estendendo os braços.",
+   "Afunde o peito em direção ao chão, com o quadril sobre os joelhos.",
+   "Sustente respirando fundo.",
+   "Role a bola de volta para sair."
+  ],
+  "tips": [
+   "Busque uma tensão leve a moderada (nota 3 a 5 de 10); dor aguda é sinal para aliviar.",
+   "Mãos com polegares para cima aumentam o alongamento do dorsal."
+  ],
+  "mistakes": [
+   "Arquear excessivamente a lombar.",
+   "Deixar a bola escapar."
+  ],
+  "aliases": [
+   "swiss ball lat stretch",
+   "prayer stretch na bola"
+  ],
+  "variationOf": "alongamento-dorsal-espaldar",
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "alongamento-romboides-abraco",
+  "name": "Alongamento de romboides (abraço)",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "ROMBOIDES",
+   "TRAPEZIO"
+  ],
+  "secondary": [
+   "DELTOIDE_POSTERIOR"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.3,
+  "unilateral": false,
+  "steps": [
+   "Fique em pé ou sentado e cruze os braços à frente, abraçando os próprios ombros.",
+   "Arredonde a parte de cima das costas, afastando as escápulas.",
+   "Leve o queixo levemente ao peito.",
+   "Respire de forma lenta e profunda; a cada expiração, deixe o corpo ceder um pouco mais.",
+   "Solte os braços e volte a coluna à posição neutra."
+  ],
+  "tips": [
+   "Busque uma tensão leve a moderada (nota 3 a 5 de 10); dor aguda é sinal para aliviar.",
+   "Pense em empurrar as costas em direção à parede de trás."
+  ],
+  "mistakes": [
+   "Prender a respiração.",
+   "Encolher os ombros."
+  ],
+  "aliases": [
+   "self hug stretch",
+   "upper back stretch"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "alongamento-lombar-joelhos-ao-peito",
+  "name": "Alongamento lombar com joelhos ao peito",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "LOMBAR"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO"
+  ],
+  "equipment": [
+   "COLCHONETE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.3,
+  "unilateral": false,
+  "steps": [
+   "Deite de barriga para cima.",
+   "Traga os dois joelhos em direção ao peito.",
+   "Abrace as pernas pela parte de trás das coxas.",
+   "Sustente respirando fundo, sentindo a lombar se alongar no chão.",
+   "Solte as pernas uma de cada vez."
+  ],
+  "tips": [
+   "Balançar suavemente de um lado para o outro massageia a lombar.",
+   "Busque uma tensão leve a moderada (nota 3 a 5 de 10); dor aguda é sinal para aliviar."
+  ],
+  "mistakes": [
+   "Tirar a cabeça do chão com tensão no pescoço.",
+   "Puxar pela frente dos joelhos se houver dor."
+  ],
+  "aliases": [
+   "knees to chest",
+   "alongamento lombar deitado"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "alongamento-lombar-sentado-flexao",
+  "name": "Alongamento lombar sentado em flexão",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "LOMBAR"
+  ],
+  "secondary": [
+   "POSTERIORES",
+   "DORSAL"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.3,
+  "unilateral": false,
+  "steps": [
+   "Sente na beira de um banco com os pés afastados.",
+   "Deixe o tronco cair para frente entre as pernas.",
+   "Solte os braços em direção ao chão e relaxe o pescoço.",
+   "Sustente respirando fundo.",
+   "Suba devagar, vértebra por vértebra."
+  ],
+  "tips": [
+   "Busque uma tensão leve a moderada (nota 3 a 5 de 10); dor aguda é sinal para aliviar.",
+   "Bom para aliviar a lombar após agachamentos e terra."
+  ],
+  "mistakes": [
+   "Subir rápido e sentir tontura.",
+   "Forçar a cabeça para baixo."
+  ],
+  "aliases": [
+   "seated forward fold",
+   "alongamento lombar no banco"
+  ],
+  "variationOf": "alongamento-lombar-joelhos-ao-peito",
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "alongamento-torcao-lombar-deitado",
+  "name": "Torção lombar deitado",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "OBLIQUOS",
+   "LOMBAR"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO",
+   "PEITORAL"
+  ],
+  "equipment": [
+   "COLCHONETE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.3,
+  "unilateral": true,
+  "steps": [
+   "Deite de costas com os braços abertos em cruz.",
+   "Dobre o joelho direito e leve-o cruzando o corpo para o lado esquerdo.",
+   "Mantenha os dois ombros no chão e olhe para a direita.",
+   "Sustente respirando profundamente.",
+   "Saia da posição devagar, sem movimentos bruscos, e repita do outro lado."
+  ],
+  "tips": [
+   "Busque uma tensão leve a moderada (nota 3 a 5 de 10); dor aguda é sinal para aliviar.",
+   "Use a mão esquerda para pesar sobre o joelho, sem forçar."
+  ],
+  "mistakes": [
+   "Tirar o ombro do chão.",
+   "Torcer de forma brusca."
+  ],
+  "aliases": [
+   "supine twist",
+   "torção deitada",
+   "spinal twist"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "alongamento-obliquos-sentado-torcao",
+  "name": "Torção sentada",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "OBLIQUOS",
+   "LOMBAR"
+  ],
+  "secondary": [
+   "GLUTEO_MEDIO"
+  ],
+  "equipment": [
+   "COLCHONETE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.3,
+  "unilateral": true,
+  "steps": [
+   "Sente com as pernas estendidas e cruze o pé direito por fora do joelho esquerdo.",
+   "Abrace o joelho direito com o braço esquerdo.",
+   "Gire o tronco para a direita, apoiando a mão direita no chão atrás.",
+   "Cresça a coluna na inspiração e gire um pouco mais na expiração.",
+   "Saia da posição devagar, sem movimentos bruscos, e repita do outro lado."
+  ],
+  "tips": [
+   "Busque uma tensão leve a moderada (nota 3 a 5 de 10); dor aguda é sinal para aliviar.",
+   "Prioridade é a coluna alta; o giro vem depois."
+  ],
+  "mistakes": [
+   "Arredondar as costas.",
+   "Girar o pescoço mais que o tronco."
+  ],
+  "aliases": [
+   "seated twist",
+   "torção de coluna sentado",
+   "half lord of the fishes"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "alongamento-lateral-bola-suica",
+  "name": "Alongamento lateral na bola suíça",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "OBLIQUOS",
+   "DORSAL"
+  ],
+  "secondary": [
+   "ABDUTORES"
+  ],
+  "equipment": [
+   "BOLA_SUICA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.3,
+  "unilateral": true,
+  "steps": [
+   "Ajoelhe-se ao lado da bola e deite a lateral do tronco sobre ela.",
+   "Estenda a perna de cima para o lado e apoie o pé no chão.",
+   "Leve o braço de cima por cima da cabeça, deixando o corpo envolver a bola.",
+   "Sustente respirando fundo.",
+   "Saia da posição devagar, sem movimentos bruscos, e repita do outro lado."
+  ],
+  "tips": [
+   "Busque uma tensão leve a moderada (nota 3 a 5 de 10); dor aguda é sinal para aliviar.",
+   "Ajuste a posição dos pés para ter estabilidade."
+  ],
+  "mistakes": [
+   "Perder o equilíbrio por pressa.",
+   "Prender a respiração."
+  ],
+  "aliases": [
+   "swiss ball side stretch"
+  ],
+  "variationOf": "alongamento-dorsal-lateral-em-pe",
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "alongamento-abdomen-cobra",
+  "name": "Postura da cobra",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "ABDOMEN",
+   "FLEXORES_QUADRIL"
+  ],
+  "secondary": [
+   "LOMBAR",
+   "PEITORAL"
+  ],
+  "equipment": [
+   "COLCHONETE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.5,
+  "unilateral": false,
+  "steps": [
+   "Deite de bruços com as mãos ao lado do peito.",
+   "Pressione as mãos e eleve o peito, mantendo o quadril no chão.",
+   "Estenda os braços até onde a lombar ficar confortável.",
+   "Sustente com os ombros longe das orelhas.",
+   "Desça devagar apoiando o peito."
+  ],
+  "tips": [
+   "Se houver desconforto lombar, fique na versão apoiada nos antebraços (esfinge).",
+   "Contraia levemente os glúteos para proteger a lombar."
+  ],
+  "mistakes": [
+   "Tirar o quadril do chão.",
+   "Encolher os ombros e jogar a cabeça para trás."
+  ],
+  "aliases": [
+   "cobra pose",
+   "bhujangasana",
+   "alongamento de abdômen"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "alongamento-esfinge",
+  "name": "Postura da esfinge",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "ABDOMEN"
+  ],
+  "secondary": [
+   "LOMBAR",
+   "FLEXORES_QUADRIL"
+  ],
+  "equipment": [
+   "COLCHONETE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.5,
+  "unilateral": false,
+  "steps": [
+   "Deite de bruços.",
+   "Apoie os antebraços no chão com os cotovelos sob os ombros.",
+   "Empurre o chão e eleve o peito, deixando a lombar relaxar.",
+   "Respire de forma lenta e profunda; a cada expiração, deixe o corpo ceder um pouco mais.",
+   "Desça o peito devagar."
+  ],
+  "tips": [
+   "Busque uma tensão leve a moderada (nota 3 a 5 de 10); dor aguda é sinal para aliviar.",
+   "Versão mais suave da cobra, boa para iniciantes."
+  ],
+  "mistakes": [
+   "Afundar entre os ombros.",
+   "Tensionar o pescoço."
+  ],
+  "aliases": [
+   "sphinx pose",
+   "esfinge"
+  ],
+  "variationOf": "alongamento-abdomen-cobra",
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "alongamento-abdomen-bola-suica",
+  "name": "Extensão de tronco na bola suíça",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "ABDOMEN"
+  ],
+  "secondary": [
+   "PEITORAL",
+   "FLEXORES_QUADRIL"
+  ],
+  "equipment": [
+   "BOLA_SUICA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.3,
+  "unilateral": false,
+  "steps": [
+   "Sente na bola e caminhe com os pés à frente até a lombar apoiar.",
+   "Deite as costas sobre a bola e leve os braços acima da cabeça.",
+   "Deixe o corpo envolver a bola, abrindo o abdômen e o peito.",
+   "Sustente respirando fundo.",
+   "Leve o queixo ao peito e caminhe de volta para sentar."
+  ],
+  "tips": [
+   "Pés afastados dão mais estabilidade.",
+   "Busque uma tensão leve a moderada (nota 3 a 5 de 10); dor aguda é sinal para aliviar."
+  ],
+  "mistakes": [
+   "Deixar a cabeça cair sem apoio se causar tontura.",
+   "Sair rapidamente da posição."
+  ],
+  "aliases": [
+   "ball back extension stretch",
+   "alongamento de abdômen na bola"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "alongamento-psoas-ajoelhado",
+  "name": "Alongamento de flexores do quadril ajoelhado",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "FLEXORES_QUADRIL"
+  ],
+  "secondary": [
+   "QUADRICEPS",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "COLCHONETE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.3,
+  "unilateral": true,
+  "steps": [
+   "Ajoelhe-se com o joelho direito no chão e o pé esquerdo à frente (posição de cavaleiro).",
+   "Encaixe o quadril, contraindo o glúteo direito.",
+   "Avance o quadril levemente à frente até sentir a frente do quadril direito.",
+   "Sustente com o tronco ereto.",
+   "Saia da posição devagar, sem movimentos bruscos, e repita do outro lado."
+  ],
+  "tips": [
+   "Pequeno movimento, grande efeito: o encaixe do glúteo é o segredo.",
+   "Elevar o braço do lado alongado intensifica."
+  ],
+  "mistakes": [
+   "Arquear a lombar.",
+   "Avançar o joelho da frente além da ponta do pé com dor."
+  ],
+  "aliases": [
+   "hip flexor stretch",
+   "alongamento de psoas",
+   "kneeling lunge stretch"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "alongamento-psoas-em-pe",
+  "name": "Alongamento de flexores do quadril em pé",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "FLEXORES_QUADRIL"
+  ],
+  "secondary": [
+   "QUADRICEPS"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.3,
+  "unilateral": true,
+  "steps": [
+   "Dê um passo longo à frente, como em um avanço, com o calcanhar de trás elevado.",
+   "Flexione levemente o joelho da frente.",
+   "Contraia o glúteo de trás e empurre o quadril à frente.",
+   "Sustente com o tronco alto.",
+   "Saia da posição devagar, sem movimentos bruscos, e repita do outro lado."
+  ],
+  "tips": [
+   "Busque uma tensão leve a moderada (nota 3 a 5 de 10); dor aguda é sinal para aliviar.",
+   "Use uma parede para se equilibrar."
+  ],
+  "mistakes": [
+   "Inclinar o tronco à frente.",
+   "Arquear a lombar."
+  ],
+  "aliases": [
+   "standing hip flexor stretch"
+  ],
+  "variationOf": "alongamento-psoas-ajoelhado",
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "alongamento-sofa",
+  "name": "Alongamento do sofá (couch stretch)",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "FLEXORES_QUADRIL",
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "COLCHONETE"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.3,
+  "unilateral": true,
+  "steps": [
+   "Ajoelhe-se de costas para a parede ou banco.",
+   "Apoie o peito do pé direito na parede, com o joelho no chão perto dela.",
+   "Coloque o pé esquerdo à frente e eleve o tronco aos poucos.",
+   "Contraia o glúteo direito e sustente.",
+   "Saia da posição devagar, sem movimentos bruscos, e repita do outro lado."
+  ],
+  "tips": [
+   "Alongamento intenso: comece com o tronco inclinado e evolua.",
+   "Use uma almofada sob o joelho."
+  ],
+  "mistakes": [
+   "Arquear a lombar para subir o tronco.",
+   "Sentir dor no joelho e continuar."
+  ],
+  "aliases": [
+   "couch stretch",
+   "alongamento no sofá"
+  ],
+  "variationOf": "alongamento-psoas-ajoelhado",
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 45,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "alongamento-quadriceps-em-pe",
+  "name": "Alongamento de quadríceps em pé",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "FLEXORES_QUADRIL"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.3,
+  "unilateral": true,
+  "steps": [
+   "Fique em pé e apoie uma mão na parede, se precisar.",
+   "Dobre o joelho direito e segure o pé direito atrás do corpo.",
+   "Aproxime o calcanhar do glúteo, mantendo os joelhos alinhados.",
+   "Encaixe o quadril e sustente.",
+   "Saia da posição devagar, sem movimentos bruscos, e repita do outro lado."
+  ],
+  "tips": [
+   "Busque uma tensão leve a moderada (nota 3 a 5 de 10); dor aguda é sinal para aliviar.",
+   "Contrair o glúteo aumenta o alongamento na frente do quadril."
+  ],
+  "mistakes": [
+   "Afastar o joelho para o lado.",
+   "Arquear a lombar."
+  ],
+  "aliases": [
+   "quad stretch",
+   "standing quad stretch"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "alongamento-quadriceps-deitado-lado",
+  "name": "Alongamento de quadríceps deitado de lado",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "FLEXORES_QUADRIL"
+  ],
+  "equipment": [
+   "COLCHONETE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.3,
+  "unilateral": true,
+  "steps": [
+   "Deite de lado apoiando a cabeça no braço de baixo.",
+   "Dobre o joelho de cima e segure o pé.",
+   "Leve o calcanhar ao glúteo e o joelho levemente para trás.",
+   "Sustente respirando devagar.",
+   "Saia da posição devagar, sem movimentos bruscos, e repita do outro lado."
+  ],
+  "tips": [
+   "Busque uma tensão leve a moderada (nota 3 a 5 de 10); dor aguda é sinal para aliviar.",
+   "Opção sem precisar de equilíbrio."
+  ],
+  "mistakes": [
+   "Girar o tronco para trás.",
+   "Afastar o joelho para cima."
+  ],
+  "aliases": [
+   "side lying quad stretch"
+  ],
+  "variationOf": "alongamento-quadriceps-em-pe",
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "alongamento-quadriceps-elastico",
+  "name": "Alongamento de quadríceps de bruços com elástico",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "FLEXORES_QUADRIL"
+  ],
+  "equipment": [
+   "ELASTICO",
+   "COLCHONETE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.3,
+  "unilateral": true,
+  "steps": [
+   "Deite de bruços e passe o elástico ao redor do tornozelo direito.",
+   "Segure as pontas sobre o ombro.",
+   "Puxe o elástico até aproximar o calcanhar do glúteo.",
+   "Sustente com o quadril no chão.",
+   "Saia da posição devagar, sem movimentos bruscos, e repita do outro lado."
+  ],
+  "tips": [
+   "Busque uma tensão leve a moderada (nota 3 a 5 de 10); dor aguda é sinal para aliviar.",
+   "Bom para quem não alcança o pé com a mão."
+  ],
+  "mistakes": [
+   "Tirar o quadril do chão.",
+   "Puxar o elástico com força."
+  ],
+  "aliases": [
+   "prone quad stretch with band"
+  ],
+  "variationOf": "alongamento-quadriceps-em-pe",
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "alongamento-posteriores-em-pe",
+  "name": "Alongamento de posteriores em pé",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "POSTERIORES"
+  ],
+  "secondary": [
+   "PANTURRILHA",
+   "LOMBAR"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.3,
+  "unilateral": true,
+  "steps": [
+   "Coloque o calcanhar direito à frente, com o joelho estendido e a ponta do pé para cima.",
+   "Dobre levemente o joelho esquerdo.",
+   "Incline o tronco à frente pelo quadril, mantendo as costas retas.",
+   "Sustente sentindo a parte de trás da coxa.",
+   "Saia da posição devagar, sem movimentos bruscos, e repita do outro lado."
+  ],
+  "tips": [
+   "Busque uma tensão leve a moderada (nota 3 a 5 de 10); dor aguda é sinal para aliviar.",
+   "Imagine levar o quadril para trás, não a cabeça para baixo."
+  ],
+  "mistakes": [
+   "Arredondar as costas.",
+   "Travar o joelho com força."
+  ],
+  "aliases": [
+   "standing hamstring stretch",
+   "alongamento de isquiotibiais"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "alongamento-posteriores-sentado",
+  "name": "Alongamento de posteriores sentado",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "POSTERIORES"
+  ],
+  "secondary": [
+   "LOMBAR",
+   "PANTURRILHA"
+  ],
+  "equipment": [
+   "COLCHONETE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.3,
+  "unilateral": false,
+  "steps": [
+   "Sente com as pernas estendidas e unidas.",
+   "Cresça a coluna e incline o tronco à frente a partir do quadril.",
+   "Segure onde alcançar: canelas, tornozelos ou pés.",
+   "Sustente respirando fundo.",
+   "Volte devagar."
+  ],
+  "tips": [
+   "Busque uma tensão leve a moderada (nota 3 a 5 de 10); dor aguda é sinal para aliviar.",
+   "Uma toalha nos pés ajuda quem não alcança."
+  ],
+  "mistakes": [
+   "Puxar o tronco com os braços.",
+   "Arredondar a coluna para alcançar o pé."
+  ],
+  "aliases": [
+   "seated forward bend",
+   "sit and reach",
+   "pinça"
+  ],
+  "variationOf": "alongamento-posteriores-em-pe",
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "alongamento-posteriores-deitado-elastico",
+  "name": "Alongamento de posteriores deitado com elástico",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "POSTERIORES"
+  ],
+  "secondary": [
+   "PANTURRILHA"
+  ],
+  "equipment": [
+   "ELASTICO",
+   "COLCHONETE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.3,
+  "unilateral": true,
+  "steps": [
+   "Deite de costas e passe o elástico na sola do pé direito.",
+   "Eleve a perna estendida em direção ao teto.",
+   "Puxe o elástico até sentir a parte de trás da coxa.",
+   "Mantenha a outra perna estendida no chão e sustente.",
+   "Saia da posição devagar, sem movimentos bruscos, e repita do outro lado."
+  ],
+  "tips": [
+   "Versão que mais protege a lombar.",
+   "Busque uma tensão leve a moderada (nota 3 a 5 de 10); dor aguda é sinal para aliviar."
+  ],
+  "mistakes": [
+   "Dobrar o joelho da perna alongada.",
+   "Tirar o quadril do chão."
+  ],
+  "aliases": [
+   "supine hamstring stretch with band",
+   "strap hamstring stretch"
+  ],
+  "variationOf": "alongamento-posteriores-em-pe",
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "alongamento-posteriores-banco",
+  "name": "Alongamento de posteriores com pé no banco",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "POSTERIORES"
+  ],
+  "secondary": [
+   "PANTURRILHA"
+  ],
+  "equipment": [
+   "BANCO_RETO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.3,
+  "unilateral": true,
+  "steps": [
+   "Apoie o calcanhar direito sobre um banco baixo, joelho estendido.",
+   "Mantenha o pé de apoio apontado para frente.",
+   "Incline o tronco à frente com as costas retas.",
+   "Sustente respirando calmamente.",
+   "Saia da posição devagar, sem movimentos bruscos, e repita do outro lado."
+  ],
+  "tips": [
+   "Busque uma tensão leve a moderada (nota 3 a 5 de 10); dor aguda é sinal para aliviar.",
+   "Banco mais alto = alongamento mais intenso."
+  ],
+  "mistakes": [
+   "Arredondar a lombar.",
+   "Girar o quadril."
+  ],
+  "aliases": [
+   "bench hamstring stretch"
+  ],
+  "variationOf": "alongamento-posteriores-em-pe",
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "alongamento-posteriores-pernas-afastadas",
+  "name": "Alongamento de posteriores e adutores com pernas afastadas",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "POSTERIORES",
+   "ADUTORES"
+  ],
+  "secondary": [
+   "LOMBAR"
+  ],
+  "equipment": [
+   "COLCHONETE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.3,
+  "unilateral": false,
+  "steps": [
+   "Sente com as pernas estendidas e bem afastadas.",
+   "Cresça a coluna e incline o tronco à frente pelo meio.",
+   "Apoie as mãos no chão à frente.",
+   "Sustente respirando fundo.",
+   "Volte apoiando nas mãos."
+  ],
+  "tips": [
+   "Busque uma tensão leve a moderada (nota 3 a 5 de 10); dor aguda é sinal para aliviar.",
+   "Inclinar sobre uma das pernas foca mais no posterior daquele lado."
+  ],
+  "mistakes": [
+   "Girar os joelhos para dentro.",
+   "Forçar com balanços."
+  ],
+  "aliases": [
+   "straddle stretch",
+   "afastamento lateral sentado"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "alongamento-figura-4-deitado",
+  "name": "Alongamento de glúteo figura 4 deitado",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "GLUTEO_MAXIMO",
+   "GLUTEO_MEDIO"
+  ],
+  "secondary": [
+   "LOMBAR"
+  ],
+  "equipment": [
+   "COLCHONETE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.3,
+  "unilateral": true,
+  "steps": [
+   "Deite de costas com os joelhos dobrados.",
+   "Cruze o tornozelo direito sobre o joelho esquerdo.",
+   "Segure atrás da coxa esquerda e traga as pernas ao peito.",
+   "Sustente com a cabeça no chão.",
+   "Saia da posição devagar, sem movimentos bruscos, e repita do outro lado."
+  ],
+  "tips": [
+   "Busque uma tensão leve a moderada (nota 3 a 5 de 10); dor aguda é sinal para aliviar.",
+   "Empurrar o joelho direito para longe aprofunda."
+  ],
+  "mistakes": [
+   "Tirar a cabeça do chão.",
+   "Deixar o pé de cima relaxar (mantenha-o ativo para proteger o joelho)."
+  ],
+  "aliases": [
+   "figure four stretch",
+   "alongamento de piriforme deitado"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "alongamento-figura-4-sentado",
+  "name": "Alongamento de glúteo figura 4 sentado",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "GLUTEO_MAXIMO",
+   "GLUTEO_MEDIO"
+  ],
+  "secondary": [
+   "LOMBAR"
+  ],
+  "equipment": [
+   "BANCO_RETO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.3,
+  "unilateral": true,
+  "steps": [
+   "Sente no banco com a coluna alta.",
+   "Cruze o tornozelo direito sobre o joelho esquerdo.",
+   "Incline o tronco à frente mantendo as costas retas.",
+   "Sustente respirando fundo.",
+   "Saia da posição devagar, sem movimentos bruscos, e repita do outro lado."
+  ],
+  "tips": [
+   "Ótimo para fazer entre séries ou no trabalho.",
+   "Busque uma tensão leve a moderada (nota 3 a 5 de 10); dor aguda é sinal para aliviar."
+  ],
+  "mistakes": [
+   "Arredondar as costas.",
+   "Empurrar o joelho com força."
+  ],
+  "aliases": [
+   "seated figure four"
+  ],
+  "variationOf": "alongamento-figura-4-deitado",
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "alongamento-piriforme",
+  "name": "Alongamento de piriforme (joelho ao ombro oposto)",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "GLUTEO_MEDIO"
+  ],
+  "equipment": [
+   "COLCHONETE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.3,
+  "unilateral": true,
+  "steps": [
+   "Deite de costas com as pernas estendidas.",
+   "Dobre o joelho direito e segure-o com as duas mãos.",
+   "Puxe o joelho em direção ao ombro esquerdo.",
+   "Sustente sentindo a parte profunda do glúteo.",
+   "Saia da posição devagar, sem movimentos bruscos, e repita do outro lado."
+  ],
+  "tips": [
+   "Busque uma tensão leve a moderada (nota 3 a 5 de 10); dor aguda é sinal para aliviar.",
+   "Ajuste o ângulo até achar o ponto de maior alongamento."
+  ],
+  "mistakes": [
+   "Tirar o quadril do chão.",
+   "Puxar com força excessiva."
+  ],
+  "aliases": [
+   "piriformis stretch",
+   "knee to opposite shoulder"
+  ],
+  "variationOf": "alongamento-figura-4-deitado",
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "alongamento-pombo",
+  "name": "Postura do pombo",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "GLUTEO_MAXIMO",
+   "FLEXORES_QUADRIL"
+  ],
+  "secondary": [
+   "GLUTEO_MEDIO"
+  ],
+  "equipment": [
+   "COLCHONETE"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.5,
+  "unilateral": true,
+  "steps": [
+   "Comece em quatro apoios e traga o joelho direito à frente, atrás do punho direito.",
+   "Estenda a perna esquerda para trás.",
+   "Ajuste o quadril para ficar nivelado e desça o tronco sobre a perna da frente.",
+   "Sustente respirando fundo.",
+   "Saia da posição devagar, sem movimentos bruscos, e repita do outro lado."
+  ],
+  "tips": [
+   "Uma almofada sob o quadril do lado da frente ajuda.",
+   "Se o joelho incomodar, prefira a figura 4."
+  ],
+  "mistakes": [
+   "Deixar o quadril cair para um lado.",
+   "Sentir dor no joelho e continuar."
+  ],
+  "aliases": [
+   "pigeon pose",
+   "eka pada rajakapotasana",
+   "pombo"
+  ],
+  "variationOf": "alongamento-figura-4-deitado",
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 45,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "alongamento-gluteo-medio-cruzado-em-pe",
+  "name": "Alongamento de glúteo médio cruzado em pé",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "GLUTEO_MEDIO",
+   "ABDUTORES"
+  ],
+  "secondary": [
+   "OBLIQUOS"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.3,
+  "unilateral": true,
+  "steps": [
+   "Fique de lado para a parede e apoie a mão nela.",
+   "Cruze a perna de dentro por trás da de fora.",
+   "Empurre o quadril para o lado da parede.",
+   "Sustente sentindo a lateral do quadril.",
+   "Saia da posição devagar, sem movimentos bruscos, e repita do outro lado."
+  ],
+  "tips": [
+   "Busque uma tensão leve a moderada (nota 3 a 5 de 10); dor aguda é sinal para aliviar.",
+   "Elevar o braço de fora sobre a cabeça alonga também a lateral do tronco."
+  ],
+  "mistakes": [
+   "Inclinar o tronco à frente.",
+   "Dobrar os joelhos."
+  ],
+  "aliases": [
+   "standing IT band stretch",
+   "alongamento de TFL em pé"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "alongamento-borboleta",
+  "name": "Alongamento borboleta",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "ADUTORES"
+  ],
+  "secondary": [
+   "LOMBAR"
+  ],
+  "equipment": [
+   "COLCHONETE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.3,
+  "unilateral": false,
+  "steps": [
+   "Sente com as solas dos pés unidas e os joelhos abertos.",
+   "Segure os pés e aproxime os calcanhares do corpo.",
+   "Cresça a coluna e deixe os joelhos caírem em direção ao chão.",
+   "Incline o tronco à frente se quiser intensificar e sustente.",
+   "Solte os pés e estenda as pernas devagar."
+  ],
+  "tips": [
+   "Busque uma tensão leve a moderada (nota 3 a 5 de 10); dor aguda é sinal para aliviar.",
+   "Use os cotovelos para pressionar os joelhos suavemente."
+  ],
+  "mistakes": [
+   "Bater os joelhos para cima e para baixo.",
+   "Arredondar a coluna."
+  ],
+  "aliases": [
+   "butterfly stretch",
+   "borboleta"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "alongamento-sapo",
+  "name": "Alongamento do sapo",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "ADUTORES"
+  ],
+  "secondary": [
+   "FLEXORES_QUADRIL"
+  ],
+  "equipment": [
+   "COLCHONETE"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.3,
+  "unilateral": false,
+  "steps": [
+   "Fique em quatro apoios e afaste os joelhos o máximo confortável.",
+   "Alinhe os tornozelos com os joelhos, pés para fora.",
+   "Desça para os antebraços e leve o quadril para trás.",
+   "Sustente respirando fundo.",
+   "Volte o quadril à frente e aproxime os joelhos."
+  ],
+  "tips": [
+   "Use colchonete ou toalha sob os joelhos.",
+   "Alongamento intenso: avance aos poucos."
+  ],
+  "mistakes": [
+   "Afastar os joelhos de uma vez.",
+   "Arquear a lombar."
+  ],
+  "aliases": [
+   "frog stretch",
+   "sapo"
+  ],
+  "variationOf": "alongamento-borboleta",
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 45,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "alongamento-adutores-lateral-em-pe",
+  "name": "Alongamento de adutores em pé (afundo lateral)",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "ADUTORES"
+  ],
+  "secondary": [
+   "POSTERIORES"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.3,
+  "unilateral": true,
+  "steps": [
+   "Afaste bem as pernas com os pés para frente.",
+   "Dobre o joelho direito e leve o quadril para a direita.",
+   "Mantenha a perna esquerda estendida com o pé no chão.",
+   "Sustente sentindo a parte interna da coxa esquerda.",
+   "Saia da posição devagar, sem movimentos bruscos, e repita do outro lado."
+  ],
+  "tips": [
+   "Busque uma tensão leve a moderada (nota 3 a 5 de 10); dor aguda é sinal para aliviar.",
+   "Apoie as mãos na coxa ou no chão para equilíbrio."
+  ],
+  "mistakes": [
+   "Deixar o joelho dobrado cair para dentro.",
+   "Arredondar as costas."
+  ],
+  "aliases": [
+   "side lunge stretch",
+   "groin stretch"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "alongamento-adutores-parede",
+  "name": "Alongamento de adutores com pernas na parede",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "ADUTORES"
+  ],
+  "secondary": [
+   "POSTERIORES"
+  ],
+  "equipment": [
+   "COLCHONETE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.3,
+  "unilateral": false,
+  "steps": [
+   "Deite de costas com o quadril perto da parede e as pernas estendidas para cima.",
+   "Afaste as pernas e deixe-as deslizar para os lados.",
+   "Deixe a gravidade aprofundar o alongamento.",
+   "Respire de forma lenta e profunda; a cada expiração, deixe o corpo ceder um pouco mais.",
+   "Junte as pernas com as mãos e role para o lado para sair."
+  ],
+  "tips": [
+   "Ótimo para relaxar ao fim do treino.",
+   "Busque uma tensão leve a moderada (nota 3 a 5 de 10); dor aguda é sinal para aliviar."
+  ],
+  "mistakes": [
+   "Afastar o quadril da parede e perder o apoio.",
+   "Forçar as pernas com as mãos."
+  ],
+  "aliases": [
+   "wall straddle",
+   "legs up the wall"
+  ],
+  "variationOf": "alongamento-borboleta",
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 60,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "alongamento-abdutores-tfl-deitado",
+  "name": "Alongamento de abdutores e TFL deitado",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "ABDUTORES",
+   "GLUTEO_MEDIO"
+  ],
+  "secondary": [
+   "OBLIQUOS"
+  ],
+  "equipment": [
+   "COLCHONETE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.3,
+  "unilateral": true,
+  "steps": [
+   "Deite de costas com os braços abertos.",
+   "Eleve a perna direita estendida e cruze-a sobre o corpo para a esquerda.",
+   "Segure a perna com a mão esquerda (ou use um elástico).",
+   "Mantenha os ombros no chão e sustente.",
+   "Saia da posição devagar, sem movimentos bruscos, e repita do outro lado."
+  ],
+  "tips": [
+   "Busque uma tensão leve a moderada (nota 3 a 5 de 10); dor aguda é sinal para aliviar.",
+   "Dobrar levemente o joelho reduz a intensidade."
+  ],
+  "mistakes": [
+   "Tirar os ombros do chão.",
+   "Puxar a perna com força."
+  ],
+  "aliases": [
+   "IT band stretch",
+   "alongamento de trato iliotibial"
+  ],
+  "variationOf": "alongamento-gluteo-medio-cruzado-em-pe",
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "alongamento-panturrilha-parede",
+  "name": "Alongamento de panturrilha na parede (gastrocnêmio)",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "PANTURRILHA"
+  ],
+  "secondary": [
+   "POSTERIORES"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.3,
+  "unilateral": true,
+  "steps": [
+   "Fique de frente para a parede e apoie as mãos nela.",
+   "Leve a perna direita para trás com o joelho estendido e o calcanhar no chão.",
+   "Dobre o joelho da frente e leve o quadril em direção à parede.",
+   "Sustente com o pé de trás apontando para frente.",
+   "Saia da posição devagar, sem movimentos bruscos, e repita do outro lado."
+  ],
+  "tips": [
+   "Busque uma tensão leve a moderada (nota 3 a 5 de 10); dor aguda é sinal para aliviar.",
+   "Calcanhar sempre no chão."
+  ],
+  "mistakes": [
+   "Tirar o calcanhar do chão.",
+   "Virar o pé de trás para fora."
+  ],
+  "aliases": [
+   "calf stretch",
+   "gastrocnemius stretch",
+   "alongamento de gastrocnêmio"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "alongamento-soleo-parede",
+  "name": "Alongamento de sóleo na parede",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "PANTURRILHA"
+  ],
+  "secondary": [
+   "TIBIAL"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.3,
+  "unilateral": true,
+  "steps": [
+   "Na mesma posição do alongamento de panturrilha, aproxime o pé de trás.",
+   "Dobre os dois joelhos, mantendo o calcanhar de trás no chão.",
+   "Leve o joelho de trás para baixo e à frente.",
+   "Sustente sentindo a parte baixa da panturrilha.",
+   "Saia da posição devagar, sem movimentos bruscos, e repita do outro lado."
+  ],
+  "tips": [
+   "Busque uma tensão leve a moderada (nota 3 a 5 de 10); dor aguda é sinal para aliviar.",
+   "O joelho dobrado é o que muda o foco para o sóleo."
+  ],
+  "mistakes": [
+   "Tirar o calcanhar do chão.",
+   "Estender o joelho de trás."
+  ],
+  "aliases": [
+   "soleus stretch",
+   "bent knee calf stretch"
+  ],
+  "variationOf": "alongamento-panturrilha-parede",
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "alongamento-panturrilha-degrau",
+  "name": "Alongamento de panturrilha no degrau",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "PANTURRILHA"
+  ],
+  "secondary": [],
+  "equipment": [
+   "CAIXA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.3,
+  "unilateral": false,
+  "steps": [
+   "Fique com a ponta dos pés na borda de um step, segurando em algo.",
+   "Deixe os calcanhares descerem abaixo da linha do degrau.",
+   "Mantenha os joelhos estendidos.",
+   "Sustente respirando devagar.",
+   "Suba os calcanhares e desça do step."
+  ],
+  "tips": [
+   "Busque uma tensão leve a moderada (nota 3 a 5 de 10); dor aguda é sinal para aliviar.",
+   "Faça um pé de cada vez para mais intensidade."
+  ],
+  "mistakes": [
+   "Quicar na posição.",
+   "Soltar o apoio e perder o equilíbrio."
+  ],
+  "aliases": [
+   "step calf stretch",
+   "heel drop stretch"
+  ],
+  "variationOf": "alongamento-panturrilha-parede",
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "alongamento-panturrilha-elastico",
+  "name": "Alongamento de panturrilha sentado com elástico",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "PANTURRILHA"
+  ],
+  "secondary": [
+   "POSTERIORES"
+  ],
+  "equipment": [
+   "ELASTICO",
+   "COLCHONETE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.3,
+  "unilateral": true,
+  "steps": [
+   "Sente com a perna direita estendida.",
+   "Passe o elástico pela planta do pé.",
+   "Puxe o elástico trazendo a ponta do pé em sua direção.",
+   "Sustente com o joelho estendido.",
+   "Saia da posição devagar, sem movimentos bruscos, e repita do outro lado."
+  ],
+  "tips": [
+   "Busque uma tensão leve a moderada (nota 3 a 5 de 10); dor aguda é sinal para aliviar.",
+   "Uma toalha funciona do mesmo jeito."
+  ],
+  "mistakes": [
+   "Dobrar o joelho.",
+   "Arredondar muito as costas."
+  ],
+  "aliases": [
+   "seated calf stretch with band"
+  ],
+  "variationOf": "alongamento-panturrilha-parede",
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "alongamento-tibial-ajoelhado",
+  "name": "Alongamento de tibial ajoelhado",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "TIBIAL"
+  ],
+  "secondary": [
+   "QUADRICEPS"
+  ],
+  "equipment": [
+   "COLCHONETE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.3,
+  "unilateral": false,
+  "steps": [
+   "Ajoelhe-se com o peito dos pés apoiado no chão.",
+   "Sente sobre os calcanhares.",
+   "Apoie as mãos atrás e eleve os joelhos levemente do chão.",
+   "Sustente sentindo a frente da canela.",
+   "Abaixe os joelhos e saia da posição."
+  ],
+  "tips": [
+   "Busque uma tensão leve a moderada (nota 3 a 5 de 10); dor aguda é sinal para aliviar.",
+   "Use uma almofada sob os tornozelos se for muito intenso."
+  ],
+  "mistakes": [
+   "Forçar se houver dor no joelho.",
+   "Elevar os joelhos demais."
+  ],
+  "aliases": [
+   "shin stretch",
+   "tibialis stretch"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "alongamento-tibial-em-pe",
+  "name": "Alongamento de tibial em pé",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "TIBIAL"
+  ],
+  "secondary": [],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.3,
+  "unilateral": true,
+  "steps": [
+   "Fique em pé e apoie uma mão na parede.",
+   "Leve o pé direito para trás e apoie o peito do pé no chão.",
+   "Empurre suavemente o tornozelo em direção ao chão.",
+   "Sustente sentindo a frente da canela.",
+   "Saia da posição devagar, sem movimentos bruscos, e repita do outro lado."
+  ],
+  "tips": [
+   "Busque uma tensão leve a moderada (nota 3 a 5 de 10); dor aguda é sinal para aliviar.",
+   "Bom para quem tem canelite após corrida."
+  ],
+  "mistakes": [
+   "Torcer o tornozelo para fora.",
+   "Descarregar muito peso."
+  ],
+  "aliases": [
+   "standing shin stretch"
+  ],
+  "variationOf": "alongamento-tibial-ajoelhado",
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "postura-crianca",
+  "name": "Postura da criança",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "LOMBAR",
+   "DORSAL"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO"
+  ],
+  "equipment": [
+   "COLCHONETE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.5,
+  "unilateral": false,
+  "steps": [
+   "Ajoelhe-se com os dedões dos pés juntos e os joelhos afastados.",
+   "Sente sobre os calcanhares.",
+   "Leve o tronco à frente e estenda os braços no chão.",
+   "Apoie a testa e respire profundamente.",
+   "Caminhe com as mãos de volta e suba devagar."
+  ],
+  "tips": [
+   "Ótima para relaxar entre séries e ao fim do treino.",
+   "Joelhos juntos alongam mais a lombar; afastados, mais o quadril."
+  ],
+  "mistakes": [
+   "Tirar o quadril dos calcanhares.",
+   "Tensionar os ombros."
+  ],
+  "aliases": [
+   "child's pose",
+   "balasana",
+   "postura da criança"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 45,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "postura-crianca-lateral",
+  "name": "Postura da criança com alcance lateral",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "DORSAL",
+   "OBLIQUOS"
+  ],
+  "secondary": [
+   "LOMBAR"
+  ],
+  "equipment": [
+   "COLCHONETE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.5,
+  "unilateral": true,
+  "steps": [
+   "Comece na postura da criança.",
+   "Caminhe as duas mãos para o lado esquerdo.",
+   "Mantenha o quadril sobre os calcanhares e sinta a lateral direita alongar.",
+   "Sustente respirando fundo.",
+   "Saia da posição devagar, sem movimentos bruscos, e repita do outro lado."
+  ],
+  "tips": [
+   "Busque uma tensão leve a moderada (nota 3 a 5 de 10); dor aguda é sinal para aliviar.",
+   "Pressione a mão de fora no chão para aumentar."
+  ],
+  "mistakes": [
+   "Levantar o quadril.",
+   "Girar o tronco."
+  ],
+  "aliases": [
+   "side child's pose",
+   "extended child pose side"
+  ],
+  "variationOf": "postura-crianca",
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "postura-cachorro-olhando-baixo",
+  "name": "Cachorro olhando para baixo",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "POSTERIORES",
+   "PANTURRILHA"
+  ],
+  "secondary": [
+   "DORSAL",
+   "DELTOIDE_ANTERIOR"
+  ],
+  "equipment": [
+   "COLCHONETE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.8,
+  "unilateral": false,
+  "steps": [
+   "Comece em quatro apoios com as mãos um pouco à frente dos ombros.",
+   "Eleve o quadril em direção ao teto, formando um V invertido.",
+   "Empurre o chão e leve o peito em direção às coxas.",
+   "Leve os calcanhares em direção ao chão e sustente.",
+   "Desça os joelhos devagar."
+  ],
+  "tips": [
+   "Dobrar os joelhos é válido para manter as costas retas.",
+   "Pedale os pés no início para soltar as panturrilhas."
+  ],
+  "mistakes": [
+   "Arredondar as costas.",
+   "Encolher os ombros."
+  ],
+  "aliases": [
+   "downward dog",
+   "adho mukha svanasana",
+   "cão olhando para baixo"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "postura-cachorro-olhando-cima",
+  "name": "Cachorro olhando para cima",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "ABDOMEN",
+   "FLEXORES_QUADRIL"
+  ],
+  "secondary": [
+   "PEITORAL",
+   "QUADRICEPS"
+  ],
+  "equipment": [
+   "COLCHONETE"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.8,
+  "unilateral": false,
+  "steps": [
+   "Deite de bruços com as mãos ao lado da cintura.",
+   "Empurre o chão estendendo os braços e eleve o tronco e as coxas.",
+   "Apoie apenas mãos e peito dos pés.",
+   "Sustente com o peito aberto e os ombros baixos.",
+   "Desça devagar."
+  ],
+  "tips": [
+   "Busque uma tensão leve a moderada (nota 3 a 5 de 10); dor aguda é sinal para aliviar.",
+   "Ative as pernas para proteger a lombar."
+  ],
+  "mistakes": [
+   "Afundar entre os ombros.",
+   "Jogar a cabeça para trás."
+  ],
+  "aliases": [
+   "upward dog",
+   "urdhva mukha svanasana",
+   "cão olhando para cima"
+  ],
+  "variationOf": "alongamento-abdomen-cobra",
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 20,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "postura-pinca-em-pe",
+  "name": "Flexão à frente em pé (pinça)",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "POSTERIORES",
+   "LOMBAR"
+  ],
+  "secondary": [
+   "PANTURRILHA"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.5,
+  "unilateral": false,
+  "steps": [
+   "Fique em pé com os pés na largura do quadril.",
+   "Dobre os joelhos levemente e incline o tronco à frente pelo quadril.",
+   "Deixe o tronco e a cabeça pendurarem, segurando os cotovelos.",
+   "Estenda os joelhos até onde for confortável e sustente.",
+   "Suba vértebra por vértebra."
+  ],
+  "tips": [
+   "Busque uma tensão leve a moderada (nota 3 a 5 de 10); dor aguda é sinal para aliviar.",
+   "Balanços suaves de um lado ao outro soltam a lombar."
+  ],
+  "mistakes": [
+   "Travar os joelhos.",
+   "Subir rápido."
+  ],
+  "aliases": [
+   "standing forward fold",
+   "uttanasana"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "postura-lagarto",
+  "name": "Postura do lagarto",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "FLEXORES_QUADRIL",
+   "ADUTORES"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO",
+   "POSTERIORES"
+  ],
+  "equipment": [
+   "COLCHONETE"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.5,
+  "unilateral": true,
+  "steps": [
+   "Comece em avanço com o pé direito à frente e o joelho esquerdo no chão.",
+   "Leve as duas mãos ao chão por dentro do pé direito.",
+   "Desça os cotovelos ou antebraços se for possível.",
+   "Sustente respirando fundo.",
+   "Saia da posição devagar, sem movimentos bruscos, e repita do outro lado."
+  ],
+  "tips": [
+   "Busque uma tensão leve a moderada (nota 3 a 5 de 10); dor aguda é sinal para aliviar.",
+   "Use blocos ou apoie as mãos em algo se o chão estiver longe."
+  ],
+  "mistakes": [
+   "Deixar o joelho da frente cair para dentro.",
+   "Prender a respiração."
+  ],
+  "aliases": [
+   "lizard pose",
+   "utthan pristhasana"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 40,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "postura-borboleta-deitada",
+  "name": "Borboleta deitada",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "ADUTORES"
+  ],
+  "secondary": [
+   "FLEXORES_QUADRIL"
+  ],
+  "equipment": [
+   "COLCHONETE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.5,
+  "unilateral": false,
+  "steps": [
+   "Deite de costas.",
+   "Una as solas dos pés e deixe os joelhos caírem para os lados.",
+   "Coloque os braços ao lado do corpo ou sobre o abdômen.",
+   "Respire de forma lenta e profunda; a cada expiração, deixe o corpo ceder um pouco mais.",
+   "Junte os joelhos com as mãos e estenda as pernas."
+  ],
+  "tips": [
+   "Ótima para relaxamento final.",
+   "Apoie os joelhos em almofadas se houver tensão."
+  ],
+  "mistakes": [
+   "Forçar os joelhos ao chão.",
+   "Arquear a lombar."
+  ],
+  "aliases": [
+   "reclined butterfly",
+   "supta baddha konasana"
+  ],
+  "variationOf": "alongamento-borboleta",
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 60,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "postura-agachamento-profundo",
+  "name": "Agachamento profundo sustentado (malasana)",
+  "category": "ALONGAMENTO",
+  "primary": [
+   "ADUTORES",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "PANTURRILHA",
+   "LOMBAR"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.5,
+  "unilateral": false,
+  "steps": [
+   "Afaste os pés um pouco além da largura do quadril, pontas levemente para fora.",
+   "Agache até o fundo mantendo os calcanhares no chão.",
+   "Una as mãos à frente do peito e use os cotovelos para afastar os joelhos.",
+   "Sustente com a coluna o mais alta possível.",
+   "Apoie as mãos nos joelhos e suba devagar."
+  ],
+  "tips": [
+   "Um calço sob os calcanhares ajuda quem tem tornozelo rígido.",
+   "Busque uma tensão leve a moderada (nota 3 a 5 de 10); dor aguda é sinal para aliviar."
+  ],
+  "mistakes": [
+   "Tirar os calcanhares do chão.",
+   "Arredondar totalmente as costas."
+  ],
+  "aliases": [
+   "deep squat hold",
+   "malasana",
+   "yoga squat"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": null,
+  "defaultSeconds": 40,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "rotacao-pescoco",
+  "name": "Rotação de pescoço",
+  "category": "MOBILIDADE",
+  "primary": [
+   "PESCOCO"
+  ],
+  "secondary": [
+   "TRAPEZIO"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "REPS",
+  "met": 2.5,
+  "unilateral": false,
+  "steps": [
+   "Fique com a coluna alta e os ombros relaxados.",
+   "Gire lentamente a cabeça para olhar por cima do ombro direito.",
+   "Volte ao centro e gire para o lado esquerdo.",
+   "Mantenha um ritmo lento e respiração contínua."
+  ],
+  "tips": [
+   "Movimento suave, sem buscar o limite.",
+   "Evite círculos completos rápidos com a cabeça."
+  ],
+  "mistakes": [
+   "Girar rápido.",
+   "Elevar os ombros."
+  ],
+  "aliases": [
+   "neck rotation",
+   "rotação cervical"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 20
+ },
+ {
+  "id": "circulo-ombros",
+  "name": "Círculos de ombros",
+  "category": "MOBILIDADE",
+  "primary": [
+   "DELTOIDE_LATERAL",
+   "TRAPEZIO"
+  ],
+  "secondary": [
+   "DELTOIDE_ANTERIOR",
+   "DELTOIDE_POSTERIOR"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "REPS",
+  "met": 2.5,
+  "unilateral": false,
+  "steps": [
+   "Fique em pé com os braços ao lado do corpo.",
+   "Eleve os ombros em direção às orelhas.",
+   "Leve-os para trás e para baixo, desenhando um círculo.",
+   "Faça as repetições para trás e depois para frente."
+  ],
+  "tips": [
+   "Exagere a amplitude: o objetivo é lubrificar a articulação.",
+   "Respire de forma contínua."
+  ],
+  "mistakes": [
+   "Movimentos curtos e rápidos.",
+   "Inclinar o tronco."
+  ],
+  "aliases": [
+   "shoulder rolls",
+   "rolagem de ombros"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 20
+ },
+ {
+  "id": "circulo-bracos",
+  "name": "Círculos de braços",
+  "category": "MOBILIDADE",
+  "primary": [
+   "DELTOIDE_LATERAL",
+   "DELTOIDE_ANTERIOR"
+  ],
+  "secondary": [
+   "DELTOIDE_POSTERIOR",
+   "MANGUITO_ROTADOR"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "REPS",
+  "met": 2.8,
+  "unilateral": false,
+  "steps": [
+   "Fique em pé com os braços abertos na altura dos ombros.",
+   "Faça pequenos círculos para frente.",
+   "Aumente gradualmente o tamanho dos círculos.",
+   "Repita no sentido contrário."
+  ],
+  "tips": [
+   "Bom aquecimento para treinos de membros superiores.",
+   "Mantenha o abdômen firme."
+  ],
+  "mistakes": [
+   "Encolher os ombros.",
+   "Arquear a lombar."
+  ],
+  "aliases": [
+   "arm circles",
+   "círculos de braço"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 20
+ },
+ {
+  "id": "deslocamento-ombro-bastao",
+  "name": "Deslocamento de ombros com bastão",
+  "category": "MOBILIDADE",
+  "primary": [
+   "DELTOIDE_ANTERIOR",
+   "MANGUITO_ROTADOR"
+  ],
+  "secondary": [
+   "PEITORAL",
+   "DORSAL"
+  ],
+  "equipment": [
+   "BASTAO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "REPS",
+  "met": 2.8,
+  "unilateral": false,
+  "steps": [
+   "Segure o bastão com pegada bem aberta, à frente do quadril.",
+   "Com os braços estendidos, eleve o bastão acima da cabeça.",
+   "Continue o arco até levar o bastão atrás do corpo.",
+   "Volte pelo mesmo caminho de forma controlada."
+  ],
+  "tips": [
+   "Quanto mais aberta a pegada, mais fácil; estreite aos poucos.",
+   "Pode usar um elástico no lugar do bastão."
+  ],
+  "mistakes": [
+   "Dobrar os cotovelos para completar o movimento.",
+   "Arquear a lombar."
+  ],
+  "aliases": [
+   "shoulder dislocates",
+   "pass through",
+   "deslocamento com cabo de vassoura"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 20
+ },
+ {
+  "id": "deslocamento-ombro-elastico",
+  "name": "Deslocamento de ombros com elástico",
+  "category": "MOBILIDADE",
+  "primary": [
+   "DELTOIDE_ANTERIOR",
+   "MANGUITO_ROTADOR"
+  ],
+  "secondary": [
+   "PEITORAL",
+   "ROMBOIDES"
+  ],
+  "equipment": [
+   "ELASTICO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "REPS",
+  "met": 2.8,
+  "unilateral": false,
+  "steps": [
+   "Segure o elástico com as mãos bem afastadas à frente do corpo.",
+   "Mantenha os braços estendidos e leve-o por cima da cabeça.",
+   "Continue até as costas, deixando o elástico ceder.",
+   "Retorne controlando o movimento."
+  ],
+  "tips": [
+   "O elástico dá mais margem que o bastão para iniciantes.",
+   "Mantenha as costelas para baixo."
+  ],
+  "mistakes": [
+   "Fazer rápido demais.",
+   "Dobrar os cotovelos."
+  ],
+  "aliases": [
+   "band pass through",
+   "band dislocates"
+  ],
+  "variationOf": "deslocamento-ombro-bastao",
+  "defaultSets": 2,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 20
+ },
+ {
+  "id": "wall-slide",
+  "name": "Deslizamento na parede (wall slide)",
+  "category": "MOBILIDADE",
+  "primary": [
+   "MANGUITO_ROTADOR",
+   "TRAPEZIO"
+  ],
+  "secondary": [
+   "SERRATIL",
+   "DELTOIDE_LATERAL"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "REPS",
+  "met": 2.8,
+  "unilateral": false,
+  "steps": [
+   "Encoste costas, cabeça e glúteos na parede, com os pés um pouco à frente.",
+   "Posicione os braços em W, com antebraços e dorso das mãos na parede.",
+   "Deslize os braços para cima até formar um Y, sem perder o contato.",
+   "Desça de volta ao W controlando."
+  ],
+  "tips": [
+   "Mantenha a lombar próxima à parede contraindo o abdômen.",
+   "Suba só até onde mantiver o contato."
+  ],
+  "mistakes": [
+   "Tirar os punhos da parede.",
+   "Arquear a lombar."
+  ],
+  "aliases": [
+   "wall slides",
+   "deslizamento de parede",
+   "wall angels"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 20
+ },
+ {
+  "id": "anjo-no-chao",
+  "name": "Anjo no chão",
+  "category": "MOBILIDADE",
+  "primary": [
+   "MANGUITO_ROTADOR",
+   "ROMBOIDES"
+  ],
+  "secondary": [
+   "TRAPEZIO",
+   "DELTOIDE_POSTERIOR"
+  ],
+  "equipment": [
+   "COLCHONETE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "REPS",
+  "met": 2.8,
+  "unilateral": false,
+  "steps": [
+   "Deite de costas com os joelhos dobrados.",
+   "Posicione os braços em W com o dorso no chão.",
+   "Deslize os braços acima da cabeça mantendo o contato.",
+   "Retorne ao W devagar."
+  ],
+  "tips": [
+   "Versão mais fácil que a da parede.",
+   "Respire fundo durante o movimento."
+  ],
+  "mistakes": [
+   "Tirar os braços do chão.",
+   "Arquear a lombar."
+  ],
+  "aliases": [
+   "floor angels",
+   "snow angels"
+  ],
+  "variationOf": "wall-slide",
+  "defaultSets": 2,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 20
+ },
+ {
+  "id": "band-pull-apart",
+  "name": "Afastamento de elástico (band pull-apart)",
+  "category": "MOBILIDADE",
+  "primary": [
+   "DELTOIDE_POSTERIOR",
+   "ROMBOIDES"
+  ],
+  "secondary": [
+   "TRAPEZIO",
+   "MANGUITO_ROTADOR"
+  ],
+  "equipment": [
+   "ELASTICO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "REPS",
+  "met": 3.0,
+  "unilateral": false,
+  "steps": [
+   "Segure o elástico à frente do peito, braços estendidos, mãos na largura dos ombros.",
+   "Afaste as mãos abrindo os braços até o elástico tocar o peito.",
+   "Aproxime as escápulas no final.",
+   "Volte devagar controlando o elástico."
+  ],
+  "tips": [
+   "Excelente ativação antes de supino e desenvolvimento.",
+   "Ombros longe das orelhas."
+  ],
+  "mistakes": [
+   "Encolher os ombros.",
+   "Arquear a lombar para completar."
+  ],
+  "aliases": [
+   "band pull apart",
+   "abertura com elástico"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 20
+ },
+ {
+  "id": "rotacao-externa-elastico",
+  "name": "Rotação externa de ombro com elástico",
+  "category": "MOBILIDADE",
+  "primary": [
+   "MANGUITO_ROTADOR"
+  ],
+  "secondary": [
+   "DELTOIDE_POSTERIOR"
+  ],
+  "equipment": [
+   "ELASTICO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "REPS",
+  "met": 3.0,
+  "unilateral": true,
+  "steps": [
+   "Prenda o elástico na altura do cotovelo e fique de lado para ele.",
+   "Dobre o cotovelo de fora a 90°, colado ao corpo (uma toalha entre eles ajuda).",
+   "Gire o antebraço para fora, afastando a mão do corpo.",
+   "Retorne devagar."
+  ],
+  "tips": [
+   "Use carga leve: o foco é ativação.",
+   "Movimento lento e controlado."
+  ],
+  "mistakes": [
+   "Afastar o cotovelo do corpo.",
+   "Girar o tronco."
+  ],
+  "aliases": [
+   "external rotation with band",
+   "rotação externa"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 20
+ },
+ {
+  "id": "scap-push-up",
+  "name": "Flexão escapular (protração e retração)",
+  "category": "MOBILIDADE",
+  "primary": [
+   "SERRATIL"
+  ],
+  "secondary": [
+   "ROMBOIDES",
+   "TRAPEZIO"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "REPS",
+  "met": 3.0,
+  "unilateral": false,
+  "steps": [
+   "Fique em posição de prancha alta com os braços estendidos.",
+   "Sem dobrar os cotovelos, aproxime as escápulas deixando o peito descer.",
+   "Empurre o chão afastando as escápulas e arredondando a parte alta das costas.",
+   "Repita com controle."
+  ],
+  "tips": [
+   "Pode fazer com joelhos apoiados.",
+   "Movimento curto, só das escápulas."
+  ],
+  "mistakes": [
+   "Dobrar os cotovelos.",
+   "Deixar o quadril cair."
+  ],
+  "aliases": [
+   "scapular push up",
+   "scap push-ups",
+   "flexão escapular"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 20
+ },
+ {
+  "id": "rotacao-punhos",
+  "name": "Rotação de punhos",
+  "category": "MOBILIDADE",
+  "primary": [
+   "ANTEBRACO"
+  ],
+  "secondary": [],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "REPS",
+  "met": 2.5,
+  "unilateral": false,
+  "steps": [
+   "Entrelace os dedos à frente do peito.",
+   "Faça círculos com os punhos para um lado.",
+   "Inverta o sentido.",
+   "Mantenha os ombros relaxados."
+  ],
+  "tips": [
+   "Ótimo antes de apoios, supino e calistenia.",
+   "Amplitude máxima confortável."
+  ],
+  "mistakes": [
+   "Fazer muito rápido.",
+   "Tensionar os ombros."
+  ],
+  "aliases": [
+   "wrist circles",
+   "rotação de punho"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 20
+ },
+ {
+  "id": "gato-vaca",
+  "name": "Gato-vaca",
+  "category": "MOBILIDADE",
+  "primary": [
+   "LOMBAR",
+   "ABDOMEN"
+  ],
+  "secondary": [
+   "TRAPEZIO",
+   "ROMBOIDES"
+  ],
+  "equipment": [
+   "COLCHONETE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "REPS",
+  "met": 2.5,
+  "unilateral": false,
+  "steps": [
+   "Fique em quatro apoios com mãos sob ombros e joelhos sob quadril.",
+   "Ao inspirar, afunde a barriga, eleve o peito e olhe à frente (vaca).",
+   "Ao expirar, arredonde as costas empurrando o chão e leve o queixo ao peito (gato).",
+   "Alterne de forma lenta seguindo a respiração."
+  ],
+  "tips": [
+   "Mova a coluna segmento por segmento.",
+   "Ótimo para soltar a coluna pela manhã."
+  ],
+  "mistakes": [
+   "Mover só o pescoço.",
+   "Fazer rápido sem coordenar com a respiração."
+  ],
+  "aliases": [
+   "cat cow",
+   "marjaryasana bitilasana",
+   "gato e vaca"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 20
+ },
+ {
+  "id": "rotacao-toracica-quatro-apoios",
+  "name": "Rotação torácica em quatro apoios",
+  "category": "MOBILIDADE",
+  "primary": [
+   "ROMBOIDES",
+   "OBLIQUOS"
+  ],
+  "secondary": [
+   "TRAPEZIO",
+   "DELTOIDE_POSTERIOR"
+  ],
+  "equipment": [
+   "COLCHONETE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "REPS",
+  "met": 2.8,
+  "unilateral": true,
+  "steps": [
+   "Fique em quatro apoios e coloque a mão direita atrás da cabeça.",
+   "Leve o cotovelo direito em direção ao punho esquerdo.",
+   "Gire o tronco abrindo o cotovelo para o teto, acompanhando com o olhar.",
+   "Volte e repita; depois troque o lado."
+  ],
+  "tips": [
+   "Sentar o quadril nos calcanhares isola melhor a torácica.",
+   "Expire ao abrir."
+  ],
+  "mistakes": [
+   "Girar o quadril junto.",
+   "Fazer rápido demais."
+  ],
+  "aliases": [
+   "thread the needle open",
+   "quadruped thoracic rotation"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 20
+ },
+ {
+  "id": "passar-a-linha",
+  "name": "Passar a linha (thread the needle)",
+  "category": "MOBILIDADE",
+  "primary": [
+   "ROMBOIDES",
+   "DELTOIDE_POSTERIOR"
+  ],
+  "secondary": [
+   "OBLIQUOS",
+   "TRAPEZIO"
+  ],
+  "equipment": [
+   "COLCHONETE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "REPS",
+  "met": 2.8,
+  "unilateral": true,
+  "steps": [
+   "Em quatro apoios, abra o braço direito para o teto.",
+   "Passe o braço direito por baixo do corpo, em direção à esquerda.",
+   "Apoie o ombro direito no chão e sinta a parte alta das costas.",
+   "Volte abrindo o braço para o teto e repita."
+  ],
+  "tips": [
+   "Pode pausar 2–3 segundos embaixo.",
+   "Mantenha o quadril sobre os joelhos."
+  ],
+  "mistakes": [
+   "Deixar o quadril se deslocar.",
+   "Forçar o pescoço."
+  ],
+  "aliases": [
+   "thread the needle",
+   "passar a agulha"
+  ],
+  "variationOf": "rotacao-toracica-quatro-apoios",
+  "defaultSets": 2,
+  "defaultReps": 8,
+  "defaultSeconds": null,
+  "defaultRestSec": 20
+ },
+ {
+  "id": "livro-aberto",
+  "name": "Livro aberto (open book)",
+  "category": "MOBILIDADE",
+  "primary": [
+   "PEITORAL",
+   "OBLIQUOS"
+  ],
+  "secondary": [
+   "ROMBOIDES",
+   "DELTOIDE_ANTERIOR"
+  ],
+  "equipment": [
+   "COLCHONETE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "REPS",
+  "met": 2.8,
+  "unilateral": true,
+  "steps": [
+   "Deite de lado com os joelhos dobrados a 90° e os braços estendidos à frente, mãos juntas.",
+   "Abra o braço de cima em arco até o lado oposto, acompanhando com o olhar.",
+   "Mantenha os joelhos juntos no chão.",
+   "Volte fechando o livro e repita."
+  ],
+  "tips": [
+   "Expire ao abrir.",
+   "Uma almofada sob a cabeça deixa o pescoço confortável."
+  ],
+  "mistakes": [
+   "Separar os joelhos.",
+   "Forçar o braço até o chão."
+  ],
+  "aliases": [
+   "open book",
+   "book openers",
+   "rotação torácica deitado"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 20
+ },
+ {
+  "id": "extensao-toracica-rolo",
+  "name": "Extensão torácica no rolo de espuma",
+  "category": "MOBILIDADE",
+  "primary": [
+   "ROMBOIDES",
+   "TRAPEZIO"
+  ],
+  "secondary": [
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "ROLO_ESPUMA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "REPS",
+  "met": 2.8,
+  "unilateral": false,
+  "steps": [
+   "Deite com o rolo sob a parte média das costas, joelhos dobrados.",
+   "Apoie as mãos atrás da cabeça e os cotovelos à frente.",
+   "Estenda a parte alta das costas sobre o rolo, levando a cabeça para trás.",
+   "Volte e mude o rolo de posição alguns centímetros."
+  ],
+  "tips": [
+   "Não posicione o rolo na lombar.",
+   "Expire ao estender."
+  ],
+  "mistakes": [
+   "Arquear a lombar em vez da torácica.",
+   "Puxar o pescoço com as mãos."
+  ],
+  "aliases": [
+   "thoracic extension foam roller",
+   "extensão de torácica"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 20
+ },
+ {
+  "id": "rotacao-quadril-em-pe",
+  "name": "Rotação de quadril em pé (abrir o portão)",
+  "category": "MOBILIDADE",
+  "primary": [
+   "FLEXORES_QUADRIL",
+   "GLUTEO_MEDIO"
+  ],
+  "secondary": [
+   "ADUTORES"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "REPS",
+  "met": 2.8,
+  "unilateral": true,
+  "steps": [
+   "Fique em pé e apoie uma mão na parede, se precisar.",
+   "Eleve o joelho direito à frente na altura do quadril.",
+   "Gire o joelho para fora, abrindo o quadril, e abaixe a perna.",
+   "Faça as repetições e depois inverta o sentido (fechar o portão)."
+  ],
+  "tips": [
+   "Mantenha o tronco alto e o abdômen firme.",
+   "Busque amplitude máxima sem compensar."
+  ],
+  "mistakes": [
+   "Inclinar o tronco.",
+   "Fazer rápido sem controle."
+  ],
+  "aliases": [
+   "hip circles",
+   "open the gate",
+   "close the gate"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 20
+ },
+ {
+  "id": "quadril-90-90",
+  "name": "Mobilidade 90/90 de quadril",
+  "category": "MOBILIDADE",
+  "primary": [
+   "GLUTEO_MEDIO",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "ADUTORES",
+   "FLEXORES_QUADRIL"
+  ],
+  "equipment": [
+   "COLCHONETE"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": null,
+  "tracking": "REPS",
+  "met": 2.8,
+  "unilateral": false,
+  "steps": [
+   "Sente com as duas pernas dobradas a 90°: uma à frente, outra ao lado.",
+   "Mantenha o tronco alto, com as mãos apoiadas atrás se precisar.",
+   "Gire os joelhos para o outro lado, trocando a posição das pernas.",
+   "Repita alternando os lados de forma controlada."
+  ],
+  "tips": [
+   "Avance para sem as mãos quando ficar fácil.",
+   "Expire ao trocar de lado."
+  ],
+  "mistakes": [
+   "Arredondar as costas.",
+   "Deixar o quadril sair do chão de forma brusca."
+  ],
+  "aliases": [
+   "90 90 hip switch",
+   "90/90",
+   "rotação de quadril sentado"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 20
+ },
+ {
+  "id": "worlds-greatest-stretch",
+  "name": "Melhor alongamento do mundo",
+  "category": "MOBILIDADE",
+  "primary": [
+   "FLEXORES_QUADRIL",
+   "OBLIQUOS"
+  ],
+  "secondary": [
+   "POSTERIORES",
+   "ADUTORES",
+   "ROMBOIDES"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": null,
+  "tracking": "REPS",
+  "met": 3.0,
+  "unilateral": true,
+  "steps": [
+   "Dê um passo à frente com a perna direita em avanço e apoie a mão esquerda no chão.",
+   "Leve o cotovelo direito em direção ao peito do pé direito.",
+   "Gire o tronco abrindo o braço direito para o teto.",
+   "Volte a mão ao chão, estenda a perna da frente levando o quadril para trás e retorne ao avanço."
+  ],
+  "tips": [
+   "Excelente aquecimento para qualquer treino.",
+   "Movimento contínuo e respiração fluida."
+  ],
+  "mistakes": [
+   "Deixar o joelho de trás tocar o chão com força.",
+   "Apressar a rotação."
+  ],
+  "aliases": [
+   "world's greatest stretch",
+   "WGS"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": 6,
+  "defaultSeconds": null,
+  "defaultRestSec": 20
+ },
+ {
+  "id": "cossaco-lento",
+  "name": "Agachamento cossaco lento",
+  "category": "MOBILIDADE",
+  "primary": [
+   "ADUTORES",
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO",
+   "POSTERIORES"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": null,
+  "tracking": "REPS",
+  "met": 3.0,
+  "unilateral": false,
+  "steps": [
+   "Afaste bem as pernas com os pés levemente para fora.",
+   "Desça o quadril para o lado direito dobrando o joelho direito.",
+   "Mantenha a perna esquerda estendida e a ponta do pé para cima.",
+   "Passe para o outro lado pelo meio, sem subir totalmente."
+  ],
+  "tips": [
+   "Segure em algo à frente para equilíbrio no início.",
+   "Calcanhar do lado dobrado sempre no chão."
+  ],
+  "mistakes": [
+   "Tirar o calcanhar do chão.",
+   "Arredondar as costas."
+  ],
+  "aliases": [
+   "cossack squat",
+   "agachamento lateral profundo"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": 8,
+  "defaultSeconds": null,
+  "defaultRestSec": 20
+ },
+ {
+  "id": "balanco-perna-frontal",
+  "name": "Balanço de perna frontal",
+  "category": "MOBILIDADE",
+  "primary": [
+   "POSTERIORES",
+   "FLEXORES_QUADRIL"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "REPS",
+  "met": 3.0,
+  "unilateral": true,
+  "steps": [
+   "Fique de lado para a parede, apoiando a mão nela.",
+   "Balance a perna de fora para frente e para trás.",
+   "Aumente a amplitude a cada repetição.",
+   "Troque de lado."
+  ],
+  "tips": [
+   "Tronco alto durante todo o movimento.",
+   "Ótimo antes de corrida e treino de pernas."
+  ],
+  "mistakes": [
+   "Arredondar as costas para subir mais.",
+   "Chutar com força desde a primeira repetição."
+  ],
+  "aliases": [
+   "leg swings",
+   "balanço de perna"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 20
+ },
+ {
+  "id": "balanco-perna-lateral",
+  "name": "Balanço de perna lateral",
+  "category": "MOBILIDADE",
+  "primary": [
+   "ADUTORES",
+   "ABDUTORES"
+  ],
+  "secondary": [
+   "GLUTEO_MEDIO"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "REPS",
+  "met": 3.0,
+  "unilateral": true,
+  "steps": [
+   "Fique de frente para a parede, apoiando as duas mãos.",
+   "Balance uma perna de um lado para o outro, cruzando à frente do corpo.",
+   "Aumente a amplitude gradualmente.",
+   "Troque de lado."
+  ],
+  "tips": [
+   "Mantenha o pé de apoio firme.",
+   "Quadril voltado para a parede."
+  ],
+  "mistakes": [
+   "Girar o quadril.",
+   "Movimento descontrolado."
+  ],
+  "aliases": [
+   "lateral leg swings",
+   "balanço lateral"
+  ],
+  "variationOf": "balanco-perna-frontal",
+  "defaultSets": 2,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 20
+ },
+ {
+  "id": "avanco-com-rotacao",
+  "name": "Avanço com rotação de tronco",
+  "category": "MOBILIDADE",
+  "primary": [
+   "QUADRICEPS",
+   "OBLIQUOS"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO",
+   "FLEXORES_QUADRIL"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "REPS",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Dê um passo à frente em avanço com a perna direita.",
+   "Na posição baixa, gire o tronco para a direita com os braços estendidos à frente.",
+   "Volte o tronco ao centro.",
+   "Avance com a outra perna e gire para a esquerda."
+  ],
+  "tips": [
+   "Pode ser feito caminhando.",
+   "Joelho da frente alinhado com o pé."
+  ],
+  "mistakes": [
+   "Deixar o joelho cair para dentro.",
+   "Girar o quadril em vez do tronco."
+  ],
+  "aliases": [
+   "lunge with twist",
+   "avanço com giro"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 20
+ },
+ {
+  "id": "inchworm",
+  "name": "Lagarta (inchworm)",
+  "category": "MOBILIDADE",
+  "primary": [
+   "POSTERIORES",
+   "ABDOMEN"
+  ],
+  "secondary": [
+   "DELTOIDE_ANTERIOR",
+   "PANTURRILHA"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "REPS",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Fique em pé e incline o tronco até apoiar as mãos no chão.",
+   "Caminhe com as mãos à frente até a posição de prancha.",
+   "Caminhe com os pés em direção às mãos, mantendo as pernas o mais estendidas possível.",
+   "Suba e repita."
+  ],
+  "tips": [
+   "Dobre os joelhos o quanto precisar no início.",
+   "Abdômen firme na prancha."
+  ],
+  "mistakes": [
+   "Deixar o quadril cair na prancha.",
+   "Fazer rápido demais."
+  ],
+  "aliases": [
+   "inchworm",
+   "caminhada da lagarta"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": 8,
+  "defaultSeconds": null,
+  "defaultRestSec": 20
+ },
+ {
+  "id": "joelho-na-parede-tornozelo",
+  "name": "Mobilidade de tornozelo joelho na parede",
+  "category": "MOBILIDADE",
+  "primary": [
+   "PANTURRILHA"
+  ],
+  "secondary": [
+   "TIBIAL"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "REPS",
+  "met": 2.5,
+  "unilateral": true,
+  "steps": [
+   "Fique de frente para a parede com o pé direito a um palmo dela.",
+   "Leve o joelho à frente em direção à parede, mantendo o calcanhar no chão.",
+   "Toque a parede com o joelho e volte.",
+   "Afaste o pé aos poucos conforme ficar fácil."
+  ],
+  "tips": [
+   "Joelho na direção do segundo/terceiro dedo do pé.",
+   "Melhora a profundidade do agachamento."
+  ],
+  "mistakes": [
+   "Tirar o calcanhar do chão.",
+   "Deixar o joelho cair para dentro."
+  ],
+  "aliases": [
+   "knee to wall",
+   "ankle mobility",
+   "dorsiflexão"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 20
+ },
+ {
+  "id": "rotacao-tornozelos",
+  "name": "Rotação de tornozelos",
+  "category": "MOBILIDADE",
+  "primary": [
+   "PANTURRILHA",
+   "TIBIAL"
+  ],
+  "secondary": [],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "REPS",
+  "met": 2.5,
+  "unilateral": true,
+  "steps": [
+   "Sente ou fique em pé com apoio.",
+   "Eleve um pé e desenhe círculos amplos com os dedos.",
+   "Faça para um lado e depois para o outro.",
+   "Troque de pé."
+  ],
+  "tips": [
+   "Amplitude máxima, ritmo lento.",
+   "Ótimo antes de corrida."
+  ],
+  "mistakes": [
+   "Mover a perna inteira.",
+   "Fazer rápido demais."
+  ],
+  "aliases": [
+   "ankle circles",
+   "rotação de tornozelo"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 20
+ },
+ {
+  "id": "rotacao-quadril-circulos",
+  "name": "Círculos de quadril",
+  "category": "MOBILIDADE",
+  "primary": [
+   "LOMBAR",
+   "OBLIQUOS"
+  ],
+  "secondary": [
+   "GLUTEO_MEDIO"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "REPS",
+  "met": 2.5,
+  "unilateral": false,
+  "steps": [
+   "Fique em pé com as mãos na cintura e os joelhos levemente dobrados.",
+   "Desenhe círculos amplos com o quadril.",
+   "Mantenha a cabeça e os pés parados.",
+   "Inverta o sentido."
+  ],
+  "tips": [
+   "Bom aquecimento para a lombar.",
+   "Movimento fluido."
+  ],
+  "mistakes": [
+   "Mover os ombros junto.",
+   "Travar os joelhos."
+  ],
+  "aliases": [
+   "hip circles",
+   "rotação de quadril em pé"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 20
+ },
+ {
+  "id": "rotacao-joelhos",
+  "name": "Rotação de joelhos",
+  "category": "MOBILIDADE",
+  "primary": [
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "POSTERIORES"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "REPS",
+  "met": 2.5,
+  "unilateral": false,
+  "steps": [
+   "Fique em pé com os pés juntos e os joelhos levemente dobrados.",
+   "Apoie as mãos sobre os joelhos.",
+   "Faça pequenos círculos com os joelhos juntos.",
+   "Inverta o sentido."
+  ],
+  "tips": [
+   "Amplitude pequena e confortável.",
+   "Calcanhares no chão."
+  ],
+  "mistakes": [
+   "Forçar a amplitude.",
+   "Fazer com o joelho estendido."
+  ],
+  "aliases": [
+   "knee circles"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 20
+ },
+ {
+  "id": "ponte-gluteo-ativacao",
+  "name": "Ponte de glúteo (ativação)",
+  "category": "MOBILIDADE",
+  "primary": [
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "POSTERIORES",
+   "LOMBAR"
+  ],
+  "equipment": [
+   "COLCHONETE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "REPS",
+  "met": 3.0,
+  "unilateral": false,
+  "steps": [
+   "Deite de costas com os joelhos dobrados e os pés no chão.",
+   "Contraia o glúteo e eleve o quadril até alinhar com joelhos e ombros.",
+   "Segure 2 segundos no topo.",
+   "Desça devagar."
+  ],
+  "tips": [
+   "Empurre o chão com os calcanhares.",
+   "Ativação ideal antes de agachamento e terra."
+  ],
+  "mistakes": [
+   "Arquear a lombar no topo.",
+   "Deixar os joelhos abrirem ou fecharem."
+  ],
+  "aliases": [
+   "glute bridge activation",
+   "elevação de quadril"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 20
+ },
+ {
+  "id": "clamshell-mini-band",
+  "name": "Concha com mini band (clamshell)",
+  "category": "MOBILIDADE",
+  "primary": [
+   "GLUTEO_MEDIO"
+  ],
+  "secondary": [
+   "ABDUTORES"
+  ],
+  "equipment": [
+   "MINI_BAND"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "REPS",
+  "met": 3.0,
+  "unilateral": true,
+  "steps": [
+   "Deite de lado com a mini band acima dos joelhos, joelhos dobrados a 45°.",
+   "Mantenha os pés juntos e o quadril empilhado.",
+   "Abra o joelho de cima sem girar o quadril.",
+   "Feche devagar."
+  ],
+  "tips": [
+   "Mão na crista do quadril ajuda a não rodar para trás.",
+   "Pausa de 1 segundo no topo."
+  ],
+  "mistakes": [
+   "Rodar o quadril para trás.",
+   "Separar os pés."
+  ],
+  "aliases": [
+   "clamshell",
+   "concha",
+   "ostra"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 20
+ },
+ {
+  "id": "monster-walk",
+  "name": "Caminhada lateral com mini band (monster walk)",
+  "category": "MOBILIDADE",
+  "primary": [
+   "GLUTEO_MEDIO",
+   "ABDUTORES"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO",
+   "QUADRICEPS"
+  ],
+  "equipment": [
+   "MINI_BAND"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "REPS",
+  "met": 3.0,
+  "unilateral": false,
+  "steps": [
+   "Coloque a mini band acima dos joelhos ou nos tornozelos.",
+   "Fique em semiagachamento com os pés na largura do quadril.",
+   "Dê passos laterais mantendo a tensão na band.",
+   "Faça as repetições para um lado e volte."
+  ],
+  "tips": [
+   "Band nos tornozelos deixa mais difícil.",
+   "Mantenha o tronco estável."
+  ],
+  "mistakes": [
+   "Deixar os joelhos caírem para dentro.",
+   "Arrastar o pé."
+  ],
+  "aliases": [
+   "monster walk",
+   "lateral band walk",
+   "caminhada lateral"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 20
+ },
+ {
+  "id": "fire-hydrant",
+  "name": "Hidrante (fire hydrant)",
+  "category": "MOBILIDADE",
+  "primary": [
+   "GLUTEO_MEDIO",
+   "ABDUTORES"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO"
+  ],
+  "equipment": [
+   "COLCHONETE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "REPS",
+  "met": 3.0,
+  "unilateral": true,
+  "steps": [
+   "Fique em quatro apoios.",
+   "Eleve o joelho direito para o lado, mantendo-o dobrado.",
+   "Suba até a altura do quadril sem girar o tronco.",
+   "Desça devagar."
+  ],
+  "tips": [
+   "Adicione mini band para progredir.",
+   "Abdômen firme."
+  ],
+  "mistakes": [
+   "Inclinar o tronco para o lado.",
+   "Arquear a lombar."
+  ],
+  "aliases": [
+   "fire hydrant",
+   "hidrante"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 20
+ },
+ {
+  "id": "perdigueiro",
+  "name": "Perdigueiro (bird dog)",
+  "category": "MOBILIDADE",
+  "primary": [
+   "LOMBAR",
+   "TRANSVERSO"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO",
+   "DELTOIDE_ANTERIOR"
+  ],
+  "equipment": [
+   "COLCHONETE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "REPS",
+  "met": 3.0,
+  "unilateral": false,
+  "steps": [
+   "Fique em quatro apoios.",
+   "Estenda o braço direito à frente e a perna esquerda para trás.",
+   "Mantenha o quadril nivelado e segure 2 segundos.",
+   "Volte e troque os lados."
+  ],
+  "tips": [
+   "Imagine um copo de água sobre a lombar.",
+   "Movimento lento."
+  ],
+  "mistakes": [
+   "Arquear a lombar.",
+   "Girar o quadril."
+  ],
+  "aliases": [
+   "bird dog",
+   "perdigueiro"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 20
+ },
+ {
+  "id": "dead-bug-mobilidade",
+  "name": "Inseto morto (dead bug)",
+  "category": "MOBILIDADE",
+  "primary": [
+   "TRANSVERSO",
+   "ABDOMEN"
+  ],
+  "secondary": [
+   "FLEXORES_QUADRIL"
+  ],
+  "equipment": [
+   "COLCHONETE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "REPS",
+  "met": 3.0,
+  "unilateral": false,
+  "steps": [
+   "Deite de costas com os braços para o teto e joelhos a 90°.",
+   "Pressione a lombar no chão.",
+   "Estenda o braço direito para trás e a perna esquerda à frente.",
+   "Volte e troque."
+  ],
+  "tips": [
+   "Expire ao estender.",
+   "Lombar sempre colada no chão."
+  ],
+  "mistakes": [
+   "Deixar a lombar arquear.",
+   "Fazer rápido."
+  ],
+  "aliases": [
+   "dead bug",
+   "inseto morto"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 20
+ },
+ {
+  "id": "quadril-cars-quatro-apoios",
+  "name": "Rotação de quadril em quatro apoios (CARs)",
+  "category": "MOBILIDADE",
+  "primary": [
+   "GLUTEO_MEDIO",
+   "FLEXORES_QUADRIL"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO"
+  ],
+  "equipment": [
+   "COLCHONETE"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": null,
+  "tracking": "REPS",
+  "met": 2.8,
+  "unilateral": true,
+  "steps": [
+   "Fique em quatro apoios com o abdômen firme.",
+   "Eleve o joelho direito para o lado e desenhe o maior círculo possível com ele.",
+   "Mantenha o tronco totalmente parado.",
+   "Faça as repetições e inverta o sentido."
+  ],
+  "tips": [
+   "Lento e controlado: é rotação articular controlada.",
+   "Contraia tudo que não está se mexendo."
+  ],
+  "mistakes": [
+   "Girar o tronco.",
+   "Fazer rápido."
+  ],
+  "aliases": [
+   "hip CARs",
+   "controlled articular rotation",
+   "rotação articular controlada de quadril"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": 5,
+  "defaultSeconds": null,
+  "defaultRestSec": 20
+ },
+ {
+  "id": "ombro-cars",
+  "name": "Rotação articular controlada de ombro (CARs)",
+  "category": "MOBILIDADE",
+  "primary": [
+   "MANGUITO_ROTADOR",
+   "DELTOIDE_ANTERIOR"
+  ],
+  "secondary": [
+   "DELTOIDE_POSTERIOR",
+   "DORSAL"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "REPS",
+  "met": 2.8,
+  "unilateral": true,
+  "steps": [
+   "Fique em pé com o corpo firme e o punho fechado.",
+   "Eleve o braço à frente e acima da cabeça, o mais alto possível.",
+   "Gire a palma para fora e desça o braço por trás, em círculo máximo.",
+   "Faça as repetições e inverta o sentido."
+  ],
+  "tips": [
+   "Contraia o abdômen para não compensar com a coluna.",
+   "Velocidade bem lenta."
+  ],
+  "mistakes": [
+   "Inclinar o tronco.",
+   "Dobrar o cotovelo."
+  ],
+  "aliases": [
+   "shoulder CARs",
+   "rotação de ombro controlada"
+  ],
+  "variationOf": "circulo-bracos",
+  "defaultSets": 2,
+  "defaultReps": 5,
+  "defaultSeconds": null,
+  "defaultRestSec": 20
+ },
+ {
+  "id": "agachamento-mobilidade-alcance",
+  "name": "Agachamento profundo com alcance (prying squat)",
+  "category": "MOBILIDADE",
+  "primary": [
+   "ADUTORES",
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "PANTURRILHA",
+   "OBLIQUOS"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "REPS",
+  "met": 2.8,
+  "unilateral": false,
+  "steps": [
+   "Desça em agachamento profundo segurando em algo à frente, se precisar.",
+   "Empurre os joelhos para fora com os cotovelos.",
+   "Eleve um braço para o teto girando o tronco.",
+   "Alterne os braços mantendo-se embaixo."
+  ],
+  "tips": [
+   "Calcanhares sempre no chão.",
+   "Respire profundamente."
+  ],
+  "mistakes": [
+   "Arredondar as costas.",
+   "Deixar os joelhos caírem para dentro."
+  ],
+  "aliases": [
+   "deep squat reach",
+   "prying goblet squat sem carga"
+  ],
+  "variationOf": "cossaco-lento",
+  "defaultSets": 2,
+  "defaultReps": 8,
+  "defaultSeconds": null,
+  "defaultRestSec": 20
+ },
+ {
+  "id": "elevacao-joelho-caminhando",
+  "name": "Elevação de joelho ao peito caminhando",
+  "category": "MOBILIDADE",
+  "primary": [
+   "GLUTEO_MAXIMO",
+   "FLEXORES_QUADRIL"
+  ],
+  "secondary": [
+   "POSTERIORES"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "REPS",
+  "met": 3.0,
+  "unilateral": false,
+  "steps": [
+   "Dê um passo à frente e eleve o joelho oposto.",
+   "Abrace o joelho trazendo-o ao peito e suba na ponta do pé de apoio.",
+   "Solte, dê um passo e repita com a outra perna.",
+   "Mantenha o tronco alto."
+  ],
+  "tips": [
+   "Bom aquecimento dinâmico antes de pernas e corrida.",
+   "Ritmo controlado."
+  ],
+  "mistakes": [
+   "Arredondar as costas.",
+   "Perder o equilíbrio por pressa."
+  ],
+  "aliases": [
+   "walking knee hug",
+   "joelho ao peito"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 20
+ },
+ {
+  "id": "calcanhar-gluteo-caminhando",
+  "name": "Calcanhar ao glúteo caminhando",
+  "category": "MOBILIDADE",
+  "primary": [
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "FLEXORES_QUADRIL"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "REPS",
+  "met": 3.0,
+  "unilateral": false,
+  "steps": [
+   "Dê um passo à frente.",
+   "Segure o pé de trás e leve o calcanhar ao glúteo.",
+   "Eleve o braço oposto e solte após 1–2 segundos.",
+   "Alterne as pernas caminhando."
+  ],
+  "tips": [
+   "Ótima versão dinâmica do alongamento de quadríceps.",
+   "Joelhos alinhados."
+  ],
+  "mistakes": [
+   "Arquear a lombar.",
+   "Afastar o joelho para o lado."
+  ],
+  "aliases": [
+   "walking quad stretch",
+   "dynamic quad stretch"
+  ],
+  "variationOf": "elevacao-joelho-caminhando",
+  "defaultSets": 2,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 20
+ },
+ {
+  "id": "chute-reto-caminhando",
+  "name": "Chute reto caminhando (soldadinho)",
+  "category": "MOBILIDADE",
+  "primary": [
+   "POSTERIORES"
+  ],
+  "secondary": [
+   "FLEXORES_QUADRIL",
+   "PANTURRILHA"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "REPS",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Estenda o braço direito à frente na altura do ombro.",
+   "Chute a perna esquerda estendida em direção à mão.",
+   "Dê um passo e repita com o outro lado.",
+   "Suba a amplitude aos poucos."
+  ],
+  "tips": [
+   "Tronco alto, sem curvar.",
+   "Aquecimento dinâmico para posteriores."
+  ],
+  "mistakes": [
+   "Arredondar as costas.",
+   "Chutar com força na primeira repetição."
+  ],
+  "aliases": [
+   "toy soldier",
+   "frankenstein walk",
+   "straight leg kick"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 20
+ },
+ {
+  "id": "rolo-quadriceps",
+  "name": "Liberação de quadríceps com rolo de espuma",
+  "category": "MOBILIDADE",
+  "primary": [
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "FLEXORES_QUADRIL"
+  ],
+  "equipment": [
+   "ROLO_ESPUMA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.5,
+  "unilateral": false,
+  "steps": [
+   "Deite de bruços com o rolo sob as coxas, apoiado nos antebraços.",
+   "Role do quadril até logo acima do joelho.",
+   "Ao achar um ponto sensível, pare de 10 a 20 segundos respirando.",
+   "Gire levemente as pernas para alcançar as laterais."
+  ],
+  "tips": [
+   "Desconforto moderado é esperado; dor intensa não.",
+   "Uma perna por vez aumenta a pressão."
+  ],
+  "mistakes": [
+   "Rolar sobre o joelho.",
+   "Rolar rápido demais."
+  ],
+  "aliases": [
+   "foam roll quads",
+   "liberação miofascial de quadríceps"
+  ],
+  "variationOf": null,
+  "defaultSets": 1,
+  "defaultReps": null,
+  "defaultSeconds": 60,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "rolo-banda-iliotibial",
+  "name": "Liberação lateral da coxa (banda IT) com rolo",
+  "category": "MOBILIDADE",
+  "primary": [
+   "ABDUTORES"
+  ],
+  "secondary": [
+   "QUADRICEPS",
+   "GLUTEO_MEDIO"
+  ],
+  "equipment": [
+   "ROLO_ESPUMA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.5,
+  "unilateral": true,
+  "steps": [
+   "Deite de lado com o rolo sob a lateral da coxa.",
+   "Apoie o antebraço no chão e o pé de cima à frente para controlar a pressão.",
+   "Role do quadril até perto do joelho.",
+   "Pause nos pontos sensíveis respirando."
+  ],
+  "tips": [
+   "Região sensível: use mais o pé de apoio para aliviar.",
+   "Foque também no TFL, perto do quadril."
+  ],
+  "mistakes": [
+   "Rolar sobre o osso do quadril ou do joelho.",
+   "Prender a respiração."
+  ],
+  "aliases": [
+   "IT band foam roll",
+   "trato iliotibial rolo"
+  ],
+  "variationOf": null,
+  "defaultSets": 1,
+  "defaultReps": null,
+  "defaultSeconds": 60,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "rolo-dorsal",
+  "name": "Liberação de dorsal com rolo",
+  "category": "MOBILIDADE",
+  "primary": [
+   "DORSAL"
+  ],
+  "secondary": [
+   "DELTOIDE_POSTERIOR",
+   "TRICEPS"
+  ],
+  "equipment": [
+   "ROLO_ESPUMA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.5,
+  "unilateral": true,
+  "steps": [
+   "Deite de lado com o rolo sob a axila e o braço estendido acima da cabeça.",
+   "Gire o tronco levemente para trás.",
+   "Role da axila até o meio das costelas.",
+   "Pause nos pontos sensíveis."
+  ],
+  "tips": [
+   "Polegar apontado para o teto melhora o acesso.",
+   "Respire devagar."
+  ],
+  "mistakes": [
+   "Rolar sobre as costelas inferiores.",
+   "Fazer rápido."
+  ],
+  "aliases": [
+   "lat foam roll",
+   "liberação de dorsal"
+  ],
+  "variationOf": null,
+  "defaultSets": 1,
+  "defaultReps": null,
+  "defaultSeconds": 60,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "rolo-panturrilha",
+  "name": "Liberação de panturrilha com rolo",
+  "category": "MOBILIDADE",
+  "primary": [
+   "PANTURRILHA"
+  ],
+  "secondary": [],
+  "equipment": [
+   "ROLO_ESPUMA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.5,
+  "unilateral": true,
+  "steps": [
+   "Sente com o rolo sob a panturrilha e apoie as mãos atrás.",
+   "Eleve o quadril e role do tornozelo até abaixo do joelho.",
+   "Cruze a outra perna por cima para mais pressão.",
+   "Gire o pé para dentro e para fora para alcançar as laterais."
+  ],
+  "tips": [
+   "Ótimo após corrida.",
+   "Pausas de 10 segundos nos pontos sensíveis."
+  ],
+  "mistakes": [
+   "Rolar sobre o tendão de Aquiles com força.",
+   "Rolar atrás do joelho."
+  ],
+  "aliases": [
+   "calf foam roll",
+   "liberação de panturrilha"
+  ],
+  "variationOf": null,
+  "defaultSets": 1,
+  "defaultReps": null,
+  "defaultSeconds": 60,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "rolo-gluteo",
+  "name": "Liberação de glúteo com rolo",
+  "category": "MOBILIDADE",
+  "primary": [
+   "GLUTEO_MAXIMO",
+   "GLUTEO_MEDIO"
+  ],
+  "secondary": [],
+  "equipment": [
+   "ROLO_ESPUMA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.5,
+  "unilateral": true,
+  "steps": [
+   "Sente sobre o rolo e cruze o tornozelo sobre o joelho oposto (figura 4).",
+   "Incline o peso para o lado da perna cruzada.",
+   "Role devagar pela região do glúteo.",
+   "Pause nos pontos sensíveis."
+  ],
+  "tips": [
+   "Ótimo para aliviar o piriforme.",
+   "Apoie as mãos no chão para controlar a pressão."
+  ],
+  "mistakes": [
+   "Rolar sobre o osso do quadril.",
+   "Prender a respiração."
+  ],
+  "aliases": [
+   "glute foam roll",
+   "liberação de glúteo",
+   "piriforme rolo"
+  ],
+  "variationOf": null,
+  "defaultSets": 1,
+  "defaultReps": null,
+  "defaultSeconds": 60,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "rolo-toracica",
+  "name": "Liberação de torácica com rolo",
+  "category": "MOBILIDADE",
+  "primary": [
+   "ROMBOIDES",
+   "TRAPEZIO"
+  ],
+  "secondary": [
+   "LOMBAR"
+  ],
+  "equipment": [
+   "ROLO_ESPUMA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.5,
+  "unilateral": false,
+  "steps": [
+   "Deite com o rolo sob a parte alta das costas e os joelhos dobrados.",
+   "Cruze os braços sobre o peito ou apoie a cabeça nas mãos.",
+   "Eleve o quadril e role entre a base do pescoço e o meio das costas.",
+   "Pause e respire nos pontos tensos."
+  ],
+  "tips": [
+   "Não role na lombar.",
+   "Abraçar o peito afasta as escápulas e melhora o acesso."
+  ],
+  "mistakes": [
+   "Rolar sobre a lombar.",
+   "Tensionar o pescoço."
+  ],
+  "aliases": [
+   "upper back foam roll",
+   "liberação de torácica"
+  ],
+  "variationOf": null,
+  "defaultSets": 1,
+  "defaultReps": null,
+  "defaultSeconds": 60,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "rolo-posteriores",
+  "name": "Liberação de posteriores da coxa com rolo",
+  "category": "MOBILIDADE",
+  "primary": [
+   "POSTERIORES"
+  ],
+  "secondary": [],
+  "equipment": [
+   "ROLO_ESPUMA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.5,
+  "unilateral": true,
+  "steps": [
+   "Sente com o rolo sob as coxas e as mãos no chão atrás.",
+   "Eleve o quadril e role do glúteo até acima do joelho.",
+   "Cruze uma perna sobre a outra para mais pressão.",
+   "Pause nos pontos sensíveis."
+  ],
+  "tips": [
+   "Gire a perna para alcançar as partes interna e externa.",
+   "Respire devagar."
+  ],
+  "mistakes": [
+   "Rolar atrás do joelho.",
+   "Rolar rápido."
+  ],
+  "aliases": [
+   "hamstring foam roll",
+   "liberação de posteriores"
+  ],
+  "variationOf": null,
+  "defaultSets": 1,
+  "defaultReps": null,
+  "defaultSeconds": 60,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "rolo-adutores",
+  "name": "Liberação de adutores com rolo",
+  "category": "MOBILIDADE",
+  "primary": [
+   "ADUTORES"
+  ],
+  "secondary": [],
+  "equipment": [
+   "ROLO_ESPUMA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": null,
+  "tracking": "TEMPO",
+  "met": 2.5,
+  "unilateral": true,
+  "steps": [
+   "Deite de bruços e posicione o rolo paralelo ao corpo.",
+   "Apoie a parte interna da coxa dobrada sobre ele.",
+   "Role do joelho em direção à virilha.",
+   "Pause nos pontos sensíveis."
+  ],
+  "tips": [
+   "Apoie-se nos antebraços para dosar a pressão.",
+   "Ótimo após agachamentos."
+  ],
+  "mistakes": [
+   "Rolar rápido.",
+   "Ir muito perto da virilha com força."
+  ],
+  "aliases": [
+   "adductor foam roll",
+   "liberação de adutores"
+  ],
+  "variationOf": null,
+  "defaultSets": 1,
+  "defaultReps": null,
+  "defaultSeconds": 60,
+  "defaultRestSec": 15
+ }
+]

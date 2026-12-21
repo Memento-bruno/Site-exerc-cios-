@@ -1,0 +1,6486 @@
+[
+ {
+  "id": "agachamento-livre-barra",
+  "name": "Agachamento livre com barra",
+  "category": "MUSCULACAO",
+  "primary": [
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "ADUTORES",
+   "POSTERIORES",
+   "LOMBAR",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "BARRA",
+   "RACK"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 6.0,
+  "unilateral": false,
+  "steps": [
+   "Posicione a barra no rack na altura do meio do peito, entre embaixo dela e apoie-a sobre o trapézio, com as mãos um pouco além da largura dos ombros.",
+   "Retire a barra, dê dois ou três passos para trás e afaste os pés na largura dos ombros, com as pontas levemente para fora.",
+   "Inspire fundo, trave o abdômen e desça empurrando o quadril para trás e os joelhos para fora, na direção das pontas dos pés.",
+   "Desça até as coxas ficarem pelo menos paralelas ao chão, mantendo a coluna neutra e os calcanhares apoiados.",
+   "Empurre o chão com o pé inteiro e suba estendendo joelhos e quadril ao mesmo tempo, soltando o ar no final."
+  ],
+  "tips": [
+   "Mantenha o peso distribuído no meio do pé, entre calcanhar e dedos.",
+   "Use as travas de segurança do rack na altura logo abaixo da posição mais baixa."
+  ],
+  "mistakes": [
+   "Deixar os joelhos caírem para dentro na subida.",
+   "Tirar os calcanhares do chão ou arredondar a lombar no fundo.",
+   "Subir o quadril antes do peito (\"bom dia\" na subida)."
+  ],
+  "aliases": [
+   "agachamento costas",
+   "back squat",
+   "agachamento high bar"
+  ],
+  "variationOf": null,
+  "defaultSets": 4,
+  "defaultReps": 8,
+  "defaultSeconds": null,
+  "defaultRestSec": 150
+ },
+ {
+  "id": "agachamento-frontal-barra",
+  "name": "Agachamento frontal com barra",
+  "category": "MUSCULACAO",
+  "primary": [
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO",
+   "ADUTORES",
+   "ABDOMEN",
+   "LOMBAR"
+  ],
+  "equipment": [
+   "BARRA",
+   "RACK"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 6.0,
+  "unilateral": false,
+  "steps": [
+   "Apoie a barra na frente dos ombros, sobre os deltoides, com os cotovelos altos e os dedos segurando a barra por baixo (ou braços cruzados).",
+   "Retire a barra do rack e afaste os pés na largura dos ombros.",
+   "Inspire, trave o abdômen e desça com o tronco o mais vertical possível, levando os joelhos à frente e para fora.",
+   "Desça até abaixo da paralela sem deixar os cotovelos caírem.",
+   "Suba empurrando o chão e mantendo os cotovelos apontados para a frente."
+  ],
+  "tips": [
+   "Cotovelos altos impedem que a barra role para a frente.",
+   "Exige boa mobilidade de tornozelo; um calço sob os calcanhares ajuda."
+  ],
+  "mistakes": [
+   "Deixar os cotovelos caírem e o tronco inclinar.",
+   "Apoiar a barra nos punhos em vez dos ombros."
+  ],
+  "aliases": [
+   "front squat",
+   "agachamento pela frente"
+  ],
+  "variationOf": "agachamento-livre-barra",
+  "defaultSets": 4,
+  "defaultReps": 6,
+  "defaultSeconds": null,
+  "defaultRestSec": 150
+ },
+ {
+  "id": "agachamento-com-pausa-barra",
+  "name": "Agachamento com pausa",
+  "category": "MUSCULACAO",
+  "primary": [
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "ADUTORES",
+   "POSTERIORES",
+   "LOMBAR",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "BARRA",
+   "RACK"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 6.0,
+  "unilateral": false,
+  "steps": [
+   "Posicione-se como no agachamento livre com a barra sobre o trapézio.",
+   "Desça de forma controlada até a posição mais baixa, com as coxas abaixo da paralela.",
+   "Segure parado por 2 a 3 segundos, mantendo o abdômen travado e a coluna neutra.",
+   "Suba de forma explosiva, sem quicar, até estender completamente."
+  ],
+  "tips": [
+   "Use cerca de 70–80% da carga do agachamento normal.",
+   "Não relaxe no fundo: a tensão deve continuar durante a pausa."
+  ],
+  "mistakes": [
+   "Perder a postura do tronco durante a pausa.",
+   "Contar a pausa rápido demais ou quicar ao sair."
+  ],
+  "aliases": [
+   "paused squat",
+   "agachamento pausado"
+  ],
+  "variationOf": "agachamento-livre-barra",
+  "defaultSets": 4,
+  "defaultReps": 5,
+  "defaultSeconds": null,
+  "defaultRestSec": 180
+ },
+ {
+  "id": "agachamento-box-barra",
+  "name": "Agachamento no banco (box squat)",
+  "category": "MUSCULACAO",
+  "primary": [
+   "GLUTEO_MAXIMO",
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "POSTERIORES",
+   "ADUTORES",
+   "LOMBAR"
+  ],
+  "equipment": [
+   "BARRA",
+   "RACK",
+   "BANCO_RETO"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 6.0,
+  "unilateral": false,
+  "steps": [
+   "Coloque um banco ou caixa atrás de você na altura em que as coxas ficam paralelas ao chão.",
+   "Com a barra nas costas e os pés um pouco mais afastados que os ombros, leve o quadril para trás.",
+   "Sente-se no banco de forma controlada, sem relaxar o tronco nem soltar o peso.",
+   "Mantenha a tensão por um instante e suba empurrando o chão e projetando o quadril à frente."
+  ],
+  "tips": [
+   "Ótimo para aprender a profundidade e o recuo do quadril.",
+   "Tíbias mais verticais aumentam o trabalho de glúteos e posteriores."
+  ],
+  "mistakes": [
+   "Despencar sentado no banco, comprimindo a coluna.",
+   "Balançar o tronco para trás para ganhar impulso."
+  ],
+  "aliases": [
+   "box squat",
+   "agachamento na caixa"
+  ],
+  "variationOf": "agachamento-livre-barra",
+  "defaultSets": 4,
+  "defaultReps": 6,
+  "defaultSeconds": null,
+  "defaultRestSec": 150
+ },
+ {
+  "id": "agachamento-smith",
+  "name": "Agachamento no Smith",
+  "category": "MUSCULACAO",
+  "primary": [
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "ADUTORES",
+   "POSTERIORES"
+  ],
+  "equipment": [
+   "SMITH"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Ajuste a barra do Smith na altura dos ombros e apoie-a sobre o trapézio.",
+   "Posicione os pés na largura dos ombros, levemente à frente da linha da barra.",
+   "Gire a barra para destravar, inspire e desça flexionando joelhos e quadril.",
+   "Desça até as coxas ficarem paralelas ao chão e suba empurrando o chão.",
+   "Ao terminar, gire a barra para travar nos ganchos."
+  ],
+  "tips": [
+   "Ajuste as travas de segurança antes de começar.",
+   "Pés mais à frente aliviam os joelhos e aumentam o glúteo."
+  ],
+  "mistakes": [
+   "Colocar os pés exatamente embaixo da barra, sobrecarregando os joelhos.",
+   "Esquecer de travar a barra ao final."
+  ],
+  "aliases": [
+   "smith squat",
+   "agachamento guiado"
+  ],
+  "variationOf": "agachamento-livre-barra",
+  "defaultSets": 4,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 120
+ },
+ {
+  "id": "agachamento-frontal-smith",
+  "name": "Agachamento frontal no Smith",
+  "category": "MUSCULACAO",
+  "primary": [
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO",
+   "ADUTORES",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "SMITH"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Apoie a barra do Smith na frente dos ombros, com os braços cruzados ou cotovelos altos.",
+   "Pés na largura dos ombros, embaixo ou levemente à frente da barra.",
+   "Destrave a barra e desça com o tronco vertical, levando os joelhos à frente.",
+   "Desça até abaixo da paralela e suba empurrando com o pé inteiro."
+  ],
+  "tips": [
+   "Boa forma de treinar a posição frontal com mais segurança.",
+   "Mantenha o olhar à frente e o peito aberto."
+  ],
+  "mistakes": [
+   "Deixar os cotovelos caírem.",
+   "Tirar os calcanhares do chão."
+  ],
+  "aliases": [
+   "front squat smith"
+  ],
+  "variationOf": "agachamento-livre-barra",
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 120
+ },
+ {
+  "id": "agachamento-hack-smith",
+  "name": "Agachamento hack no Smith (pés à frente)",
+  "category": "MUSCULACAO",
+  "primary": [
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO",
+   "ADUTORES"
+  ],
+  "equipment": [
+   "SMITH"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Apoie a barra do Smith sobre o trapézio e posicione os pés cerca de 30 cm à frente da linha da barra, juntos ou na largura do quadril.",
+   "Encoste levemente as costas no movimento da barra, mantendo o tronco quase vertical.",
+   "Desça flexionando os joelhos até a coxa ficar paralela ou abaixo.",
+   "Suba empurrando os calcanhares e o meio do pé, sem travar os joelhos no topo."
+  ],
+  "tips": [
+   "Pés mais próximos e mais baixos focam no quadríceps.",
+   "Controle a descida em 2 a 3 segundos."
+  ],
+  "mistakes": [
+   "Pés tão à frente que o calcanhar perde contato com a base.",
+   "Arredondar a lombar no fundo."
+  ],
+  "aliases": [
+   "hack no smith",
+   "smith hack squat"
+  ],
+  "variationOf": "agachamento-livre-barra",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "agachamento-goblet-halter",
+  "name": "Agachamento goblet com halter",
+  "category": "MUSCULACAO",
+  "primary": [
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "ADUTORES",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "HALTER"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Segure um halter na vertical junto ao peito, com as duas mãos sob a cabeça do halter.",
+   "Afaste os pés um pouco além da largura dos ombros, pontas levemente para fora.",
+   "Desça entre as pernas, mantendo o peito aberto e os cotovelos apontando para baixo.",
+   "Desça até os cotovelos se aproximarem dos joelhos e suba empurrando o chão."
+  ],
+  "tips": [
+   "Ótimo para aprender o padrão do agachamento.",
+   "Use os cotovelos para afastar levemente os joelhos no fundo."
+  ],
+  "mistakes": [
+   "Afastar o halter do corpo, puxando o tronco à frente.",
+   "Deixar os joelhos fecharem na subida."
+  ],
+  "aliases": [
+   "goblet squat",
+   "agachamento taça"
+  ],
+  "variationOf": "agachamento-livre-barra",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "agachamento-goblet-kettlebell",
+  "name": "Agachamento goblet com kettlebell",
+  "category": "MUSCULACAO",
+  "primary": [
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "ADUTORES",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "KETTLEBELL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Segure o kettlebell pelas laterais da alça (chifres), junto ao peito.",
+   "Posicione os pés um pouco além da largura dos ombros.",
+   "Desça com o tronco ereto até as coxas passarem da paralela.",
+   "Suba empurrando o chão e contraindo os glúteos no topo."
+  ],
+  "tips": [
+   "Mantenha o kettlebell encostado no peito durante todo o movimento.",
+   "Respire fundo antes de cada descida."
+  ],
+  "mistakes": [
+   "Inclinar o tronco à frente ao descer.",
+   "Fazer meia amplitude."
+  ],
+  "aliases": [
+   "kettlebell goblet squat"
+  ],
+  "variationOf": "agachamento-livre-barra",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "agachamento-halteres-lado",
+  "name": "Agachamento com halteres ao lado do corpo",
+  "category": "MUSCULACAO",
+  "primary": [
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "ADUTORES",
+   "ANTEBRACO",
+   "TRAPEZIO"
+  ],
+  "equipment": [
+   "HALTER"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Segure um halter em cada mão, braços estendidos ao lado do corpo.",
+   "Pés na largura dos quadris a ombros, tronco ereto.",
+   "Desça flexionando joelhos e quadril, mantendo os halteres pendurados ao lado das pernas.",
+   "Desça até a coxa ficar paralela ao chão e suba empurrando o chão."
+  ],
+  "tips": [
+   "Mantenha os ombros para trás e o peito aberto.",
+   "Boa opção quando não há rack disponível."
+  ],
+  "mistakes": [
+   "Deixar os halteres balançarem para a frente.",
+   "Arredondar as costas no fundo."
+  ],
+  "aliases": [
+   "dumbbell squat",
+   "agachamento com halteres"
+  ],
+  "variationOf": "agachamento-livre-barra",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "agachamento-sumo-halter",
+  "name": "Agachamento sumô com halter",
+  "category": "MUSCULACAO",
+  "primary": [
+   "ADUTORES",
+   "GLUTEO_MAXIMO",
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "POSTERIORES"
+  ],
+  "equipment": [
+   "HALTER"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Afaste bem os pés (cerca de 1,5 vez a largura dos ombros), pontas apontadas para fora a uns 45°.",
+   "Segure um halter na vertical pela cabeça, com os braços estendidos à frente do quadril.",
+   "Desça mantendo o tronco ereto e os joelhos alinhados com as pontas dos pés.",
+   "Desça até as coxas ficarem paralelas ao chão e suba contraindo glúteos e adutores."
+  ],
+  "tips": [
+   "Pode subir em dois steps para aumentar a amplitude.",
+   "Pense em abrir os joelhos durante a descida."
+  ],
+  "mistakes": [
+   "Joelhos caindo para dentro.",
+   "Inclinar o tronco à frente."
+  ],
+  "aliases": [
+   "sumo squat",
+   "agachamento sumô",
+   "plié com halter"
+  ],
+  "variationOf": "agachamento-livre-barra",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "agachamento-sumo-kettlebell",
+  "name": "Agachamento sumô com kettlebell",
+  "category": "MUSCULACAO",
+  "primary": [
+   "ADUTORES",
+   "GLUTEO_MAXIMO",
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "POSTERIORES"
+  ],
+  "equipment": [
+   "KETTLEBELL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Pés bem afastados e pontas para fora; segure o kettlebell pela alça com as duas mãos, braços estendidos.",
+   "Desça com o tronco ereto, deixando o kettlebell descer entre as pernas.",
+   "Mantenha os joelhos apontados para as pontas dos pés.",
+   "Suba empurrando o chão e contraindo glúteos no topo."
+  ],
+  "tips": [
+   "Mantenha os ombros encaixados e os braços relaxados.",
+   "Controle a descida em 2 segundos."
+  ],
+  "mistakes": [
+   "Curvar a coluna para alcançar o chão.",
+   "Joelhos fechando."
+  ],
+  "aliases": [
+   "kettlebell sumo squat"
+  ],
+  "variationOf": "agachamento-livre-barra",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "agachamento-zercher",
+  "name": "Agachamento Zercher",
+  "category": "MUSCULACAO",
+  "primary": [
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "ADUTORES",
+   "ABDOMEN",
+   "LOMBAR",
+   "BICEPS"
+  ],
+  "equipment": [
+   "BARRA",
+   "RACK"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 6.0,
+  "unilateral": false,
+  "steps": [
+   "Posicione a barra no rack na altura da cintura e apoie-a na dobra dos cotovelos, com as mãos juntas à frente do peito.",
+   "Retire a barra e afaste os pés na largura dos ombros.",
+   "Inspire, trave o abdômen e desça mantendo o tronco ereto e a barra junto ao corpo.",
+   "Desça até as coxas passarem da paralela e suba empurrando o chão."
+  ],
+  "tips": [
+   "Uma toalha ou almofada na barra reduz o desconforto nos braços.",
+   "Exige muito do core: respire e trave bem."
+  ],
+  "mistakes": [
+   "Deixar a barra descer e arredondar as costas.",
+   "Começar com carga alta antes de se adaptar à posição."
+  ],
+  "aliases": [
+   "zercher squat"
+  ],
+  "variationOf": "agachamento-livre-barra",
+  "defaultSets": 3,
+  "defaultReps": 8,
+  "defaultSeconds": null,
+  "defaultRestSec": 150
+ },
+ {
+  "id": "agachamento-landmine",
+  "name": "Agachamento no landmine",
+  "category": "MUSCULACAO",
+  "primary": [
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "ADUTORES",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "LANDMINE",
+   "BARRA",
+   "ANILHA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Encaixe uma ponta da barra no landmine e segure a outra ponta com as duas mãos junto ao peito.",
+   "Incline levemente o corpo em direção à barra, pés na largura dos ombros.",
+   "Desça flexionando joelhos e quadril, mantendo a barra junto ao peito.",
+   "Suba empurrando o chão até estender completamente."
+  ],
+  "tips": [
+   "O arco da barra ajuda a manter o tronco ereto.",
+   "Ótima opção para quem tem desconforto com barra nas costas."
+  ],
+  "mistakes": [
+   "Afastar a barra do peito.",
+   "Deixar os calcanhares saírem do chão."
+  ],
+  "aliases": [
+   "landmine squat"
+  ],
+  "variationOf": "agachamento-livre-barra",
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "agachamento-frontal-kettlebell-duplo",
+  "name": "Agachamento frontal com dois kettlebells",
+  "category": "MUSCULACAO",
+  "primary": [
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "ABDOMEN",
+   "ADUTORES"
+  ],
+  "equipment": [
+   "KETTLEBELL"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Leve dois kettlebells à posição de rack: alças nas mãos, sinos apoiados nos antebraços, junto aos ombros.",
+   "Pés na largura dos ombros, cotovelos próximos ao corpo.",
+   "Desça com o tronco ereto até abaixo da paralela.",
+   "Suba empurrando o chão sem deixar os kettlebells afastarem do corpo."
+  ],
+  "tips": [
+   "Punhos retos: não deixe o peso dobrá-los para trás.",
+   "Trave o abdômen para não hiperestender a lombar."
+  ],
+  "mistakes": [
+   "Cotovelos abrindo e tronco caindo à frente.",
+   "Prender a respiração por várias repetições seguidas."
+  ],
+  "aliases": [
+   "double kettlebell front squat"
+  ],
+  "variationOf": "agachamento-livre-barra",
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "agachamento-cossaco-kettlebell",
+  "name": "Agachamento cossaco com kettlebell",
+  "category": "MUSCULACAO",
+  "primary": [
+   "ADUTORES",
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "POSTERIORES"
+  ],
+  "equipment": [
+   "KETTLEBELL"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": true,
+  "steps": [
+   "Afaste bem as pernas e segure o kettlebell junto ao peito.",
+   "Transfira o peso para uma perna, flexionando o joelho e levando o quadril para trás, enquanto a outra perna fica estendida com a ponta do pé para cima.",
+   "Desça o máximo que conseguir com o calcanhar apoiado.",
+   "Volte ao centro e repita para o outro lado."
+  ],
+  "tips": [
+   "Comece com pouca carga: a mobilidade é o limite.",
+   "Mantenha o peito aberto e o calcanhar da perna flexionada no chão."
+  ],
+  "mistakes": [
+   "Tirar o calcanhar do chão.",
+   "Curvar a coluna para descer mais."
+  ],
+  "aliases": [
+   "cossack squat",
+   "agachamento lateral profundo"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 8,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "hack-squat-maquina",
+  "name": "Hack squat (máquina)",
+  "category": "MUSCULACAO",
+  "primary": [
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO",
+   "ADUTORES"
+  ],
+  "equipment": [
+   "HACK"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 6.0,
+  "unilateral": false,
+  "steps": [
+   "Apoie as costas no encosto e os ombros sob as almofadas.",
+   "Coloque os pés na plataforma na largura dos ombros, no meio da plataforma.",
+   "Destrave a máquina e desça controlando até os joelhos passarem de 90°.",
+   "Empurre a plataforma com o pé inteiro até quase estender os joelhos, sem travar.",
+   "Ao terminar, trave novamente a máquina."
+  ],
+  "tips": [
+   "Pés mais baixos na plataforma aumentam o trabalho do quadríceps.",
+   "Mantenha a lombar colada no encosto."
+  ],
+  "mistakes": [
+   "Travar os joelhos no topo.",
+   "Descolar a lombar do encosto no fundo."
+  ],
+  "aliases": [
+   "hack",
+   "agachamento hack"
+  ],
+  "variationOf": null,
+  "defaultSets": 4,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 120
+ },
+ {
+  "id": "hack-squat-reverso",
+  "name": "Hack squat reverso (de frente para a máquina)",
+  "category": "MUSCULACAO",
+  "primary": [
+   "GLUTEO_MAXIMO",
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "POSTERIORES"
+  ],
+  "equipment": [
+   "HACK"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 6.0,
+  "unilateral": false,
+  "steps": [
+   "Fique de frente para o encosto do hack, com o peito apoiado e os ombros sob as almofadas.",
+   "Pés na largura do quadril, no meio da plataforma.",
+   "Destrave e desça levando o quadril para trás e mantendo o peito no encosto.",
+   "Suba empurrando com os calcanhares e contraindo os glúteos."
+  ],
+  "tips": [
+   "Variação que dá mais ênfase em glúteos.",
+   "Controle bem a fase de descida."
+  ],
+  "mistakes": [
+   "Afastar o peito do encosto.",
+   "Fazer amplitude curta."
+  ],
+  "aliases": [
+   "reverse hack squat",
+   "hack invertido"
+  ],
+  "variationOf": "hack-squat-maquina",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 120
+ },
+ {
+  "id": "leg-press-45",
+  "name": "Leg press 45°",
+  "category": "MUSCULACAO",
+  "primary": [
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "ADUTORES",
+   "POSTERIORES"
+  ],
+  "equipment": [
+   "LEG_PRESS_45"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 6.0,
+  "unilateral": false,
+  "steps": [
+   "Sente-se com as costas e o quadril bem apoiados no encosto.",
+   "Coloque os pés na plataforma na largura dos ombros, no centro, com as pontas levemente para fora.",
+   "Destrave a plataforma e desça controlando até os joelhos formarem cerca de 90°.",
+   "Empurre a plataforma com o pé inteiro até quase estender as pernas, sem travar os joelhos.",
+   "Ao terminar, trave as alças de segurança."
+  ],
+  "tips": [
+   "Segure as alças laterais para manter o quadril fixo.",
+   "Desça só até onde o quadril não descola do banco."
+  ],
+  "mistakes": [
+   "Descer demais e deixar o quadril sair do encosto (\"bumbum piscando\").",
+   "Travar os joelhos na extensão.",
+   "Joelhos caindo para dentro."
+  ],
+  "aliases": [
+   "leg 45",
+   "leg press inclinado",
+   "leg press"
+  ],
+  "variationOf": null,
+  "defaultSets": 4,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 120
+ },
+ {
+  "id": "leg-press-45-pes-altos",
+  "name": "Leg press 45° com pés altos",
+  "category": "MUSCULACAO",
+  "primary": [
+   "GLUTEO_MAXIMO",
+   "POSTERIORES"
+  ],
+  "secondary": [
+   "QUADRICEPS",
+   "ADUTORES"
+  ],
+  "equipment": [
+   "LEG_PRESS_45"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 6.0,
+  "unilateral": false,
+  "steps": [
+   "Sente-se bem apoiado e coloque os pés na parte alta da plataforma, na largura dos ombros.",
+   "Destrave e desça controlando, levando os joelhos em direção ao peito.",
+   "Desça até o limite em que o quadril continua apoiado.",
+   "Empurre com os calcanhares até quase estender as pernas."
+  ],
+  "tips": [
+   "Pés altos aumentam a flexão do quadril e o trabalho de glúteos.",
+   "Mantenha os joelhos alinhados com os pés."
+  ],
+  "mistakes": [
+   "Tirar o quadril do banco no fundo.",
+   "Empurrar com a ponta dos pés."
+  ],
+  "aliases": [
+   "leg press pés altos",
+   "leg press para glúteo"
+  ],
+  "variationOf": "leg-press-45",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 120
+ },
+ {
+  "id": "leg-press-45-pes-baixos",
+  "name": "Leg press 45° com pés baixos e próximos",
+  "category": "MUSCULACAO",
+  "primary": [
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO"
+  ],
+  "equipment": [
+   "LEG_PRESS_45"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 6.0,
+  "unilateral": false,
+  "steps": [
+   "Sente-se bem apoiado e coloque os pés na parte baixa da plataforma, na largura do quadril.",
+   "Destrave e desça controlando, deixando os joelhos avançarem à frente dos pés.",
+   "Desça até onde os calcanhares continuam apoiados.",
+   "Empurre a plataforma até quase estender as pernas."
+  ],
+  "tips": [
+   "Variação com foco no quadríceps.",
+   "Use menos carga que no leg press tradicional."
+  ],
+  "mistakes": [
+   "Tirar os calcanhares da plataforma.",
+   "Fazer movimentos curtos e rápidos."
+  ],
+  "aliases": [
+   "leg press pés baixos",
+   "leg press para quadríceps"
+  ],
+  "variationOf": "leg-press-45",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 120
+ },
+ {
+  "id": "leg-press-45-sumo",
+  "name": "Leg press 45° com pés afastados (sumô)",
+  "category": "MUSCULACAO",
+  "primary": [
+   "ADUTORES",
+   "GLUTEO_MAXIMO",
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "POSTERIORES"
+  ],
+  "equipment": [
+   "LEG_PRESS_45"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 6.0,
+  "unilateral": false,
+  "steps": [
+   "Sente-se bem apoiado e coloque os pés bem afastados na plataforma, pontas voltadas para fora.",
+   "Destrave e desça abrindo os joelhos na direção das pontas dos pés.",
+   "Desça até cerca de 90° nos joelhos.",
+   "Empurre a plataforma contraindo glúteos e parte interna das coxas."
+  ],
+  "tips": [
+   "Mantenha os joelhos alinhados com os pés durante todo o movimento.",
+   "Bom para trabalhar adutores com carga."
+  ],
+  "mistakes": [
+   "Joelhos fechando na subida.",
+   "Pés tão abertos que escorregam na plataforma."
+  ],
+  "aliases": [
+   "leg press sumô",
+   "leg press aberto"
+  ],
+  "variationOf": "leg-press-45",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 120
+ },
+ {
+  "id": "leg-press-45-unilateral",
+  "name": "Leg press 45° unilateral",
+  "category": "MUSCULACAO",
+  "primary": [
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "ADUTORES",
+   "POSTERIORES"
+  ],
+  "equipment": [
+   "LEG_PRESS_45"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": true,
+  "steps": [
+   "Sente-se bem apoiado e coloque um pé no centro da plataforma; apoie o outro no chão ou no quadro da máquina.",
+   "Destrave e desça controlando até o joelho formar cerca de 90°.",
+   "Empurre com o pé inteiro até quase estender a perna.",
+   "Complete as repetições e troque de lado."
+  ],
+  "tips": [
+   "Use bem menos da metade da carga bilateral.",
+   "Ajuda a corrigir diferenças de força entre as pernas."
+  ],
+  "mistakes": [
+   "Girar o quadril para compensar.",
+   "Deixar o joelho cair para dentro."
+  ],
+  "aliases": [
+   "single leg press",
+   "leg press uma perna"
+  ],
+  "variationOf": "leg-press-45",
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "leg-press-horizontal",
+  "name": "Leg press horizontal",
+  "category": "MUSCULACAO",
+  "primary": [
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "ADUTORES",
+   "POSTERIORES"
+  ],
+  "equipment": [
+   "LEG_PRESS_HORIZONTAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Ajuste o banco para que os joelhos fiquem a cerca de 90° na posição inicial.",
+   "Apoie os pés na plataforma na largura dos ombros e segure as alças.",
+   "Empurre a plataforma até quase estender as pernas.",
+   "Volte controlando até a posição inicial, sem deixar o peso bater."
+  ],
+  "tips": [
+   "Máquina boa para iniciantes e para aprender o movimento.",
+   "Mantenha as costas apoiadas o tempo todo."
+  ],
+  "mistakes": [
+   "Travar os joelhos no final.",
+   "Voltar rápido e deixar as placas baterem."
+  ],
+  "aliases": [
+   "leg horizontal",
+   "leg press sentado",
+   "seated leg press"
+  ],
+  "variationOf": "leg-press-45",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "leg-press-horizontal-unilateral",
+  "name": "Leg press horizontal unilateral",
+  "category": "MUSCULACAO",
+  "primary": [
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "ADUTORES"
+  ],
+  "equipment": [
+   "LEG_PRESS_HORIZONTAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": true,
+  "steps": [
+   "Ajuste o banco e apoie um pé no centro da plataforma.",
+   "Empurre a plataforma com uma perna até quase estender o joelho.",
+   "Volte controlando até cerca de 90° no joelho.",
+   "Complete as repetições e troque de lado."
+  ],
+  "tips": [
+   "Mantenha o quadril parado no banco.",
+   "Ótimo para equilibrar as pernas."
+  ],
+  "mistakes": [
+   "Girar o tronco para ajudar.",
+   "Joelho caindo para dentro."
+  ],
+  "aliases": [
+   "leg horizontal uma perna"
+  ],
+  "variationOf": "leg-press-45",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "cadeira-extensora",
+  "name": "Cadeira extensora",
+  "category": "MUSCULACAO",
+  "primary": [
+   "QUADRICEPS"
+  ],
+  "secondary": [],
+  "equipment": [
+   "CADEIRA_EXTENSORA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Ajuste o encosto para que o joelho fique alinhado ao eixo da máquina e o rolo sobre a parte baixa da canela.",
+   "Sente-se com as costas apoiadas e segure as alças laterais.",
+   "Estenda os joelhos até as pernas ficarem retas, contraindo o quadríceps.",
+   "Segure 1 segundo no topo e desça controlando até cerca de 90°."
+  ],
+  "tips": [
+   "Pontas dos pés levemente para cima ajudam a manter a tensão.",
+   "Controle a descida em 2 a 3 segundos."
+  ],
+  "mistakes": [
+   "Dar impulso com o quadril, tirando-o do banco.",
+   "Deixar o peso cair na volta."
+  ],
+  "aliases": [
+   "extensora",
+   "leg extension",
+   "cadeira extensora bilateral"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "cadeira-extensora-unilateral",
+  "name": "Cadeira extensora unilateral",
+  "category": "MUSCULACAO",
+  "primary": [
+   "QUADRICEPS"
+  ],
+  "secondary": [],
+  "equipment": [
+   "CADEIRA_EXTENSORA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": true,
+  "steps": [
+   "Ajuste a máquina como na extensora tradicional.",
+   "Apoie uma perna sob o rolo e deixe a outra relaxada.",
+   "Estenda o joelho completamente, segure 1 segundo e desça controlando.",
+   "Complete as repetições e troque de lado."
+  ],
+  "tips": [
+   "Ajuda a corrigir diferença de força entre as pernas.",
+   "Mantenha o quadril firme no banco."
+  ],
+  "mistakes": [
+   "Usar carga alta e balançar o corpo.",
+   "Descer rápido demais."
+  ],
+  "aliases": [
+   "extensora unilateral",
+   "single leg extension"
+  ],
+  "variationOf": "cadeira-extensora",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "cadeira-extensora-isometria",
+  "name": "Cadeira extensora com isometria no topo",
+  "category": "MUSCULACAO",
+  "primary": [
+   "QUADRICEPS"
+  ],
+  "secondary": [],
+  "equipment": [
+   "CADEIRA_EXTENSORA"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Ajuste a máquina como na extensora tradicional.",
+   "Estenda os joelhos completamente.",
+   "Segure contraído no topo por 3 a 5 segundos em cada repetição.",
+   "Desça controlando e repita."
+  ],
+  "tips": [
+   "Aperte bem o quadríceps durante a pausa.",
+   "Use carga menor que a habitual."
+  ],
+  "mistakes": [
+   "Relaxar a contração durante a pausa.",
+   "Prender a respiração."
+  ],
+  "aliases": [
+   "extensora com pico de contração"
+  ],
+  "variationOf": "cadeira-extensora",
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "agachamento-bulgaro-halteres",
+  "name": "Agachamento búlgaro com halteres",
+  "category": "MUSCULACAO",
+  "primary": [
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "ADUTORES",
+   "POSTERIORES",
+   "GLUTEO_MEDIO"
+  ],
+  "equipment": [
+   "HALTER",
+   "BANCO_RETO"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": true,
+  "steps": [
+   "Fique de costas para um banco, a cerca de um passo largo, e apoie o peito do pé de trás sobre ele.",
+   "Segure um halter em cada mão com os braços estendidos ao lado do corpo.",
+   "Desça flexionando o joelho da frente até a coxa ficar paralela ao chão; o joelho de trás vai em direção ao solo.",
+   "Suba empurrando o chão com o pé da frente inteiro.",
+   "Complete as repetições e troque de perna."
+  ],
+  "tips": [
+   "Tronco mais inclinado à frente enfatiza o glúteo; mais vertical, o quadríceps.",
+   "Ache a distância certa do banco antes de pegar carga."
+  ],
+  "mistakes": [
+   "Pé da frente muito perto do banco, jogando o joelho muito à frente.",
+   "Empurrar com a perna de trás.",
+   "Joelho da frente caindo para dentro."
+  ],
+  "aliases": [
+   "bulgarian split squat",
+   "búlgaro",
+   "agachamento afundo búlgaro"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "agachamento-bulgaro-barra",
+  "name": "Agachamento búlgaro com barra",
+  "category": "MUSCULACAO",
+  "primary": [
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "ADUTORES",
+   "POSTERIORES",
+   "GLUTEO_MEDIO",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "BARRA",
+   "BANCO_RETO",
+   "RACK"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": true,
+  "steps": [
+   "Apoie a barra sobre o trapézio, como no agachamento livre, e posicione-se de costas para o banco.",
+   "Apoie o peito do pé de trás no banco e encontre o equilíbrio.",
+   "Desça com controle até a coxa da frente ficar paralela ao chão.",
+   "Suba empurrando com o pé da frente e mantenha o tronco firme.",
+   "Complete as repetições e troque de perna."
+  ],
+  "tips": [
+   "Exige bom equilíbrio: domine a versão com halteres antes.",
+   "Trave o abdômen para a barra não balançar."
+  ],
+  "mistakes": [
+   "Perder o equilíbrio e girar o tronco.",
+   "Descer rápido demais."
+  ],
+  "aliases": [
+   "bulgarian split squat barbell"
+  ],
+  "variationOf": "agachamento-bulgaro-halteres",
+  "defaultSets": 3,
+  "defaultReps": 8,
+  "defaultSeconds": null,
+  "defaultRestSec": 120
+ },
+ {
+  "id": "agachamento-bulgaro-smith",
+  "name": "Agachamento búlgaro no Smith",
+  "category": "MUSCULACAO",
+  "primary": [
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "ADUTORES",
+   "POSTERIORES"
+  ],
+  "equipment": [
+   "SMITH",
+   "BANCO_RETO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": true,
+  "steps": [
+   "Apoie a barra do Smith sobre o trapézio e coloque um banco atrás de você.",
+   "Apoie o peito do pé de trás no banco e posicione o pé da frente à frente da barra.",
+   "Destrave a barra e desça até a coxa da frente ficar paralela.",
+   "Suba empurrando com o pé da frente e trave a barra ao terminar a série de cada lado."
+  ],
+  "tips": [
+   "O trilho do Smith dá estabilidade para usar mais carga.",
+   "Ajuste a posição do pé antes de destravar."
+  ],
+  "mistakes": [
+   "Pé da frente embaixo da barra, sobrecarregando o joelho.",
+   "Esquecer as travas de segurança."
+  ],
+  "aliases": [
+   "búlgaro no smith"
+  ],
+  "variationOf": "agachamento-bulgaro-halteres",
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "agachamento-bulgaro-kettlebell",
+  "name": "Agachamento búlgaro com kettlebell (goblet)",
+  "category": "MUSCULACAO",
+  "primary": [
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "ADUTORES",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "KETTLEBELL",
+   "BANCO_RETO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": true,
+  "steps": [
+   "Segure um kettlebell junto ao peito pelas laterais da alça.",
+   "Apoie o peito do pé de trás em um banco.",
+   "Desça até a coxa da frente ficar paralela ao chão, com o tronco ereto.",
+   "Suba empurrando com o pé da frente e troque de lado ao final."
+  ],
+  "tips": [
+   "Segurar o peso à frente facilita manter o tronco ereto.",
+   "Respire de forma ritmada."
+  ],
+  "mistakes": [
+   "Arredondar as costas.",
+   "Joelho da frente fechando."
+  ],
+  "aliases": [
+   "goblet bulgarian split squat"
+  ],
+  "variationOf": "agachamento-bulgaro-halteres",
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "afundo-estatico-halteres",
+  "name": "Afundo estático com halteres",
+  "category": "MUSCULACAO",
+  "primary": [
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "ADUTORES",
+   "POSTERIORES"
+  ],
+  "equipment": [
+   "HALTER"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": true,
+  "steps": [
+   "Segure um halter em cada mão e dê um passo largo à frente, mantendo o pé de trás apoiado na ponta.",
+   "Desça o quadril na vertical até os dois joelhos ficarem perto de 90°.",
+   "Mantenha o tronco ereto e o joelho da frente alinhado com o pé.",
+   "Suba empurrando com a perna da frente, sem mudar os pés de lugar, e troque de perna ao final."
+  ],
+  "tips": [
+   "O joelho de trás deve quase encostar no chão.",
+   "Distribua o peso mais na perna da frente."
+  ],
+  "mistakes": [
+   "Passo curto demais.",
+   "Tronco caindo à frente."
+  ],
+  "aliases": [
+   "split squat",
+   "afundo parado",
+   "avanço estático"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "afundo-estatico-barra",
+  "name": "Afundo estático com barra",
+  "category": "MUSCULACAO",
+  "primary": [
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "ADUTORES",
+   "POSTERIORES",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "BARRA",
+   "RACK"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": true,
+  "steps": [
+   "Apoie a barra sobre o trapézio e dê um passo largo à frente.",
+   "Desça o quadril na vertical até o joelho de trás quase tocar o chão.",
+   "Suba empurrando com a perna da frente.",
+   "Complete as repetições e troque de perna."
+  ],
+  "tips": [
+   "Mantenha os pés em trilhos separados, na largura do quadril, para ter equilíbrio.",
+   "Olhar à frente ajuda na estabilidade."
+  ],
+  "mistakes": [
+   "Pés na mesma linha, como em uma corda bamba.",
+   "Inclinar o tronco."
+  ],
+  "aliases": [
+   "barbell split squat"
+  ],
+  "variationOf": "afundo-estatico-halteres",
+  "defaultSets": 3,
+  "defaultReps": 8,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "afundo-smith",
+  "name": "Afundo no Smith",
+  "category": "MUSCULACAO",
+  "primary": [
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "ADUTORES",
+   "POSTERIORES"
+  ],
+  "equipment": [
+   "SMITH"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": true,
+  "steps": [
+   "Apoie a barra do Smith sobre o trapézio e posicione uma perna à frente e outra atrás.",
+   "Destrave a barra e desça o quadril na vertical.",
+   "Desça até os dois joelhos ficarem a cerca de 90°.",
+   "Suba empurrando com a perna da frente e troque de lado ao final."
+  ],
+  "tips": [
+   "Mais estável que a versão livre, ótimo para iniciantes.",
+   "Ajuste a posição dos pés antes de destravar."
+  ],
+  "mistakes": [
+   "Joelho da frente passando muito dos dedos por pé mal posicionado.",
+   "Descer sem controle."
+  ],
+  "aliases": [
+   "smith lunge",
+   "avanço no smith"
+  ],
+  "variationOf": "afundo-estatico-halteres",
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "afundo-frente-halteres",
+  "name": "Afundo à frente com halteres",
+  "category": "MUSCULACAO",
+  "primary": [
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "ADUTORES",
+   "POSTERIORES"
+  ],
+  "equipment": [
+   "HALTER"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": true,
+  "steps": [
+   "Em pé, segure um halter em cada mão ao lado do corpo.",
+   "Dê um passo largo à frente e desça até os dois joelhos ficarem perto de 90°.",
+   "Empurre o chão com o pé da frente para voltar à posição inicial.",
+   "Alterne as pernas ou complete as repetições de um lado antes de trocar."
+  ],
+  "tips": [
+   "Aterrisse com o calcanhar e depois o pé inteiro.",
+   "Mantenha o tronco ereto."
+  ],
+  "mistakes": [
+   "Passo curto, jogando o joelho muito à frente.",
+   "Bater o joelho de trás no chão."
+  ],
+  "aliases": [
+   "forward lunge",
+   "avanço",
+   "passada à frente"
+  ],
+  "variationOf": "afundo-estatico-halteres",
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "afundo-reverso-halteres",
+  "name": "Afundo reverso com halteres",
+  "category": "MUSCULACAO",
+  "primary": [
+   "GLUTEO_MAXIMO",
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "ADUTORES",
+   "POSTERIORES"
+  ],
+  "equipment": [
+   "HALTER"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": true,
+  "steps": [
+   "Em pé, segure um halter em cada mão ao lado do corpo.",
+   "Dê um passo largo para trás e desça até o joelho de trás quase tocar o chão.",
+   "Mantenha o peso na perna da frente.",
+   "Volte à posição inicial empurrando com o pé da frente e repita."
+  ],
+  "tips": [
+   "Mais amigável para os joelhos que o afundo à frente.",
+   "Leve inclinação do tronco aumenta o trabalho do glúteo."
+  ],
+  "mistakes": [
+   "Usar a perna de trás para subir.",
+   "Perder o alinhamento do joelho da frente."
+  ],
+  "aliases": [
+   "reverse lunge",
+   "recuo",
+   "passada para trás"
+  ],
+  "variationOf": "afundo-estatico-halteres",
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "afundo-reverso-barra",
+  "name": "Afundo reverso com barra",
+  "category": "MUSCULACAO",
+  "primary": [
+   "GLUTEO_MAXIMO",
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "ADUTORES",
+   "POSTERIORES",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "BARRA",
+   "RACK"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": true,
+  "steps": [
+   "Apoie a barra sobre o trapézio e fique com os pés na largura do quadril.",
+   "Dê um passo para trás e desça controlando até o joelho de trás quase tocar o chão.",
+   "Empurre com a perna da frente para voltar.",
+   "Alterne as pernas ou complete um lado de cada vez."
+  ],
+  "tips": [
+   "Trave o abdômen para a barra não oscilar.",
+   "Passos na largura do quadril ajudam no equilíbrio."
+  ],
+  "mistakes": [
+   "Passo para trás em linha cruzada.",
+   "Tronco desabando à frente."
+  ],
+  "aliases": [
+   "barbell reverse lunge"
+  ],
+  "variationOf": "afundo-estatico-halteres",
+  "defaultSets": 3,
+  "defaultReps": 8,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "afundo-andando-halteres",
+  "name": "Afundo andando com halteres",
+  "category": "MUSCULACAO",
+  "primary": [
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "ADUTORES",
+   "POSTERIORES",
+   "GLUTEO_MEDIO"
+  ],
+  "equipment": [
+   "HALTER"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 6.0,
+  "unilateral": true,
+  "steps": [
+   "Segure um halter em cada mão ao lado do corpo.",
+   "Dê um passo largo à frente e desça até os joelhos ficarem perto de 90°.",
+   "Empurre com a perna da frente e traga a perna de trás para o próximo passo.",
+   "Siga caminhando, alternando as pernas, pelo número de passos definido."
+  ],
+  "tips": [
+   "Conte as repetições por perna.",
+   "Mantenha os olhos à frente e o tronco firme."
+  ],
+  "mistakes": [
+   "Passos curtos e apressados.",
+   "Deixar o joelho cair para dentro."
+  ],
+  "aliases": [
+   "walking lunge",
+   "passada andando",
+   "afundo caminhando"
+  ],
+  "variationOf": "afundo-estatico-halteres",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "afundo-lateral-halter",
+  "name": "Afundo lateral com halter",
+  "category": "MUSCULACAO",
+  "primary": [
+   "ADUTORES",
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "GLUTEO_MEDIO",
+   "POSTERIORES"
+  ],
+  "equipment": [
+   "HALTER"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": true,
+  "steps": [
+   "Segure um halter junto ao peito e fique com os pés juntos.",
+   "Dê um passo largo para o lado e flexione o joelho dessa perna, levando o quadril para trás.",
+   "Mantenha a outra perna estendida e os dois pés apontados para a frente.",
+   "Empurre o chão para voltar ao centro e repita para o outro lado."
+  ],
+  "tips": [
+   "Pense em sentar para o lado, não em afundar o joelho.",
+   "Mantenha o calcanhar da perna flexionada no chão."
+  ],
+  "mistakes": [
+   "Joelho ultrapassando muito a ponta do pé.",
+   "Arredondar as costas."
+  ],
+  "aliases": [
+   "lateral lunge",
+   "side lunge",
+   "avanço lateral"
+  ],
+  "variationOf": "afundo-estatico-halteres",
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "afundo-cruzado-halteres",
+  "name": "Afundo cruzado com halteres (curtsy)",
+  "category": "MUSCULACAO",
+  "primary": [
+   "GLUTEO_MEDIO",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "QUADRICEPS",
+   "ADUTORES",
+   "ABDUTORES"
+  ],
+  "equipment": [
+   "HALTER"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": true,
+  "steps": [
+   "Segure um halter em cada mão ao lado do corpo.",
+   "Leve uma perna para trás e cruzada atrás da outra, como em uma reverência.",
+   "Desça até a coxa da frente ficar quase paralela ao chão.",
+   "Suba empurrando com o pé da frente e volte à posição inicial; alterne ou complete um lado."
+  ],
+  "tips": [
+   "Mantenha o quadril de frente, sem girar o tronco.",
+   "Ótimo para glúteo médio."
+  ],
+  "mistakes": [
+   "Cruzar demais e torcer o joelho.",
+   "Perder o equilíbrio por pressa."
+  ],
+  "aliases": [
+   "curtsy lunge",
+   "afundo reverência"
+  ],
+  "variationOf": "afundo-estatico-halteres",
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "subida-banco-halteres",
+  "name": "Subida no banco com halteres (step-up)",
+  "category": "MUSCULACAO",
+  "primary": [
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "POSTERIORES",
+   "GLUTEO_MEDIO"
+  ],
+  "equipment": [
+   "HALTER",
+   "BANCO_RETO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": true,
+  "steps": [
+   "Segure um halter em cada mão e fique de frente para um banco ou caixa firme.",
+   "Apoie o pé inteiro de uma perna sobre o banco.",
+   "Suba empurrando com a perna de cima, sem dar impulso com a de baixo.",
+   "Desça controlando e complete as repetições antes de trocar de perna."
+  ],
+  "tips": [
+   "Banco na altura do joelho é um bom começo.",
+   "Incline levemente o tronco para mais glúteo."
+  ],
+  "mistakes": [
+   "Dar impulso com o pé de trás.",
+   "Usar um banco instável ou alto demais."
+  ],
+  "aliases": [
+   "step up",
+   "subida na caixa",
+   "step-up com halteres"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "subida-banco-barra",
+  "name": "Subida no banco com barra (step-up)",
+  "category": "MUSCULACAO",
+  "primary": [
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "POSTERIORES",
+   "GLUTEO_MEDIO",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "BARRA",
+   "BANCO_RETO",
+   "RACK"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": true,
+  "steps": [
+   "Apoie a barra sobre o trapézio e fique de frente para um banco firme.",
+   "Apoie o pé inteiro de uma perna no banco.",
+   "Suba estendendo joelho e quadril até ficar em pé sobre o banco.",
+   "Desça controlando com a mesma perna e repita; troque de lado ao final."
+  ],
+  "tips": [
+   "Mantenha o tronco firme para a barra não balançar.",
+   "Escolha uma altura que você domine com segurança."
+  ],
+  "mistakes": [
+   "Impulsionar com a perna de baixo.",
+   "Descer de forma brusca."
+  ],
+  "aliases": [
+   "barbell step up"
+  ],
+  "variationOf": "subida-banco-halteres",
+  "defaultSets": 3,
+  "defaultReps": 8,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "subida-caixa-lateral-halteres",
+  "name": "Subida lateral no banco com halteres",
+  "category": "MUSCULACAO",
+  "primary": [
+   "QUADRICEPS",
+   "GLUTEO_MEDIO"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO",
+   "ADUTORES"
+  ],
+  "equipment": [
+   "HALTER",
+   "CAIXA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": true,
+  "steps": [
+   "Fique de lado para a caixa, segurando um halter em cada mão.",
+   "Apoie o pé mais próximo inteiro sobre a caixa.",
+   "Suba lateralmente empurrando com essa perna até estender o joelho.",
+   "Desça controlando e complete as repetições antes de trocar de lado."
+  ],
+  "tips": [
+   "Mantenha o joelho apontado para a ponta do pé.",
+   "Comece com uma caixa baixa."
+  ],
+  "mistakes": [
+   "Joelho desabando para dentro.",
+   "Usar impulso da outra perna."
+  ],
+  "aliases": [
+   "lateral step up"
+  ],
+  "variationOf": "subida-banco-halteres",
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "levantamento-terra-convencional",
+  "name": "Levantamento terra convencional",
+  "category": "MUSCULACAO",
+  "primary": [
+   "GLUTEO_MAXIMO",
+   "POSTERIORES",
+   "LOMBAR"
+  ],
+  "secondary": [
+   "QUADRICEPS",
+   "TRAPEZIO",
+   "DORSAL",
+   "ANTEBRACO",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "BARRA",
+   "ANILHA"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 6.0,
+  "unilateral": false,
+  "steps": [
+   "Fique com os pés na largura do quadril, a barra sobre o meio do pé.",
+   "Flexione quadril e joelhos e segure a barra por fora das pernas, braços estendidos.",
+   "Leve o peito para cima, ombros levemente à frente da barra, e trave as costas em posição neutra (puxe a barra até 'tirar a folga').",
+   "Inspire, trave o abdômen e empurre o chão, mantendo a barra rente às pernas.",
+   "Termine em pé com quadril e joelhos estendidos e desça a barra pelo mesmo caminho."
+  ],
+  "tips": [
+   "Pense em empurrar o chão, não em puxar a barra com as costas.",
+   "Use a pegada mista ou com straps apenas quando a pegada limitar."
+  ],
+  "mistakes": [
+   "Arredondar a lombar ao tirar a barra do chão.",
+   "Deixar a barra se afastar do corpo.",
+   "Hiperestender a lombar no topo."
+  ],
+  "aliases": [
+   "terra",
+   "deadlift",
+   "levantamento terra"
+  ],
+  "variationOf": null,
+  "defaultSets": 4,
+  "defaultReps": 5,
+  "defaultSeconds": null,
+  "defaultRestSec": 180
+ },
+ {
+  "id": "levantamento-terra-sumo",
+  "name": "Levantamento terra sumô",
+  "category": "MUSCULACAO",
+  "primary": [
+   "GLUTEO_MAXIMO",
+   "ADUTORES",
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "POSTERIORES",
+   "LOMBAR",
+   "TRAPEZIO",
+   "ANTEBRACO"
+  ],
+  "equipment": [
+   "BARRA",
+   "ANILHA"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 6.0,
+  "unilateral": false,
+  "steps": [
+   "Afaste bem os pés, com as pontas para fora, e deixe a barra encostada nas canelas.",
+   "Segure a barra por dentro das pernas, com as mãos na largura dos ombros.",
+   "Abra os joelhos, leve o peito para cima e trave as costas.",
+   "Empurre o chão afastando os joelhos e estenda o quadril, mantendo a barra rente ao corpo.",
+   "Desça a barra controlando pelo mesmo caminho."
+  ],
+  "tips": [
+   "O tronco fica mais vertical que no terra convencional.",
+   "Mantenha os joelhos alinhados com as pontas dos pés."
+  ],
+  "mistakes": [
+   "Quadril subindo antes da barra sair do chão.",
+   "Joelhos fechando durante a puxada."
+  ],
+  "aliases": [
+   "sumo deadlift",
+   "terra sumô"
+  ],
+  "variationOf": "levantamento-terra-convencional",
+  "defaultSets": 4,
+  "defaultReps": 5,
+  "defaultSeconds": null,
+  "defaultRestSec": 180
+ },
+ {
+  "id": "levantamento-terra-hexagonal",
+  "name": "Levantamento terra com barra hexagonal",
+  "category": "MUSCULACAO",
+  "primary": [
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "POSTERIORES",
+   "LOMBAR",
+   "TRAPEZIO",
+   "ANTEBRACO"
+  ],
+  "equipment": [
+   "BARRA_HEXAGONAL",
+   "ANILHA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 6.0,
+  "unilateral": false,
+  "steps": [
+   "Entre no centro da barra hexagonal com os pés na largura do quadril.",
+   "Agache e segure as alças laterais, braços estendidos.",
+   "Peito para cima, costas neutras e abdômen travado.",
+   "Empurre o chão e fique em pé estendendo joelhos e quadril juntos.",
+   "Desça controlando até as anilhas tocarem o chão."
+  ],
+  "tips": [
+   "Mais fácil de aprender e mais seguro para a lombar.",
+   "Alças altas reduzem a amplitude para iniciantes."
+  ],
+  "mistakes": [
+   "Arredondar as costas.",
+   "Puxar com os braços dobrados."
+  ],
+  "aliases": [
+   "trap bar deadlift",
+   "terra hex",
+   "hex bar"
+  ],
+  "variationOf": "levantamento-terra-convencional",
+  "defaultSets": 4,
+  "defaultReps": 6,
+  "defaultSeconds": null,
+  "defaultRestSec": 150
+ },
+ {
+  "id": "levantamento-terra-deficit",
+  "name": "Levantamento terra em déficit",
+  "category": "MUSCULACAO",
+  "primary": [
+   "GLUTEO_MAXIMO",
+   "POSTERIORES",
+   "LOMBAR"
+  ],
+  "secondary": [
+   "QUADRICEPS",
+   "TRAPEZIO",
+   "ANTEBRACO"
+  ],
+  "equipment": [
+   "BARRA",
+   "ANILHA"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 6.0,
+  "unilateral": false,
+  "steps": [
+   "Suba em uma anilha ou plataforma de 3 a 5 cm com a barra sobre o meio do pé.",
+   "Desça o quadril mais que no terra normal para alcançar a barra com as costas neutras.",
+   "Trave o abdômen e empurre o chão, mantendo a barra rente.",
+   "Estenda quadril e joelhos e desça controlando."
+  ],
+  "tips": [
+   "Fortalece a saída do chão.",
+   "Use 10–20% menos carga que o terra convencional."
+  ],
+  "mistakes": [
+   "Perder a posição neutra da coluna pela amplitude maior.",
+   "Plataforma alta demais."
+  ],
+  "aliases": [
+   "deficit deadlift",
+   "terra com déficit"
+  ],
+  "variationOf": "levantamento-terra-convencional",
+  "defaultSets": 3,
+  "defaultReps": 5,
+  "defaultSeconds": null,
+  "defaultRestSec": 180
+ },
+ {
+  "id": "levantamento-terra-halteres",
+  "name": "Levantamento terra com halteres",
+  "category": "MUSCULACAO",
+  "primary": [
+   "GLUTEO_MAXIMO",
+   "POSTERIORES",
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "LOMBAR",
+   "TRAPEZIO",
+   "ANTEBRACO"
+  ],
+  "equipment": [
+   "HALTER"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Fique com os pés na largura do quadril e os halteres no chão ao lado dos pés.",
+   "Agache levando o quadril para trás e segure os halteres com as costas neutras.",
+   "Empurre o chão e fique em pé, mantendo os halteres perto do corpo.",
+   "Desça controlando até os halteres tocarem o chão."
+  ],
+  "tips": [
+   "Ótima porta de entrada para aprender o padrão do terra.",
+   "Ombros para trás e peito aberto no topo."
+  ],
+  "mistakes": [
+   "Arredondar as costas para pegar os halteres.",
+   "Puxar com os braços."
+  ],
+  "aliases": [
+   "dumbbell deadlift"
+  ],
+  "variationOf": "levantamento-terra-convencional",
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "levantamento-terra-sumo-kettlebell",
+  "name": "Levantamento terra sumô com kettlebell",
+  "category": "MUSCULACAO",
+  "primary": [
+   "GLUTEO_MAXIMO",
+   "ADUTORES",
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "POSTERIORES",
+   "LOMBAR"
+  ],
+  "equipment": [
+   "KETTLEBELL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Afaste bem os pés com as pontas para fora e deixe o kettlebell no chão entre eles.",
+   "Agache com as costas neutras e segure a alça com as duas mãos.",
+   "Empurre o chão e fique em pé contraindo os glúteos.",
+   "Desça controlando até o kettlebell tocar o chão."
+  ],
+  "tips": [
+   "Excelente para iniciantes aprenderem a dobradiça de quadril.",
+   "Mantenha os braços relaxados como ganchos."
+  ],
+  "mistakes": [
+   "Arredondar a coluna.",
+   "Joelhos fechando."
+  ],
+  "aliases": [
+   "kettlebell sumo deadlift"
+  ],
+  "variationOf": "levantamento-terra-convencional",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "levantamento-terra-pegada-arranco",
+  "name": "Levantamento terra com pegada de arranco",
+  "category": "MUSCULACAO",
+  "primary": [
+   "GLUTEO_MAXIMO",
+   "POSTERIORES",
+   "LOMBAR",
+   "TRAPEZIO"
+  ],
+  "secondary": [
+   "QUADRICEPS",
+   "DORSAL",
+   "ROMBOIDES",
+   "ANTEBRACO"
+  ],
+  "equipment": [
+   "BARRA",
+   "ANILHA"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 6.0,
+  "unilateral": false,
+  "steps": [
+   "Segure a barra com pegada bem aberta (de arranco), pés na largura do quadril.",
+   "Desça o quadril mais baixo que no terra convencional para alcançar a barra com as costas neutras.",
+   "Trave as costas, leve o peito para cima e empurre o chão.",
+   "Estenda o quadril mantendo a barra rente e desça controlando."
+  ],
+  "tips": [
+   "Aumenta a amplitude e o trabalho de costas altas.",
+   "Use straps se a pegada limitar."
+  ],
+  "mistakes": [
+   "Arredondar a parte alta das costas.",
+   "Carga muito alta antes de dominar a posição."
+  ],
+  "aliases": [
+   "snatch grip deadlift",
+   "terra pegada aberta"
+  ],
+  "variationOf": "levantamento-terra-convencional",
+  "defaultSets": 3,
+  "defaultReps": 6,
+  "defaultSeconds": null,
+  "defaultRestSec": 150
+ },
+ {
+  "id": "terra-romeno-barra",
+  "name": "Levantamento terra romeno com barra",
+  "category": "MUSCULACAO",
+  "primary": [
+   "POSTERIORES",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "LOMBAR",
+   "ANTEBRACO",
+   "ADUTORES"
+  ],
+  "equipment": [
+   "BARRA"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Em pé, segure a barra na altura do quadril com pegada na largura dos ombros e joelhos levemente flexionados.",
+   "Empurre o quadril para trás, deixando a barra deslizar rente às coxas.",
+   "Desça até sentir o alongamento dos posteriores, normalmente um pouco abaixo dos joelhos, mantendo as costas neutras.",
+   "Volte levando o quadril à frente e contraindo os glúteos no topo."
+  ],
+  "tips": [
+   "O movimento é do quadril, não da coluna.",
+   "Mantenha os joelhos com a mesma leve flexão durante toda a série."
+  ],
+  "mistakes": [
+   "Arredondar a lombar para descer mais.",
+   "Dobrar demais os joelhos, virando um agachamento.",
+   "Afastar a barra das pernas."
+  ],
+  "aliases": [
+   "RDL",
+   "romanian deadlift",
+   "terra romeno"
+  ],
+  "variationOf": null,
+  "defaultSets": 4,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 120
+ },
+ {
+  "id": "terra-romeno-halteres",
+  "name": "Levantamento terra romeno com halteres",
+  "category": "MUSCULACAO",
+  "primary": [
+   "POSTERIORES",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "LOMBAR",
+   "ANTEBRACO"
+  ],
+  "equipment": [
+   "HALTER"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Segure um halter em cada mão à frente das coxas, joelhos levemente flexionados.",
+   "Empurre o quadril para trás e deixe os halteres descerem rente às pernas.",
+   "Desça até sentir o alongamento dos posteriores, com as costas neutras.",
+   "Volte estendendo o quadril e contraindo os glúteos."
+  ],
+  "tips": [
+   "Pense em fechar uma porta com o quadril.",
+   "Olhar levemente para o chão à frente mantém o pescoço neutro."
+  ],
+  "mistakes": [
+   "Curvar as costas.",
+   "Halteres longe do corpo."
+  ],
+  "aliases": [
+   "dumbbell RDL",
+   "stiff com halteres romeno"
+  ],
+  "variationOf": "terra-romeno-barra",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "terra-romeno-unilateral-halter",
+  "name": "Levantamento terra romeno unilateral com halter",
+  "category": "MUSCULACAO",
+  "primary": [
+   "POSTERIORES",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "GLUTEO_MEDIO",
+   "LOMBAR",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "HALTER"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": true,
+  "steps": [
+   "Segure um halter na mão oposta à perna de apoio, com o joelho de apoio levemente flexionado.",
+   "Incline o tronco à frente enquanto a perna livre se estende para trás, formando uma linha reta com o tronco.",
+   "Desça até sentir o alongamento do posterior da perna de apoio, com o quadril nivelado.",
+   "Volte contraindo o glúteo da perna de apoio e complete as repetições antes de trocar."
+  ],
+  "tips": [
+   "Mantenha o quadril alinhado ao chão, sem abrir para o lado.",
+   "Pode se apoiar levemente em algo com a mão livre no início."
+  ],
+  "mistakes": [
+   "Girar o quadril para cima.",
+   "Arredondar as costas para descer mais."
+  ],
+  "aliases": [
+   "single leg RDL",
+   "stiff unilateral",
+   "terra romeno uma perna"
+  ],
+  "variationOf": "terra-romeno-barra",
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "terra-romeno-kettlebell",
+  "name": "Levantamento terra romeno com kettlebell",
+  "category": "MUSCULACAO",
+  "primary": [
+   "POSTERIORES",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "LOMBAR",
+   "ANTEBRACO"
+  ],
+  "equipment": [
+   "KETTLEBELL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Segure o kettlebell pela alça com as duas mãos à frente do quadril.",
+   "Com joelhos levemente flexionados, empurre o quadril para trás.",
+   "Desça o kettlebell rente às pernas até sentir o alongamento dos posteriores.",
+   "Volte estendendo o quadril e contraindo os glúteos."
+  ],
+  "tips": [
+   "Mantenha os ombros encaixados para trás.",
+   "Controle a descida em 2 a 3 segundos."
+  ],
+  "mistakes": [
+   "Dobrar a coluna.",
+   "Transformar o movimento em agachamento."
+  ],
+  "aliases": [
+   "kettlebell RDL"
+  ],
+  "variationOf": "terra-romeno-barra",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "terra-romeno-smith",
+  "name": "Levantamento terra romeno no Smith",
+  "category": "MUSCULACAO",
+  "primary": [
+   "POSTERIORES",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "LOMBAR"
+  ],
+  "equipment": [
+   "SMITH"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Fique de frente para a barra do Smith, pés na largura do quadril, e segure a barra na altura das coxas.",
+   "Destrave a barra e empurre o quadril para trás, com os joelhos levemente flexionados.",
+   "Desça até sentir o alongamento dos posteriores, mantendo as costas neutras.",
+   "Volte contraindo os glúteos e trave a barra ao terminar."
+  ],
+  "tips": [
+   "Pés levemente à frente da barra acompanham melhor o trilho vertical.",
+   "Ajuste as travas de segurança na altura da canela."
+  ],
+  "mistakes": [
+   "Arredondar as costas para seguir o trilho.",
+   "Descer além do alongamento confortável."
+  ],
+  "aliases": [
+   "smith RDL",
+   "stiff no smith"
+  ],
+  "variationOf": "terra-romeno-barra",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "stiff-barra",
+  "name": "Stiff com barra",
+  "category": "MUSCULACAO",
+  "primary": [
+   "POSTERIORES",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "LOMBAR",
+   "ANTEBRACO"
+  ],
+  "equipment": [
+   "BARRA"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Em pé, segure a barra à frente das coxas com os joelhos quase estendidos (apenas destravados).",
+   "Incline o tronco à frente levando o quadril para trás, com as costas neutras.",
+   "Desça a barra rente às pernas até o limite do alongamento dos posteriores.",
+   "Volte estendendo o quadril até ficar em pé."
+  ],
+  "tips": [
+   "Joelhos mais estendidos que no terra romeno aumentam o alongamento.",
+   "Subir em uma anilha aumenta a amplitude se você tiver boa mobilidade."
+  ],
+  "mistakes": [
+   "Arredondar a lombar.",
+   "Travar os joelhos completamente."
+  ],
+  "aliases": [
+   "stiff",
+   "stiff-legged deadlift",
+   "levantamento terra pernas rígidas"
+  ],
+  "variationOf": "terra-romeno-barra",
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "stiff-halteres",
+  "name": "Stiff com halteres",
+  "category": "MUSCULACAO",
+  "primary": [
+   "POSTERIORES",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "LOMBAR",
+   "ANTEBRACO"
+  ],
+  "equipment": [
+   "HALTER"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Segure um halter em cada mão à frente das coxas, joelhos quase estendidos.",
+   "Incline o tronco à frente levando o quadril para trás.",
+   "Desça os halteres rente às pernas até sentir o alongamento dos posteriores.",
+   "Volte estendendo o quadril e contraindo os glúteos."
+  ],
+  "tips": [
+   "Mantenha os halteres sempre perto do corpo.",
+   "Controle a descida."
+  ],
+  "mistakes": [
+   "Curvar a coluna.",
+   "Descer rápido e quicar no fundo."
+  ],
+  "aliases": [
+   "dumbbell stiff"
+  ],
+  "variationOf": "terra-romeno-barra",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "good-morning-barra",
+  "name": "Good morning com barra",
+  "category": "MUSCULACAO",
+  "primary": [
+   "POSTERIORES",
+   "GLUTEO_MAXIMO",
+   "LOMBAR"
+  ],
+  "secondary": [
+   "ADUTORES",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "BARRA",
+   "RACK"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Apoie a barra sobre o trapézio, como no agachamento, pés na largura do quadril.",
+   "Destrave levemente os joelhos e empurre o quadril para trás, inclinando o tronco à frente.",
+   "Desça até o tronco ficar quase paralelo ao chão ou até o limite dos posteriores, com as costas neutras.",
+   "Volte levando o quadril à frente até ficar em pé."
+  ],
+  "tips": [
+   "Comece com carga bem leve: é um exercício de técnica.",
+   "Mantenha o abdômen travado durante todo o movimento."
+  ],
+  "mistakes": [
+   "Arredondar a coluna.",
+   "Usar carga alta cedo demais."
+  ],
+  "aliases": [
+   "good morning",
+   "bom dia",
+   "flexão de quadril com barra"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "good-morning-smith",
+  "name": "Good morning no Smith",
+  "category": "MUSCULACAO",
+  "primary": [
+   "POSTERIORES",
+   "GLUTEO_MAXIMO",
+   "LOMBAR"
+  ],
+  "secondary": [
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "SMITH"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Apoie a barra do Smith sobre o trapézio e fique com os pés levemente à frente da barra.",
+   "Destrave a barra e incline o tronco à frente levando o quadril para trás.",
+   "Desça até o limite dos posteriores com as costas neutras.",
+   "Volte à posição em pé e trave a barra ao final."
+  ],
+  "tips": [
+   "Ajuste as travas de segurança.",
+   "Mantenha os joelhos levemente flexionados."
+  ],
+  "mistakes": [
+   "Curvar as costas.",
+   "Deixar o quadril ir à frente na descida."
+  ],
+  "aliases": [
+   "smith good morning"
+  ],
+  "variationOf": "good-morning-barra",
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "good-morning-sentado",
+  "name": "Good morning sentado com barra",
+  "category": "MUSCULACAO",
+  "primary": [
+   "LOMBAR",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "POSTERIORES",
+   "ADUTORES"
+  ],
+  "equipment": [
+   "BARRA",
+   "BANCO_RETO"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Sente-se na ponta de um banco com as pernas afastadas e a barra apoiada sobre o trapézio.",
+   "Com as costas neutras, incline o tronco à frente a partir do quadril.",
+   "Desça até onde conseguir sem perder a posição neutra.",
+   "Volte ao tronco ereto contraindo glúteos e lombar."
+  ],
+  "tips": [
+   "Use pouca carga e movimento lento.",
+   "Um parceiro pode ajudar a posicionar a barra."
+  ],
+  "mistakes": [
+   "Curvar a coluna.",
+   "Balançar para subir."
+  ],
+  "aliases": [
+   "seated good morning"
+  ],
+  "variationOf": "good-morning-barra",
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "mesa-flexora",
+  "name": "Mesa flexora",
+  "category": "MUSCULACAO",
+  "primary": [
+   "POSTERIORES"
+  ],
+  "secondary": [
+   "PANTURRILHA"
+  ],
+  "equipment": [
+   "MESA_FLEXORA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Deite de bruços com os joelhos logo além da borda do banco, alinhados ao eixo da máquina.",
+   "Posicione o rolo logo acima dos calcanhares e segure as alças.",
+   "Flexione os joelhos trazendo os calcanhares em direção aos glúteos.",
+   "Segure 1 segundo e volte controlando até quase estender as pernas."
+  ],
+  "tips": [
+   "Mantenha o quadril colado no banco.",
+   "Pés em flexão (puxados) ajudam a isolar os posteriores."
+  ],
+  "mistakes": [
+   "Levantar o quadril para ajudar.",
+   "Deixar o peso cair na volta."
+  ],
+  "aliases": [
+   "flexora deitada",
+   "leg curl",
+   "lying leg curl",
+   "flexora"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "mesa-flexora-unilateral",
+  "name": "Mesa flexora unilateral",
+  "category": "MUSCULACAO",
+  "primary": [
+   "POSTERIORES"
+  ],
+  "secondary": [
+   "PANTURRILHA"
+  ],
+  "equipment": [
+   "MESA_FLEXORA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": true,
+  "steps": [
+   "Deite de bruços na mesa flexora e posicione o rolo sobre um calcanhar.",
+   "Flexione um joelho trazendo o calcanhar em direção ao glúteo.",
+   "Volte controlando até quase estender.",
+   "Complete as repetições e troque de perna."
+  ],
+  "tips": [
+   "Ajuda a corrigir diferenças entre as pernas.",
+   "Mantenha o quadril estável."
+  ],
+  "mistakes": [
+   "Girar o quadril para compensar.",
+   "Movimento curto."
+  ],
+  "aliases": [
+   "flexora unilateral deitada"
+  ],
+  "variationOf": "mesa-flexora",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "cadeira-flexora",
+  "name": "Cadeira flexora (flexora sentada)",
+  "category": "MUSCULACAO",
+  "primary": [
+   "POSTERIORES"
+  ],
+  "secondary": [
+   "PANTURRILHA"
+  ],
+  "equipment": [
+   "CADEIRA_FLEXORA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Ajuste o encosto para o joelho ficar alinhado ao eixo da máquina.",
+   "Apoie a parte de trás dos tornozelos sobre o rolo e baixe a trava sobre as coxas.",
+   "Flexione os joelhos levando o rolo para baixo e para trás.",
+   "Segure 1 segundo e volte controlando até quase estender."
+  ],
+  "tips": [
+   "Incline levemente o tronco à frente para alongar mais os posteriores.",
+   "Mantenha as coxas presas pela trava."
+  ],
+  "mistakes": [
+   "Trava frouxa, deixando as coxas subirem.",
+   "Voltar rápido demais."
+  ],
+  "aliases": [
+   "flexora sentada",
+   "seated leg curl"
+  ],
+  "variationOf": "mesa-flexora",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "cadeira-flexora-unilateral",
+  "name": "Cadeira flexora unilateral",
+  "category": "MUSCULACAO",
+  "primary": [
+   "POSTERIORES"
+  ],
+  "secondary": [
+   "PANTURRILHA"
+  ],
+  "equipment": [
+   "CADEIRA_FLEXORA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": true,
+  "steps": [
+   "Ajuste a cadeira flexora e apoie apenas um tornozelo no rolo.",
+   "Flexione o joelho levando o rolo para baixo.",
+   "Volte controlando até quase estender.",
+   "Complete as repetições e troque de perna."
+  ],
+  "tips": [
+   "Use carga moderada e amplitude total.",
+   "Respire soltando o ar na flexão."
+  ],
+  "mistakes": [
+   "Ajudar com a outra perna.",
+   "Encurtar a amplitude."
+  ],
+  "aliases": [
+   "flexora sentada unilateral"
+  ],
+  "variationOf": "mesa-flexora",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "flexora-em-pe-maquina",
+  "name": "Flexora em pé (máquina)",
+  "category": "MUSCULACAO",
+  "primary": [
+   "POSTERIORES"
+  ],
+  "secondary": [
+   "PANTURRILHA"
+  ],
+  "equipment": [
+   "FLEXORA_EM_PE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": true,
+  "steps": [
+   "Fique em pé de frente para a máquina, apoie os antebraços e o joelho no apoio acolchoado.",
+   "Posicione o rolo logo acima do calcanhar da perna que vai trabalhar.",
+   "Flexione o joelho levando o calcanhar em direção ao glúteo.",
+   "Volte controlando até quase estender e troque de perna ao final."
+  ],
+  "tips": [
+   "Mantenha o quadril parado e o tronco apoiado.",
+   "Ótima para focar uma perna por vez."
+  ],
+  "mistakes": [
+   "Jogar o quadril para trás para ajudar.",
+   "Deixar o peso cair."
+  ],
+  "aliases": [
+   "flexora em pé",
+   "standing leg curl",
+   "flexora unilateral em pé"
+  ],
+  "variationOf": "mesa-flexora",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "flexora-polia-em-pe",
+  "name": "Flexora na polia em pé",
+  "category": "MUSCULACAO",
+  "primary": [
+   "POSTERIORES"
+  ],
+  "secondary": [
+   "PANTURRILHA"
+  ],
+  "equipment": [
+   "POLIA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": true,
+  "steps": [
+   "Prenda a tornozeleira da polia baixa no tornozelo e fique de frente para a máquina, segurando o suporte.",
+   "Com o joelho de apoio levemente flexionado, flexione o joelho da perna presa levando o calcanhar ao glúteo.",
+   "Mantenha a coxa parada, apontada para baixo.",
+   "Volte controlando e complete as repetições antes de trocar de perna."
+  ],
+  "tips": [
+   "Incline levemente o tronco à frente para estabilizar.",
+   "Movimento lento e contínuo."
+  ],
+  "mistakes": [
+   "Levar a coxa para trás junto.",
+   "Balançar o corpo."
+  ],
+  "aliases": [
+   "cable leg curl",
+   "flexora no cabo"
+  ],
+  "variationOf": "mesa-flexora",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "flexora-halter-deitado",
+  "name": "Flexora com halter deitado",
+  "category": "MUSCULACAO",
+  "primary": [
+   "POSTERIORES"
+  ],
+  "secondary": [
+   "PANTURRILHA"
+  ],
+  "equipment": [
+   "HALTER",
+   "BANCO_RETO"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Deite de bruços em um banco com os joelhos na borda e prenda um halter entre os pés.",
+   "Flexione os joelhos levando o halter em direção aos glúteos.",
+   "Pare antes de o halter passar da vertical.",
+   "Desça controlando até quase estender."
+  ],
+  "tips": [
+   "Use um halter leve até dominar a pegada com os pés.",
+   "Peça ajuda para posicionar o halter."
+  ],
+  "mistakes": [
+   "Deixar o halter escorregar.",
+   "Levantar o quadril do banco."
+  ],
+  "aliases": [
+   "dumbbell leg curl"
+  ],
+  "variationOf": "mesa-flexora",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "flexao-joelhos-bola-suica",
+  "name": "Flexão de joelhos na bola suíça",
+  "category": "MUSCULACAO",
+  "primary": [
+   "POSTERIORES",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "ABDOMEN",
+   "LOMBAR"
+  ],
+  "equipment": [
+   "BOLA_SUICA"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Deite de costas com os calcanhares sobre a bola suíça e os braços abertos no chão.",
+   "Eleve o quadril até o corpo formar uma linha reta.",
+   "Mantendo o quadril alto, flexione os joelhos puxando a bola em direção aos glúteos.",
+   "Estenda as pernas de volta controlando, sem baixar o quadril."
+  ],
+  "tips": [
+   "Contraia os glúteos durante todo o movimento.",
+   "Versão unilateral aumenta a dificuldade."
+  ],
+  "mistakes": [
+   "Deixar o quadril cair.",
+   "Fazer o movimento rápido demais."
+  ],
+  "aliases": [
+   "stability ball leg curl",
+   "flexora na bola"
+  ],
+  "variationOf": "mesa-flexora",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "pull-through-polia",
+  "name": "Pull-through na polia",
+  "category": "MUSCULACAO",
+  "primary": [
+   "GLUTEO_MAXIMO",
+   "POSTERIORES"
+  ],
+  "secondary": [
+   "LOMBAR"
+  ],
+  "equipment": [
+   "POLIA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Prenda a corda na polia baixa e fique de costas para a máquina, segurando a corda entre as pernas.",
+   "Dê alguns passos à frente e afaste os pés um pouco além do quadril.",
+   "Empurre o quadril para trás, deixando a corda passar entre as pernas, com joelhos levemente flexionados.",
+   "Estenda o quadril para a frente contraindo os glúteos até ficar em pé."
+  ],
+  "tips": [
+   "Ótimo para aprender a dobradiça de quadril.",
+   "Os braços só seguram; quem trabalha é o quadril."
+  ],
+  "mistakes": [
+   "Puxar a corda com os braços.",
+   "Arredondar as costas no fundo."
+  ],
+  "aliases": [
+   "cable pull through",
+   "pull through"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "hiperextensao-banco-romano",
+  "name": "Hiperextensão lombar no banco romano",
+  "category": "MUSCULACAO",
+  "primary": [
+   "LOMBAR",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "POSTERIORES"
+  ],
+  "equipment": [
+   "BANCO_ROMANO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Ajuste o apoio para que o quadril fique logo acima da borda, livre para flexionar.",
+   "Prenda os calcanhares sob o rolo e cruze os braços sobre o peito.",
+   "Desça o tronco flexionando o quadril, com as costas neutras.",
+   "Suba até o corpo ficar em linha reta, sem passar desse ponto."
+  ],
+  "tips": [
+   "Contraia os glúteos no topo.",
+   "Movimento controlado, sem balanço."
+  ],
+  "mistakes": [
+   "Hiperestender a lombar no final.",
+   "Subir com impulso."
+  ],
+  "aliases": [
+   "hiperextensão",
+   "back extension",
+   "extensão lombar",
+   "banco romano"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "hiperextensao-com-anilha",
+  "name": "Hiperextensão com anilha",
+  "category": "MUSCULACAO",
+  "primary": [
+   "LOMBAR",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "POSTERIORES"
+  ],
+  "equipment": [
+   "BANCO_ROMANO",
+   "ANILHA"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Posicione-se no banco romano e segure uma anilha junto ao peito.",
+   "Desça o tronco flexionando o quadril, com as costas neutras.",
+   "Suba até o corpo ficar alinhado.",
+   "Controle a descida e repita."
+  ],
+  "tips": [
+   "Aumente a carga aos poucos.",
+   "Mantenha a anilha colada ao peito."
+  ],
+  "mistakes": [
+   "Passar da linha reta no topo.",
+   "Arredondar as costas para descer mais."
+  ],
+  "aliases": [
+   "weighted back extension"
+  ],
+  "variationOf": "hiperextensao-banco-romano",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "hiperextensao-45-gluteo",
+  "name": "Hiperextensão 45° com foco em glúteo",
+  "category": "MUSCULACAO",
+  "primary": [
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "POSTERIORES",
+   "LOMBAR"
+  ],
+  "equipment": [
+   "BANCO_ROMANO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Posicione-se no banco romano com os pés virados levemente para fora.",
+   "Arredonde levemente a parte alta das costas e olhe para baixo.",
+   "Desça flexionando o quadril e suba empurrando o quadril contra o apoio, contraindo os glúteos.",
+   "Pare quando o corpo ficar alinhado."
+  ],
+  "tips": [
+   "A leve curvatura alta tira a lombar do protagonismo.",
+   "Pode segurar um halter para progredir."
+  ],
+  "mistakes": [
+   "Subir usando a lombar.",
+   "Fazer rápido sem contração no topo."
+  ],
+  "aliases": [
+   "glute hyperextension",
+   "hiper para glúteo"
+  ],
+  "variationOf": "hiperextensao-banco-romano",
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "hiperextensao-reversa-banco",
+  "name": "Hiperextensão reversa no banco",
+  "category": "MUSCULACAO",
+  "primary": [
+   "GLUTEO_MAXIMO",
+   "LOMBAR"
+  ],
+  "secondary": [
+   "POSTERIORES"
+  ],
+  "equipment": [
+   "BANCO_RETO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Deite de bruços sobre um banco alto com o quadril na borda e as pernas para fora.",
+   "Segure firme o banco com as mãos.",
+   "Eleve as pernas estendidas até ficarem alinhadas ao tronco, contraindo os glúteos.",
+   "Desça controlando e repita."
+  ],
+  "tips": [
+   "Não passe da linha do corpo no topo.",
+   "Pernas juntas e estendidas."
+  ],
+  "mistakes": [
+   "Balançar as pernas.",
+   "Hiperestender a lombar."
+  ],
+  "aliases": [
+   "reverse hyperextension",
+   "hiper reversa"
+  ],
+  "variationOf": "hiperextensao-banco-romano",
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "extensao-lombar-maquina",
+  "name": "Extensão lombar na máquina",
+  "category": "MUSCULACAO",
+  "primary": [
+   "LOMBAR"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO",
+   "POSTERIORES"
+  ],
+  "equipment": [
+   "LOMBAR_MAQUINA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Sente-se na máquina com o apoio na parte alta das costas e os pés firmes.",
+   "Prenda o cinto ou a trava das coxas, se houver.",
+   "Empurre o apoio para trás estendendo a coluna de forma controlada.",
+   "Volte devagar à posição inicial."
+  ],
+  "tips": [
+   "Use carga leve a moderada.",
+   "Movimento lento e sem trancos."
+  ],
+  "mistakes": [
+   "Jogar o corpo para trás com impulso.",
+   "Carga excessiva."
+  ],
+  "aliases": [
+   "lombar máquina",
+   "back extension machine"
+  ],
+  "variationOf": "hiperextensao-banco-romano",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "extensao-lombar-bola-suica",
+  "name": "Extensão lombar na bola suíça",
+  "category": "MUSCULACAO",
+  "primary": [
+   "LOMBAR",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "POSTERIORES"
+  ],
+  "equipment": [
+   "BOLA_SUICA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Deite de bruços sobre a bola suíça com o quadril apoiado e os pés afastados no chão (ou apoiados no espaldar).",
+   "Coloque as mãos atrás da cabeça ou cruzadas no peito.",
+   "Eleve o tronco até ficar alinhado com as pernas.",
+   "Desça controlando sobre a bola."
+  ],
+  "tips": [
+   "Boa alternativa quando não há banco romano.",
+   "Afastar os pés dá mais estabilidade."
+  ],
+  "mistakes": [
+   "Hiperestender o pescoço.",
+   "Subir com impulso."
+  ],
+  "aliases": [
+   "ball back extension"
+  ],
+  "variationOf": "hiperextensao-banco-romano",
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "hip-thrust-barra",
+  "name": "Hip thrust com barra (elevação pélvica)",
+  "category": "MUSCULACAO",
+  "primary": [
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "POSTERIORES",
+   "QUADRICEPS",
+   "ADUTORES"
+  ],
+  "equipment": [
+   "BARRA",
+   "BANCO_RETO",
+   "ANILHA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Sente-se no chão com a parte de baixo das escápulas apoiada na borda de um banco e a barra sobre o quadril (use uma almofada).",
+   "Pés apoiados na largura do quadril, de modo que as canelas fiquem verticais no topo.",
+   "Empurre o chão com os calcanhares e eleve o quadril até o tronco ficar paralelo ao chão.",
+   "Contraia os glúteos por 1 segundo no topo, com o queixo levemente recolhido.",
+   "Desça controlando sem apoiar totalmente a barra no chão."
+  ],
+  "tips": [
+   "Pense em encaixar a pelve (retroversão) no topo, não em arquear a lombar.",
+   "Almofada na barra evita dor no quadril."
+  ],
+  "mistakes": [
+   "Hiperestender a lombar no topo.",
+   "Pés muito longe ou muito perto do quadril.",
+   "Olhar para o teto, perdendo o alinhamento."
+  ],
+  "aliases": [
+   "hip thrust",
+   "elevação pélvica",
+   "ponte com barra"
+  ],
+  "variationOf": null,
+  "defaultSets": 4,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "hip-thrust-maquina",
+  "name": "Hip thrust na máquina",
+  "category": "MUSCULACAO",
+  "primary": [
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "POSTERIORES",
+   "QUADRICEPS"
+  ],
+  "equipment": [
+   "HIP_THRUST_MAQUINA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Sente-se na máquina com as costas no apoio e o cinto ou rolo sobre o quadril.",
+   "Posicione os pés na plataforma na largura do quadril.",
+   "Eleve o quadril empurrando com os calcanhares até alinhar tronco e coxas.",
+   "Segure 1 segundo contraindo os glúteos e desça controlando."
+  ],
+  "tips": [
+   "Mais fácil de montar que a versão com barra.",
+   "Mantenha o queixo levemente recolhido."
+  ],
+  "mistakes": [
+   "Arquear a lombar no topo.",
+   "Encurtar a amplitude."
+  ],
+  "aliases": [
+   "máquina de elevação pélvica",
+   "hip thrust machine"
+  ],
+  "variationOf": "hip-thrust-barra",
+  "defaultSets": 4,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "hip-thrust-smith",
+  "name": "Hip thrust no Smith",
+  "category": "MUSCULACAO",
+  "primary": [
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "POSTERIORES",
+   "QUADRICEPS"
+  ],
+  "equipment": [
+   "SMITH",
+   "BANCO_RETO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Posicione um banco perpendicular ao Smith e apoie as escápulas nele, com a barra sobre o quadril (use almofada).",
+   "Pés apoiados na largura do quadril.",
+   "Destrave a barra e eleve o quadril até o tronco ficar paralelo ao chão.",
+   "Contraia os glúteos no topo, desça controlando e trave a barra ao terminar."
+  ],
+  "tips": [
+   "Trilho fixo deixa o movimento mais estável.",
+   "Ajuste as travas para segurança."
+  ],
+  "mistakes": [
+   "Hiperestender a lombar.",
+   "Banco mal posicionado, escorregando."
+  ],
+  "aliases": [
+   "smith hip thrust",
+   "elevação pélvica no smith"
+  ],
+  "variationOf": "hip-thrust-barra",
+  "defaultSets": 4,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "hip-thrust-halter",
+  "name": "Hip thrust com halter",
+  "category": "MUSCULACAO",
+  "primary": [
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "POSTERIORES",
+   "QUADRICEPS"
+  ],
+  "equipment": [
+   "HALTER",
+   "BANCO_RETO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Apoie as escápulas na borda de um banco e coloque um halter sobre o quadril, segurando com as duas mãos.",
+   "Pés apoiados na largura do quadril.",
+   "Eleve o quadril até alinhar tronco e coxas.",
+   "Contraia os glúteos no topo e desça controlando."
+  ],
+  "tips": [
+   "Ótima opção para cargas leves e moderadas.",
+   "Segure o halter firme para não rolar."
+  ],
+  "mistakes": [
+   "Arquear a lombar.",
+   "Subir rápido sem contração."
+  ],
+  "aliases": [
+   "dumbbell hip thrust"
+  ],
+  "variationOf": "hip-thrust-barra",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "hip-thrust-unilateral",
+  "name": "Hip thrust unilateral",
+  "category": "MUSCULACAO",
+  "primary": [
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "POSTERIORES",
+   "GLUTEO_MEDIO"
+  ],
+  "equipment": [
+   "BANCO_RETO",
+   "HALTER"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": true,
+  "steps": [
+   "Apoie as escápulas em um banco e um pé no chão; a outra perna fica flexionada no ar.",
+   "Se quiser, segure um halter sobre o quadril do lado que trabalha.",
+   "Eleve o quadril empurrando com o calcanhar de apoio, mantendo a pelve nivelada.",
+   "Desça controlando e complete as repetições antes de trocar."
+  ],
+  "tips": [
+   "Mantenha o quadril alinhado, sem deixar um lado cair.",
+   "Comece sem carga."
+  ],
+  "mistakes": [
+   "Girar a pelve.",
+   "Empurrar com a ponta do pé."
+  ],
+  "aliases": [
+   "single leg hip thrust",
+   "elevação pélvica unilateral"
+  ],
+  "variationOf": "hip-thrust-barra",
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "hip-thrust-mini-band",
+  "name": "Hip thrust com mini band",
+  "category": "MUSCULACAO",
+  "primary": [
+   "GLUTEO_MAXIMO",
+   "GLUTEO_MEDIO"
+  ],
+  "secondary": [
+   "POSTERIORES",
+   "ABDUTORES"
+  ],
+  "equipment": [
+   "BARRA",
+   "BANCO_RETO",
+   "MINI_BAND"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Coloque a mini band logo acima dos joelhos e monte o hip thrust com barra.",
+   "Mantenha os joelhos afastados, empurrando contra o elástico.",
+   "Eleve o quadril até alinhar tronco e coxas.",
+   "Contraia os glúteos no topo e desça controlando."
+  ],
+  "tips": [
+   "O elástico ativa mais o glúteo médio.",
+   "Não deixe os joelhos fecharem em nenhum momento."
+  ],
+  "mistakes": [
+   "Joelhos cedendo para dentro.",
+   "Arquear a lombar."
+  ],
+  "aliases": [
+   "banded hip thrust"
+  ],
+  "variationOf": "hip-thrust-barra",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "ponte-gluteo-barra",
+  "name": "Ponte de glúteo com barra no chão",
+  "category": "MUSCULACAO",
+  "primary": [
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "POSTERIORES"
+  ],
+  "equipment": [
+   "BARRA",
+   "ANILHA",
+   "COLCHONETE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Deite de costas no chão com a barra sobre o quadril e os joelhos flexionados.",
+   "Pés apoiados na largura do quadril, perto dos glúteos.",
+   "Eleve o quadril até alinhar joelhos, quadril e ombros.",
+   "Contraia os glúteos por 1 segundo e desça controlando."
+  ],
+  "tips": [
+   "Amplitude menor que o hip thrust, ótima para alta repetição.",
+   "Use anilhas grandes para a barra passar sobre o corpo."
+  ],
+  "mistakes": [
+   "Arquear a lombar no topo.",
+   "Tirar os calcanhares do chão."
+  ],
+  "aliases": [
+   "glute bridge",
+   "ponte com barra",
+   "elevação pélvica no chão"
+  ],
+  "variationOf": "hip-thrust-barra",
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "coice-maquina-gluteo",
+  "name": "Coice na máquina de glúteo",
+  "category": "MUSCULACAO",
+  "primary": [
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "POSTERIORES"
+  ],
+  "equipment": [
+   "GLUTEO_MAQUINA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": true,
+  "steps": [
+   "Apoie o peito e os antebraços na máquina e posicione um pé na plataforma ou rolo.",
+   "Com a coluna neutra e o abdômen firme, empurre a perna para trás e para cima estendendo o quadril.",
+   "Contraia o glúteo no final sem arquear a lombar.",
+   "Volte controlando e complete as repetições antes de trocar de perna."
+  ],
+  "tips": [
+   "Pense em empurrar com o calcanhar.",
+   "Movimento curto no topo evita compensar com a lombar."
+  ],
+  "mistakes": [
+   "Arquear as costas para subir mais.",
+   "Usar impulso."
+  ],
+  "aliases": [
+   "glúteo máquina",
+   "glute kickback machine",
+   "coice"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "coice-polia",
+  "name": "Coice na polia",
+  "category": "MUSCULACAO",
+  "primary": [
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "POSTERIORES",
+   "GLUTEO_MEDIO"
+  ],
+  "equipment": [
+   "POLIA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": true,
+  "steps": [
+   "Prenda a tornozeleira na polia baixa e fique de frente para a máquina, segurando o suporte.",
+   "Incline levemente o tronco à frente com o abdômen firme.",
+   "Leve a perna presa para trás estendendo o quadril, com o joelho quase estendido.",
+   "Contraia o glúteo, volte controlando e troque de perna ao final."
+  ],
+  "tips": [
+   "Mantenha o quadril de frente para a máquina.",
+   "Use carga que permita contrair bem no final."
+  ],
+  "mistakes": [
+   "Arquear a lombar.",
+   "Girar o quadril para ganhar amplitude."
+  ],
+  "aliases": [
+   "cable kickback",
+   "glúteo no cabo",
+   "coice no cabo"
+  ],
+  "variationOf": "coice-maquina-gluteo",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "coice-quatro-apoios-polia",
+  "name": "Coice em quatro apoios na polia",
+  "category": "MUSCULACAO",
+  "primary": [
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "POSTERIORES"
+  ],
+  "equipment": [
+   "POLIA",
+   "COLCHONETE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": true,
+  "steps": [
+   "Prenda a tornozeleira da polia baixa e fique em quatro apoios de frente para a máquina.",
+   "Com o joelho flexionado a 90°, empurre o calcanhar para cima e para trás.",
+   "Pare quando a coxa ficar alinhada ao tronco.",
+   "Volte controlando e complete as repetições antes de trocar."
+  ],
+  "tips": [
+   "Coluna neutra e abdômen firme durante toda a série.",
+   "Movimento lento e contraído."
+  ],
+  "mistakes": [
+   "Arquear a lombar no topo.",
+   "Mexer o tronco."
+  ],
+  "aliases": [
+   "donkey kickback no cabo",
+   "glúteo 4 apoios"
+  ],
+  "variationOf": "coice-maquina-gluteo",
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "cadeira-abdutora",
+  "name": "Cadeira abdutora",
+  "category": "MUSCULACAO",
+  "primary": [
+   "GLUTEO_MEDIO",
+   "ABDUTORES"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO"
+  ],
+  "equipment": [
+   "CADEIRA_ABDUTORA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Sente-se com as costas apoiadas e as almofadas na parte externa dos joelhos.",
+   "Segure as alças laterais.",
+   "Afaste as pernas o máximo que conseguir, contraindo as laterais do quadril.",
+   "Segure 1 segundo e volte controlando sem deixar as placas baterem."
+  ],
+  "tips": [
+   "Controle a volta: ela também trabalha.",
+   "Mantenha o quadril firme no banco."
+  ],
+  "mistakes": [
+   "Usar impulso.",
+   "Amplitude curta com carga alta."
+  ],
+  "aliases": [
+   "abdutora",
+   "hip abduction machine",
+   "abdução"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "cadeira-abdutora-inclinada",
+  "name": "Cadeira abdutora com tronco inclinado à frente",
+  "category": "MUSCULACAO",
+  "primary": [
+   "GLUTEO_MAXIMO",
+   "GLUTEO_MEDIO"
+  ],
+  "secondary": [
+   "ABDUTORES"
+  ],
+  "equipment": [
+   "CADEIRA_ABDUTORA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Sente-se na abdutora e incline o tronco à frente, mantendo a coluna neutra.",
+   "Segure nas alças ou na parte da frente da máquina.",
+   "Afaste as pernas contraindo os glúteos.",
+   "Volte controlando e repita."
+  ],
+  "tips": [
+   "A inclinação aumenta o recrutamento do glúteo máximo superior.",
+   "Pode também tirar levemente o quadril do banco."
+  ],
+  "mistakes": [
+   "Arredondar as costas.",
+   "Volta sem controle."
+  ],
+  "aliases": [
+   "abdutora inclinada",
+   "abdutora para glúteo"
+  ],
+  "variationOf": "cadeira-abdutora",
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "abducao-quadril-polia",
+  "name": "Abdução de quadril na polia em pé",
+  "category": "MUSCULACAO",
+  "primary": [
+   "GLUTEO_MEDIO",
+   "ABDUTORES"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO"
+  ],
+  "equipment": [
+   "POLIA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": true,
+  "steps": [
+   "Prenda a tornozeleira na polia baixa no tornozelo mais distante da máquina e fique de lado para ela.",
+   "Segure o suporte e mantenha o tronco ereto.",
+   "Afaste a perna lateralmente, com o pé apontado para a frente.",
+   "Volte controlando e complete as repetições antes de trocar."
+  ],
+  "tips": [
+   "Movimento pequeno e bem contraído é melhor que balançar.",
+   "Não incline o tronco para o lado."
+  ],
+  "mistakes": [
+   "Girar o pé para fora.",
+   "Inclinar o corpo para ganhar amplitude."
+  ],
+  "aliases": [
+   "cable hip abduction",
+   "abdução no cabo"
+  ],
+  "variationOf": "cadeira-abdutora",
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "abducao-quadril-mini-band-sentado",
+  "name": "Abdução de quadril sentado com mini band",
+  "category": "MUSCULACAO",
+  "primary": [
+   "GLUTEO_MEDIO",
+   "ABDUTORES"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO"
+  ],
+  "equipment": [
+   "MINI_BAND",
+   "BANCO_RETO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Sente-se na ponta de um banco com a mini band logo acima dos joelhos.",
+   "Pés apoiados no chão, um pouco afastados.",
+   "Abra os joelhos contra a resistência do elástico.",
+   "Volte controlando sem deixar o elástico relaxar."
+  ],
+  "tips": [
+   "Ótimo como aquecimento de glúteos.",
+   "Incline o tronco à frente para variar o estímulo."
+  ],
+  "mistakes": [
+   "Movimentos rápidos e sem controle.",
+   "Elástico fraco demais."
+  ],
+  "aliases": [
+   "banded abduction",
+   "abdução com elástico"
+  ],
+  "variationOf": "cadeira-abdutora",
+  "defaultSets": 3,
+  "defaultReps": 20,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "cadeira-adutora",
+  "name": "Cadeira adutora",
+  "category": "MUSCULACAO",
+  "primary": [
+   "ADUTORES"
+  ],
+  "secondary": [],
+  "equipment": [
+   "CADEIRA_ADUTORA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Sente-se com as costas apoiadas e as almofadas na parte interna dos joelhos.",
+   "Ajuste a abertura inicial para sentir um alongamento confortável.",
+   "Feche as pernas contraindo a parte interna das coxas.",
+   "Segure 1 segundo e volte controlando."
+  ],
+  "tips": [
+   "Controle a abertura para não forçar a virilha.",
+   "Mantenha o quadril firme no banco."
+  ],
+  "mistakes": [
+   "Abertura inicial exagerada.",
+   "Deixar as placas baterem."
+  ],
+  "aliases": [
+   "adutora",
+   "hip adduction machine",
+   "adução"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "aducao-quadril-polia",
+  "name": "Adução de quadril na polia",
+  "category": "MUSCULACAO",
+  "primary": [
+   "ADUTORES"
+  ],
+  "secondary": [],
+  "equipment": [
+   "POLIA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": true,
+  "steps": [
+   "Prenda a tornozeleira na polia baixa no tornozelo mais próximo da máquina e fique de lado para ela.",
+   "Segure o suporte e afaste um pouco a perna presa.",
+   "Leve a perna para dentro, cruzando levemente à frente da perna de apoio.",
+   "Volte controlando e complete as repetições antes de trocar."
+  ],
+  "tips": [
+   "Tronco ereto durante todo o movimento.",
+   "Ritmo lento e controlado."
+  ],
+  "mistakes": [
+   "Inclinar o corpo.",
+   "Usar impulso."
+  ],
+  "aliases": [
+   "cable adduction",
+   "adução no cabo"
+  ],
+  "variationOf": "cadeira-adutora",
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "prancha-copenhagen",
+  "name": "Prancha Copenhagen (adutores)",
+  "category": "CALISTENIA",
+  "primary": [
+   "ADUTORES",
+   "OBLIQUOS"
+  ],
+  "secondary": [
+   "TRANSVERSO",
+   "ABDOMEN",
+   "GLUTEO_MEDIO"
+  ],
+  "equipment": [
+   "BANCO_RETO"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 3.5,
+  "unilateral": true,
+  "steps": [
+   "Deite de lado ao lado de um banco, apoiando o antebraço no chão e a parte interna do joelho (ou tornozelo) de cima sobre o banco.",
+   "A perna de baixo fica livre, sob o banco.",
+   "Eleve o quadril até o corpo ficar em linha reta, sustentado pela perna de cima.",
+   "Mantenha a posição pelo tempo definido e troque de lado."
+  ],
+  "tips": [
+   "Comece com o joelho apoiado (mais fácil) antes de passar para o tornozelo.",
+   "Mantenha o quadril alto e alinhado."
+  ],
+  "mistakes": [
+   "Deixar o quadril cair.",
+   "Girar o tronco para frente ou para trás."
+  ],
+  "aliases": [
+   "copenhagen plank",
+   "prancha de adutor"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 20,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "panturrilha-em-pe-maquina",
+  "name": "Panturrilha em pé na máquina",
+  "category": "MUSCULACAO",
+  "primary": [
+   "PANTURRILHA"
+  ],
+  "secondary": [],
+  "equipment": [
+   "PANTURRILHA_EM_PE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Posicione os ombros sob as almofadas e a ponta dos pés na borda da plataforma.",
+   "Com os joelhos estendidos (sem travar), desça os calcanhares abaixo da linha da plataforma.",
+   "Suba na ponta dos pés o mais alto possível.",
+   "Segure 1 segundo no topo e desça controlando."
+  ],
+  "tips": [
+   "Pausa de 1 a 2 segundos no alongamento evita o efeito mola.",
+   "Peso no dedão e segundo dedo."
+  ],
+  "mistakes": [
+   "Repetições curtas e quicadas.",
+   "Flexionar os joelhos para ajudar."
+  ],
+  "aliases": [
+   "gêmeos em pé",
+   "standing calf raise",
+   "panturrilha em pé"
+  ],
+  "variationOf": null,
+  "defaultSets": 4,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "panturrilha-sentado-maquina",
+  "name": "Panturrilha sentado na máquina",
+  "category": "MUSCULACAO",
+  "primary": [
+   "PANTURRILHA"
+  ],
+  "secondary": [],
+  "equipment": [
+   "PANTURRILHA_SENTADO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Sente-se com as almofadas sobre a parte baixa das coxas e a ponta dos pés na plataforma.",
+   "Destrave a máquina e desça os calcanhares o máximo possível.",
+   "Suba na ponta dos pés contraindo a panturrilha.",
+   "Segure 1 segundo e desça controlando."
+  ],
+  "tips": [
+   "Com o joelho flexionado, o sóleo trabalha mais.",
+   "Amplitude total vale mais que carga."
+  ],
+  "mistakes": [
+   "Amplitude curta.",
+   "Usar impulso com o quadril."
+  ],
+  "aliases": [
+   "panturrilha sentado",
+   "seated calf raise",
+   "sóleo"
+  ],
+  "variationOf": "panturrilha-em-pe-maquina",
+  "defaultSets": 4,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "panturrilha-leg-press-45",
+  "name": "Panturrilha no leg press 45°",
+  "category": "MUSCULACAO",
+  "primary": [
+   "PANTURRILHA"
+  ],
+  "secondary": [],
+  "equipment": [
+   "LEG_PRESS_45"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Sente-se no leg press e apoie apenas a ponta dos pés na borda inferior da plataforma.",
+   "Mantenha as pernas estendidas com os joelhos levemente destravados; não solte as travas de segurança se a máquina permitir.",
+   "Empurre a plataforma com a ponta dos pés, estendendo os tornozelos.",
+   "Volte controlando até alongar bem a panturrilha."
+  ],
+  "tips": [
+   "Cuidado para os pés não escorregarem da plataforma.",
+   "Faça pausas no alongamento."
+  ],
+  "mistakes": [
+   "Dobrar os joelhos durante o movimento.",
+   "Movimentos curtos e rápidos."
+  ],
+  "aliases": [
+   "gêmeos no leg press",
+   "calf press"
+  ],
+  "variationOf": "panturrilha-em-pe-maquina",
+  "defaultSets": 4,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "panturrilha-leg-press-horizontal",
+  "name": "Panturrilha no leg press horizontal",
+  "category": "MUSCULACAO",
+  "primary": [
+   "PANTURRILHA"
+  ],
+  "secondary": [],
+  "equipment": [
+   "LEG_PRESS_HORIZONTAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Sente-se no leg press horizontal e apoie a ponta dos pés na parte baixa da plataforma.",
+   "Estenda as pernas mantendo os joelhos levemente destravados.",
+   "Empurre com a ponta dos pés estendendo os tornozelos.",
+   "Volte controlando até alongar a panturrilha."
+  ],
+  "tips": [
+   "Boa opção para iniciantes.",
+   "Mantenha a pressão no dedão."
+  ],
+  "mistakes": [
+   "Deixar os pés escorregarem.",
+   "Usar os joelhos."
+  ],
+  "aliases": [
+   "calf press horizontal"
+  ],
+  "variationOf": "panturrilha-em-pe-maquina",
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "panturrilha-smith",
+  "name": "Panturrilha em pé no Smith",
+  "category": "MUSCULACAO",
+  "primary": [
+   "PANTURRILHA"
+  ],
+  "secondary": [],
+  "equipment": [
+   "SMITH",
+   "ANILHA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Coloque uma anilha ou step sob a barra do Smith e apoie a barra sobre o trapézio.",
+   "Apoie a ponta dos pés na borda da anilha, com os calcanhares livres.",
+   "Destrave a barra e desça os calcanhares abaixo da borda.",
+   "Suba na ponta dos pés o mais alto possível e desça controlando."
+  ],
+  "tips": [
+   "Mantenha o corpo alinhado sob a barra.",
+   "Pausa no topo e no alongamento."
+  ],
+  "mistakes": [
+   "Amplitude curta.",
+   "Flexionar os joelhos."
+  ],
+  "aliases": [
+   "smith calf raise"
+  ],
+  "variationOf": "panturrilha-em-pe-maquina",
+  "defaultSets": 4,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "panturrilha-unilateral-halter",
+  "name": "Panturrilha unilateral com halter no degrau",
+  "category": "MUSCULACAO",
+  "primary": [
+   "PANTURRILHA"
+  ],
+  "secondary": [],
+  "equipment": [
+   "HALTER",
+   "CAIXA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": true,
+  "steps": [
+   "Segure um halter em uma mão e apoie a ponta do pé do mesmo lado na borda de um degrau.",
+   "Use a outra mão para se equilibrar em um apoio.",
+   "Desça o calcanhar abaixo da borda e suba o mais alto possível.",
+   "Complete as repetições e troque de perna."
+  ],
+  "tips": [
+   "Ótimo para corrigir diferenças entre as pernas.",
+   "Movimento lento e completo."
+  ],
+  "mistakes": [
+   "Quicar no fundo.",
+   "Depender demais do apoio da mão."
+  ],
+  "aliases": [
+   "single leg calf raise",
+   "panturrilha unilateral"
+  ],
+  "variationOf": "panturrilha-em-pe-maquina",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "panturrilha-hack",
+  "name": "Panturrilha no hack",
+  "category": "MUSCULACAO",
+  "primary": [
+   "PANTURRILHA"
+  ],
+  "secondary": [],
+  "equipment": [
+   "HACK"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Posicione-se no hack com os ombros sob as almofadas e a ponta dos pés na parte baixa da plataforma.",
+   "Mantenha os joelhos estendidos sem travar.",
+   "Desça os calcanhares e suba na ponta dos pés o mais alto possível.",
+   "Volte controlando até o alongamento."
+  ],
+  "tips": [
+   "Mantenha as travas acessíveis.",
+   "Pausas no topo e no fundo."
+  ],
+  "mistakes": [
+   "Pés escorregando da plataforma.",
+   "Usar os joelhos."
+  ],
+  "aliases": [
+   "hack calf raise"
+  ],
+  "variationOf": "panturrilha-em-pe-maquina",
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "panturrilha-sentado-halter",
+  "name": "Panturrilha sentado com halter",
+  "category": "MUSCULACAO",
+  "primary": [
+   "PANTURRILHA"
+  ],
+  "secondary": [],
+  "equipment": [
+   "HALTER",
+   "BANCO_RETO",
+   "ANILHA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Sente-se na ponta de um banco com a ponta dos pés sobre uma anilha ou degrau.",
+   "Apoie halteres sobre a parte baixa das coxas, perto dos joelhos.",
+   "Desça os calcanhares e suba na ponta dos pés.",
+   "Segure 1 segundo e desça controlando."
+  ],
+  "tips": [
+   "Alternativa quando a máquina está ocupada.",
+   "Uma toalha sob os halteres deixa mais confortável."
+  ],
+  "mistakes": [
+   "Amplitude curta.",
+   "Halteres escorregando das coxas."
+  ],
+  "aliases": [
+   "seated dumbbell calf raise"
+  ],
+  "variationOf": "panturrilha-em-pe-maquina",
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "elevacao-tibial-halter",
+  "name": "Elevação de ponta de pé com halter (tibial)",
+  "category": "MUSCULACAO",
+  "primary": [
+   "TIBIAL"
+  ],
+  "secondary": [],
+  "equipment": [
+   "HALTER",
+   "BANCO_RETO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Sente-se na ponta de um banco alto com as pernas penduradas e prenda um halter leve entre os pés, sobre o peito dos pés.",
+   "Deixe a ponta dos pés descer até o limite.",
+   "Puxe a ponta dos pés em direção às canelas, elevando o halter.",
+   "Desça controlando e repita."
+  ],
+  "tips": [
+   "Fortalece o tibial e ajuda a proteger joelhos e canelas.",
+   "Comece com carga bem leve."
+  ],
+  "mistakes": [
+   "Deixar o halter escorregar.",
+   "Movimento rápido."
+  ],
+  "aliases": [
+   "tibialis raise",
+   "flexão dorsal com halter",
+   "tibial"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "prancha-frontal",
+  "name": "Prancha frontal",
+  "category": "MUSCULACAO",
+  "primary": [
+   "TRANSVERSO",
+   "ABDOMEN"
+  ],
+  "secondary": [
+   "OBLIQUOS",
+   "GLUTEO_MAXIMO",
+   "DELTOIDE_ANTERIOR"
+  ],
+  "equipment": [
+   "COLCHONETE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Apoie os antebraços no chão com os cotovelos embaixo dos ombros.",
+   "Estenda as pernas e apoie a ponta dos pés, pés na largura do quadril.",
+   "Eleve o quadril até o corpo formar uma linha reta da cabeça aos calcanhares.",
+   "Contraia abdômen e glúteos e mantenha a posição respirando normalmente."
+  ],
+  "tips": [
+   "Puxe os cotovelos em direção aos pés (sem mover) para ativar mais o abdômen.",
+   "Olhar para o chão mantém o pescoço neutro."
+  ],
+  "mistakes": [
+   "Deixar o quadril cair ou subir demais.",
+   "Prender a respiração."
+  ],
+  "aliases": [
+   "prancha",
+   "plank",
+   "prancha isométrica",
+   "prancha abdominal"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 40,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "prancha-com-anilha",
+  "name": "Prancha com anilha nas costas",
+  "category": "MUSCULACAO",
+  "primary": [
+   "TRANSVERSO",
+   "ABDOMEN"
+  ],
+  "secondary": [
+   "OBLIQUOS",
+   "GLUTEO_MAXIMO"
+  ],
+  "equipment": [
+   "ANILHA",
+   "COLCHONETE"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Assuma a posição de prancha frontal sobre os antebraços.",
+   "Peça para alguém posicionar uma anilha sobre a parte alta das costas.",
+   "Mantenha o corpo em linha reta, com abdômen e glúteos contraídos.",
+   "Sustente pelo tempo definido e peça para retirarem a anilha."
+  ],
+  "tips": [
+   "Progrida de carga apenas quando a prancha sem peso estiver fácil.",
+   "A anilha não deve ficar sobre a lombar."
+  ],
+  "mistakes": [
+   "Afundar a lombar com o peso.",
+   "Posicionar a anilha sozinho e perder a postura."
+  ],
+  "aliases": [
+   "weighted plank",
+   "prancha com peso"
+  ],
+  "variationOf": "prancha-frontal",
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "prancha-mao-estendida",
+  "name": "Prancha alta (braços estendidos)",
+  "category": "MUSCULACAO",
+  "primary": [
+   "TRANSVERSO",
+   "ABDOMEN"
+  ],
+  "secondary": [
+   "OBLIQUOS",
+   "DELTOIDE_ANTERIOR",
+   "PEITORAL",
+   "TRICEPS"
+  ],
+  "equipment": [
+   "COLCHONETE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Apoie as mãos no chão embaixo dos ombros, braços estendidos.",
+   "Estenda as pernas e apoie a ponta dos pés.",
+   "Mantenha o corpo em linha reta, abdômen e glúteos contraídos.",
+   "Sustente respirando normalmente."
+  ],
+  "tips": [
+   "Empurre o chão para afastar as escápulas.",
+   "Dedos bem abertos distribuem o peso."
+  ],
+  "mistakes": [
+   "Ombros à frente das mãos.",
+   "Quadril caído."
+  ],
+  "aliases": [
+   "high plank",
+   "prancha de mãos"
+  ],
+  "variationOf": "prancha-frontal",
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 40,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "prancha-lateral",
+  "name": "Prancha lateral",
+  "category": "MUSCULACAO",
+  "primary": [
+   "OBLIQUOS"
+  ],
+  "secondary": [
+   "TRANSVERSO",
+   "GLUTEO_MEDIO",
+   "ABDUTORES"
+  ],
+  "equipment": [
+   "COLCHONETE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 3.5,
+  "unilateral": true,
+  "steps": [
+   "Deite de lado e apoie o antebraço no chão com o cotovelo embaixo do ombro.",
+   "Estenda as pernas, com um pé sobre o outro ou um à frente do outro.",
+   "Eleve o quadril até o corpo formar uma linha reta.",
+   "Sustente pelo tempo definido e troque de lado."
+  ],
+  "tips": [
+   "Mantenha o quadril alto e o corpo no mesmo plano.",
+   "Joelho de baixo apoiado deixa mais fácil."
+  ],
+  "mistakes": [
+   "Deixar o quadril cair.",
+   "Girar o tronco para a frente."
+  ],
+  "aliases": [
+   "side plank",
+   "prancha de lado"
+  ],
+  "variationOf": "prancha-frontal",
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "prancha-lateral-elevacao-quadril",
+  "name": "Prancha lateral com elevação de quadril",
+  "category": "MUSCULACAO",
+  "primary": [
+   "OBLIQUOS"
+  ],
+  "secondary": [
+   "TRANSVERSO",
+   "GLUTEO_MEDIO"
+  ],
+  "equipment": [
+   "COLCHONETE"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.5,
+  "unilateral": true,
+  "steps": [
+   "Assuma a posição de prancha lateral sobre o antebraço.",
+   "Baixe o quadril até quase tocar o chão.",
+   "Eleve o quadril o mais alto que puder, contraindo os oblíquos.",
+   "Complete as repetições e troque de lado."
+  ],
+  "tips": [
+   "Movimento controlado, sem impulso.",
+   "Mantenha o ombro de apoio firme."
+  ],
+  "mistakes": [
+   "Girar o tronco.",
+   "Ombro afundando."
+  ],
+  "aliases": [
+   "side plank hip dip",
+   "prancha lateral dinâmica"
+  ],
+  "variationOf": "prancha-frontal",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "prancha-lateral-halter",
+  "name": "Prancha lateral com halter",
+  "category": "MUSCULACAO",
+  "primary": [
+   "OBLIQUOS"
+  ],
+  "secondary": [
+   "TRANSVERSO",
+   "GLUTEO_MEDIO"
+  ],
+  "equipment": [
+   "HALTER",
+   "COLCHONETE"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 3.5,
+  "unilateral": true,
+  "steps": [
+   "Assuma a prancha lateral sobre o antebraço.",
+   "Segure um halter com a mão de cima, apoiado sobre o quadril.",
+   "Mantenha o corpo alinhado e o quadril alto.",
+   "Sustente pelo tempo definido e troque de lado."
+  ],
+  "tips": [
+   "Progrida de carga aos poucos.",
+   "Respire de forma contínua."
+  ],
+  "mistakes": [
+   "Quadril caindo.",
+   "Halter escorregando para a frente."
+  ],
+  "aliases": [
+   "weighted side plank"
+  ],
+  "variationOf": "prancha-frontal",
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "prancha-toque-ombro",
+  "name": "Prancha com toque no ombro",
+  "category": "MUSCULACAO",
+  "primary": [
+   "TRANSVERSO",
+   "OBLIQUOS"
+  ],
+  "secondary": [
+   "ABDOMEN",
+   "DELTOIDE_ANTERIOR"
+  ],
+  "equipment": [
+   "COLCHONETE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Assuma a prancha alta com as mãos embaixo dos ombros e os pés um pouco afastados.",
+   "Tire uma mão do chão e toque o ombro oposto.",
+   "Volte a mão ao chão e repita com a outra.",
+   "Mantenha o quadril parado durante todo o exercício."
+  ],
+  "tips": [
+   "Quanto mais afastados os pés, mais fácil.",
+   "Pense em não deixar o quadril balançar."
+  ],
+  "mistakes": [
+   "Girar o quadril a cada toque.",
+   "Fazer rápido demais."
+  ],
+  "aliases": [
+   "shoulder taps",
+   "prancha com toque"
+  ],
+  "variationOf": "prancha-frontal",
+  "defaultSets": 3,
+  "defaultReps": 20,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "prancha-bola-suica",
+  "name": "Prancha na bola suíça",
+  "category": "MUSCULACAO",
+  "primary": [
+   "TRANSVERSO",
+   "ABDOMEN"
+  ],
+  "secondary": [
+   "OBLIQUOS"
+  ],
+  "equipment": [
+   "BOLA_SUICA"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Apoie os antebraços sobre a bola suíça com as mãos unidas.",
+   "Estenda as pernas apoiando a ponta dos pés no chão.",
+   "Mantenha o corpo em linha reta e o abdômen contraído.",
+   "Sustente sem deixar a bola rolar."
+  ],
+  "tips": [
+   "A instabilidade aumenta o trabalho do core.",
+   "Pés mais afastados dão mais estabilidade."
+  ],
+  "mistakes": [
+   "Quadril caindo.",
+   "Ombros encolhidos."
+  ],
+  "aliases": [
+   "swiss ball plank",
+   "prancha na bola"
+  ],
+  "variationOf": "prancha-frontal",
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "stir-the-pot-bola-suica",
+  "name": "Mexer a panela na bola suíça (stir the pot)",
+  "category": "MUSCULACAO",
+  "primary": [
+   "TRANSVERSO",
+   "ABDOMEN",
+   "OBLIQUOS"
+  ],
+  "secondary": [
+   "DELTOIDE_ANTERIOR"
+  ],
+  "equipment": [
+   "BOLA_SUICA"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Assuma a prancha com os antebraços sobre a bola suíça.",
+   "Faça pequenos círculos com os antebraços, como se mexesse uma panela.",
+   "Mantenha o quadril e o tronco parados.",
+   "Complete as voltas em um sentido e depois no outro."
+  ],
+  "tips": [
+   "Círculos pequenos já são bem desafiadores.",
+   "Contraia glúteos para proteger a lombar."
+  ],
+  "mistakes": [
+   "Mexer o quadril junto.",
+   "Círculos grandes demais."
+  ],
+  "aliases": [
+   "stir the pot"
+  ],
+  "variationOf": "prancha-frontal",
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "abdominal-supra",
+  "name": "Abdominal supra (crunch)",
+  "category": "MUSCULACAO",
+  "primary": [
+   "ABDOMEN"
+  ],
+  "secondary": [
+   "OBLIQUOS"
+  ],
+  "equipment": [
+   "COLCHONETE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Deite de costas com os joelhos flexionados e os pés apoiados no chão.",
+   "Coloque as mãos atrás da cabeça, sem puxar o pescoço, ou cruzadas no peito.",
+   "Solte o ar e enrole o tronco tirando as escápulas do chão.",
+   "Desça controlando sem relaxar completamente."
+  ],
+  "tips": [
+   "Pense em aproximar as costelas do quadril.",
+   "Mantenha um espaço entre o queixo e o peito."
+  ],
+  "mistakes": [
+   "Puxar a cabeça com as mãos.",
+   "Subir com impulso até sentar."
+  ],
+  "aliases": [
+   "crunch",
+   "abdominal reto",
+   "abdominal curto"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "abdominal-com-anilha",
+  "name": "Abdominal com anilha",
+  "category": "MUSCULACAO",
+  "primary": [
+   "ABDOMEN"
+  ],
+  "secondary": [
+   "OBLIQUOS"
+  ],
+  "equipment": [
+   "ANILHA",
+   "COLCHONETE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Deite de costas com os joelhos flexionados e segure uma anilha junto ao peito.",
+   "Solte o ar e enrole o tronco tirando as escápulas do chão.",
+   "Segure 1 segundo contraindo o abdômen.",
+   "Desça controlando."
+  ],
+  "tips": [
+   "Anilha à frente da testa (braços estendidos) aumenta a dificuldade.",
+   "Movimento lento."
+  ],
+  "mistakes": [
+   "Usar impulso.",
+   "Tirar a lombar do chão."
+  ],
+  "aliases": [
+   "weighted crunch",
+   "abdominal com peso"
+  ],
+  "variationOf": "abdominal-supra",
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "abdominal-polia-ajoelhado",
+  "name": "Abdominal na polia ajoelhado",
+  "category": "MUSCULACAO",
+  "primary": [
+   "ABDOMEN"
+  ],
+  "secondary": [
+   "OBLIQUOS"
+  ],
+  "equipment": [
+   "POLIA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Prenda a corda na polia alta e ajoelhe-se de frente para a máquina.",
+   "Segure a corda ao lado da cabeça.",
+   "Enrole o tronco levando os cotovelos em direção às coxas, sem mexer o quadril.",
+   "Volte controlando até alongar o abdômen."
+  ],
+  "tips": [
+   "O quadril fica parado: quem se move é a coluna.",
+   "Solte o ar ao descer."
+  ],
+  "mistakes": [
+   "Sentar nos calcanhares e usar o peso do corpo.",
+   "Puxar com os braços."
+  ],
+  "aliases": [
+   "cable crunch",
+   "abdominal na corda",
+   "abdominal no cabo"
+  ],
+  "variationOf": "abdominal-supra",
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "abdominal-maquina",
+  "name": "Abdominal na máquina",
+  "category": "MUSCULACAO",
+  "primary": [
+   "ABDOMEN"
+  ],
+  "secondary": [
+   "OBLIQUOS"
+  ],
+  "equipment": [
+   "ABDOMINAL_MAQUINA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Ajuste o assento e posicione os pés sob os rolos, se houver.",
+   "Segure as alças ou apoie o peito na almofada.",
+   "Enrole o tronco para a frente contraindo o abdômen.",
+   "Volte controlando sem deixar as placas baterem."
+  ],
+  "tips": [
+   "Pense em encurtar a distância entre costelas e quadril.",
+   "Use carga que permita contrair bem."
+  ],
+  "mistakes": [
+   "Puxar com os braços.",
+   "Movimento rápido e sem controle."
+  ],
+  "aliases": [
+   "ab machine",
+   "abdominal máquina"
+  ],
+  "variationOf": "abdominal-supra",
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "abdominal-bola-suica",
+  "name": "Abdominal na bola suíça",
+  "category": "MUSCULACAO",
+  "primary": [
+   "ABDOMEN"
+  ],
+  "secondary": [
+   "OBLIQUOS"
+  ],
+  "equipment": [
+   "BOLA_SUICA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Sente na bola e caminhe com os pés até a lombar ficar apoiada nela.",
+   "Mãos atrás da cabeça ou cruzadas no peito.",
+   "Deixe o tronco estender levemente sobre a bola e depois enrole para cima.",
+   "Volte controlando."
+  ],
+  "tips": [
+   "A bola permite maior amplitude que no chão.",
+   "Pés afastados dão mais equilíbrio."
+  ],
+  "mistakes": [
+   "Deixar a bola rolar.",
+   "Puxar o pescoço."
+  ],
+  "aliases": [
+   "swiss ball crunch",
+   "abdominal na bola"
+  ],
+  "variationOf": "abdominal-supra",
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "abdominal-declinado",
+  "name": "Abdominal no banco declinado",
+  "category": "MUSCULACAO",
+  "primary": [
+   "ABDOMEN"
+  ],
+  "secondary": [
+   "FLEXORES_QUADRIL",
+   "OBLIQUOS"
+  ],
+  "equipment": [
+   "BANCO_DECLINADO"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Prenda os pés sob os rolos do banco declinado e deite.",
+   "Mãos cruzadas no peito ou atrás da cabeça.",
+   "Enrole o tronco para cima até ficar quase perpendicular ao banco.",
+   "Desça controlando até as escápulas quase tocarem o banco."
+  ],
+  "tips": [
+   "Mais inclinação, mais dificuldade.",
+   "Desça devagar."
+  ],
+  "mistakes": [
+   "Subir com impulso.",
+   "Puxar o pescoço."
+  ],
+  "aliases": [
+   "decline sit up",
+   "abdominal declinado"
+  ],
+  "variationOf": "abdominal-supra",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "abdominal-declinado-anilha",
+  "name": "Abdominal declinado com anilha",
+  "category": "MUSCULACAO",
+  "primary": [
+   "ABDOMEN"
+  ],
+  "secondary": [
+   "FLEXORES_QUADRIL",
+   "OBLIQUOS"
+  ],
+  "equipment": [
+   "BANCO_DECLINADO",
+   "ANILHA"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Prenda os pés no banco declinado e segure uma anilha junto ao peito.",
+   "Enrole o tronco para cima contraindo o abdômen.",
+   "Suba até o tronco ficar quase perpendicular ao banco.",
+   "Desça controlando."
+  ],
+  "tips": [
+   "Aumente a carga aos poucos.",
+   "Mantenha a anilha colada ao corpo."
+  ],
+  "mistakes": [
+   "Usar impulso.",
+   "Arredondar só o pescoço."
+  ],
+  "aliases": [
+   "weighted decline sit up"
+  ],
+  "variationOf": "abdominal-supra",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "abdominal-remador",
+  "name": "Abdominal remador",
+  "category": "MUSCULACAO",
+  "primary": [
+   "ABDOMEN"
+  ],
+  "secondary": [
+   "FLEXORES_QUADRIL"
+  ],
+  "equipment": [
+   "COLCHONETE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Deite de costas com as pernas estendidas e os braços estendidos acima da cabeça.",
+   "Suba o tronco ao mesmo tempo em que flexiona os joelhos em direção ao peito.",
+   "Abrace levemente os joelhos ou leve os braços à frente.",
+   "Volte estendendo pernas e braços sem apoiar totalmente."
+  ],
+  "tips": [
+   "Coordene braços e pernas.",
+   "Mantenha a lombar protegida."
+  ],
+  "mistakes": [
+   "Usar impulso exagerado.",
+   "Bater as costas no chão."
+  ],
+  "aliases": [
+   "sit up tuck",
+   "abdominal canivete grupado"
+  ],
+  "variationOf": "abdominal-supra",
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "abdominal-sit-up-medicine-ball",
+  "name": "Abdominal completo com medicine ball",
+  "category": "MUSCULACAO",
+  "primary": [
+   "ABDOMEN"
+  ],
+  "secondary": [
+   "FLEXORES_QUADRIL",
+   "OBLIQUOS"
+  ],
+  "equipment": [
+   "MEDICINE_BALL",
+   "COLCHONETE"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Deite de costas com os joelhos flexionados, segurando a medicine ball junto ao peito.",
+   "Suba o tronco até ficar sentado.",
+   "Estenda os braços à frente com a bola no topo.",
+   "Desça controlando."
+  ],
+  "tips": [
+   "Pode lançar a bola contra a parede para variar.",
+   "Mantenha os pés no chão."
+  ],
+  "mistakes": [
+   "Puxar com os braços.",
+   "Despencar na descida."
+  ],
+  "aliases": [
+   "medicine ball sit up"
+  ],
+  "variationOf": "abdominal-supra",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "abdominal-infra",
+  "name": "Abdominal infra (reverse crunch)",
+  "category": "MUSCULACAO",
+  "primary": [
+   "ABDOMEN"
+  ],
+  "secondary": [
+   "FLEXORES_QUADRIL"
+  ],
+  "equipment": [
+   "COLCHONETE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Deite de costas com os joelhos flexionados e as pernas elevadas, braços ao lado do corpo.",
+   "Solte o ar e enrole o quadril tirando-o do chão, levando os joelhos em direção ao peito.",
+   "Segure 1 segundo.",
+   "Desça o quadril controlando."
+  ],
+  "tips": [
+   "O objetivo é enrolar a pelve, não balançar as pernas.",
+   "Movimento curto e controlado."
+  ],
+  "mistakes": [
+   "Usar impulso das pernas.",
+   "Empurrar o chão com as mãos com força."
+  ],
+  "aliases": [
+   "reverse crunch",
+   "abdominal inferior"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "abdominal-infra-banco-declinado",
+  "name": "Abdominal infra no banco declinado",
+  "category": "MUSCULACAO",
+  "primary": [
+   "ABDOMEN"
+  ],
+  "secondary": [
+   "FLEXORES_QUADRIL"
+  ],
+  "equipment": [
+   "BANCO_DECLINADO"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Deite no banco declinado com a cabeça na parte alta, segurando o apoio atrás da cabeça.",
+   "Eleve as pernas com os joelhos levemente flexionados.",
+   "Enrole o quadril tirando-o do banco, levando os joelhos ao peito.",
+   "Desça controlando."
+  ],
+  "tips": [
+   "Quanto maior a inclinação, mais difícil.",
+   "Controle a descida."
+  ],
+  "mistakes": [
+   "Balançar as pernas.",
+   "Arquear a lombar na descida."
+  ],
+  "aliases": [
+   "decline reverse crunch"
+  ],
+  "variationOf": "abdominal-infra",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "elevacao-pernas-deitado",
+  "name": "Elevação de pernas deitado",
+  "category": "MUSCULACAO",
+  "primary": [
+   "ABDOMEN",
+   "FLEXORES_QUADRIL"
+  ],
+  "secondary": [
+   "OBLIQUOS"
+  ],
+  "equipment": [
+   "COLCHONETE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Deite de costas com as pernas estendidas e as mãos sob o quadril ou ao lado do corpo.",
+   "Mantenha a lombar colada no chão.",
+   "Eleve as pernas estendidas até ficarem verticais.",
+   "Desça controlando até quase tocar o chão."
+  ],
+  "tips": [
+   "Se a lombar desgrudar, desça menos ou flexione os joelhos.",
+   "Respire soltando o ar na subida."
+  ],
+  "mistakes": [
+   "Arquear a lombar na descida.",
+   "Balançar as pernas."
+  ],
+  "aliases": [
+   "leg raise",
+   "elevação de pernas"
+  ],
+  "variationOf": "abdominal-infra",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "elevacao-pernas-banco",
+  "name": "Elevação de pernas no banco reto",
+  "category": "MUSCULACAO",
+  "primary": [
+   "ABDOMEN",
+   "FLEXORES_QUADRIL"
+  ],
+  "secondary": [
+   "OBLIQUOS"
+  ],
+  "equipment": [
+   "BANCO_RETO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Deite no banco reto segurando a borda atrás da cabeça.",
+   "Estenda as pernas para fora do banco.",
+   "Eleve as pernas até a vertical e enrole levemente o quadril para cima.",
+   "Desça controlando até a linha do banco."
+  ],
+  "tips": [
+   "O banco permite descer as pernas um pouco além da linha do corpo.",
+   "Lombar sempre apoiada."
+  ],
+  "mistakes": [
+   "Arquear a lombar.",
+   "Descer rápido."
+  ],
+  "aliases": [
+   "bench leg raise",
+   "elevação de pernas no banco"
+  ],
+  "variationOf": "abdominal-infra",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "elevacao-joelhos-obliqua-suspenso",
+  "name": "Elevação de joelhos oblíqua suspenso",
+  "category": "MUSCULACAO",
+  "primary": [
+   "OBLIQUOS",
+   "ABDOMEN"
+  ],
+  "secondary": [
+   "FLEXORES_QUADRIL",
+   "ANTEBRACO"
+  ],
+  "equipment": [
+   "BARRA_FIXA"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Pendure-se na barra fixa com os braços estendidos.",
+   "Eleve os joelhos girando o quadril para um lado.",
+   "Desça controlando.",
+   "Alterne os lados a cada repetição."
+  ],
+  "tips": [
+   "Pense em levar o joelho em direção à axila do mesmo lado.",
+   "Controle o balanço."
+  ],
+  "mistakes": [
+   "Balançar o corpo de um lado ao outro.",
+   "Descer rápido."
+  ],
+  "aliases": [
+   "oblique hanging knee raise"
+  ],
+  "variationOf": "abdominal-infra",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "elevacao-joelhos-paralelas",
+  "name": "Elevação de joelhos nas paralelas",
+  "category": "MUSCULACAO",
+  "primary": [
+   "ABDOMEN",
+   "FLEXORES_QUADRIL"
+  ],
+  "secondary": [
+   "OBLIQUOS",
+   "TRICEPS"
+  ],
+  "equipment": [
+   "PARALELAS"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Apoie-se nas paralelas com os braços estendidos (ou nos antebraços, se houver encosto).",
+   "Mantenha os ombros afastados das orelhas.",
+   "Eleve os joelhos em direção ao peito, enrolando a pelve.",
+   "Desça controlando."
+  ],
+  "tips": [
+   "Estender as pernas aumenta a dificuldade.",
+   "Não balance as pernas."
+  ],
+  "mistakes": [
+   "Ombros encolhidos.",
+   "Movimento só das pernas, sem enrolar a pelve."
+  ],
+  "aliases": [
+   "captain's chair",
+   "elevação de joelhos no apoio"
+  ],
+  "variationOf": "abdominal-infra",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "abdominal-canivete",
+  "name": "Abdominal canivete (V-up)",
+  "category": "MUSCULACAO",
+  "primary": [
+   "ABDOMEN"
+  ],
+  "secondary": [
+   "FLEXORES_QUADRIL",
+   "OBLIQUOS"
+  ],
+  "equipment": [
+   "COLCHONETE"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Deite de costas com pernas e braços estendidos.",
+   "Eleve ao mesmo tempo tronco e pernas, tentando tocar os pés com as mãos.",
+   "Equilibre-se sobre os glúteos por um instante.",
+   "Desça controlando sem apoiar totalmente."
+  ],
+  "tips": [
+   "Pernas levemente flexionadas tornam mais fácil.",
+   "Solte o ar na subida."
+  ],
+  "mistakes": [
+   "Usar impulso exagerado.",
+   "Bater as costas no chão."
+  ],
+  "aliases": [
+   "v-up",
+   "canivete"
+  ],
+  "variationOf": "abdominal-supra",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "abdominal-bicicleta",
+  "name": "Abdominal bicicleta",
+  "category": "MUSCULACAO",
+  "primary": [
+   "OBLIQUOS",
+   "ABDOMEN"
+  ],
+  "secondary": [
+   "FLEXORES_QUADRIL"
+  ],
+  "equipment": [
+   "COLCHONETE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Deite de costas com as mãos atrás da cabeça e as pernas elevadas.",
+   "Leve o cotovelo direito em direção ao joelho esquerdo enquanto estende a perna direita.",
+   "Alterne os lados em um movimento de pedalada.",
+   "Mantenha as escápulas fora do chão."
+  ],
+  "tips": [
+   "Gire o tronco, não só o cotovelo.",
+   "Ritmo controlado."
+  ],
+  "mistakes": [
+   "Puxar o pescoço.",
+   "Pedalar rápido sem rotação."
+  ],
+  "aliases": [
+   "bicycle crunch",
+   "bicicleta"
+  ],
+  "variationOf": "abdominal-supra",
+  "defaultSets": 3,
+  "defaultReps": 20,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "abdominal-obliquo-cruzado",
+  "name": "Abdominal oblíquo cruzado",
+  "category": "MUSCULACAO",
+  "primary": [
+   "OBLIQUOS"
+  ],
+  "secondary": [
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "COLCHONETE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS",
+  "met": 3.5,
+  "unilateral": true,
+  "steps": [
+   "Deite de costas com os joelhos flexionados e apoie o tornozelo de uma perna sobre o joelho da outra.",
+   "Coloque a mão oposta atrás da cabeça.",
+   "Enrole e gire o tronco levando o cotovelo em direção ao joelho elevado.",
+   "Desça controlando e complete as repetições antes de trocar."
+  ],
+  "tips": [
+   "Pense em aproximar a costela do quadril oposto.",
+   "Não puxe a cabeça."
+  ],
+  "mistakes": [
+   "Mexer só o braço.",
+   "Subir com impulso."
+  ],
+  "aliases": [
+   "cross crunch",
+   "oblíquo"
+  ],
+  "variationOf": "abdominal-supra",
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "rotacao-russa-anilha",
+  "name": "Rotação russa com anilha",
+  "category": "MUSCULACAO",
+  "primary": [
+   "OBLIQUOS"
+  ],
+  "secondary": [
+   "ABDOMEN",
+   "FLEXORES_QUADRIL"
+  ],
+  "equipment": [
+   "ANILHA",
+   "COLCHONETE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Sente no chão com os joelhos flexionados e incline o tronco para trás, coluna neutra.",
+   "Segure uma anilha à frente do peito.",
+   "Gire o tronco levando a anilha para um lado e depois para o outro.",
+   "Pés no chão (mais fácil) ou elevados (mais difícil)."
+  ],
+  "tips": [
+   "O tronco gira inteiro, não só os braços.",
+   "Mantenha o peito aberto."
+  ],
+  "mistakes": [
+   "Arredondar as costas.",
+   "Girar rápido demais."
+  ],
+  "aliases": [
+   "russian twist",
+   "giro russo"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 20,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "rotacao-russa-medicine-ball",
+  "name": "Rotação russa com medicine ball",
+  "category": "MUSCULACAO",
+  "primary": [
+   "OBLIQUOS"
+  ],
+  "secondary": [
+   "ABDOMEN",
+   "FLEXORES_QUADRIL"
+  ],
+  "equipment": [
+   "MEDICINE_BALL",
+   "COLCHONETE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Sente com os joelhos flexionados e o tronco inclinado para trás.",
+   "Segure a medicine ball à frente do peito.",
+   "Gire o tronco tocando a bola no chão ao lado do quadril, alternando os lados.",
+   "Mantenha o abdômen firme."
+  ],
+  "tips": [
+   "Siga a bola com o olhar.",
+   "Pés elevados aumentam a dificuldade."
+  ],
+  "mistakes": [
+   "Curvar a coluna.",
+   "Movimento só de braços."
+  ],
+  "aliases": [
+   "medicine ball russian twist"
+  ],
+  "variationOf": "rotacao-russa-anilha",
+  "defaultSets": 3,
+  "defaultReps": 20,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "flexao-lateral-halter",
+  "name": "Flexão lateral de tronco com halter",
+  "category": "MUSCULACAO",
+  "primary": [
+   "OBLIQUOS"
+  ],
+  "secondary": [
+   "LOMBAR",
+   "TRANSVERSO"
+  ],
+  "equipment": [
+   "HALTER"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": true,
+  "steps": [
+   "Fique em pé com um halter em uma mão e a outra mão na cintura.",
+   "Incline o tronco para o lado do halter, sem girar.",
+   "Volte contraindo o oblíquo do lado oposto até ficar ereto.",
+   "Complete as repetições e troque de lado."
+  ],
+  "tips": [
+   "Movimento só no plano lateral.",
+   "Use carga moderada e controle."
+  ],
+  "mistakes": [
+   "Segurar halter nas duas mãos (um anula o outro).",
+   "Inclinar à frente ou girar."
+  ],
+  "aliases": [
+   "side bend",
+   "inclinação lateral"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "flexao-lateral-banco-romano",
+  "name": "Flexão lateral no banco romano",
+  "category": "MUSCULACAO",
+  "primary": [
+   "OBLIQUOS"
+  ],
+  "secondary": [
+   "LOMBAR",
+   "GLUTEO_MEDIO"
+  ],
+  "equipment": [
+   "BANCO_ROMANO"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS",
+  "met": 3.5,
+  "unilateral": true,
+  "steps": [
+   "Posicione-se de lado no banco romano, com o quadril apoiado e os pés presos.",
+   "Cruze os braços no peito.",
+   "Desça o tronco lateralmente e suba contraindo o oblíquo de cima.",
+   "Complete as repetições e troque de lado."
+  ],
+  "tips": [
+   "Pode segurar uma anilha para progredir.",
+   "Movimento lento."
+  ],
+  "mistakes": [
+   "Girar o tronco.",
+   "Subir com impulso."
+  ],
+  "aliases": [
+   "lateral hyperextension"
+  ],
+  "variationOf": "flexao-lateral-halter",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "lenhador-polia-alta",
+  "name": "Lenhador na polia (de cima para baixo)",
+  "category": "MUSCULACAO",
+  "primary": [
+   "OBLIQUOS"
+  ],
+  "secondary": [
+   "ABDOMEN",
+   "TRANSVERSO",
+   "DELTOIDE_ANTERIOR"
+  ],
+  "equipment": [
+   "POLIA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": true,
+  "steps": [
+   "Ajuste a polia no alto e fique de lado para ela, segurando o pegador com as duas mãos.",
+   "Pés afastados na largura dos ombros, joelhos levemente flexionados.",
+   "Puxe o cabo em diagonal para baixo, cruzando o corpo até o quadril oposto, girando o tronco.",
+   "Volte controlando e complete as repetições antes de trocar de lado."
+  ],
+  "tips": [
+   "Os braços conduzem; a força vem do tronco.",
+   "Gire o pé de trás junto com o quadril."
+  ],
+  "mistakes": [
+   "Puxar só com os braços.",
+   "Arredondar as costas."
+  ],
+  "aliases": [
+   "woodchopper",
+   "lenhador",
+   "cable chop"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "lenhador-polia-baixa",
+  "name": "Lenhador reverso na polia (de baixo para cima)",
+  "category": "MUSCULACAO",
+  "primary": [
+   "OBLIQUOS"
+  ],
+  "secondary": [
+   "ABDOMEN",
+   "TRANSVERSO",
+   "GLUTEO_MAXIMO"
+  ],
+  "equipment": [
+   "POLIA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": true,
+  "steps": [
+   "Ajuste a polia na posição baixa e fique de lado para ela, segurando o pegador com as duas mãos.",
+   "Puxe o cabo em diagonal para cima, cruzando o corpo até acima do ombro oposto.",
+   "Gire tronco e quadril juntos, estendendo as pernas.",
+   "Volte controlando e troque de lado ao final."
+  ],
+  "tips": [
+   "Mantenha os braços quase estendidos.",
+   "Movimento fluido e controlado."
+  ],
+  "mistakes": [
+   "Usar impulso.",
+   "Arquear a lombar no topo."
+  ],
+  "aliases": [
+   "reverse woodchopper",
+   "cable lift"
+  ],
+  "variationOf": "lenhador-polia-alta",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "pallof-press",
+  "name": "Pallof press na polia",
+  "category": "MUSCULACAO",
+  "primary": [
+   "TRANSVERSO",
+   "OBLIQUOS"
+  ],
+  "secondary": [
+   "ABDOMEN",
+   "GLUTEO_MEDIO"
+  ],
+  "equipment": [
+   "POLIA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": true,
+  "steps": [
+   "Ajuste a polia na altura do peito e fique de lado para ela, segurando o pegador junto ao esterno.",
+   "Afaste-se até o cabo ficar tenso; pés na largura dos ombros.",
+   "Estenda os braços à frente resistindo à rotação do tronco.",
+   "Segure 1 a 2 segundos e volte o pegador ao peito; troque de lado ao final."
+  ],
+  "tips": [
+   "É um exercício anti-rotação: o tronco não pode girar.",
+   "Contraia glúteos e abdômen."
+  ],
+  "mistakes": [
+   "Deixar o tronco girar em direção à polia.",
+   "Ficar perto demais, sem tensão no cabo."
+  ],
+  "aliases": [
+   "pallof",
+   "anti-rotação"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "pallof-isometrico",
+  "name": "Pallof isométrico na polia",
+  "category": "MUSCULACAO",
+  "primary": [
+   "TRANSVERSO",
+   "OBLIQUOS"
+  ],
+  "secondary": [
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "POLIA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 3.5,
+  "unilateral": true,
+  "steps": [
+   "Monte a posição do pallof press com o cabo tenso.",
+   "Estenda os braços à frente do peito.",
+   "Sustente a posição sem deixar o tronco girar pelo tempo definido.",
+   "Troque de lado."
+  ],
+  "tips": [
+   "Respire normalmente durante a sustentação.",
+   "Mantenha os ombros nivelados."
+  ],
+  "mistakes": [
+   "Girar o tronco.",
+   "Prender a respiração."
+  ],
+  "aliases": [
+   "pallof hold"
+  ],
+  "variationOf": "pallof-press",
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "pallof-press-elastico",
+  "name": "Pallof press com elástico",
+  "category": "MUSCULACAO",
+  "primary": [
+   "TRANSVERSO",
+   "OBLIQUOS"
+  ],
+  "secondary": [
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "ELASTICO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.5,
+  "unilateral": true,
+  "steps": [
+   "Prenda o elástico na altura do peito em um ponto fixo (como o espaldar) e fique de lado.",
+   "Segure o elástico junto ao peito e afaste-se até criar tensão.",
+   "Estenda os braços à frente sem deixar o tronco girar.",
+   "Volte e complete as repetições antes de trocar de lado."
+  ],
+  "tips": [
+   "Ótimo para fazer em qualquer canto da academia.",
+   "Quanto mais longe, mais difícil."
+  ],
+  "mistakes": [
+   "Girar o quadril.",
+   "Elástico sem tensão."
+  ],
+  "aliases": [
+   "band pallof press"
+  ],
+  "variationOf": "pallof-press",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "roda-abdominal-ajoelhado",
+  "name": "Roda abdominal ajoelhado",
+  "category": "MUSCULACAO",
+  "primary": [
+   "ABDOMEN",
+   "TRANSVERSO"
+  ],
+  "secondary": [
+   "OBLIQUOS",
+   "DORSAL"
+  ],
+  "equipment": [
+   "RODA_ABDOMINAL",
+   "COLCHONETE"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Ajoelhe-se no colchonete e segure a roda abdominal à frente dos joelhos.",
+   "Contraia abdômen e glúteos, com a pelve levemente encaixada.",
+   "Role a roda para a frente estendendo o corpo até onde conseguir sem arquear a lombar.",
+   "Volte puxando com o abdômen até a posição inicial."
+  ],
+  "tips": [
+   "Comece com amplitude curta e aumente aos poucos.",
+   "Rolar até uma parede ajuda a limitar a distância."
+  ],
+  "mistakes": [
+   "Arquear a lombar.",
+   "Voltar levando o quadril primeiro."
+  ],
+  "aliases": [
+   "ab wheel",
+   "rollout",
+   "rodinha abdominal"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "roda-abdominal-em-pe",
+  "name": "Roda abdominal em pé",
+  "category": "MUSCULACAO",
+  "primary": [
+   "ABDOMEN",
+   "TRANSVERSO"
+  ],
+  "secondary": [
+   "OBLIQUOS",
+   "DORSAL"
+  ],
+  "equipment": [
+   "RODA_ABDOMINAL"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Em pé, flexione o quadril e apoie a roda no chão à frente dos pés.",
+   "Role à frente até o corpo ficar quase paralelo ao chão, sem arquear a lombar.",
+   "Mantenha abdômen e glúteos contraídos.",
+   "Volte puxando com o abdômen até a posição inicial."
+  ],
+  "tips": [
+   "Exercício avançado: domine a versão ajoelhada antes.",
+   "Pode usar uma parede para limitar a distância."
+  ],
+  "mistakes": [
+   "Lombar afundando.",
+   "Tentar amplitude total cedo demais."
+  ],
+  "aliases": [
+   "standing ab wheel rollout"
+  ],
+  "variationOf": "roda-abdominal-ajoelhado",
+  "defaultSets": 3,
+  "defaultReps": 6,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "rollout-bola-suica",
+  "name": "Rollout na bola suíça",
+  "category": "MUSCULACAO",
+  "primary": [
+   "ABDOMEN",
+   "TRANSVERSO"
+  ],
+  "secondary": [
+   "OBLIQUOS",
+   "DORSAL"
+  ],
+  "equipment": [
+   "BOLA_SUICA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Ajoelhe-se e apoie os antebraços sobre a bola suíça à frente.",
+   "Contraia abdômen e glúteos.",
+   "Role a bola para a frente estendendo o corpo até onde a lombar permanecer neutra.",
+   "Volte trazendo a bola com os antebraços."
+  ],
+  "tips": [
+   "Mais fácil que a roda abdominal: boa progressão.",
+   "Mantenha a pelve encaixada."
+  ],
+  "mistakes": [
+   "Arquear a lombar.",
+   "Rolar rápido demais."
+  ],
+  "aliases": [
+   "swiss ball rollout",
+   "rollout na bola"
+  ],
+  "variationOf": "roda-abdominal-ajoelhado",
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "rollout-barra",
+  "name": "Rollout com barra",
+  "category": "MUSCULACAO",
+  "primary": [
+   "ABDOMEN",
+   "TRANSVERSO"
+  ],
+  "secondary": [
+   "OBLIQUOS",
+   "DORSAL"
+  ],
+  "equipment": [
+   "BARRA",
+   "ANILHA",
+   "COLCHONETE"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Coloque anilhas redondas na barra e ajoelhe-se segurando-a na largura dos ombros.",
+   "Role a barra à frente estendendo o corpo sem arquear a lombar.",
+   "Vá até onde conseguir manter a posição.",
+   "Volte puxando com o abdômen."
+  ],
+  "tips": [
+   "Use anilhas pequenas para maior amplitude só quando estiver forte.",
+   "Abdômen e glúteos sempre contraídos."
+  ],
+  "mistakes": [
+   "Lombar afundando.",
+   "Voltar com o quadril à frente."
+  ],
+  "aliases": [
+   "barbell rollout"
+  ],
+  "variationOf": "roda-abdominal-ajoelhado",
+  "defaultSets": 3,
+  "defaultReps": 8,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "dead-bug-halter",
+  "name": "Dead bug com halter",
+  "category": "MUSCULACAO",
+  "primary": [
+   "TRANSVERSO",
+   "ABDOMEN"
+  ],
+  "secondary": [
+   "OBLIQUOS"
+  ],
+  "equipment": [
+   "HALTER",
+   "COLCHONETE"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Deite de costas segurando um halter com as duas mãos acima do peito, joelhos e quadril a 90°.",
+   "Cole a lombar no chão.",
+   "Estenda uma perna à frente mantendo o halter parado.",
+   "Volte e alterne as pernas."
+  ],
+  "tips": [
+   "O halter aumenta a demanda do core.",
+   "Mantenha os braços estendidos."
+  ],
+  "mistakes": [
+   "Lombar desgrudando.",
+   "Deixar o halter oscilar."
+  ],
+  "aliases": [
+   "weighted dead bug"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "prancha-elevacao-perna",
+  "name": "Prancha com elevação de perna",
+  "category": "MUSCULACAO",
+  "primary": [
+   "TRANSVERSO",
+   "ABDOMEN",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "OBLIQUOS",
+   "LOMBAR"
+  ],
+  "equipment": [
+   "COLCHONETE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Assuma a prancha frontal sobre os antebraços, corpo em linha reta.",
+   "Eleve uma perna estendida alguns centímetros, contraindo o glúteo.",
+   "Segure 2 segundos sem deixar o quadril girar ou cair.",
+   "Volte a perna ao chão e alterne os lados."
+  ],
+  "tips": [
+   "Eleve pouco: o objetivo é estabilidade, não amplitude.",
+   "Mantenha o abdômen contraído o tempo todo."
+  ],
+  "mistakes": [
+   "Arquear a lombar ao elevar a perna.",
+   "Girar o quadril."
+  ],
+  "aliases": [
+   "plank leg lift",
+   "prancha com perna elevada"
+  ],
+  "variationOf": "prancha-frontal",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "abdominal-polia-em-pe",
+  "name": "Abdominal na polia em pé",
+  "category": "MUSCULACAO",
+  "primary": [
+   "ABDOMEN"
+  ],
+  "secondary": [
+   "OBLIQUOS"
+  ],
+  "equipment": [
+   "POLIA"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS_PESO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Prenda a corda na polia alta e fique de costas para a máquina, segurando a corda sobre os ombros.",
+   "Pés afastados na largura do quadril e joelhos levemente flexionados.",
+   "Enrole o tronco para baixo aproximando as costelas do quadril.",
+   "Volte controlando até o tronco ficar ereto."
+  ],
+  "tips": [
+   "O quadril fica parado: quem flexiona é a coluna.",
+   "Solte o ar ao enrolar."
+  ],
+  "mistakes": [
+   "Dobrar o quadril em vez de enrolar o tronco.",
+   "Puxar com os braços."
+  ],
+  "aliases": [
+   "standing cable crunch",
+   "abdominal no cabo em pé"
+  ],
+  "variationOf": "abdominal-supra",
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "agachamento-sumo-smith",
+  "name": "Agachamento sumô no Smith",
+  "category": "MUSCULACAO",
+  "primary": [
+   "ADUTORES",
+   "GLUTEO_MAXIMO",
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "POSTERIORES"
+  ],
+  "equipment": [
+   "SMITH"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Apoie a barra do Smith sobre o trapézio e afaste bem os pés, pontas voltadas para fora.",
+   "Destrave a barra e desça com o tronco ereto, abrindo os joelhos na direção dos pés.",
+   "Desça até as coxas ficarem paralelas ao chão.",
+   "Suba contraindo glúteos e adutores e trave a barra ao final."
+  ],
+  "tips": [
+   "Mantenha os joelhos alinhados com as pontas dos pés.",
+   "Ajuste as travas de segurança."
+  ],
+  "mistakes": [
+   "Joelhos fechando na subida.",
+   "Pés tão abertos que perdem a firmeza."
+  ],
+  "aliases": [
+   "smith sumo squat"
+  ],
+  "variationOf": "agachamento-livre-barra",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "terra-romeno-barra-hexagonal",
+  "name": "Levantamento terra romeno com barra hexagonal",
+  "category": "MUSCULACAO",
+  "primary": [
+   "POSTERIORES",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "LOMBAR",
+   "ANTEBRACO",
+   "TRAPEZIO"
+  ],
+  "equipment": [
+   "BARRA_HEXAGONAL",
+   "ANILHA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS_PESO",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Fique em pé dentro da barra hexagonal segurando as alças, joelhos levemente flexionados.",
+   "Empurre o quadril para trás mantendo as costas neutras.",
+   "Desça até sentir o alongamento dos posteriores.",
+   "Volte estendendo o quadril e contraindo os glúteos."
+  ],
+  "tips": [
+   "A pegada neutra deixa os ombros mais confortáveis.",
+   "Mantenha o peso no meio do pé."
+  ],
+  "mistakes": [
+   "Arredondar as costas.",
+   "Transformar em agachamento."
+  ],
+  "aliases": [
+   "trap bar RDL",
+   "stiff com barra hexagonal"
+  ],
+  "variationOf": "terra-romeno-barra",
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "abdominal-pes-no-banco",
+  "name": "Abdominal supra com pernas elevadas no banco",
+  "category": "MUSCULACAO",
+  "primary": [
+   "ABDOMEN"
+  ],
+  "secondary": [
+   "OBLIQUOS"
+  ],
+  "equipment": [
+   "BANCO_RETO",
+   "COLCHONETE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "ISOLADO",
+  "tracking": "REPS",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Deite de costas no chão e apoie as panturrilhas sobre um banco, joelhos e quadril a 90°.",
+   "Mãos atrás da cabeça ou cruzadas no peito.",
+   "Enrole o tronco tirando as escápulas do chão.",
+   "Desça controlando."
+  ],
+  "tips": [
+   "As pernas apoiadas reduzem o uso dos flexores do quadril.",
+   "Mantenha a lombar no chão."
+  ],
+  "mistakes": [
+   "Puxar o pescoço.",
+   "Subir com impulso."
+  ],
+  "aliases": [
+   "crunch com pés no banco"
+  ],
+  "variationOf": "abdominal-supra",
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ }
+]

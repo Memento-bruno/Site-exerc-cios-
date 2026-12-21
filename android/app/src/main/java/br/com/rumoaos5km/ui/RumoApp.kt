@@ -1,86 +1,335 @@
 package br.com.rumoaos5km.ui
 
+import android.Manifest
+import android.content.Context
+import android.content.pm.PackageManager
+import android.os.Build
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.Dashboard
+import androidx.compose.material.icons.automirrored.filled.List
+import androidx.compose.material.icons.automirrored.outlined.List
+import androidx.compose.material.icons.filled.CalendarMonth
 import androidx.compose.material.icons.filled.FitnessCenter
-import androidx.compose.material.icons.filled.Settings
-import androidx.compose.material.icons.outlined.Dashboard
+import androidx.compose.material.icons.filled.Home
+import androidx.compose.material.icons.filled.Person
+import androidx.compose.material.icons.filled.Timer
+import androidx.compose.material.icons.outlined.CalendarMonth
 import androidx.compose.material.icons.outlined.FitnessCenter
-import androidx.compose.material.icons.outlined.Settings
+import androidx.compose.material.icons.outlined.Home
+import androidx.compose.material.icons.outlined.Person
+import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.NavigationBar
 import androidx.compose.material3.NavigationBarItem
+import androidx.compose.material3.NavigationBarItemDefaults
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.platform.LocalContext
+import androidx.core.content.ContextCompat
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.navigation.NavDestination.Companion.hierarchy
 import androidx.navigation.NavGraph.Companion.findStartDestination
+import androidx.navigation.NavHostController
+import androidx.navigation.NavType
+import androidx.navigation.navArgument
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
-import br.com.rumoaos5km.ui.dashboard.DashboardScreen
-import br.com.rumoaos5km.ui.exercises.ExercisesScreen
+import br.com.rumoaos5km.data.model.WorkoutSession
+import br.com.rumoaos5km.data.store.AppRepository
+import br.com.rumoaos5km.domain.Stats
+import br.com.rumoaos5km.notify.RestAlarm
+import br.com.rumoaos5km.ui.builder.WorkoutBuilderScreen
+import br.com.rumoaos5km.ui.history.HistoryScreen
+import br.com.rumoaos5km.ui.home.HomeScreen
+import br.com.rumoaos5km.ui.library.ExerciseDetailScreen
+import br.com.rumoaos5km.ui.library.LibraryScreen
+import br.com.rumoaos5km.ui.report.ReportScreen
+import br.com.rumoaos5km.ui.session.ActiveSessionBar
+import br.com.rumoaos5km.ui.session.SessionScreen
+import br.com.rumoaos5km.ui.session.SetTimerStore
 import br.com.rumoaos5km.ui.settings.SettingsScreen
-import br.com.rumoaos5km.ui.weigh.WeighScreen
+import br.com.rumoaos5km.ui.theme.BrandBlue
+import br.com.rumoaos5km.ui.theme.BrandBlueLight
+import br.com.rumoaos5km.ui.theme.Danger
+import br.com.rumoaos5km.ui.theme.SurfaceLow
+import br.com.rumoaos5km.ui.theme.TextPrimary
+import br.com.rumoaos5km.ui.theme.TextSecondary
+import br.com.rumoaos5km.ui.theme.onFill
+import br.com.rumoaos5km.ui.workouts.WorkoutsScreen
+import java.time.Duration
+import java.time.Instant
 
-/** As 3 telas principais, na ordem da barra inferior. */
+/** As abas da barra inferior, na ordem. */
 enum class Tab(val route: String, val label: String, val icon: ImageVector, val selectedIcon: ImageVector) {
-    Dashboard("dashboard", "Dashboard", Icons.Outlined.Dashboard, Icons.Filled.Dashboard),
+    Inicio("inicio", "Início", Icons.Outlined.Home, Icons.Filled.Home),
+    Treinos("treinos", "Treinos", Icons.AutoMirrored.Outlined.List, Icons.AutoMirrored.Filled.List),
     Exercicios("exercicios", "Exercícios", Icons.Outlined.FitnessCenter, Icons.Filled.FitnessCenter),
-    Configuracoes("configuracoes", "Configurações", Icons.Outlined.Settings, Icons.Filled.Settings),
+    Historico("historico", "Histórico", Icons.Outlined.CalendarMonth, Icons.Filled.CalendarMonth),
+    Perfil("perfil", "Perfil", Icons.Outlined.Person, Icons.Filled.Person),
 }
 
+/** Rotas fora das abas. */
+object Routes {
+    const val EXERCISE = "exercicio/{id}"
+    const val BUILDER = "montar?id={id}"
+    const val SESSION = "sessao"
+    const val REPORT = "relatorio/{id}"
+    fun exercise(id: String) = "exercicio/$id"
+    fun builder(id: String?) = if (id == null) "montar" else "montar?id=$id"
+    fun report(id: String) = "relatorio/$id"
+}
+
+/**
+ * Navegação do app. [openSessionRequest] muda (cresce) cada vez que a pessoa toca na notificação do
+ * descanso: com treino em andamento, o app vai direto para a tela do treino.
+ */
 @Composable
-fun RumoApp() {
+fun RumoApp(openSessionRequest: Int = 0) {
     val nav = rememberNavController()
     val backStack by nav.currentBackStackEntryAsState()
     val current = backStack?.destination
+    val onTab = Tab.entries.any { t -> current?.hierarchy?.any { it.route == t.route } == true }
+
+    val context = LocalContext.current
+
+    // Pedido feito com um treino já aberto: guarda qual treino a pessoa quer começar até ela decidir.
+    var pendingStart by remember { mutableStateOf<PendingStart?>(null) }
+
+    // O resultado não importa: negar só tira a contagem na tela bloqueada, o treino segue normal.
+    val notificationPermission = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { }
+
+    fun openSession() {
+        nav.navigate(Routes.SESSION) { launchSingleTop = true }
+    }
+
+    // Veio da notificação do descanso: abre o treino (se ele ainda existir).
+    LaunchedEffect(openSessionRequest) {
+        if (openSessionRequest > 0 && AppRepository.active.value != null) {
+            runCatching { openSession() }
+        }
+    }
+
+    /** Android 13+: pede a permissão de notificação uma única vez, no primeiro início de treino. */
+    fun askNotificationsOnce() {
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.TIRAMISU) return
+        val granted = ContextCompat.checkSelfPermission(context, Manifest.permission.POST_NOTIFICATIONS) ==
+            PackageManager.PERMISSION_GRANTED
+        if (granted) return
+        val prefs = context.getSharedPreferences(UI_PREFS, Context.MODE_PRIVATE)
+        if (prefs.getBoolean(KEY_NOTIFICATION_ASKED, false)) return
+        prefs.edit().putBoolean(KEY_NOTIFICATION_ASKED, true).apply()
+        runCatching { notificationPermission.launch(Manifest.permission.POST_NOTIFICATIONS) }
+    }
+
+    fun beginNew(workoutId: String?) {
+        askNotificationsOnce()
+        AppRepository.startSession(workoutId?.let { AppRepository.workout(it) })
+        openSession()
+    }
+
+    /**
+     * Abre o treino ao vivo. Sem treino em andamento, começa o pedido. Com o mesmo treino já aberto,
+     * só volta para ele. Com outro treino aberto, nunca começa sem perguntar.
+     */
+    fun startWorkout(workoutId: String?) {
+        val active = AppRepository.active.value
+        when {
+            active == null -> beginNew(workoutId)
+            active.workoutId == workoutId -> openSession()
+            else -> pendingStart = PendingStart(workoutId)
+        }
+    }
+
+    val activeSession by AppRepository.active.collectAsStateWithLifecycle()
+    val pending = pendingStart
+    val openSessionNow = activeSession
+    // Se o treino aberto terminou enquanto o diálogo estava na tela, não há o que perguntar.
+    if (pending != null && openSessionNow != null) {
+        val target = pending.workoutId?.let { AppRepository.workout(it)?.name } ?: "Treino livre"
+        ActiveWorkoutDialog(
+            active = openSessionNow,
+            targetName = target,
+            onContinue = {
+                pendingStart = null
+                openSession()
+            },
+            onDiscardAndStart = {
+                pendingStart = null
+                // O descanso e o cronômetro do treino descartado não podem tocar no treino novo.
+                RestAlarm.cancel(context)
+                RestAlarm.clearEnd(context)
+                SetTimerStore.clear()
+                AppRepository.discardActive()
+                beginNew(pending.workoutId)
+            },
+            onDismiss = { pendingStart = null },
+        )
+    }
 
     Scaffold(
         bottomBar = {
-            NavigationBar {
-                Tab.entries.forEach { tab ->
-                    val selected = current?.hierarchy?.any { it.route == tab.route } == true
-                    NavigationBarItem(
-                        selected = selected,
-                        onClick = {
-                            nav.navigate(tab.route) {
-                                popUpTo(nav.graph.findStartDestination().id) { saveState = true }
-                                launchSingleTop = true
-                                restoreState = true
-                            }
-                        },
-                        icon = { Icon(if (selected) tab.selectedIcon else tab.icon, contentDescription = null) },
-                        label = { Text(tab.label) },
-                    )
+            if (onTab) {
+                Column {
+                    ActiveSessionBar(onOpen = ::openSession)
+                    NavigationBar(containerColor = SurfaceLow, contentColor = TextPrimary) {
+                        Tab.entries.forEach { tab ->
+                            val selected = current?.hierarchy?.any { it.route == tab.route } == true
+                            NavigationBarItem(
+                                selected = selected,
+                                onClick = { nav.goToTab(tab) },
+                                icon = { Icon(if (selected) tab.selectedIcon else tab.icon, contentDescription = null) },
+                                label = { Text(tab.label) },
+                                colors = NavigationBarItemDefaults.colors(
+                                    selectedIconColor = onFill(BrandBlue),
+                                    selectedTextColor = TextPrimary,
+                                    indicatorColor = BrandBlue,
+                                    unselectedIconColor = TextSecondary,
+                                    unselectedTextColor = TextSecondary,
+                                ),
+                            )
+                        }
+                    }
                 }
             }
         },
     ) { padding ->
         NavHost(
             navController = nav,
-            startDestination = Tab.Dashboard.route,
+            startDestination = Tab.Inicio.route,
             modifier = Modifier.padding(padding),
         ) {
-            composable(Tab.Dashboard.route) {
-                DashboardScreen(
-                    onOpenExercises = { nav.navigate(Tab.Exercicios.route) },
-                    onWeigh = { nav.navigate("pesar") },
+            composable(Tab.Inicio.route) {
+                HomeScreen(
+                    onStartWorkout = ::startWorkout,
+                    onOpenSession = ::openSession,
+                    onOpenWorkouts = { nav.goToTab(Tab.Treinos) },
+                    onOpenHistory = { nav.goToTab(Tab.Historico) },
+                    onOpenReport = { nav.navigate(Routes.report(it)) },
+                    onCreateWorkout = { nav.navigate(Routes.builder(null)) },
                 )
             }
-            composable("pesar") {
-                WeighScreen(
+            composable(Tab.Treinos.route) {
+                WorkoutsScreen(
+                    onCreate = { nav.navigate(Routes.builder(null)) },
+                    onEdit = { nav.navigate(Routes.builder(it)) },
+                    onStart = ::startWorkout,
+                )
+            }
+            composable(Tab.Exercicios.route) {
+                LibraryScreen(onOpenExercise = { nav.navigate(Routes.exercise(it)) })
+            }
+            composable(Tab.Historico.route) {
+                HistoryScreen(
+                    onOpenSession = { nav.navigate(Routes.report(it)) },
+                    onStartWorkout = { nav.goToTab(Tab.Treinos) },
+                )
+            }
+            composable(Tab.Perfil.route) { SettingsScreen() }
+
+            composable(Routes.EXERCISE) { entry ->
+                ExerciseDetailScreen(
+                    exerciseId = entry.arguments?.getString("id").orEmpty(),
                     onBack = { nav.popBackStack() },
-                    onOpenSettings = { nav.navigate(Tab.Configuracoes.route) },
+                    onOpenExercise = { nav.navigate(Routes.exercise(it)) },
                 )
             }
-            composable(Tab.Exercicios.route) { ExercisesScreen() }
-            composable(Tab.Configuracoes.route) { SettingsScreen() }
+            composable(
+                Routes.BUILDER,
+                arguments = listOf(navArgument("id") { type = NavType.StringType; nullable = true; defaultValue = null }),
+            ) { entry ->
+                WorkoutBuilderScreen(
+                    workoutId = entry.arguments?.getString("id"),
+                    onBack = { nav.popBackStack() },
+                    onOpenExercise = { nav.navigate(Routes.exercise(it)) },
+                )
+            }
+            composable(Routes.SESSION) {
+                SessionScreen(
+                    onMinimize = { nav.popBackStack() },
+                    onFinished = { id ->
+                        nav.navigate(Routes.report(id)) { popUpTo(Routes.SESSION) { inclusive = true } }
+                    },
+                    onDiscarded = { nav.popBackStack() },
+                    onOpenExercise = { nav.navigate(Routes.exercise(it)) },
+                )
+            }
+            composable(Routes.REPORT) { entry ->
+                ReportScreen(
+                    sessionId = entry.arguments?.getString("id").orEmpty(),
+                    onBack = { nav.popBackStack() },
+                    onOpenExercise = { nav.navigate(Routes.exercise(it)) },
+                )
+            }
         }
+    }
+}
+
+/** Treino que a pessoa pediu para começar enquanto outro estava aberto (null = treino livre). */
+private data class PendingStart(val workoutId: String?)
+
+private const val UI_PREFS = "interface"
+private const val KEY_NOTIFICATION_ASKED = "notificacao_pedida"
+
+/** "Você tem um treino em andamento": Continuar / Descartar e começar. Tocar fora cancela. */
+@Composable
+private fun ActiveWorkoutDialog(
+    active: WorkoutSession,
+    targetName: String,
+    onContinue: () -> Unit,
+    onDiscardAndStart: () -> Unit,
+    onDismiss: () -> Unit,
+) {
+    val minutes = Duration.between(active.start, Instant.now()).toMinutes().coerceAtLeast(0)
+    val done = active.entries.sumOf { e -> e.sets.count { it.done } }
+    val doneText = when (done) {
+        0 -> "nenhuma série feita"
+        1 -> "1 série feita"
+        else -> "$done séries feitas"
+    }
+    val elapsed = if (minutes < 1) "menos de 1 min" else Stats.formatDuration(minutes * 60)
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        icon = { Icon(Icons.Filled.Timer, contentDescription = null, tint = BrandBlueLight) },
+        title = { Text("Você tem um treino em andamento") },
+        text = {
+            Text(
+                "\u201c${active.name}\u201d está aberto há $elapsed, com $doneText. " +
+                    "Continue de onde parou ou descarte para começar \u201c$targetName\u201d.",
+                style = MaterialTheme.typography.bodyMedium,
+            )
+        },
+        confirmButton = {
+            TextButton(onClick = onContinue) { Text("Continuar", color = BrandBlueLight) }
+        },
+        dismissButton = {
+            TextButton(onClick = onDiscardAndStart) { Text("Descartar e começar", color = Danger) }
+        },
+        containerColor = MaterialTheme.colorScheme.surfaceContainerHigh,
+        titleContentColor = MaterialTheme.colorScheme.onSurface,
+        textContentColor = MaterialTheme.colorScheme.onSurfaceVariant,
+        shape = MaterialTheme.shapes.large,
+    )
+}
+
+private fun NavHostController.goToTab(tab: Tab) {
+    navigate(tab.route) {
+        popUpTo(graph.findStartDestination().id) { saveState = true }
+        launchSingleTop = true
+        restoreState = true
     }
 }
