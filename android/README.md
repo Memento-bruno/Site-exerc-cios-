@@ -26,6 +26,7 @@ cd android
 ./gradlew testDebugUnitTest    # testes de unidade
 ```
 
-> O identificador do app (`br.com.rumoaos5km`) e o pacote Kotlin continuam com o nome
-> antigo de propósito: trocar o identificador faz o Android tratar o app como outro, sem
-> atualizar o que já está instalado nem levar os treinos salvos.
+> O identificador do app é `br.com.fullsterkur`. O pacote Kotlin (`namespace`) continua
+> `br.com.rumoaos5km` só por organização do código; ele não aparece para quem usa o app.
+> Até 21/12/2026 o identificador era `br.com.rumoaos5km`: o APK novo instala como outro app.
+> Para levar os dados, use *Perfil → Salvar backup* no app antigo e *Importar backup* no novo.
