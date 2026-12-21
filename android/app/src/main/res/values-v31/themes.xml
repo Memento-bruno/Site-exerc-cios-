@@ -1,5 +1,5 @@
 <resources>
-    <style name="Theme.RumoAos5km" parent="android:Theme.Material.NoActionBar">
+    <style name="Theme.Fullsterkur" parent="android:Theme.Material.NoActionBar">
         <item name="android:windowBackground">@color/ic_launcher_background</item>
         <!-- Abertura do sistema (Android 12+) em preto, emendando na tela de início animada. -->
         <item name="android:windowSplashScreenBackground">@color/ic_launcher_background</item>

@@ -34,6 +34,8 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Add
 import androidx.compose.material.icons.filled.Air
+import androidx.compose.material.icons.filled.Close
+import androidx.compose.material.icons.filled.SwapHoriz
 import androidx.compose.material.icons.automirrored.filled.Notes
 import androidx.compose.material.icons.filled.Delete
 import androidx.compose.material.icons.filled.KeyboardArrowDown
@@ -84,6 +86,7 @@ import br.com.rumoaos5km.ui.motion.ExerciseAnimation
 import br.com.rumoaos5km.ui.components.ConfirmDialog
 import br.com.rumoaos5km.ui.components.EmptyState
 import br.com.rumoaos5km.ui.components.PrimaryButton
+import br.com.rumoaos5km.ui.components.SecondaryButton
 import br.com.rumoaos5km.ui.components.SegmentedTabs
 import br.com.rumoaos5km.ui.components.StatTile
 import br.com.rumoaos5km.ui.components.Tag
@@ -114,9 +117,29 @@ import java.util.Locale
 
 private enum class DetailTab(val label: String) { DICAS("Dicas"), HISTORICO("Histórico") }
 
-/** Detalhe do exercício: animação do movimento, instruções, músculos, variações e histórico. */
+/**
+ * Ação do rodapé quando o detalhe é aberto de dentro do seletor de exercícios (montando um treino).
+ * [selected] = o exercício já está na seleção; [onToggle] põe ou tira da seleção.
+ * [swap] = modo "Trocar": o botão escolhe este exercício na hora.
+ */
+data class DetailPickAction(
+    val selected: Boolean,
+    val onToggle: () -> Unit,
+    val swap: Boolean = false,
+)
+
+/**
+ * Detalhe do exercício: animação do movimento, instruções, músculos, variações e histórico.
+ * Com [pickAction], o rodapé seleciona o exercício para o treino que está sendo montado
+ * em vez de abrir a lista de treinos salvos.
+ */
 @Composable
-fun ExerciseDetailScreen(exerciseId: String, onBack: () -> Unit, onOpenExercise: (id: String) -> Unit) {
+fun ExerciseDetailScreen(
+    exerciseId: String,
+    onBack: () -> Unit,
+    onOpenExercise: (id: String) -> Unit,
+    pickAction: DetailPickAction? = null,
+) {
     val customs by AppRepository.customExercises.collectAsStateWithLifecycle()
     val exercise = remember(exerciseId, customs) { ExerciseCatalog.byId(exerciseId) }
     if (exercise == null) {
@@ -132,11 +155,16 @@ fun ExerciseDetailScreen(exerciseId: String, onBack: () -> Unit, onOpenExercise:
         }
         return
     }
-    ExerciseDetailContent(exercise, onBack, onOpenExercise)
+    ExerciseDetailContent(exercise, onBack, onOpenExercise, pickAction)
 }
 
 @Composable
-private fun ExerciseDetailContent(ex: Exercise, onBack: () -> Unit, onOpenExercise: (id: String) -> Unit) {
+private fun ExerciseDetailContent(
+    ex: Exercise,
+    onBack: () -> Unit,
+    onOpenExercise: (id: String) -> Unit,
+    pickAction: DetailPickAction?,
+) {
     val profile by AppRepository.profile.collectAsStateWithLifecycle()
     val sessions by AppRepository.sessions.collectAsStateWithLifecycle()
     val workouts by AppRepository.workouts.collectAsStateWithLifecycle()
@@ -292,12 +320,33 @@ private fun ExerciseDetailContent(ex: Exercise, onBack: () -> Unit, onOpenExerci
                 Spacer(Modifier.height(Spacing.xl))
             }
             HorizontalDivider(color = OutlineColor)
-            PrimaryButton(
-                text = "Adicionar ao treino",
-                onClick = { showAddSheet = true },
-                icon = Icons.Filled.Add,
-                modifier = Modifier.fillMaxWidth().padding(horizontal = Spacing.screen, vertical = Spacing.md),
-            )
+            val footer = Modifier.fillMaxWidth().padding(horizontal = Spacing.screen, vertical = Spacing.md)
+            when {
+                pickAction == null -> PrimaryButton(
+                    text = "Adicionar ao treino",
+                    onClick = { showAddSheet = true },
+                    icon = Icons.Filled.Add,
+                    modifier = footer,
+                )
+                pickAction.swap -> PrimaryButton(
+                    text = "Trocar por este",
+                    onClick = pickAction.onToggle,
+                    icon = Icons.Filled.SwapHoriz,
+                    modifier = footer,
+                )
+                pickAction.selected -> SecondaryButton(
+                    text = "Tirar do treino",
+                    onClick = pickAction.onToggle,
+                    icon = Icons.Filled.Close,
+                    modifier = footer,
+                )
+                else -> PrimaryButton(
+                    text = "Adicionar ao treino",
+                    onClick = pickAction.onToggle,
+                    icon = Icons.Filled.Add,
+                    modifier = footer,
+                )
+            }
         }
         SnackbarHost(snackbar, Modifier.align(Alignment.BottomCenter).padding(bottom = 88.dp))
     }
