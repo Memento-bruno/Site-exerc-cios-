@@ -25,7 +25,9 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.ArrowForward
 import androidx.compose.material.icons.automirrored.filled.List
+import androidx.compose.material.icons.filled.AutoAwesome
 import androidx.compose.material.icons.filled.Add
 import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.ContentCopy
@@ -87,6 +89,7 @@ import br.com.rumoaos5km.ui.components.SectionTitle
 import br.com.rumoaos5km.ui.components.Tag
 import br.com.rumoaos5km.ui.theme.Black
 import br.com.rumoaos5km.ui.theme.BrandBlue
+import br.com.rumoaos5km.ui.theme.BrandBlueDark
 import br.com.rumoaos5km.ui.theme.BrandBlueLight
 import br.com.rumoaos5km.ui.theme.CardBg
 import br.com.rumoaos5km.ui.theme.CardHighest
@@ -107,7 +110,12 @@ import java.time.temporal.ChronoUnit
 
 /** Aba Treinos: treinos salvos. */
 @Composable
-fun WorkoutsScreen(onCreate: () -> Unit, onEdit: (workoutId: String) -> Unit, onStart: (workoutId: String?) -> Unit) {
+fun WorkoutsScreen(
+    onCreate: () -> Unit,
+    onEdit: (workoutId: String) -> Unit,
+    onStart: (workoutId: String?) -> Unit,
+    onGenerate: () -> Unit = {},
+) {
     val workouts by AppRepository.workouts.collectAsStateWithLifecycle()
     val sessions by AppRepository.sessions.collectAsStateWithLifecycle()
     val host = remember { SnackbarHostState() }
@@ -256,6 +264,10 @@ fun WorkoutsScreen(onCreate: () -> Unit, onEdit: (workoutId: String) -> Unit, on
                 }
             }
 
+            item(key = "generator") {
+                GeneratorCard(onClick = onGenerate, modifier = Modifier.padding(horizontal = Spacing.screen))
+            }
+
             if (workouts.isEmpty()) {
                 item(key = "empty") {
                     EmptyState(
@@ -311,6 +323,34 @@ fun WorkoutsScreen(onCreate: () -> Unit, onEdit: (workoutId: String) -> Unit, on
                     modifier = Modifier.padding(horizontal = Spacing.screen),
                 )
             }
+        }
+    }
+}
+
+/** Atalho para o "Treino sob medida": responde o questionário e o app monta os treinos. */
+@Composable
+private fun GeneratorCard(onClick: () -> Unit, modifier: Modifier = Modifier) {
+    Card(
+        onClick = onClick,
+        modifier = modifier.fillMaxWidth(),
+        shape = MaterialTheme.shapes.medium,
+        colors = CardDefaults.cardColors(containerColor = BrandBlueDark),
+    ) {
+        Row(
+            modifier = Modifier.padding(Spacing.md),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(Spacing.md),
+        ) {
+            Icon(Icons.Filled.AutoAwesome, contentDescription = null, tint = BrandBlue, modifier = Modifier.size(32.dp))
+            Column(Modifier.weight(1f)) {
+                Text("Treino sob medida", style = MaterialTheme.typography.titleMedium, color = TextPrimary)
+                Text(
+                    "Conte seu objetivo, seus dias, seu equipamento e seu prazo. O app monta os treinos para você.",
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = TextSecondary,
+                )
+            }
+            Icon(Icons.AutoMirrored.Filled.ArrowForward, contentDescription = null, tint = BrandBlue)
         }
     }
 }

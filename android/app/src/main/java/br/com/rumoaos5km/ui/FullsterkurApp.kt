@@ -58,6 +58,7 @@ import br.com.rumoaos5km.ui.history.HistoryScreen
 import br.com.rumoaos5km.ui.home.HomeScreen
 import br.com.rumoaos5km.ui.library.ExerciseDetailScreen
 import br.com.rumoaos5km.ui.library.LibraryScreen
+import br.com.rumoaos5km.ui.plan.PlanWizardScreen
 import br.com.rumoaos5km.ui.report.ReportScreen
 import br.com.rumoaos5km.ui.session.ActiveSessionBar
 import br.com.rumoaos5km.ui.session.SessionScreen
@@ -89,6 +90,7 @@ object Routes {
     const val BUILDER = "montar?id={id}"
     const val SESSION = "sessao"
     const val REPORT = "relatorio/{id}"
+    const val PLAN = "sob-medida"
     fun exercise(id: String) = "exercicio/$id"
     fun builder(id: String?) = if (id == null) "montar" else "montar?id=$id"
     fun report(id: String) = "relatorio/$id"
@@ -226,6 +228,7 @@ fun FullsterkurApp(openSessionRequest: Int = 0) {
             composable(Tab.Treinos.route) {
                 WorkoutsScreen(
                     onCreate = { nav.navigate(Routes.builder(null)) },
+                    onGenerate = { nav.navigate(Routes.PLAN) },
                     onEdit = { nav.navigate(Routes.builder(it)) },
                     onStart = ::startWorkout,
                 )
@@ -255,6 +258,13 @@ fun FullsterkurApp(openSessionRequest: Int = 0) {
                 WorkoutBuilderScreen(
                     workoutId = entry.arguments?.getString("id"),
                     onBack = { nav.popBackStack() },
+                    onOpenExercise = { nav.navigate(Routes.exercise(it)) },
+                )
+            }
+            composable(Routes.PLAN) {
+                PlanWizardScreen(
+                    onBack = { nav.popBackStack() },
+                    onSaved = { nav.goToTab(Tab.Treinos) },
                     onOpenExercise = { nav.navigate(Routes.exercise(it)) },
                 )
             }
