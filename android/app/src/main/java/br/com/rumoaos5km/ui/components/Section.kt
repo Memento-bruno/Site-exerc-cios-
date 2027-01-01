@@ -23,16 +23,10 @@ import br.com.rumoaos5km.ui.theme.Spacing
 @Composable
 fun Section(title: String, content: @Composable () -> Unit) {
     Column {
-        Text(
-            title,
-            style = MaterialTheme.typography.titleSmall,
-            fontWeight = FontWeight.Bold,
-            color = MaterialTheme.colorScheme.onSurfaceVariant,
-            modifier = Modifier.padding(start = Spacing.xs, bottom = Spacing.sm),
-        )
+        BracketLabel(title, heading = true, modifier = Modifier.padding(start = Spacing.xs, bottom = Spacing.sm))
         Card(
             modifier = Modifier.fillMaxWidth(),
-            shape = MaterialTheme.shapes.medium,
+            shape = MaterialTheme.shapes.large,
             colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainer),
         ) { content() }
     }

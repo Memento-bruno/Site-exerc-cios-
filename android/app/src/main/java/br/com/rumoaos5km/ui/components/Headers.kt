@@ -25,12 +25,13 @@ import br.com.rumoaos5km.ui.theme.BrandBlueLight
 import br.com.rumoaos5km.ui.theme.Dimens
 import br.com.rumoaos5km.ui.theme.Spacing
 
-/** Cabeçalho das abas: título grande, subtítulo opcional e ações (ícones) à direita. */
+/** Cabeçalho das abas: rótulo entre colchetes opcional, título grande, subtítulo e ações (ícones) à direita. */
 @Composable
 fun ScreenHeader(
     title: String,
     modifier: Modifier = Modifier,
     subtitle: String? = null,
+    eyebrow: String? = null,
     actions: @Composable RowScope.() -> Unit = {},
 ) {
     Row(
@@ -40,6 +41,7 @@ fun ScreenHeader(
         verticalAlignment = Alignment.CenterVertically,
     ) {
         Column(Modifier.weight(1f).padding(end = Spacing.sm)) {
+            if (eyebrow != null) BracketLabel(eyebrow, modifier = Modifier.padding(bottom = Spacing.sm))
             Text(
                 title,
                 style = MaterialTheme.typography.headlineLarge,
@@ -115,15 +117,10 @@ fun SectionTitle(
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.SpaceBetween,
     ) {
-        Text(
-            title,
-            style = MaterialTheme.typography.titleMedium,
-            color = MaterialTheme.colorScheme.onBackground,
-            modifier = Modifier.weight(1f).semantics { heading() },
-        )
+        BracketLabel(title, modifier = Modifier.weight(1f), heading = true)
         if (actionLabel != null && onAction != null) {
             TextButton(onClick = onAction) {
-                Text(actionLabel, color = BrandBlueLight, style = MaterialTheme.typography.labelLarge)
+                Text(actionLabel, color = BrandBlueLight, style = MaterialTheme.typography.labelMedium)
             }
         }
     }

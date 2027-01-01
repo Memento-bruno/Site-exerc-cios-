@@ -6,6 +6,22 @@ import android.content.pm.PackageManager
 import android.os.Build
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxHeight
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.navigationBarsPadding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.selection.selectable
+import androidx.compose.foundation.selection.selectableGroup
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.unit.dp
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material.icons.Icons
@@ -207,24 +223,10 @@ fun FullsterkurApp(openSessionRequest: Int = 0) {
             if (onTab) {
                 Column {
                     ActiveSessionBar(onOpen = ::openSession)
-                    NavigationBar(containerColor = SurfaceLow, contentColor = TextPrimary) {
-                        Tab.entries.forEach { tab ->
-                            val selected = current?.hierarchy?.any { it.route == tab.route } == true
-                            NavigationBarItem(
-                                selected = selected,
-                                onClick = { nav.goToTab(tab) },
-                                icon = { Icon(if (selected) tab.selectedIcon else tab.icon, contentDescription = null) },
-                                label = { Text(tab.label) },
-                                colors = NavigationBarItemDefaults.colors(
-                                    selectedIconColor = onFill(BrandBlue),
-                                    selectedTextColor = TextPrimary,
-                                    indicatorColor = BrandBlue,
-                                    unselectedIconColor = TextSecondary,
-                                    unselectedTextColor = TextSecondary,
-                                ),
-                            )
-                        }
-                    }
+                    PillNavBar(
+                        selected = { tab -> current?.hierarchy?.any { it.route == tab.route } == true },
+                        onSelect = { nav.goToTab(it) },
+                    )
                 }
             }
         },
@@ -386,5 +388,67 @@ private fun NavHostController.goToTab(tab: Tab) {
         popUpTo(graph.findStartDestination().id) { saveState = true }
         launchSingleTop = true
         restoreState = true
+    }
+}
+
+/**
+ * Menu em pílula flutuante: a aba ativa vira uma pílula Powder Blue com ícone e nome; as outras só ícone.
+ */
+@Composable
+private fun PillNavBar(selected: (Tab) -> Boolean, onSelect: (Tab) -> Unit) {
+    val haptic = androidx.compose.ui.platform.LocalHapticFeedback.current
+    Row(
+        modifier = Modifier
+            .fillMaxWidth()
+            .background(androidx.compose.ui.graphics.Brush.verticalGradient(listOf(androidx.compose.ui.graphics.Color.Transparent, br.com.rumoaos5km.ui.theme.RavenBlack)))
+            .navigationBarsPadding()
+            .padding(start = 14.dp, end = 14.dp, bottom = 14.dp)
+            .height(br.com.rumoaos5km.ui.theme.Dimens.navBar)
+            .clip(br.com.rumoaos5km.ui.theme.PillShape)
+            .background(androidx.compose.ui.graphics.Color(0xF7121A21))
+            .border(1.dp, br.com.rumoaos5km.ui.theme.HairlineColor, br.com.rumoaos5km.ui.theme.PillShape)
+            .padding(6.dp)
+            .selectableGroup(),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(4.dp),
+    ) {
+        Tab.entries.forEach { tab ->
+            val isSel = selected(tab)
+            val weight by androidx.compose.animation.core.animateFloatAsState(if (isSel) 2.4f else 1f, label = "navW")
+            Row(
+                modifier = Modifier
+                    .weight(weight)
+                    .fillMaxHeight()
+                    .clip(br.com.rumoaos5km.ui.theme.PillShape)
+                    .background(if (isSel) BrandBlue else androidx.compose.ui.graphics.Color.Transparent)
+                    .selectable(
+                        selected = isSel,
+                        role = androidx.compose.ui.semantics.Role.Tab,
+                        onClick = {
+                            haptic.performHapticFeedback(androidx.compose.ui.hapticfeedback.HapticFeedbackType.TextHandleMove)
+                            onSelect(tab)
+                        },
+                    )
+                    .semantics { contentDescription = tab.label },
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.Center,
+            ) {
+                Icon(
+                    if (isSel) tab.selectedIcon else tab.icon,
+                    contentDescription = null,
+                    tint = if (isSel) onFill(BrandBlue) else TextSecondary,
+                    modifier = Modifier.size(22.dp),
+                )
+                if (isSel) {
+                    Text(
+                        tab.label,
+                        style = MaterialTheme.typography.labelMedium.copy(fontWeight = androidx.compose.ui.text.font.FontWeight.SemiBold),
+                        color = onFill(BrandBlue),
+                        maxLines = 1,
+                        modifier = Modifier.padding(start = 6.dp),
+                    )
+                }
+            }
+        }
     }
 }
