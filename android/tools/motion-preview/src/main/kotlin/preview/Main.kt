@@ -11,6 +11,8 @@ import br.com.rumoaos5km.motion.Palette
 import br.com.rumoaos5km.motion.PolyOp
 import br.com.rumoaos5km.motion.View
 import br.com.rumoaos5km.motion.library.MotionLibrary
+import br.com.rumoaos5km.motion.equipment.EquipmentModels
+import br.com.rumoaos5km.data.catalog.Equipment
 import org.json.JSONArray
 import java.awt.AlphaComposite
 import java.awt.BasicStroke
@@ -120,6 +122,65 @@ fun main(args: Array<String>) {
                 ImageIO.write(img, "png", f); println(f.path)
             }
         }
+        "equipamentos" -> {
+            // Todos os aparelhos em 3D, na câmera 3/4, com o nome (revisão da tela "Minha academia").
+            val list = Equipment.entries.filter { a -> args.size < 2 || a.name in args.drop(1) }
+            val cell = 220; val cols = 6
+            val rows = (list.size + cols - 1) / cols
+            val img = BufferedImage(cols * cell, rows * (cell + 18), BufferedImage.TYPE_INT_RGB)
+            val g = img.createGraphics()
+            g.color = Color(Palette.BG); g.fillRect(0, 0, img.width, img.height)
+            g.setRenderingHint(RenderingHints.KEY_TEXT_ANTIALIASING, RenderingHints.VALUE_TEXT_ANTIALIAS_ON)
+            val cam = Camera(View.DESTAQUE.yaw, 18f)
+            list.forEachIndexed { i, e ->
+                val shapes = EquipmentModels.of(e)
+                val fit = MotionRenderer.fit(MotionRenderer.bounds(shapes), cam, cell.toFloat(), cell.toFloat(), pad = 0.1f)
+                val x0 = (i % cols) * cell; val y0 = (i / cols) * (cell + 18)
+                val sub = g.create(x0, y0 + 18, cell, cell) as Graphics2D
+                draw(sub, MotionRenderer.still(shapes, cam, fit))
+                sub.dispose()
+                g.color = Color.WHITE; g.font = Font(Font.SANS_SERIF, Font.BOLD, 12)
+                g.drawString(e.label, x0 + 4, y0 + 14)
+                g.color = Color(255, 255, 255, 40); g.drawRect(x0, y0, cell - 1, cell + 17)
+            }
+            g.dispose()
+            val f = File(outDir, "equipamentos.png"); ImageIO.write(img, "png", f); println(f.path)
+        }
+        "equipamento-gif" -> {
+            // Aparelho girando (como no app ao tocar): equipamento-gif LEG_PRESS_45 [px]
+            val e = Equipment.valueOf(args[1])
+            val size = args.getOrElse(2) { "360" }.toInt()
+            val shapes = EquipmentModels.of(e)
+            val writer = ImageIO.getImageWritersByFormatName("gif").next()
+            val f = File(outDir, "equipamento-${e.name}.gif")
+            val out = ImageIO.createImageOutputStream(f.apply { delete() })
+            writer.output = out; writer.prepareWriteSequence(null)
+            val frames = 72
+            val b = MotionRenderer.bounds(shapes)
+            for (i in 0 until frames) {
+                val cam = Camera(View.DESTAQUE.yaw + i * 5f, 18f)
+                val fit = MotionRenderer.fit(b, Camera(View.DESTAQUE.yaw, 18f), size.toFloat(), size.toFloat(), pad = 0.14f)
+                val im = BufferedImage(size, size, BufferedImage.TYPE_INT_RGB)
+                val gg = im.createGraphics(); gg.color = Color(Palette.BG); gg.fillRect(0, 0, size, size)
+                draw(gg, MotionRenderer.still(shapes, cam, fit)); gg.dispose()
+                val type = ImageTypeSpecifier.createFromRenderedImage(im)
+                val meta = writer.getDefaultImageMetadata(type, null)
+                val fmt = meta.nativeMetadataFormatName
+                val root = meta.getAsTree(fmt) as IIOMetadataNode
+                root.appendChild(IIOMetadataNode("GraphicControlExtension").apply {
+                    setAttribute("disposalMethod", "none"); setAttribute("userInputFlag", "FALSE")
+                    setAttribute("transparentColorFlag", "FALSE"); setAttribute("delayTime", "5"); setAttribute("transparentColorIndex", "0")
+                })
+                if (i == 0) root.appendChild(IIOMetadataNode("ApplicationExtensions").apply {
+                    appendChild(IIOMetadataNode("ApplicationExtension").apply {
+                        setAttribute("applicationID", "NETSCAPE"); setAttribute("authenticationCode", "2.0"); userObject = byteArrayOf(1, 0, 0)
+                    })
+                })
+                meta.setFromTree(fmt, root)
+                writer.writeToSequence(IIOImage(im, null, meta), null)
+            }
+            writer.endWriteSequence(); out.close(); println(f.path)
+        }
         "checar" -> {
             val ids = args.drop(1).flatMap { a ->
                 if (a.startsWith("grupo:")) MotionLibrary.idsOfGroup(a.removePrefix("grupo:")) else listOf(a)
@@ -134,7 +195,7 @@ fun main(args: Array<String>) {
             }
             println(if (problems == 0) "OK: ${ids.size} animações sem problemas." else "$problems problema(s) em ${ids.size} animações.")
         }
-        else -> println("Comandos: folha <ids|grupo:Nome>, gif <id> [VIEW] [px], checar [ids|grupo:Nome], faltando")
+        else -> println("Comandos: folha <ids|grupo:Nome>, gif <id> [VIEW] [px], checar [ids|grupo:Nome], faltando, equipamentos [NOMES], equipamento-gif <NOME> [px]")
     }
 }
 

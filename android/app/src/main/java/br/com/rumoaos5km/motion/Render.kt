@@ -120,7 +120,6 @@ object MotionRenderer {
         if (floor) floorOps(sk, cam, ::proj, ops, density)
 
         // ---- Itens a ordenar
-        class Item(val depth: Float, val emit: () -> List<DrawOp>)
         val items = ArrayList<Item>(80)
         val parts = Mannequin.parts(sk)
         val partOval = HashMap<Pair<String, Side?>, OvalOp>()
@@ -139,30 +138,7 @@ object MotionRenderer {
             items += Item(cam.depth(part.shape.center)) { listOf(oval) + patches + faceOps }
         }
 
-        for (prop in motion.props) for (shape in prop.shapes(sk)) {
-            when (shape) {
-                is Ellipsoid -> items += Item(cam.depth(shape.center)) {
-                    val o = ellipseOp(shape, cam, ::proj, shape.color, 0f, OUTLINE)
-                    if (!shape.seeThrough) listOf(o) else {
-                        // Anilha vista de frente cobre o corpo: fica translúcida.
-                        val faceOn = kotlin.math.abs(shape.axes.cy dot cam.dir)
-                        val a = 1f - 0.55f * smoothstep(0.55f, 0.9f, faceOn)
-                        listOf(OvalOp(o.cx, o.cy, o.rx, o.ry, o.angleDeg, o.light, o.base, o.dark, o.hx, o.hy, alpha = a, outline = o.outline))
-                    }
-                }
-                is Box -> boxFaces(shape, cam, ::proj).forEach { (d, op) -> items += Item(d) { listOf(op) } }
-                is Rod -> rodOps(shape, cam, ::proj, fit, items = { d, op -> items += Item(d) { listOf(op) } })
-                is Cable -> {
-                    val (x0, y0) = proj(shape.a); val (x1, y1) = proj(shape.b)
-                    items += Item(cam.depth((shape.a + shape.b) * 0.5f) + 0.02f) { listOf(LineOp(x0, y0, x1, y1, shape.widthDp * density, shape.color)) }
-                }
-                is Poly -> {
-                    val pts = shape.points.map { proj(it) }
-                    val d = shape.points.fold(0f) { acc, p -> acc + cam.depth(p) } / shape.points.size
-                    items += Item(d) { listOf(PolyOp(pts.map { it.first }.toFloatArray(), pts.map { it.second }.toFloatArray(), shape.color, OUTLINE)) }
-                }
-            }
-        }
+        for (prop in motion.props) addShapes(prop.shapes(sk), cam, ::proj, fit, density, items)
         items.sortBy { it.depth }
         for (it in items) ops += it.emit()
         return ops
@@ -195,11 +171,107 @@ object MotionRenderer {
         }
     }
 
+
+    /** Item a ordenar por profundidade (do fundo para a frente). */
+    private class Item(val depth: Float, val emit: () -> List<DrawOp>)
+
+    private fun addShapes(
+        shapes: List<Shape>,
+        cam: Camera,
+        proj: (V3) -> Triple<Float, Float, Float>,
+        fit: Fit,
+        density: Float,
+        items: MutableList<Item>,
+    ) {
+        for (shape in shapes) {
+            when (shape) {
+                is Ellipsoid -> items += Item(cam.depth(shape.center)) {
+                    val o = ellipseOp(shape, cam, proj, shape.color, 0f, OUTLINE)
+                    if (!shape.seeThrough) listOf(o) else {
+                        // Anilha vista de frente cobre o corpo: fica translúcida.
+                        val faceOn = kotlin.math.abs(shape.axes.cy dot cam.dir)
+                        val a = 1f - 0.55f * smoothstep(0.55f, 0.9f, faceOn)
+                        listOf(OvalOp(o.cx, o.cy, o.rx, o.ry, o.angleDeg, o.light, o.base, o.dark, o.hx, o.hy, alpha = a, outline = o.outline))
+                    }
+                }
+                is Box -> boxFaces(shape, cam, proj).forEach { (d, op) -> items += Item(d) { listOf(op) } }
+                is Rod -> rodOps(shape, cam, proj, fit, items = { d, op -> items += Item(d) { listOf(op) } })
+                is Cable -> {
+                    val (x0, y0) = proj(shape.a); val (x1, y1) = proj(shape.b)
+                    items += Item(cam.depth((shape.a + shape.b) * 0.5f) + 0.02f) { listOf(LineOp(x0, y0, x1, y1, shape.widthDp * density, shape.color)) }
+                }
+                is Poly -> {
+                    val pts = shape.points.map { proj(it) }
+                    val d = shape.points.fold(0f) { acc, p -> acc + cam.depth(p) } / shape.points.size
+                    items += Item(d) { listOf(PolyOp(pts.map { it.first }.toFloatArray(), pts.map { it.second }.toFloatArray(), shape.color, OUTLINE)) }
+                }
+            }
+        }
+    }
+
+    // ------------------------------------------------------------ Objeto parado (sem boneco)
+
+    /** Caixa 3D que contém as formas (para enquadrar um aparelho sozinho). */
+    fun bounds(shapes: List<Shape>): Pair<V3, V3> {
+        var lo = v(1e9, 1e9, 1e9)
+        var hi = v(-1e9, -1e9, -1e9)
+        fun add(p: V3, r: Float) {
+            lo = v(min(lo.x, p.x - r), min(lo.y, p.y - r), min(lo.z, p.z - r))
+            hi = v(max(hi.x, p.x + r), max(hi.y, p.y + r), max(hi.z, p.z + r))
+        }
+        for (sh in shapes) when (sh) {
+            is Ellipsoid -> add(sh.center, max(sh.radii.x, max(sh.radii.y, sh.radii.z)))
+            is Rod -> { add(sh.a, sh.radius); add(sh.b, sh.radius) }
+            is Cable -> { add(sh.a, 0f); add(sh.b, 0f) }
+            is Box -> for (i in 0 until 8) add(sh.center + sh.axes.apply(v(if (i and 1 == 0) -sh.half.x else sh.half.x, if (i and 2 == 0) -sh.half.y else sh.half.y, if (i and 4 == 0) -sh.half.z else sh.half.z)), 0f)
+            is Poly -> sh.points.forEach { add(it, 0f) }
+        }
+        return lo to hi
+    }
+
+    /**
+     * Desenha um aparelho parado, sem o boneco (tela de equipamentos).
+     * O piso acompanha o tamanho do aparelho.
+     */
+    fun still(shapes: List<Shape>, cam: Camera, fit: Fit, density: Float = 1f, floor: Boolean = true): List<DrawOp> {
+        fun proj(p: V3): Triple<Float, Float, Float> {
+            val q = p - fit.center
+            val d = q dot cam.dir
+            val k = cam.distance / (cam.distance - d).coerceAtLeast(0.5f)
+            return Triple(fit.cx + (q dot cam.right) * fit.scale * k, fit.cy - (q dot cam.up) * fit.scale * k, fit.scale * k)
+        }
+        val ops = ArrayList<DrawOp>(64)
+        if (floor) {
+            val (lo, hi) = bounds(shapes)
+            val c = v((lo.x + hi.x) / 2, 0, (lo.z + hi.z) / 2)
+            val r = (maxOf(hi.x - lo.x, hi.z - lo.z) * 0.62f).coerceIn(0.35f, 1.6f)
+            floorDisc(c, r, ::proj, ops, density)
+            val shadow = Ellipsoid(v(c.x, 0.001f, c.z), Rot.I, v((hi.x - lo.x) * 0.5f + 0.05f, 0.001f, (hi.z - lo.z) * 0.5f + 0.05f), 0xFF000000.toInt())
+            val o = ellipseOp(shadow, cam, ::proj, 0xFF000000.toInt(), 0f, null)
+            ops += OvalOp(o.cx, o.cy, o.rx, o.ry, o.angleDeg, 0x00000000, 0x44000000, 0x00000000, 0f, 0f)
+        }
+        val items = ArrayList<Item>(shapes.size * 2)
+        addShapes(shapes, cam, ::proj, fit, density, items)
+        items.sortBy { it.depth }
+        for (it in items) ops += it.emit()
+        return ops
+    }
+
     // ------------------------------------------------------------ Chão e sombra
 
     private fun floorOps(sk: Skeleton, cam: Camera, proj: (V3) -> Triple<Float, Float, Float>, ops: MutableList<DrawOp>, density: Float) {
-        val c = v(sk.pelvis.x, 0, sk.pelvis.z)
-        val r = 1.3f
+        floorDisc(v(sk.pelvis.x, 0, sk.pelvis.z), 1.3f, proj, ops, density)
+        // Sombra suave sob o corpo.
+        val sc = v(sk.pelvis.x, 0.001f, sk.pelvis.z)
+        val h = sk.pelvis.y
+        val sr = 0.32f + 0.1f * (1f - (h / Body.HIP_Y).coerceIn(0f, 1f))
+        val shadow = Ellipsoid(sc, Rot.I, v(sr, 0.001f, sr * 0.8f), 0xFF000000.toInt())
+        val o = ellipseOp(shadow, cam, proj, 0xFF000000.toInt(), 0f, null)
+        ops += OvalOp(o.cx, o.cy, o.rx, o.ry, o.angleDeg, 0x00000000, 0x55000000, 0x00000000, 0f, 0f)
+    }
+
+    /** Disco do piso com linhas a cada 0,5 m. */
+    private fun floorDisc(c: V3, r: Float, proj: (V3) -> Triple<Float, Float, Float>, ops: MutableList<DrawOp>, density: Float) {
         val n = 24
         val xs = FloatArray(n); val ys = FloatArray(n)
         for (i in 0 until n) {
@@ -209,7 +281,8 @@ object MotionRenderer {
         }
         ops += PolyOp(xs, ys, Palette.FLOOR)
         // Linhas do piso (a cada 0,5 m) recortadas ao disco.
-        for (k in -2..2) {
+        val kMax = (r / 0.5f).toInt()
+        for (k in -kMax..kMax) {
             val o = k * 0.5f
             val h = sqrt((r * r - o * o).coerceAtLeast(0f))
             val (ax, ay) = proj(c + v(o, 0, -h)); val (bx, by) = proj(c + v(o, 0, h))
@@ -217,13 +290,6 @@ object MotionRenderer {
             val (cx2, cy2) = proj(c + v(-h, 0, o)); val (dx, dy) = proj(c + v(h, 0, o))
             ops += LineOp(cx2, cy2, dx, dy, 1f * density, Palette.FLOOR_LINE)
         }
-        // Sombra suave sob o corpo.
-        val sc = v(sk.pelvis.x, 0.001f, sk.pelvis.z)
-        val h = sk.pelvis.y
-        val sr = 0.32f + 0.1f * (1f - (h / Body.HIP_Y).coerceIn(0f, 1f))
-        val shadow = Ellipsoid(sc, Rot.I, v(sr, 0.001f, sr * 0.8f), 0xFF000000.toInt())
-        val o = ellipseOp(shadow, cam, proj, 0xFF000000.toInt(), 0f, null)
-        ops += OvalOp(o.cx, o.cy, o.rx, o.ry, o.angleDeg, 0x00000000, 0x55000000, 0x00000000, 0f, 0f)
     }
 
     // ------------------------------------------------------------ Elipses

@@ -282,7 +282,7 @@ private fun LegendDot(color: Color, label: String) {
 
 // ---------------------------------------------------------------- Desenho (igual ao AWT da prévia)
 
-private fun DrawScope.drawOps(ops: List<DrawOp>, clip: Path, outline: Path, poly: Path) {
+internal fun DrawScope.drawOps(ops: List<DrawOp>, clip: Path, outline: Path, poly: Path) {
     // Traços finos: ~1 px em telas comuns, um pouco mais em telas muito densas.
     val thin = (0.5f * density).coerceAtLeast(1f)
     val ovalStroke = Stroke(width = (0.55f * density).coerceAtLeast(1.1f))
