@@ -23,6 +23,15 @@ object MotionLibrary {
         CardioFuncional,
         Alongamento,
         Mobilidade,
+        // Drills de esportes e lutas
+        FutebolAmericano,
+        Basquete,
+        Futebol,
+        Corrida,
+        Boxe,
+        KravMaga,
+        Karate,
+        JiuJitsu,
     )
 
     private val builders: Map<String, () -> Motion> by lazy {

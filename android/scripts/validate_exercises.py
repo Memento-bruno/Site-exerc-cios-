@@ -15,7 +15,9 @@ def enum_names(name):
     body = m.group(1).split(";")[0]
     return set(re.findall(r"^\s*([A-Z][A-Z0-9_]+)\s*[(,]", body, re.M))
 
-E = {k: enum_names(k) for k in ["Muscle", "Equipment", "Category", "Level", "Mechanic", "Tracking"]}
+E = {k: enum_names(k) for k in ["Muscle", "Equipment", "Category", "Level", "Mechanic", "Tracking", "Sport", "Position"]}
+# Posição -> esporte, lido de `QB("Quarterback", Sport.FUTEBOL_AMERICANO)`.
+POS_SPORT = dict(re.findall(r'^\s*([A-Z][A-Z0-9_]+)\("[^"]*",\s*Sport\.([A-Z_]+)\)', src, re.M))
 ID_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 errors, ids, all_items = [], {}, []
 for f in sorted(ASSETS.glob("*.json")):
@@ -50,12 +52,21 @@ for f in sorted(ASSETS.glob("*.json")):
         t = x.get("tracking")
         if t in ("REPS_PESO", "REPS") and not x.get("defaultReps"): err("defaultReps obrigatório para REPS/REPS_PESO")
         if t in ("TEMPO", "DISTANCIA_TEMPO") and not x.get("defaultSeconds"): err("defaultSeconds obrigatório para TEMPO/DISTANCIA_TEMPO")
+        sport = x.get("sport")
+        if sport is not None and sport not in E["Sport"]: err(f"sport inválido {sport}")
+        if (x.get("category") == "DRILL") != (sport is not None): err("category DRILL e sport andam juntos")
+        for pos in x.get("positions", []) or []:
+            if pos not in E["Position"]: err(f"posição inválida {pos}")
+            elif POS_SPORT.get(pos) != sport: err(f"posição {pos} não é de {sport}")
         all_items.append(x)
 for x in all_items:
     v = x.get("variationOf")
     if v and v not in ids: errors.append(f"{x['id']}: variationOf '{v}' não existe")
 
 c = collections.Counter(x.get("category") for x in all_items)
+sp = collections.Counter(x.get("sport") for x in all_items if x.get("sport"))
+if sp:
+    print("Drills por esporte: " + ", ".join(f"{k}={v}" for k, v in sorted(sp.items())))
 print(f"{len(all_items)} exercícios em {len(list(ASSETS.glob('*.json')))} arquivos: " + ", ".join(f"{k}={v}" for k, v in sorted(c.items())))
 if errors:
     print(f"{len(errors)} erro(s):"); print("\n".join(errors[:200])); sys.exit(1)
