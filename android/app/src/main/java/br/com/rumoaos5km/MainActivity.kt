@@ -30,6 +30,7 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         AppRepository.init(applicationContext)
+        br.com.rumoaos5km.data.store.RunPlanStore.init(applicationContext)
         // Ao recriar a Activity (ex.: girar a tela), o intent antigo não navega de novo.
         val fromNotification = savedInstanceState == null && consumeOpenSession(intent)
         if (fromNotification) openSessionRequests.intValue += 1

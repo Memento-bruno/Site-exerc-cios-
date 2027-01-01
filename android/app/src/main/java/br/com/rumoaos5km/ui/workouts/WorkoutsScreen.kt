@@ -115,6 +115,7 @@ fun WorkoutsScreen(
     onEdit: (workoutId: String) -> Unit,
     onStart: (workoutId: String?) -> Unit,
     onGenerate: () -> Unit = {},
+    onRunPlan: () -> Unit = {},
 ) {
     val workouts by AppRepository.workouts.collectAsStateWithLifecycle()
     val sessions by AppRepository.sessions.collectAsStateWithLifecycle()
@@ -266,6 +267,12 @@ fun WorkoutsScreen(
 
             item(key = "generator") {
                 GeneratorCard(onClick = onGenerate, modifier = Modifier.padding(horizontal = Spacing.screen))
+            }
+            item(key = "run-plan") {
+                br.com.rumoaos5km.ui.drills.RunPlanEntryCard(
+                    onClick = onRunPlan,
+                    modifier = Modifier.padding(horizontal = Spacing.screen).padding(top = Spacing.sm),
+                )
             }
 
             if (workouts.isEmpty()) {
