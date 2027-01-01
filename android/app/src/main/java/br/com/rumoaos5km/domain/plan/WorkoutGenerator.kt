@@ -545,7 +545,7 @@ object WorkoutGenerator {
 
     /** O exercício cabe no equipamento, no nível e nas limitações da pessoa. */
     internal fun allowedFor(e: Exercise, r: PlanRequest): Boolean {
-        if (!e.equipment.all { it in r.equipment || it == Equipment.PESO_CORPORAL }) return false
+        if (!e.equipment.all { it in r.equipment || it.isNone }) return false
         val maxLevel = when (r.experience) {
             Experience.INICIANTE -> Level.INICIANTE
             Experience.INTERMEDIARIO -> Level.INTERMEDIARIO

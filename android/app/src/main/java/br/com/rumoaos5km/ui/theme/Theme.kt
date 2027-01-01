@@ -253,6 +253,17 @@ fun categoryColor(category: Category): Color = when (category) {
     Category.CARDIO -> Color(0xFFF59AB8) // rosa (vermelho fica reservado para destaques)
     Category.PLIOMETRIA -> Color(0xFFE8C27A) // areia
     Category.FUNCIONAL -> Color(0xFFF28B66) // coral
+    Category.DRILL -> DrillColor
+}
+
+/** Cor dos drills de esporte e luta (menta-água, entre o azul pó e a sálvia). */
+val DrillColor = Color(0xFF7FD6D0)
+
+/** Cor de cada esporte nos cartões e tags dos drills. */
+fun sportColor(sport: br.com.rumoaos5km.data.catalog.Sport): Color = when (sport.kind) {
+    br.com.rumoaos5km.data.catalog.SportKind.COLETIVO -> DrillColor
+    br.com.rumoaos5km.data.catalog.SportKind.CORRIDA -> Color(0xFFF59AB8)
+    br.com.rumoaos5km.data.catalog.SportKind.LUTA -> Color(0xFFE8C27A)
 }
 
 /** As 8 cores que o usuário escolhe para um treino (`Workout.colorIndex`). */
