@@ -222,7 +222,8 @@ fun FullsterkurApp(openSessionRequest: Int = 0) {
         bottomBar = {
             if (onTab) {
                 Column {
-                    ActiveSessionBar(onOpen = ::openSession)
+                    // No Início o cartão "Treino em andamento" já mostra o treino aberto: sem faixa repetida.
+                    if (current?.hierarchy?.any { it.route == Tab.Inicio.route } != true) ActiveSessionBar(onOpen = ::openSession)
                     PillNavBar(
                         selected = { tab -> current?.hierarchy?.any { it.route == tab.route } == true },
                         onSelect = { nav.goToTab(it) },
