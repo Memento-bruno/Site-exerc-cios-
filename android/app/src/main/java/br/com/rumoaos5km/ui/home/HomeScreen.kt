@@ -77,7 +77,6 @@ import br.com.rumoaos5km.data.store.AppRepository
 import br.com.rumoaos5km.domain.Calories
 import br.com.rumoaos5km.domain.Stats
 import br.com.rumoaos5km.domain.plan.Goal
-import androidx.compose.ui.platform.LocalContext
 import br.com.rumoaos5km.ui.components.EmptyState
 import br.com.rumoaos5km.ui.components.PrimaryButton
 import br.com.rumoaos5km.ui.components.ScreenHeader
@@ -125,7 +124,6 @@ fun HomeScreen(
     // "Treino sob medida": abre o questionário (com o objetivo já escolhido, se a pessoa tocou num).
     onTailoredPlan: (goal: Goal?) -> Unit = {},
 ) {
-    val context = LocalContext.current
     val profile by AppRepository.profile.collectAsStateWithLifecycle()
     val workouts by AppRepository.workouts.collectAsStateWithLifecycle()
     val sessions by AppRepository.sessions.collectAsStateWithLifecycle()
@@ -142,8 +140,6 @@ fun HomeScreen(
     val today = Stats.localDate(now)
 
     val suggestion = remember(workouts, sessions, today) { suggestWorkout(workouts, sessions, today) }
-    // Depois de montado, o plano sob medida fica na aba Treinos; aqui só a jornada para quem não tem.
-    val tailored = remember(workouts) { savedTailoredPlan(context, workouts) }
     val activeSession = active
 
     LazyColumn(
@@ -169,8 +165,9 @@ fun HomeScreen(
             }
         }
 
-        // Sem plano sob medida ainda: a jornada começa aqui, no topo do Início.
-        if (tailored == null) {
+        // Sem nenhum treino salvo: a jornada do sob medida começa aqui, no topo do Início. Com qualquer
+        // treino (sob medida ou montado à mão), ela sai daqui e fica na aba Treinos.
+        if (workouts.isEmpty()) {
             item(key = "tailored") {
                 TailoredPlanStartCard(
                     onStart = onTailoredPlan,
