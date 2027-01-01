@@ -1,5 +1,6 @@
 package br.com.rumoaos5km.ui.motion
 
+import br.com.rumoaos5km.ui.theme.sceneBackground
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.Canvas
@@ -62,7 +63,7 @@ private const val DEG_PER_PX = 0.35f
 
 /** Miniatura parada do aparelho em 3D (lista de equipamentos). */
 @Composable
-fun EquipmentThumbnail(equipment: Equipment, modifier: Modifier = Modifier, size: Dp = 56.dp) {
+fun EquipmentThumbnail(equipment: Equipment, modifier: Modifier = Modifier, size: Dp = 64.dp) {
     val shapes = remember(equipment) { EquipmentModels.of(equipment) }
     val bounds = remember(equipment) { MotionRenderer.bounds(shapes) }
     val clip = remember { Path() }
@@ -71,8 +72,7 @@ fun EquipmentThumbnail(equipment: Equipment, modifier: Modifier = Modifier, size
     Canvas(
         modifier
             .size(size)
-            .clip(MaterialTheme.shapes.small)
-            .background(Color(Palette.BG)),
+            .sceneBackground(shape = MaterialTheme.shapes.medium, glowX = 0.5f, glowY = 0.4f, glowAlpha = 0.2f),
     ) {
         val cam = Camera(View.DESTAQUE.yaw, EQUIP_PITCH)
         val fit = MotionRenderer.fit(bounds, cam, this.size.width, this.size.height, pad = 0.06f)
@@ -128,8 +128,7 @@ fun EquipmentViewerDialog(
                         .padding(top = Spacing.md)
                         .fillMaxWidth()
                         .height(300.dp)
-                        .clip(MaterialTheme.shapes.large)
-                        .background(Color(Palette.BG)),
+                        .sceneBackground(shape = MaterialTheme.shapes.large, glowX = 0.5f, glowY = 0.35f, glowAlpha = 0.24f),
                 ) {
                     Canvas(
                         Modifier

@@ -211,6 +211,8 @@ private fun MonthGrid(
     }
 }
 
+private val DaySquare = androidx.compose.foundation.shape.RoundedCornerShape(12.dp)
+
 @Composable
 private fun DayCell(
     date: LocalDate,
@@ -223,7 +225,9 @@ private fun DayCell(
     val fill = when {
         marks.size == 1 -> marks[0].color
         marks.size >= 2 -> CardHighest
-        else -> Color.Transparent
+        // Mapa de calor: todo dia já passado vira um quadradinho apagado; o dia treinado acende na cor do treino.
+        isFuture -> Color.Transparent
+        else -> Color(0x12FFFFFF)
     }
     val numberColor = when {
         marks.size == 1 -> onFill(fill)
@@ -260,10 +264,10 @@ private fun DayCell(
         Box(
             Modifier
                 .padding(top = 4.dp)
-                .size(36.dp)
-                .clip(CircleShape)
+                .size(40.dp)
+                .clip(DaySquare)
                 .background(fill)
-                .border(2.dp, ring, CircleShape),
+                .border(if (isFuture && !isToday) 1.dp else 2.dp, if (isFuture && ring == Color.Transparent) Color(0x12FFFFFF) else ring, DaySquare),
             contentAlignment = Alignment.Center,
         ) {
             Text(

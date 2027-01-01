@@ -2,6 +2,17 @@
 
 package br.com.rumoaos5km.ui.settings
 
+import br.com.rumoaos5km.ui.theme.TextPrimary
+import br.com.rumoaos5km.ui.theme.Black
+import br.com.rumoaos5km.ui.theme.BrandBlue
+import br.com.rumoaos5km.ui.theme.sceneBackground
+import br.com.rumoaos5km.ui.components.TwoToneNumber
+import br.com.rumoaos5km.ui.components.BracketLabel
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.draw.clip
+import androidx.compose.foundation.background
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.layout.size
 import android.content.ActivityNotFoundException
 import android.content.Context
 import android.content.Intent
@@ -142,7 +153,11 @@ fun SettingsScreen() {
             verticalArrangement = Arrangement.spacedBy(Spacing.lg),
         ) {
             item(key = "header") {
-                ScreenHeader(title = "Perfil", subtitle = "Seus dados ficam só neste celular")
+                ScreenHeader(title = "Perfil", eyebrow = "Seus dados ficam só neste celular")
+            }
+
+            item(key = "card") {
+                ProfileCard(profile, Modifier.padding(horizontal = Spacing.screen).padding(bottom = Spacing.lg))
             }
 
             item(key = "you") {
@@ -598,5 +613,43 @@ private fun shareBackup(context: Context, scope: CoroutineScope, message: (Strin
             context.startActivity(chooser)
         }.isSuccess
         if (!sent) message("Nenhum app disponível para enviar o backup.")
+    }
+}
+
+/** Cartão do topo: iniciais grandes e três números (treinos feitos, treinos salvos, peso). */
+@Composable
+private fun ProfileCard(profile: br.com.rumoaos5km.data.model.UserProfile, modifier: Modifier = Modifier) {
+    val sessions by AppRepository.sessions.collectAsStateWithLifecycle()
+    val workouts by AppRepository.workouts.collectAsStateWithLifecycle()
+    val initials = profile.name.trim().split(Regex("\\s+")).filter { it.isNotEmpty() }
+        .let { parts -> (parts.take(1) + parts.drop(1).takeLast(1)).joinToString("") { it.take(1).uppercase() } }
+        .ifEmpty { "?" }
+    Column(
+        modifier
+            .fillMaxWidth()
+            .sceneBackground(glowX = 0.2f, glowY = 0.2f, glowAlpha = 0.26f)
+            .padding(Spacing.lg),
+        verticalArrangement = Arrangement.spacedBy(Spacing.lg),
+    ) {
+        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Spacing.md)) {
+            Box(
+                Modifier.size(64.dp).clip(CircleShape).background(BrandBlue),
+                contentAlignment = Alignment.Center,
+            ) {
+                Text(initials, style = MaterialTheme.typography.headlineSmall, color = Black)
+            }
+            Column {
+                Text(profile.name.ifBlank { "Seu nome" }, style = MaterialTheme.typography.headlineSmall, color = TextPrimary)
+                Text("Fullsterkur", style = MaterialTheme.typography.bodySmall, color = TextSecondary)
+            }
+        }
+        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
+            Column { BracketLabel("Feitos"); TwoToneNumber("${sessions.size}", "treinos") }
+            Column { BracketLabel("Salvos"); TwoToneNumber("${workouts.size}", "treinos") }
+            Column {
+                BracketLabel("Peso")
+                TwoToneNumber(profile.weightKg?.let { br.com.rumoaos5km.ui.builder.BuilderLogic.formatDecimal(it) } ?: "—", if (profile.weightKg != null) "kg" else null)
+            }
+        }
     }
 }

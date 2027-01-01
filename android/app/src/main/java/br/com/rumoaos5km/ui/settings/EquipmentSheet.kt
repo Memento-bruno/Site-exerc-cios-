@@ -193,10 +193,11 @@ internal fun EquipmentSheet(
                             ),
                         verticalAlignment = Alignment.CenterVertically,
                     ) {
-                        Text(
+                        br.com.rumoaos5km.ui.components.BracketLabel(
                             kind.label,
-                            style = MaterialTheme.typography.titleMedium,
-                            modifier = Modifier.weight(1f).semantics { heading() },
+                            heading = true,
+                            color = br.com.rumoaos5km.ui.theme.TextSecondary,
+                            modifier = Modifier.weight(1f),
                         )
                         Text(
                             "$inGroup/${list.size}",

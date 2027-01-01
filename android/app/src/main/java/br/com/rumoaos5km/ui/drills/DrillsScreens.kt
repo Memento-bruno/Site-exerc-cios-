@@ -138,10 +138,10 @@ fun DrillsHomeScreen(onBack: () -> Unit, onOpenSport: (Sport) -> Unit) {
         ) {
             SportKind.entries.forEach { kind ->
                 item(key = "k-" + kind.name) {
-                    Text(
+                    br.com.rumoaos5km.ui.components.BracketLabel(
                         kind.label,
-                        style = MaterialTheme.typography.titleMedium,
-                        modifier = Modifier.padding(top = Spacing.md, bottom = Spacing.xs),
+                        heading = true,
+                        modifier = Modifier.padding(top = Spacing.lg, bottom = Spacing.sm),
                     )
                 }
                 items(Sport.entries.filter { it.kind == kind }, key = { it.name }) { sp ->
