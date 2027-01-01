@@ -2,6 +2,7 @@
 
 package br.com.rumoaos5km.ui.settings
 
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
@@ -27,15 +28,22 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TriStateCheckbox
 import androidx.compose.material3.rememberModalBottomSheetState
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.state.ToggleableState
 import br.com.rumoaos5km.data.catalog.Equipment
 import br.com.rumoaos5km.data.catalog.EquipmentKind
 import br.com.rumoaos5km.ui.components.Pill
+import br.com.rumoaos5km.ui.motion.EquipmentThumbnail
+import br.com.rumoaos5km.ui.motion.EquipmentViewerDialog
 import br.com.rumoaos5km.ui.theme.Dimens
 import br.com.rumoaos5km.ui.theme.Spacing
 
@@ -96,6 +104,15 @@ internal fun EquipmentSheet(
 ) {
     val sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)
     val selected = effectiveEquipment(saved)
+    var viewing by remember { mutableStateOf<Equipment?>(null) }
+    viewing?.let { eq ->
+        EquipmentViewerDialog(
+            equipment = eq,
+            checked = eq in selected,
+            onCheckedChange = { on -> onChange(normalizeEquipment(if (on) selected + eq else selected - eq)) },
+            onDismiss = { viewing = null },
+        )
+    }
     val groups = EquipmentKind.entries.mapNotNull { kind ->
         val list = Equipment.entries.filter { it.kind == kind }
         if (list.isEmpty()) null else kind to list
@@ -113,7 +130,7 @@ internal fun EquipmentSheet(
                 modifier = Modifier.semantics { heading() },
             )
             Text(
-                "Marque o que tem na sua academia. A biblioteca e as trocas de exercício usam esta lista.",
+                "Marque o que tem na sua academia. A biblioteca e as trocas de exercício usam esta lista. Toque na imagem para ver o aparelho em 3D.",
                 style = MaterialTheme.typography.bodyMedium,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                 modifier = Modifier.padding(top = Spacing.xs),
@@ -176,10 +193,11 @@ internal fun EquipmentSheet(
                             ),
                         verticalAlignment = Alignment.CenterVertically,
                     ) {
-                        Text(
+                        br.com.rumoaos5km.ui.components.BracketLabel(
                             kind.label,
-                            style = MaterialTheme.typography.titleMedium,
-                            modifier = Modifier.weight(1f).semantics { heading() },
+                            heading = true,
+                            color = br.com.rumoaos5km.ui.theme.TextSecondary,
+                            modifier = Modifier.weight(1f),
                         )
                         Text(
                             "$inGroup/${list.size}",
@@ -203,13 +221,20 @@ internal fun EquipmentSheet(
                                     onChange(normalizeEquipment(if (on) selected + eq else selected - eq))
                                 },
                             )
-                            .padding(start = Spacing.sm),
+                            .padding(start = Spacing.sm, top = Spacing.xs, bottom = Spacing.xs),
                         verticalAlignment = Alignment.CenterVertically,
                     ) {
+                        // Miniatura 3D: tocar abre o aparelho grande, girando.
+                        EquipmentThumbnail(
+                            eq,
+                            modifier = Modifier
+                                .clickable(role = Role.Button, onClickLabel = "Ver em 3D") { viewing = eq }
+                                .semantics { contentDescription = "Ver ${eq.label} em 3D" },
+                        )
                         Text(
                             eq.label,
                             style = MaterialTheme.typography.bodyLarge,
-                            modifier = Modifier.weight(1f),
+                            modifier = Modifier.weight(1f).padding(start = Spacing.md),
                         )
                         Checkbox(checked = checked, onCheckedChange = null)
                     }

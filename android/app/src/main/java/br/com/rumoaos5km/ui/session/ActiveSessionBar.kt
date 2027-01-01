@@ -22,6 +22,10 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.foundation.border
+import br.com.rumoaos5km.ui.theme.HairlineColor
+import br.com.rumoaos5km.ui.theme.PillShape
+import br.com.rumoaos5km.ui.theme.sceneBackground
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
@@ -75,12 +79,16 @@ fun ActiveSessionBar(onOpen: () -> Unit) {
 
     Row(
         modifier = Modifier
+            .padding(horizontal = 14.dp)
+            .padding(bottom = Spacing.sm)
             .fillMaxWidth()
-            .background(MidnightNavy)
+            .clip(PillShape)
+            .sceneBackground(shape = PillShape, glowX = 0.1f, glowY = 0.5f, glowAlpha = 0.3f)
+            .border(1.dp, HairlineColor, PillShape)
             .clickable(role = Role.Button, onClickLabel = "Abrir treino", onClick = onOpen)
             .semantics(mergeDescendants = true) { contentDescription = spoken }
             .heightIn(min = 56.dp)
-            .padding(horizontal = Spacing.screen, vertical = Spacing.sm),
+            .padding(start = Spacing.lg, end = Spacing.md, top = Spacing.sm, bottom = Spacing.sm),
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(Spacing.md),
     ) {

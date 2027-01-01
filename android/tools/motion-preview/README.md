@@ -134,3 +134,21 @@ Cores em `Palette` (FRAME, PAD, METAL, PLATE...).
 - Paredes, portas e encostos grandes: use cor com alfa ou moldura (`Rod`/`Cable`) para não esconder o boneco.
 - Unilaterais: o app acende só os músculos do lado que mais se move (`MotionRenderer.workingSide`).
 - O motor não gira o antebraço (pronada × supinada); diferencie variações pela pegada/largura/amplitude.
+
+## Equipamentos em 3D
+
+Cada equipamento do catálogo (`Equipment` em `Catalog.kt`) tem um modelo 3D no mesmo motor, em
+`motion/equipment/EquipmentModels.kt`. Ele aparece como miniatura na tela "Minha academia →
+Equipamentos disponíveis"; tocar na miniatura abre o aparelho grande, girando.
+
+```bash
+gradle -q run --args="equipamentos"                      # out/equipamentos.png (todos, câmera 3/4)
+gradle -q run --args="equipamentos SMITH LEG_PRESS_45"   # só alguns
+gradle -q run --args="equipamento-gif CROSSOVER 360"     # out/equipamento-CROSSOVER.gif (girando)
+gradle -q run --args="equipamentos extras"               # modelos por nome (EquipmentModels.byName)
+```
+
+Equipamento novo no catálogo: ponha o modelo no `when` de `EquipmentModels` (ou em `byName`, pelo
+nome do enum, quando o equipamento vem de outro PR). O `EquipmentModelsTest` falha se algum sair
+vazio ou afundar no chão. `byName` já tem os do PR de esportes e lutas (PAREDE, cones, bolas, gol,
+cesta, saco de pancada, luvas, boneco de grappling, kimono...).

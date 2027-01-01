@@ -6,6 +6,22 @@ import android.content.pm.PackageManager
 import android.os.Build
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxHeight
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.navigationBarsPadding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.selection.selectable
+import androidx.compose.foundation.selection.selectableGroup
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.unit.dp
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material.icons.Icons
@@ -72,6 +88,11 @@ import br.com.rumoaos5km.ui.theme.TextPrimary
 import br.com.rumoaos5km.ui.theme.TextSecondary
 import br.com.rumoaos5km.ui.theme.onFill
 import br.com.rumoaos5km.ui.workouts.WorkoutsScreen
+import br.com.rumoaos5km.ui.drills.DrillSportScreen
+import br.com.rumoaos5km.ui.drills.DrillsHomeScreen
+import br.com.rumoaos5km.ui.run.RunPlanScreen
+import br.com.rumoaos5km.data.catalog.Sport
+import br.com.rumoaos5km.data.model.Workout
 import java.time.Duration
 import java.time.Instant
 
@@ -91,6 +112,10 @@ object Routes {
     const val SESSION = "sessao"
     const val REPORT = "relatorio/{id}"
     const val PLAN = "sob-medida"
+    const val DRILLS = "drills"
+    const val DRILL_SPORT = "drills/{sport}"
+    const val RUN_PLAN = "corrida-plano"
+    fun drillSport(s: Sport) = "drills/${s.name}"
     fun exercise(id: String) = "exercicio/$id"
     fun builder(id: String?) = if (id == null) "montar" else "montar?id=$id"
     fun report(id: String) = "relatorio/$id"
@@ -138,9 +163,9 @@ fun FullsterkurApp(openSessionRequest: Int = 0) {
         runCatching { notificationPermission.launch(Manifest.permission.POST_NOTIFICATIONS) }
     }
 
-    fun beginNew(workoutId: String?) {
+    fun beginNew(workoutId: String?, built: Workout? = null) {
         askNotificationsOnce()
-        AppRepository.startSession(workoutId?.let { AppRepository.workout(it) })
+        AppRepository.startSession(built ?: workoutId?.let { AppRepository.workout(it) })
         openSession()
     }
 
@@ -157,12 +182,22 @@ fun FullsterkurApp(openSessionRequest: Int = 0) {
         }
     }
 
+    /** Começa um treino montado na hora (plano de corrida), que não está salvo em Treinos. */
+    fun startBuilt(w: Workout) {
+        val active = AppRepository.active.value
+        when {
+            active == null -> beginNew(w.id, w)
+            active.workoutId == w.id -> openSession()
+            else -> pendingStart = PendingStart(w.id, w)
+        }
+    }
+
     val activeSession by AppRepository.active.collectAsStateWithLifecycle()
     val pending = pendingStart
     val openSessionNow = activeSession
     // Se o treino aberto terminou enquanto o diálogo estava na tela, não há o que perguntar.
     if (pending != null && openSessionNow != null) {
-        val target = pending.workoutId?.let { AppRepository.workout(it)?.name } ?: "Treino livre"
+        val target = pending.built?.name ?: pending.workoutId?.let { AppRepository.workout(it)?.name } ?: "Treino livre"
         ActiveWorkoutDialog(
             active = openSessionNow,
             targetName = target,
@@ -177,7 +212,7 @@ fun FullsterkurApp(openSessionRequest: Int = 0) {
                 RestAlarm.clearEnd(context)
                 SetTimerStore.clear()
                 AppRepository.discardActive()
-                beginNew(pending.workoutId)
+                beginNew(pending.workoutId, pending.built)
             },
             onDismiss = { pendingStart = null },
         )
@@ -187,25 +222,12 @@ fun FullsterkurApp(openSessionRequest: Int = 0) {
         bottomBar = {
             if (onTab) {
                 Column {
-                    ActiveSessionBar(onOpen = ::openSession)
-                    NavigationBar(containerColor = SurfaceLow, contentColor = TextPrimary) {
-                        Tab.entries.forEach { tab ->
-                            val selected = current?.hierarchy?.any { it.route == tab.route } == true
-                            NavigationBarItem(
-                                selected = selected,
-                                onClick = { nav.goToTab(tab) },
-                                icon = { Icon(if (selected) tab.selectedIcon else tab.icon, contentDescription = null) },
-                                label = { Text(tab.label) },
-                                colors = NavigationBarItemDefaults.colors(
-                                    selectedIconColor = onFill(BrandBlue),
-                                    selectedTextColor = TextPrimary,
-                                    indicatorColor = BrandBlue,
-                                    unselectedIconColor = TextSecondary,
-                                    unselectedTextColor = TextSecondary,
-                                ),
-                            )
-                        }
-                    }
+                    // No Início o cartão "Treino em andamento" já mostra o treino aberto: sem faixa repetida.
+                    if (current?.hierarchy?.any { it.route == Tab.Inicio.route } != true) ActiveSessionBar(onOpen = ::openSession)
+                    PillNavBar(
+                        selected = { tab -> current?.hierarchy?.any { it.route == tab.route } == true },
+                        onSelect = { nav.goToTab(it) },
+                    )
                 }
             }
         },
@@ -229,12 +251,16 @@ fun FullsterkurApp(openSessionRequest: Int = 0) {
                 WorkoutsScreen(
                     onCreate = { nav.navigate(Routes.builder(null)) },
                     onGenerate = { nav.navigate(Routes.PLAN) },
+                    onRunPlan = { nav.navigate(Routes.RUN_PLAN) },
                     onEdit = { nav.navigate(Routes.builder(it)) },
                     onStart = ::startWorkout,
                 )
             }
             composable(Tab.Exercicios.route) {
-                LibraryScreen(onOpenExercise = { nav.navigate(Routes.exercise(it)) })
+                LibraryScreen(
+                    onOpenExercise = { nav.navigate(Routes.exercise(it)) },
+                    onOpenDrills = { nav.navigate(Routes.DRILLS) },
+                )
             }
             composable(Tab.Historico.route) {
                 HistoryScreen(
@@ -268,6 +294,28 @@ fun FullsterkurApp(openSessionRequest: Int = 0) {
                     onOpenExercise = { nav.navigate(Routes.exercise(it)) },
                 )
             }
+            composable(Routes.DRILLS) {
+                DrillsHomeScreen(
+                    onBack = { nav.popBackStack() },
+                    onOpenSport = { nav.navigate(Routes.drillSport(it)) },
+                )
+            }
+            composable(Routes.DRILL_SPORT) { entry ->
+                val sport = Sport.entries.firstOrNull { it.name == entry.arguments?.getString("sport") } ?: Sport.CORRIDA
+                DrillSportScreen(
+                    sport = sport,
+                    onBack = { nav.popBackStack() },
+                    onOpenExercise = { nav.navigate(Routes.exercise(it)) },
+                    onOpenBuilder = { nav.navigate(Routes.builder(it)) },
+                    onOpenRunPlan = { nav.navigate(Routes.RUN_PLAN) },
+                )
+            }
+            composable(Routes.RUN_PLAN) {
+                RunPlanScreen(
+                    onBack = { nav.popBackStack() },
+                    onStart = ::startBuilt,
+                )
+            }
             composable(Routes.SESSION) {
                 SessionScreen(
                     onMinimize = { nav.popBackStack() },
@@ -290,7 +338,7 @@ fun FullsterkurApp(openSessionRequest: Int = 0) {
 }
 
 /** Treino que a pessoa pediu para começar enquanto outro estava aberto (null = treino livre). */
-private data class PendingStart(val workoutId: String?)
+private data class PendingStart(val workoutId: String?, val built: Workout? = null)
 
 private const val UI_PREFS = "interface"
 private const val KEY_NOTIFICATION_ASKED = "notificacao_pedida"
@@ -341,5 +389,67 @@ private fun NavHostController.goToTab(tab: Tab) {
         popUpTo(graph.findStartDestination().id) { saveState = true }
         launchSingleTop = true
         restoreState = true
+    }
+}
+
+/**
+ * Menu em pílula flutuante: a aba ativa vira uma pílula Powder Blue com ícone e nome; as outras só ícone.
+ */
+@Composable
+private fun PillNavBar(selected: (Tab) -> Boolean, onSelect: (Tab) -> Unit) {
+    val haptic = androidx.compose.ui.platform.LocalHapticFeedback.current
+    Row(
+        modifier = Modifier
+            .fillMaxWidth()
+            .background(androidx.compose.ui.graphics.Brush.verticalGradient(listOf(androidx.compose.ui.graphics.Color.Transparent, br.com.rumoaos5km.ui.theme.RavenBlack)))
+            .navigationBarsPadding()
+            .padding(start = 14.dp, end = 14.dp, bottom = 14.dp)
+            .height(br.com.rumoaos5km.ui.theme.Dimens.navBar)
+            .clip(br.com.rumoaos5km.ui.theme.PillShape)
+            .background(androidx.compose.ui.graphics.Color(0xF7121A21))
+            .border(1.dp, br.com.rumoaos5km.ui.theme.HairlineColor, br.com.rumoaos5km.ui.theme.PillShape)
+            .padding(6.dp)
+            .selectableGroup(),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(4.dp),
+    ) {
+        Tab.entries.forEach { tab ->
+            val isSel = selected(tab)
+            val weight by androidx.compose.animation.core.animateFloatAsState(if (isSel) 2.4f else 1f, label = "navW")
+            Row(
+                modifier = Modifier
+                    .weight(weight)
+                    .fillMaxHeight()
+                    .clip(br.com.rumoaos5km.ui.theme.PillShape)
+                    .background(if (isSel) BrandBlue else androidx.compose.ui.graphics.Color.Transparent)
+                    .selectable(
+                        selected = isSel,
+                        role = androidx.compose.ui.semantics.Role.Tab,
+                        onClick = {
+                            haptic.performHapticFeedback(androidx.compose.ui.hapticfeedback.HapticFeedbackType.TextHandleMove)
+                            onSelect(tab)
+                        },
+                    )
+                    .semantics { contentDescription = tab.label },
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.Center,
+            ) {
+                Icon(
+                    if (isSel) tab.selectedIcon else tab.icon,
+                    contentDescription = null,
+                    tint = if (isSel) onFill(BrandBlue) else TextSecondary,
+                    modifier = Modifier.size(22.dp),
+                )
+                if (isSel) {
+                    Text(
+                        tab.label,
+                        style = MaterialTheme.typography.labelMedium.copy(fontWeight = androidx.compose.ui.text.font.FontWeight.SemiBold),
+                        color = onFill(BrandBlue),
+                        maxLines = 1,
+                        modifier = Modifier.padding(start = 6.dp),
+                    )
+                }
+            }
+        }
     }
 }

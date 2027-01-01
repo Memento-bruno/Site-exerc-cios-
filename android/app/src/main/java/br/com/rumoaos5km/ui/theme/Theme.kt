@@ -10,12 +10,15 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.lerp
 import androidx.compose.ui.graphics.luminance
 import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.font.Font
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.TextUnit
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.em
 import androidx.compose.ui.unit.sp
+import br.com.rumoaos5km.R
 import br.com.rumoaos5km.data.catalog.Category
 
 /*
@@ -125,83 +128,114 @@ private val Scheme = darkColorScheme(
 )
 
 // ---------------------------------------------------------------- Tipografia
+/**
+ * Inter Tight (Google Fonts, licença OFL; texto da licença em assets/licencas/inter-tight-OFL.txt).
+ * Direção de jan/2027 ("noite de academia"): títulos em peso 500 bem apertados, números grandes
+ * em peso 300 com a unidade num segundo tom, rótulos miúdos em caixa alta entre colchetes.
+ */
+val InterTight = FontFamily(
+    Font(R.font.inter_tight_light, FontWeight.Light),
+    Font(R.font.inter_tight_regular, FontWeight.Normal),
+    Font(R.font.inter_tight_medium, FontWeight.Medium),
+    Font(R.font.inter_tight_semibold, FontWeight.SemiBold),
+    Font(R.font.inter_tight_bold, FontWeight.Bold),
+    Font(R.font.inter_tight_extrabold, FontWeight.ExtraBold),
+    Font(R.font.inter_tight_extrabold, FontWeight.Black),
+)
+
 private const val TABULAR = "tnum"
 
 private fun style(
     size: Int,
     line: Int,
     weight: FontWeight,
-    tracking: Double = 0.0,
+    trackingEm: Double = 0.0,
     tabular: Boolean = false,
 ) = TextStyle(
-    fontFamily = FontFamily.Default,
+    fontFamily = InterTight,
     fontSize = size.sp,
     lineHeight = line.sp,
     fontWeight = weight,
-    letterSpacing = tracking.sp,
+    letterSpacing = trackingEm.em,
     fontFeatureSettings = if (tabular) TABULAR else null,
 )
 
 /** Escala tipográfica M3. Display/headline com algarismos tabulares (números não "dançam"). */
 val AppTypography = Typography(
-    displayLarge = style(57, 60, FontWeight.Black, -1.5, tabular = true),
-    displayMedium = style(45, 50, FontWeight.ExtraBold, -1.0, tabular = true),
-    displaySmall = style(36, 42, FontWeight.ExtraBold, -0.5, tabular = true),
-    headlineLarge = style(32, 38, FontWeight.ExtraBold, -0.5, tabular = true),
-    headlineMedium = style(28, 34, FontWeight.Bold, -0.25, tabular = true),
-    headlineSmall = style(24, 30, FontWeight.Bold, 0.0, tabular = true),
-    titleLarge = style(22, 28, FontWeight.Bold),
-    titleMedium = style(17, 24, FontWeight.SemiBold, 0.1),
-    titleSmall = style(15, 20, FontWeight.SemiBold, 0.1),
-    bodyLarge = style(16, 24, FontWeight.Normal, 0.15),
-    bodyMedium = style(14, 20, FontWeight.Normal, 0.2),
-    bodySmall = style(12, 16, FontWeight.Normal, 0.3),
-    labelLarge = style(15, 20, FontWeight.SemiBold, 0.1, tabular = true),
-    labelMedium = style(13, 16, FontWeight.SemiBold, 0.4),
-    labelSmall = style(11, 16, FontWeight.Bold, 0.8),
+    displayLarge = style(57, 58, FontWeight.Light, -0.04, tabular = true),
+    displayMedium = style(45, 48, FontWeight.Light, -0.04, tabular = true),
+    displaySmall = style(36, 40, FontWeight.Medium, -0.035, tabular = true),
+    headlineLarge = style(32, 36, FontWeight.Medium, -0.035, tabular = true),
+    headlineMedium = style(28, 32, FontWeight.Medium, -0.035, tabular = true),
+    headlineSmall = style(24, 28, FontWeight.Medium, -0.03, tabular = true),
+    titleLarge = style(21, 26, FontWeight.Medium, -0.02),
+    titleMedium = style(17, 22, FontWeight.SemiBold, -0.01),
+    titleSmall = style(15, 20, FontWeight.SemiBold, -0.005),
+    bodyLarge = style(16, 24, FontWeight.Normal, 0.0),
+    bodyMedium = style(14, 20, FontWeight.Normal, 0.005),
+    bodySmall = style(12, 16, FontWeight.Normal, 0.01),
+    labelLarge = style(15, 20, FontWeight.SemiBold, 0.0, tabular = true),
+    labelMedium = style(13, 16, FontWeight.Medium, 0.01),
+    labelSmall = style(11, 14, FontWeight.SemiBold, 0.12),
 )
+
+/** Rótulo miúdo de seção, em caixa alta e espaçado: use com [bracket] → "[ TREINO DE HOJE ]". */
+val CapsLabel = TextStyle(
+    fontFamily = InterTight,
+    fontSize = 11.sp,
+    lineHeight = 14.sp,
+    fontWeight = FontWeight.SemiBold,
+    letterSpacing = 0.12.em,
+)
+
+/** "Treino de hoje" → "[ TREINO DE HOJE ]". */
+fun bracket(text: String): String = "[ ${text.uppercase()} ]"
 
 /**
  * Estilos de número para leitura "de relance" na academia. Todos tabulares.
+ * Números grandes em peso leve (300); a unidade vai ao lado em [UnitLabel] com cor [UnitTone].
  * Ex.: `Text("1:30", style = NumberStyles.Timer)`.
  */
 object NumberStyles {
-    /** Timer de descanso em tela cheia. */
-    val Timer = numberStyle(88.sp, FontWeight.Black, -2.0)
+    /** Timer de descanso e tempo do treino. */
+    val Timer = numberStyle(88.sp, FontWeight.Light, -0.05)
     /** Número herói (calorias no relatório, carga da série atual). */
-    val Hero = numberStyle(56.sp, FontWeight.Black, -1.5)
+    val Hero = numberStyle(56.sp, FontWeight.Light, -0.045)
     /** Número de StatTile. */
-    val Stat = numberStyle(32.sp, FontWeight.ExtraBold, -0.5)
+    val Stat = numberStyle(32.sp, FontWeight.Light, -0.035)
     /** Número dentro de NumberStepper e linhas de série. */
-    val Input = numberStyle(26.sp, FontWeight.Bold, -0.25)
+    val Input = numberStyle(26.sp, FontWeight.Medium, -0.02)
     /** Número pequeno em listas (ex.: "4 × 10"). */
-    val Inline = numberStyle(17.sp, FontWeight.SemiBold, 0.0)
+    val Inline = numberStyle(17.sp, FontWeight.Medium, 0.0)
     /** Unidade ao lado de um número (kg, kcal, min). */
     val UnitLabel = TextStyle(
-        fontFamily = FontFamily.Default,
+        fontFamily = InterTight,
         fontSize = 14.sp,
         lineHeight = 18.sp,
-        fontWeight = FontWeight.SemiBold,
-        letterSpacing = 0.2.sp,
+        fontWeight = FontWeight.Normal,
+        letterSpacing = 0.sp,
     )
 
-    private fun numberStyle(size: TextUnit, weight: FontWeight, tracking: Double) = TextStyle(
-        fontFamily = FontFamily.Default,
+    private fun numberStyle(size: TextUnit, weight: FontWeight, trackingEm: Double) = TextStyle(
+        fontFamily = InterTight,
         fontSize = size,
-        lineHeight = size * 1.05f,
+        lineHeight = size * 1.02f,
         fontWeight = weight,
-        letterSpacing = tracking.sp,
+        letterSpacing = trackingEm.em,
         fontFeatureSettings = TABULAR,
     )
 }
 
+/** Segundo tom de texto (unidade do número, primeira palavra da saudação): branco a 50%. */
+val UnitTone = Color(0x80FFFFFF)
+
 // ---------------------------------------------------------------- Formas
-/** Cantos: xs 6 (tags), s 10 (campos), m 16 (cards), l 24 (sheets, cards herói), xl 32. */
+/** Cantos: xs 8 (tags), s 12 (campos), m 22 (cards), l 28 (sheets, cards herói), xl 32. */
 val AppShapes = Shapes(
-    extraSmall = RoundedCornerShape(6.dp),
-    small = RoundedCornerShape(10.dp),
-    medium = RoundedCornerShape(16.dp),
-    large = RoundedCornerShape(24.dp),
+    extraSmall = RoundedCornerShape(8.dp),
+    small = RoundedCornerShape(12.dp),
+    medium = RoundedCornerShape(22.dp),
+    large = RoundedCornerShape(28.dp),
     extraLarge = RoundedCornerShape(32.dp),
 )
 
@@ -233,6 +267,10 @@ object Dimens {
     val button: Dp = 56.dp
     /** Botão herói (Iniciar treino, Concluir série). */
     val buttonHero: Dp = 64.dp
+    /** Círculo preto com o ícone, dentro do botão principal. */
+    val buttonOrb: Dp = 44.dp
+    /** Altura do menu em pílula flutuante. */
+    val navBar: Dp = 64.dp
     /** Botão do NumberStepper (− e +). */
     val stepper: Dp = 56.dp
     /** Ícone padrão e ícone grande. */
@@ -253,6 +291,17 @@ fun categoryColor(category: Category): Color = when (category) {
     Category.CARDIO -> Color(0xFFF59AB8) // rosa (vermelho fica reservado para destaques)
     Category.PLIOMETRIA -> Color(0xFFE8C27A) // areia
     Category.FUNCIONAL -> Color(0xFFF28B66) // coral
+    Category.DRILL -> DrillColor
+}
+
+/** Cor dos drills de esporte e luta (menta-água, entre o azul pó e a sálvia). */
+val DrillColor = Color(0xFF7FD6D0)
+
+/** Cor de cada esporte nos cartões e tags dos drills. */
+fun sportColor(sport: br.com.rumoaos5km.data.catalog.Sport): Color = when (sport.kind) {
+    br.com.rumoaos5km.data.catalog.SportKind.COLETIVO -> DrillColor
+    br.com.rumoaos5km.data.catalog.SportKind.CORRIDA -> Color(0xFFF59AB8)
+    br.com.rumoaos5km.data.catalog.SportKind.LUTA -> Color(0xFFE8C27A)
 }
 
 /** As 8 cores que o usuário escolhe para um treino (`Workout.colorIndex`). */

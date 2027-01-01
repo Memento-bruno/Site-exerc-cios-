@@ -268,28 +268,19 @@ fun WorkoutBuilderScreen(workoutId: String?, onBack: () -> Unit, onOpenExercise:
             )
 
             Column(verticalArrangement = Arrangement.spacedBy(Spacing.xs)) {
-                Text("Cor", style = MaterialTheme.typography.labelMedium, color = TextSecondary)
+                br.com.rumoaos5km.ui.components.BracketLabel("Cor")
                 ColorChooser(selected = draft.colorIndex, onSelect = { draft = draft.copy(colorIndex = it) })
             }
 
             Column(verticalArrangement = Arrangement.spacedBy(Spacing.xs)) {
-                Text("Dias da semana (opcional)", style = MaterialTheme.typography.labelMedium, color = TextSecondary)
-                FlowRow(
-                    horizontalArrangement = Arrangement.spacedBy(Spacing.xs),
-                    verticalArrangement = Arrangement.spacedBy(Spacing.xs),
-                ) {
-                    WeekdayLabels.forEachIndexed { i, label ->
-                        val day = i + 1
-                        val sel = day in draft.weekdays
-                        Pill(
-                            text = label,
-                            selected = sel,
-                            onClick = {
-                                draft = draft.copy(weekdays = if (sel) draft.weekdays - day else draft.weekdays + day)
-                            },
-                        )
-                    }
-                }
+                br.com.rumoaos5km.ui.components.BracketLabel("Dias da semana (opcional)")
+                WeekdayBlocks(
+                    selected = draft.weekdays,
+                    color = br.com.rumoaos5km.ui.theme.workoutColor(draft.colorIndex),
+                    onToggle = { day ->
+                        draft = draft.copy(weekdays = if (day in draft.weekdays) draft.weekdays - day else draft.weekdays + day)
+                    },
+                )
             }
 
             if (showNotes) {
@@ -322,10 +313,8 @@ fun WorkoutBuilderScreen(workoutId: String?, onBack: () -> Unit, onOpenExercise:
                 EmptyState(
                     icon = Icons.Filled.Add,
                     title = "Treino vazio",
-                    message = "Adicione exercícios da biblioteca. Você pode mudar séries, cargas e descanso de cada um.",
-                    actionLabel = "Adicionar exercício",
-                    onAction = { picker = PICK_ADD },
-                    actionIcon = Icons.Filled.Add,
+                    // Sem botão aqui: o "Adicionar exercício" fixo embaixo é o único (antes havia dois, um escondido).
+                    message = "Toque em \"Adicionar exercício\" embaixo para escolher da biblioteca. Você pode mudar séries, cargas e descanso de cada um.",
                 )
                 if (triedSave) {
                     Text(

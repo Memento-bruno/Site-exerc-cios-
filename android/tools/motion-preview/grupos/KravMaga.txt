@@ -1,0 +1,17 @@
+krav-postura-passiva-e-de-luta
+krav-golpe-de-palma
+krav-martelo
+krav-cotovelada-frontal
+krav-cotovelada-lateral-e-para-tras
+krav-joelhada-direta
+krav-chute-frontal-baixo
+krav-teep-defensivo
+krav-defesa-360
+krav-defende-e-contra-ataca
+krav-levantar-tecnico
+krav-burpee-e-combinacao
+krav-sprint-e-golpes
+krav-chutes-do-chao
+krav-saco-palma-e-martelo
+krav-saco-joelhada-clinch
+krav-saco-chute-frontal

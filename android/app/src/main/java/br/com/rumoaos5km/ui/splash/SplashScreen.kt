@@ -64,6 +64,13 @@ fun SplashScreen(onEnter: () -> Unit) {
         Modifier
             .fillMaxSize()
             .background(Black)
+            // Luz Powder Blue atrás da marca (a mesma luz das cenas do app).
+            .background(
+                androidx.compose.ui.graphics.Brush.radialGradient(
+                    listOf(br.com.rumoaos5km.ui.theme.PowderBlue.copy(alpha = 0.16f), androidx.compose.ui.graphics.Color.Transparent),
+                    radius = 900f,
+                ),
+            )
             .clickable(interactionSource = remember { MutableInteractionSource() }, indication = null, onClick = onEnter)
             .semantics { contentDescription = "Fullsterkur. Toque para abrir o app" }
             .systemBarsPadding()

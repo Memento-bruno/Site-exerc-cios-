@@ -9,11 +9,11 @@ internal val HighlandsParts: List<Part> = listOf(
         rest = Xf(0.0f, 0.0f, 0.0f, 1.0f),
         frames = null,
         shapes = listOf(
-            Shape.Poly(floatArrayOf(34.0f, 92.0f, -20.0f, 232.0f, 92.0f, 232.0f), fill = 0xFF1A3E9E, stroke = null, strokeWidth = 0.0f, round = false),
+            Shape.Poly(floatArrayOf(34.0f, 92.0f, -20.0f, 232.0f, 92.0f, 232.0f), fill = 0xFF0E4A6E, stroke = null, strokeWidth = 0.0f, round = false),
             Shape.Poly(floatArrayOf(34.0f, 92.0f, 46.0f, 122.0f, 39.0f, 117.0f, 34.0f, 126.0f, 29.0f, 117.0f, 23.0f, 122.0f), fill = 0xFFFFFFFF, stroke = null, strokeWidth = 0.0f, round = false),
-            Shape.Poly(floatArrayOf(166.0f, 92.0f, 220.0f, 232.0f, 108.0f, 232.0f), fill = 0xFF1A3E9E, stroke = null, strokeWidth = 0.0f, round = false),
+            Shape.Poly(floatArrayOf(166.0f, 92.0f, 220.0f, 232.0f, 108.0f, 232.0f), fill = 0xFF0E4A6E, stroke = null, strokeWidth = 0.0f, round = false),
             Shape.Poly(floatArrayOf(166.0f, 92.0f, 154.0f, 122.0f, 161.0f, 117.0f, 166.0f, 126.0f, 171.0f, 117.0f, 177.0f, 122.0f), fill = 0xFFFFFFFF, stroke = null, strokeWidth = 0.0f, round = false),
-            Shape.Poly(floatArrayOf(-24.0f, 238.0f, -24.0f, 214.0f, -2.0f, 184.0f, 12.0f, 200.0f, 26.0f, 186.0f, 52.0f, 212.0f, 74.0f, 202.0f, 100.0f, 214.0f, 126.0f, 202.0f, 148.0f, 212.0f, 174.0f, 186.0f, 188.0f, 200.0f, 202.0f, 184.0f, 224.0f, 214.0f, 224.0f, 238.0f), fill = 0xFF2F6BFF, stroke = null, strokeWidth = 0.0f, round = false),
+            Shape.Poly(floatArrayOf(-24.0f, 238.0f, -24.0f, 214.0f, -2.0f, 184.0f, 12.0f, 200.0f, 26.0f, 186.0f, 52.0f, 212.0f, 74.0f, 202.0f, 100.0f, 214.0f, 126.0f, 202.0f, 148.0f, 212.0f, 174.0f, 186.0f, 188.0f, 200.0f, 202.0f, 184.0f, 224.0f, 214.0f, 224.0f, 238.0f), fill = 0xFFB9E2F5, stroke = null, strokeWidth = 0.0f, round = false),
         ),
     ),
     Part(
@@ -108,7 +108,7 @@ internal val HighlandsParts: List<Part> = listOf(
         shapes = listOf(
             Shape.SvgPath("M-10 -80 L10 -80 L38 -68 L43 -58 L36 -36 L28 -14 L30 0 L30 12 L8 22 L0 14 L-8 22 L-30 12 L-30 0 L-28 -14 L-36 -36 L-43 -58 L-38 -68 Z", fill = 0xFFFFFFFF, stroke = null, strokeWidth = 0.0f, round = false),
             Shape.SvgPath("M-26 -42 L-7 -35 L0 -40 L7 -35 L26 -42", fill = null, stroke = 0xFF0A0B0D, strokeWidth = 3.0f, round = true),
-            Shape.Poly(floatArrayOf(-28.0f, -14.0f, 28.0f, -14.0f, 30.0f, 0.0f, -30.0f, 0.0f), fill = 0xFF2F6BFF, stroke = null, strokeWidth = 0.0f, round = false),
+            Shape.Poly(floatArrayOf(-28.0f, -14.0f, 28.0f, -14.0f, 30.0f, 0.0f, -30.0f, 0.0f), fill = 0xFFB9E2F5, stroke = null, strokeWidth = 0.0f, round = false),
             Shape.Rect(-6.0f, -12.0f, 12.0f, 10.0f, 1.0f, fill = null, stroke = 0xFF0A0B0D, strokeWidth = 2.4f, round = false),
         ),
     ),
@@ -149,11 +149,11 @@ internal val HighlandsParts: List<Part> = listOf(
         rest = Xf(100.0f, 22.0f, 0.0f, 1.0f),
         frames = floatArrayOf(0.0f, 100.0f, 191.0f, 0.0f, 1.0f, 0.031200000000000002f, 100.0f, 191.0f, 0.0f, 1.0f, 0.0625f, 100.0f, 191.0f, 0.0f, 1.0f, 0.09380000000000001f, 100.0f, 191.0f, 0.0f, 1.0f, 0.125f, 100.0f, 190.1f, 0.0f, 1.0f, 0.1562f, 100.0f, 186.8f, 0.0f, 1.0f, 0.1875f, 100.0f, 181.8f, 0.0f, 1.0f, 0.2188f, 100.0f, 175.8f, 0.0f, 1.0f, 0.25f, 100.0f, 169.5f, 0.0f, 1.0f, 0.2812f, 100.0f, 163.7f, 0.0f, 1.0f, 0.3125f, 100.0f, 159.1f, 0.0f, 1.0f, 0.34380000000000005f, 100.0f, 156.4f, 0.0f, 1.0f, 0.375f, 100.0f, 155.4f, 0.0f, 1.0f, 0.40619999999999995f, 100.0f, 150.5f, 0.0f, 1.0f, 0.4375f, 100.0f, 142.3f, 0.0f, 1.0f, 0.46880000000000005f, 100.0f, 132.4f, 0.0f, 1.0f, 0.5f, 100.0f, 122.4f, 0.0f, 1.0f, 0.5312f, 100.0f, 114.0f, 0.0f, 1.0f, 0.5625f, 100.0f, 108.9f, 0.0f, 1.0f, 0.5938f, 100.0f, 108.6f, 0.0f, 1.0f, 0.625f, 100.0f, 113.1f, 0.0f, 1.0f, 0.6562f, 100.0f, 118.3f, 0.0f, 1.0f, 0.6875f, 100.0f, 103.0f, 0.0f, 1.0f, 0.7188f, 100.0f, 51.2f, 0.0f, 1.0f, 0.75f, 100.0f, 24.4f, 0.0f, 1.0f, 0.7812f, 100.0f, 15.4f, 0.0f, 1.0f, 0.8125f, 100.0f, 16.8f, 0.0f, 1.0f, 0.8438f, 100.0f, 21.1f, 0.0f, 1.0f, 0.875f, 100.0f, 22.0f, 0.0f, 1.0f, 0.9062f, 100.0f, 22.0f, 0.0f, 1.0f, 0.9375f, 100.0f, 22.0f, 0.0f, 1.0f, 0.9688f, 100.0f, 22.0f, 0.0f, 1.0f, 1.0f, 100.0f, 22.0f, 0.0f, 1.0f),
         shapes = listOf(
-            Shape.Circle(0.0f, 0.0f, 31.0f, fill = 0xFF2F6BFF, stroke = 0xFF0A0B0D, strokeWidth = 4.0f, round = false),
+            Shape.Circle(0.0f, 0.0f, 31.0f, fill = 0xFFB9E2F5, stroke = 0xFF0A0B0D, strokeWidth = 4.0f, round = false),
             Shape.Clip(31.0f, listOf(
-                Shape.Circle(13.0f, 12.0f, 31.0f, fill = 0xFF1A3E9E, stroke = null, strokeWidth = 0.0f, round = false),
-                Shape.Circle(0.0f, 0.0f, 24.0f, fill = 0xFF2F6BFF, stroke = null, strokeWidth = 0.0f, round = false),
-                Shape.SvgPath("M-6 -31 L-2 -18 L-9 -8 L-4 2 M-2 -18 L7 -12", fill = null, stroke = 0xFF1A3E9E, strokeWidth = 2.2f, round = true),
+                Shape.Circle(13.0f, 12.0f, 31.0f, fill = 0xFF0E4A6E, stroke = null, strokeWidth = 0.0f, round = false),
+                Shape.Circle(0.0f, 0.0f, 24.0f, fill = 0xFFB9E2F5, stroke = null, strokeWidth = 0.0f, round = false),
+                Shape.SvgPath("M-6 -31 L-2 -18 L-9 -8 L-4 2 M-2 -18 L7 -12", fill = null, stroke = 0xFF0E4A6E, strokeWidth = 2.2f, round = true),
             )),
             Shape.SvgPath("M-21 -9 A23 23 0 0 1 -6 -22", fill = null, stroke = 0xFFFFFFFF, strokeWidth = 4.0f, round = true),
         ),

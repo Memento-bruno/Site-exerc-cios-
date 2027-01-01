@@ -52,9 +52,9 @@ fun Pill(
     icon: ImageVector? = null,
     trailingIcon: ImageVector? = null,
 ) {
-    val bg by animateColorAsState(if (selected) color.copy(alpha = 0.18f) else CardHigh, label = "pillBg")
+    val bg by animateColorAsState(if (selected) color else CardHigh, label = "pillBg")
     val border by animateColorAsState(if (selected) color else Color.Transparent, label = "pillBorder")
-    val fg = if (selected) legibleAccent(color) else TextPrimary
+    val fg = if (selected) br.com.rumoaos5km.ui.theme.onFill(color) else TextPrimary
     val base = if (onClick != null) modifier.minimumInteractiveComponentSize() else modifier
     Row(
         modifier = base
@@ -85,9 +85,9 @@ fun Tag(
     val fg = legibleAccent(color)
     Row(
         modifier = modifier
-            .clip(MaterialTheme.shapes.extraSmall)
+            .clip(PillShape)
             .background(color.copy(alpha = 0.14f))
-            .padding(horizontal = Spacing.sm, vertical = Spacing.xs),
+            .padding(horizontal = 10.dp, vertical = Spacing.xs),
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(Spacing.xs),
     ) {

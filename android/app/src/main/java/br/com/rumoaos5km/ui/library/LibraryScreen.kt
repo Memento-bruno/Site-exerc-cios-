@@ -29,12 +29,13 @@ import br.com.rumoaos5km.data.catalog.ExerciseCatalog
 import br.com.rumoaos5km.data.store.AppRepository
 import br.com.rumoaos5km.ui.components.EmptyState
 import br.com.rumoaos5km.ui.components.ScreenHeader
+import br.com.rumoaos5km.ui.drills.DrillsEntryCard
 import br.com.rumoaos5km.ui.theme.BrandBlueLight
 import br.com.rumoaos5km.ui.theme.Spacing
 
 /** Aba Exercícios: biblioteca com busca e filtros. */
 @Composable
-fun LibraryScreen(onOpenExercise: (id: String) -> Unit) {
+fun LibraryScreen(onOpenExercise: (id: String) -> Unit, onOpenDrills: () -> Unit = {}) {
     val profile by AppRepository.profile.collectAsStateWithLifecycle()
     val customs by AppRepository.customExercises.collectAsStateWithLifecycle()
     val state = rememberLibraryFilterState()
@@ -52,7 +53,7 @@ fun LibraryScreen(onOpenExercise: (id: String) -> Unit) {
     Column(Modifier.fillMaxSize()) {
         ScreenHeader(
             title = "Exercícios",
-            subtitle = exerciseCount(ExerciseCatalog.all.size),
+            eyebrow = "Biblioteca",
             actions = {
                 IconButton(onClick = { showCreate = true }) {
                     Icon(Icons.Filled.Add, contentDescription = "Criar exercício", tint = BrandBlueLight)
@@ -64,6 +65,13 @@ fun LibraryScreen(onOpenExercise: (id: String) -> Unit) {
             onQueryChange = { state.query = it },
             modifier = Modifier.padding(horizontal = Spacing.screen),
         )
+        // Some enquanto a pessoa busca/filtra, para a lista ficar com mais espaço.
+        if (!state.hasAnyFilter) {
+            DrillsEntryCard(
+                onClick = { focus.clearFocus(); onOpenDrills() },
+                modifier = Modifier.padding(horizontal = Spacing.screen).padding(top = Spacing.sm),
+            )
+        }
         LibraryFilterBar(
             state = state,
             hasGym = hasGym,

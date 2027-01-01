@@ -2,6 +2,14 @@
 
 package br.com.rumoaos5km.ui.session
 
+import androidx.compose.foundation.border
+import androidx.compose.ui.text.withStyle
+import br.com.rumoaos5km.ui.components.BracketLabel
+import br.com.rumoaos5km.ui.components.SegmentedProgress
+import br.com.rumoaos5km.ui.motion.Mannequin
+import br.com.rumoaos5km.ui.theme.HairlineColor
+import br.com.rumoaos5km.ui.theme.PillShape
+import br.com.rumoaos5km.ui.theme.sceneBackground
 import android.view.WindowManager
 import android.widget.Toast
 import androidx.activity.compose.BackHandler
@@ -127,6 +135,7 @@ import br.com.rumoaos5km.domain.SessionFlow
 import br.com.rumoaos5km.domain.SetRef
 import br.com.rumoaos5km.domain.Stats
 import br.com.rumoaos5km.domain.Suggestion
+import br.com.rumoaos5km.live.LiveActions
 import br.com.rumoaos5km.notify.RestAlarm
 import br.com.rumoaos5km.motion.library.MotionLibrary
 import br.com.rumoaos5km.ui.motion.ExerciseAnimation
@@ -223,45 +232,14 @@ fun SessionScreen(onMinimize: () -> Unit, onFinished: (sessionId: String) -> Uni
     fun isResumed() = lifecycleOwner.lifecycle.currentState.isAtLeast(Lifecycle.State.RESUMED)
 
     fun complete(ref: SetRef, done: Boolean) {
-        val cur = AppRepository.active.value ?: return
-        if (ref.entry !in cur.entries.indices) return
-        val updated = SessionFlow.setDone(cur.entries, ref, done)
-        AppRepository.updateActive { it.copy(entries = updated) }
-        if (!done) return
+        if (!LiveActions.complete(context, ref, done) || !done) return
         haptic.performHapticFeedback(HapticFeedbackType.LongPress)
         lastDone = ref
-        // Com o cronômetro de outra série correndo, não começa descanso (o alarme é o do cronômetro).
-        if (SetTimerStore.timer.value != null) return
-        // Uma série nova encerra o descanso anterior; o novo só começa no fim da rodada do bi-set.
-        val secs = SessionFlow.restAfter(updated, ref)
-        if (secs > 0) {
-            AppRepository.startRest(secs, updated[ref.entry].id)
-            val ends = AppRepository.rest.value.endsAt
-            val nextText = describeRef(updated, SessionFlow.nextPending(updated, ref))?.let { "Próxima: $it" }
-            if (ends != null) RestAlarm.schedule(context, ends, "Descanso · ${exerciseName(updated[ref.entry].exerciseId)}", nextText)
-        } else if (AppRepository.rest.value.endsAt != null) {
-            AppRepository.skipRest()
-            RestAlarm.cancel(context)
-        }
     }
 
-    fun adjustRest(delta: Int) {
-        AppRepository.addRest(delta)
-        val ends = AppRepository.rest.value.endsAt
-        if (ends == null) {
-            RestAlarm.cancel(context)
-        } else {
-            val cur = AppRepository.active.value?.entries.orEmpty()
-            val nextText = describeRef(cur, SessionFlow.nextPending(cur, lastDone))?.let { "Próxima: $it" }
-            val entryName = AppRepository.rest.value.entryId?.let { id -> cur.firstOrNull { it.id == id } }?.let { exerciseName(it.exerciseId) }
-            RestAlarm.schedule(context, ends, entryName?.let { "Descanso · $it" } ?: "Descanso", nextText)
-        }
-    }
+    fun adjustRest(delta: Int) = LiveActions.adjustRest(context, delta)
 
-    fun skipRest() {
-        AppRepository.skipRest()
-        RestAlarm.cancel(context)
-    }
+    fun skipRest() = LiveActions.skipRest(context)
 
     // ---- Cronômetro das séries por tempo ----
 
@@ -440,15 +418,7 @@ fun SessionScreen(onMinimize: () -> Unit, onFinished: (sessionId: String) -> Uni
             onNotes = { showSessionNotes = true },
             onDiscard = { showDiscard = true },
         )
-        LinearProgressIndicator(
-            progress = { if (totalCount == 0) 0f else doneCount.toFloat() / totalCount },
-            modifier = Modifier
-                .fillMaxWidth()
-                .height(4.dp)
-                .semantics { contentDescription = "$doneCount de $totalCount séries concluídas" },
-            color = BrandBlue,
-            trackColor = CardHigh,
-        )
+        SessionHero(session, doneCount, totalCount)
 
         AnimatedVisibility(
             visible = banner != null,
@@ -593,7 +563,11 @@ fun SessionScreen(onMinimize: () -> Unit, onFinished: (sessionId: String) -> Uni
                         )
                     } else if (next != null) {
                         PrimaryButton(
-                            text = "Concluir série",
+                            text = buildString {
+                                append("Concluir série ${next.set + 1}")
+                                val hint = nextSet?.let { shortSet(it, nextTracking) }
+                                if (!hint.isNullOrBlank() && hint != "—") append(" · $hint")
+                            },
                             onClick = {
                                 if (nextSet != null && missingRequired(nextSet, nextTracking)) {
                                     editingCompletes = true
@@ -863,7 +837,7 @@ private fun SessionTopBar(
                 overflow = TextOverflow.Ellipsis,
                 modifier = Modifier.semantics { heading() },
             )
-            SessionClock(session, profile)
+            SessionKcal(session, profile)
         }
         TextButton(onClick = onFinish, modifier = Modifier.heightIn(min = Dimens.touch)) {
             Text("Finalizar", color = BrandBlueLight, style = MaterialTheme.typography.labelLarge)
@@ -893,32 +867,55 @@ private fun SessionTopBar(
     }
 }
 
-/** Cronômetro do treino e calorias parciais (em faixa). Só este trecho recompõe a cada segundo. */
+/** Calorias parciais (em faixa), no subtítulo do topo. */
 @Composable
-private fun SessionClock(session: WorkoutSession, profile: UserProfile) {
-    val now = rememberNow(1_000L)
-    val elapsed = SessionFlow.clock(Duration.between(session.start, now).seconds)
+private fun SessionKcal(session: WorkoutSession, profile: UserProfile) {
+    val now = rememberNow(15_000L)
     val kcal = remember(session, profile, now.epochSecond / 15) {
         Calories.formatRange(runCatching { Calories.estimate(session, profile, now) }.getOrDefault(0.0))
     }
     Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Spacing.sm)) {
         Box(Modifier.size(8.dp).clip(CircleShape).background(Ember))
         Text(
-            elapsed,
-            style = NumberStyles.Inline.copy(fontSize = 15.sp),
-            color = TextSecondary,
-            modifier = Modifier.semantics { contentDescription = "Tempo de treino $elapsed" },
+            if (kcal != "—") "Ao vivo · $kcal (estimativa)" else "Ao vivo",
+            style = MaterialTheme.typography.bodySmall,
+            color = EmberText,
+            maxLines = 1,
+            overflow = TextOverflow.Ellipsis,
         )
-        if (kcal != "—") {
-            Text(
-                "$kcal (estimativa)",
-                style = MaterialTheme.typography.bodySmall,
-                color = EmberText,
-                maxLines = 1,
-                overflow = TextOverflow.Ellipsis,
-            )
-        }
     }
+}
+
+/** Tempo do treino bem grande e as séries em segmentos. Só o relógio recompõe a cada segundo. */
+@Composable
+private fun SessionHero(session: WorkoutSession, done: Int, total: Int) {
+    Column(Modifier.fillMaxWidth().padding(horizontal = Spacing.screen).padding(bottom = Spacing.md)) {
+        Row(verticalAlignment = Alignment.Bottom) {
+            SessionBigClock(session, Modifier.weight(1f))
+            BracketLabel("Tempo de treino", modifier = Modifier.padding(bottom = 10.dp))
+        }
+        SegmentedProgress(
+            done = done,
+            total = total.coerceAtLeast(1),
+            label = "séries",
+            modifier = Modifier
+                .padding(top = Spacing.sm)
+                .semantics(mergeDescendants = true) { contentDescription = "$done de $total séries concluídas" },
+        )
+    }
+}
+
+@Composable
+private fun SessionBigClock(session: WorkoutSession, modifier: Modifier = Modifier) {
+    val now = rememberNow(1_000L)
+    val elapsed = SessionFlow.clock(Duration.between(session.start, now).seconds)
+    Text(
+        elapsed,
+        style = NumberStyles.Hero,
+        color = TextPrimary,
+        maxLines = 1,
+        modifier = modifier.semantics { contentDescription = "Tempo de treino $elapsed" },
+    )
 }
 
 @Composable
@@ -988,14 +985,29 @@ private fun EntryCard(
     Row(
         Modifier
             .fillMaxWidth()
-            .clip(MaterialTheme.shapes.medium)
-            .background(container)
+            .then(
+                if (current) {
+                    Modifier.sceneBackground(shape = MaterialTheme.shapes.large, glowX = 0.5f, glowY = 0.12f, glowAlpha = 0.22f)
+                } else {
+                    Modifier.clip(MaterialTheme.shapes.medium).background(container)
+                },
+            )
             .drawBehind {
                 // Barra do bi-set (cor + texto "Bi-set" no cabeçalho: a cor não é a única pista).
                 if (inSuperset) drawRect(color = Ice, size = Size(4.dp.toPx(), size.height))
             },
     ) {
         Column(Modifier.weight(1f).padding(start = if (inSuperset) 4.dp else 0.dp).padding(vertical = Spacing.md)) {
+            if (current && ex != null && hasMotion) {
+                // O exercício da vez em cena: o boneco mostra o movimento enquanto a pessoa treina.
+                Mannequin(
+                    ex,
+                    Modifier
+                        .fillMaxWidth()
+                        .height(150.dp)
+                        .clickable(onClickLabel = "Ver o movimento em tela cheia") { showMotion = true },
+                )
+            }
             Row(
                 Modifier.fillMaxWidth().padding(start = Spacing.md, end = Spacing.xs),
                 verticalAlignment = Alignment.Top,
@@ -1344,38 +1356,49 @@ private fun RestPanel(
     val ringColor by animateColorAsState(if (ending) Warning else BrandBlue, label = "anelDescanso")
     val text = SessionFlow.clock(leftSec)
 
+    val backAt = remember(end) {
+        java.time.format.DateTimeFormatter.ofPattern("HH:mm").format(end.atZone(java.time.ZoneId.systemDefault()))
+    }
+    val sheet = RoundedCornerShape(topStart = 32.dp, topEnd = 32.dp)
     Column(
         Modifier
             .fillMaxWidth()
-            .clip(RoundedCornerShape(topStart = 24.dp, topEnd = 24.dp))
-            .background(MidnightNavy)
+            .sceneBackground(glow = ringColor, shape = sheet, glowX = 0.5f, glowY = 0.32f, glowAlpha = 0.24f)
+            .border(1.dp, HairlineColor, sheet)
             .padding(horizontal = Spacing.screen, vertical = Spacing.md),
         horizontalAlignment = Alignment.CenterHorizontally,
     ) {
-        Text(
-            "DESCANSO",
-            style = MaterialTheme.typography.labelSmall,
-            color = TextSecondary,
-        )
+        Box(Modifier.size(width = 36.dp, height = 4.dp).clip(PillShape).background(Color(0x33FFFFFF)))
+        BracketLabel("Descanso", color = TextSecondary, modifier = Modifier.padding(top = Spacing.sm))
         Box(
             Modifier
                 .padding(vertical = Spacing.sm)
-                .size(200.dp)
+                .size(210.dp)
                 .semantics { contentDescription = "Descanso restante $text" },
             contentAlignment = Alignment.Center,
         ) {
             Canvas(Modifier.fillMaxSize()) {
-                val stroke = 8.dp.toPx()
-                val inset = stroke / 2
-                val arcSize = Size(size.width - stroke, size.height - stroke)
+                val stroke = 6.dp.toPx()
+                val inset = stroke / 2 + 6.dp.toPx()
+                val arcSize = Size(size.width - inset * 2, size.height - inset * 2)
                 drawArc(
-                    color = CardHighest,
+                    color = Color(0x1AFFFFFF),
                     startAngle = 0f,
                     sweepAngle = 360f,
                     useCenter = false,
                     topLeft = Offset(inset, inset),
                     size = arcSize,
                     style = Stroke(width = stroke),
+                )
+                // Brilho: o mesmo arco, largo e transparente, por baixo do traço.
+                drawArc(
+                    color = ringColor.copy(alpha = 0.18f),
+                    startAngle = -90f,
+                    sweepAngle = 360f * fraction,
+                    useCenter = false,
+                    topLeft = Offset(inset, inset),
+                    size = arcSize,
+                    style = Stroke(width = stroke * 3.2f, cap = StrokeCap.Round),
                 )
                 drawArc(
                     color = ringColor,
@@ -1388,39 +1411,78 @@ private fun RestPanel(
                 )
             }
             Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                // Abaixo de 1 min o "0:" fica apagado: o olho vai direto aos segundos.
+                val dimMinutes = leftSec < 60
                 Text(
-                    text,
-                    style = NumberStyles.Timer.copy(fontSize = if (leftSec >= 600) 52.sp else 64.sp, lineHeight = 68.sp),
+                    androidx.compose.ui.text.buildAnnotatedString {
+                        val colon = text.indexOf(':')
+                        if (dimMinutes && colon > 0) {
+                            withStyle(androidx.compose.ui.text.SpanStyle(color = Color.White.copy(alpha = 0.6f))) { append(text.substring(0, colon + 1)) }
+                            append(text.substring(colon + 1))
+                        } else {
+                            append(text)
+                        }
+                    },
+                    style = NumberStyles.Timer.copy(fontSize = if (leftSec >= 600) 56.sp else 72.sp, lineHeight = 76.sp),
                     color = if (ending) Warning else TextPrimary,
                     maxLines = 1,
                 )
                 Text(
-                    "de ${SessionFlow.clock(total.toLong())}",
+                    "de ${SessionFlow.clock(total.toLong())} · volta às $backAt",
                     style = MaterialTheme.typography.bodySmall,
                     color = TextSecondary,
                 )
             }
         }
         if (nextText != null) {
-            Text(
-                "Próxima: $nextText",
-                style = MaterialTheme.typography.bodyMedium,
-                color = TextPrimary,
-                textAlign = TextAlign.Center,
-                maxLines = 2,
-                overflow = TextOverflow.Ellipsis,
-                modifier = Modifier.padding(bottom = Spacing.sm),
-            )
+            Row(
+                Modifier
+                    .fillMaxWidth()
+                    .padding(bottom = Spacing.md)
+                    .clip(MaterialTheme.shapes.medium)
+                    .background(Color(0x14FFFFFF))
+                    .padding(horizontal = Spacing.md, vertical = 12.dp),
+                verticalAlignment = Alignment.CenterVertically,
+            ) {
+                Column(Modifier.weight(1f)) {
+                    BracketLabel("A seguir")
+                    Text(
+                        nextText,
+                        style = MaterialTheme.typography.titleSmall,
+                        color = TextPrimary,
+                        maxLines = 2,
+                        overflow = TextOverflow.Ellipsis,
+                        modifier = Modifier.padding(top = 2.dp),
+                    )
+                }
+            }
         }
         Row(
             Modifier.fillMaxWidth(),
             horizontalArrangement = Arrangement.spacedBy(Spacing.sm),
             verticalAlignment = Alignment.CenterVertically,
         ) {
-            SecondaryButton(text = "−15 s", onClick = onMinus, hero = true, modifier = Modifier.weight(1f))
-            PrimaryButton(text = "Pular", onClick = onSkip, icon = Icons.Filled.SkipNext, hero = true, modifier = Modifier.weight(1.2f))
-            SecondaryButton(text = "+15 s", onClick = onPlus, hero = true, modifier = Modifier.weight(1f))
+            RoundTextButton("−15", "Tirar 15 segundos", onMinus)
+            PrimaryButton(text = "Pular descanso", onClick = onSkip, icon = Icons.Filled.SkipNext, hero = true, modifier = Modifier.weight(1f))
+            RoundTextButton("+15", "Somar 15 segundos", onPlus)
         }
+    }
+}
+
+/** Botão redondo de 64 dp com um número (−15 / +15 do descanso). */
+@Composable
+private fun RoundTextButton(label: String, description: String, onClick: () -> Unit) {
+    Box(
+        Modifier
+            .size(64.dp)
+            .clip(CircleShape)
+            .background(Color(0x14FFFFFF))
+            .border(1.dp, HairlineColor, CircleShape)
+            .clickable(role = Role.Button, onClickLabel = description, onClick = onClick)
+            .semantics { contentDescription = description },
+        contentAlignment = Alignment.Center,
+    ) {
+        Text(label, style = NumberStyles.Inline, color = TextPrimary)
     }
 }
 

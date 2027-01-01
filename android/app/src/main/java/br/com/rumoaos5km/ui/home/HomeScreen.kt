@@ -2,6 +2,24 @@
 
 package br.com.rumoaos5km.ui.home
 
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material.icons.filled.SwapHoriz
+import androidx.compose.ui.draw.drawBehind
+import androidx.compose.ui.geometry.CornerRadius
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.graphics.PathEffect
+import androidx.compose.ui.graphics.drawscope.Stroke
+import br.com.rumoaos5km.ui.components.BracketLabel
+import br.com.rumoaos5km.ui.components.SegmentedProgress
+import br.com.rumoaos5km.ui.components.TwoToneNumber
+import br.com.rumoaos5km.ui.components.TwoToneTitle
+import br.com.rumoaos5km.ui.motion.Mannequin
+import br.com.rumoaos5km.ui.theme.PillShape
+import br.com.rumoaos5km.ui.theme.PoppyRed
+import br.com.rumoaos5km.ui.theme.TextPrimary
+import br.com.rumoaos5km.ui.theme.TextTertiary
+import br.com.rumoaos5km.ui.theme.sceneBackground
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
@@ -126,7 +144,11 @@ fun HomeScreen(
         contentPadding = PaddingValues(bottom = Spacing.xl),
     ) {
         item(key = "header") {
-            ScreenHeader(title = greeting(profile, now), subtitle = capitalized(today.format(HeaderDate)))
+            val (dim, strong) = greetingParts(profile, now)
+            Column(Modifier.padding(start = Spacing.screen, end = Spacing.screen, top = Spacing.lg, bottom = Spacing.md)) {
+                BracketLabel(capitalized(today.format(HeaderDate)), modifier = Modifier.padding(bottom = Spacing.sm))
+                TwoToneTitle(dim, strong)
+            }
         }
 
         if (activeSession != null) {
@@ -164,6 +186,8 @@ fun HomeScreen(
                             }
                         }
                     }
+                } else if (activeSession?.workoutId == suggestion.workout.id) {
+                    // O treino sugerido já está aberto no cartão de cima: não repete.
                 } else {
                     HeroCard(
                         suggestion = suggestion,
@@ -174,12 +198,25 @@ fun HomeScreen(
                         onStart = { onStartWorkout(suggestion.workout.id) },
                     )
                 }
-                SecondaryButton(
-                    text = "Treino livre",
-                    onClick = { onStartWorkout(null) },
-                    icon = Icons.Filled.Bolt,
-                    modifier = Modifier.fillMaxWidth().padding(top = Spacing.sm),
-                )
+                Row(
+                    Modifier.fillMaxWidth().padding(top = Spacing.sm),
+                    horizontalArrangement = Arrangement.spacedBy(Spacing.sm),
+                ) {
+                    SecondaryButton(
+                        text = "Treino livre",
+                        onClick = { onStartWorkout(null) },
+                        icon = Icons.Filled.Bolt,
+                        modifier = Modifier.weight(1f),
+                    )
+                    if (suggestion != null) {
+                        SecondaryButton(
+                            text = "Trocar treino",
+                            onClick = onOpenWorkouts,
+                            icon = Icons.Filled.SwapHoriz,
+                            modifier = Modifier.weight(1f),
+                        )
+                    }
+                }
             }
         }
 
@@ -248,6 +285,13 @@ private fun suggestWorkout(workouts: List<Workout>, sessions: List<WorkoutSessio
 private fun lastDone(workoutId: String, sessions: List<WorkoutSession>): Instant? =
     sessions.firstOrNull { it.workoutId == workoutId }?.start
 
+/** Saudação em duas partes: a apagada ("Boa tarde,") e a forte (o nome). */
+private fun greetingParts(profile: UserProfile, now: Instant): Pair<String, String> {
+    val g = greeting(profile, now)
+    val i = g.indexOf(", ")
+    return if (i < 0) "Bora" to g.removePrefix("Bora ") else g.substring(0, i + 1) to g.substring(i + 2)
+}
+
 private fun greeting(profile: UserProfile, now: Instant): String {
     val first = profile.name.trim().substringBefore(' ')
     if (first.isEmpty()) return "Bora treinar"
@@ -293,49 +337,66 @@ private fun plural(n: Int, one: String, many: String): String = if (n == 1) "1 $
 
 // ---------------------------------------------------------------- Componentes da tela
 
-/** Treino aberto: "Continuar treino" no topo da tela. */
+/** Treino aberto: "Continuar treino" no topo da tela, em cena com o boneco do exercício atual. */
 @Composable
 private fun ActiveCard(session: WorkoutSession, now: Instant, onContinue: () -> Unit, modifier: Modifier = Modifier) {
     val minutes = Duration.between(session.start, now).toMinutes().coerceAtLeast(0)
     val done = session.entries.sumOf { e -> e.sets.count { it.done } }
-    Card(
-        modifier = modifier.fillMaxWidth(),
-        shape = MaterialTheme.shapes.large,
-        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainerHigh),
+    val total = session.entries.sumOf { it.sets.size }
+    val current = session.entries.firstOrNull { e -> e.sets.any { !it.done } } ?: session.entries.lastOrNull()
+    val exercise = current?.let { ExerciseCatalog.byId(it.exerciseId) }
+    Box(
+        modifier
+            .fillMaxWidth()
+            .sceneBackground(glow = PoppyRed, glowAlpha = 0.16f, glowX = 0.8f, glowY = 0.3f),
     ) {
-        Column(Modifier.padding(Spacing.md), verticalArrangement = Arrangement.spacedBy(Spacing.sm)) {
+        if (exercise != null) {
+            Mannequin(
+                exercise,
+                Modifier.align(Alignment.TopEnd).padding(top = Spacing.sm, end = Spacing.sm).size(width = 130.dp, height = 150.dp),
+            )
+        }
+        Column(Modifier.padding(Spacing.lg), verticalArrangement = Arrangement.spacedBy(Spacing.sm)) {
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Spacing.sm)) {
                 // "Ao vivo": ponto Poppy Red + texto (a cor não é a única pista).
-                Box(Modifier.size(10.dp).clip(CircleShape).background(Ember))
-                Text(
-                    "TREINO EM ANDAMENTO",
-                    style = MaterialTheme.typography.labelSmall,
-                    color = EmberText,
-                )
+                Box(Modifier.size(8.dp).clip(CircleShape).background(Ember))
+                BracketLabel("Treino em andamento", color = EmberText)
             }
             Text(
                 session.name,
-                style = MaterialTheme.typography.titleLarge,
+                style = MaterialTheme.typography.headlineSmall,
+                color = TextPrimary,
                 maxLines = 2,
                 overflow = TextOverflow.Ellipsis,
+                modifier = Modifier.padding(end = 120.dp),
             )
-            Text(
-                "${Stats.formatDuration(minutes * 60)} · ${plural(done, "série feita", "séries feitas")}",
-                style = MaterialTheme.typography.bodyMedium,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-            )
+            if (exercise != null) {
+                Text(
+                    "Agora: ${exercise.name}",
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = TextSecondary,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
+                    modifier = Modifier.padding(end = 120.dp),
+                )
+            }
+            Row(horizontalArrangement = Arrangement.spacedBy(Spacing.lg), modifier = Modifier.padding(top = Spacing.xs)) {
+                TwoToneNumber("$minutes", "min")
+                TwoToneNumber("$done", "/ $total séries")
+            }
+            SegmentedProgress(done = done, total = total.coerceAtLeast(1), modifier = Modifier.padding(top = Spacing.xs))
             PrimaryButton(
                 text = "Continuar treino",
                 onClick = onContinue,
                 icon = Icons.Filled.PlayArrow,
                 hero = true,
-                modifier = Modifier.fillMaxWidth().padding(top = Spacing.xs),
+                modifier = Modifier.fillMaxWidth().padding(top = Spacing.sm),
             )
         }
     }
 }
 
-/** Card herói do treino sugerido: um toque em "Iniciar treino" começa. */
+/** Cartão herói do treino sugerido: a cena com o boneco do primeiro exercício; um toque em "Iniciar treino" começa. */
 @Composable
 private fun HeroCard(
     suggestion: Suggestion,
@@ -349,63 +410,75 @@ private fun HeroCard(
     val sets = w.items.sumOf { it.sets.size }
     val minutes = estimatedMinutes(w)
     val groups = muscleGroups(w)
-    val details = buildList {
-        add(plural(w.items.size, "exercício", "exercícios"))
-        if (sets > 0) add(plural(sets, "série", "séries"))
-        if (minutes > 0) add("~$minutes min")
-    }.joinToString(" · ")
+    val first = w.items.firstNotNullOfOrNull { ExerciseCatalog.byId(it.exerciseId) }
 
-    Card(
-        modifier = Modifier.fillMaxWidth(),
-        shape = MaterialTheme.shapes.large,
-        colors = CardDefaults.cardColors(
-            containerColor = MaterialTheme.colorScheme.primaryContainer,
-            contentColor = MaterialTheme.colorScheme.onSurface,
-        ),
-    ) {
-        Row(Modifier.height(IntrinsicSize.Min)) {
-            // Faixa na cor do treino.
-            Box(Modifier.width(4.dp).fillMaxHeight().background(color))
+    Box(Modifier.fillMaxWidth().sceneBackground(glow = color, glowAlpha = 0.24f, glowX = 0.5f, glowY = 0.3f)) {
+        Column(Modifier.fillMaxWidth()) {
+            Box(Modifier.fillMaxWidth().height(230.dp)) {
+                if (first != null) {
+                    Mannequin(
+                        first,
+                        Modifier.fillMaxSize().padding(top = Spacing.xl, bottom = Spacing.xs),
+                    )
+                }
+                Row(
+                    Modifier.padding(Spacing.lg),
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(Spacing.sm),
+                ) {
+                    Box(Modifier.size(8.dp).clip(CircleShape).background(color))
+                    BracketLabel(if (suggestion.isToday) "Treino de hoje" else "Próximo treino", color = TextSecondary)
+                }
+                if (first != null) {
+                    // Legenda da cena, numa pílula escura para não passar por cima do boneco.
+                    Text(
+                        first.name,
+                        style = MaterialTheme.typography.labelMedium,
+                        color = TextSecondary,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis,
+                        modifier = Modifier
+                            .align(Alignment.BottomEnd)
+                            .padding(end = Spacing.md)
+                            .clip(PillShape)
+                            .background(Color(0xB30B0B0B))
+                            .padding(horizontal = 10.dp, vertical = 4.dp),
+                    )
+                }
+            }
             Column(
-                Modifier.weight(1f).padding(Spacing.md),
+                Modifier.padding(start = Spacing.lg, end = Spacing.lg, bottom = Spacing.lg, top = Spacing.sm),
                 verticalArrangement = Arrangement.spacedBy(Spacing.sm),
             ) {
                 Text(
-                    if (suggestion.isToday) "TREINO DE HOJE" else "PRÓXIMO TREINO",
-                    style = MaterialTheme.typography.labelSmall,
-                    color = MaterialTheme.colorScheme.onPrimaryContainer,
-                )
-                Text(
                     w.name.ifBlank { "Treino sem nome" },
-                    style = MaterialTheme.typography.titleLarge,
+                    style = MaterialTheme.typography.headlineMedium,
+                    color = TextPrimary,
                     maxLines = 2,
                     overflow = TextOverflow.Ellipsis,
                 )
-                Text(
-                    details,
-                    style = NumberStyles.Inline,
-                    color = MaterialTheme.colorScheme.onSurface,
-                )
                 if (groups.isNotEmpty()) {
-                    FlowRow(
-                        horizontalArrangement = Arrangement.spacedBy(Spacing.xs),
-                        verticalArrangement = Arrangement.spacedBy(Spacing.xs),
-                    ) {
-                        groups.forEach { Tag(text = it, color = BrandBlueLight) }
-                    }
+                    Text(
+                        groups.joinToString(" · ") + " · " + daysAgoText(lastDone(w.id, sessions), today).lowercase(),
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = TextSecondary,
+                    )
                 }
-                Text(
-                    daysAgoText(lastDone(w.id, sessions), today),
-                    style = MaterialTheme.typography.bodySmall,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant,
-                )
+                Row(
+                    Modifier.fillMaxWidth().padding(top = Spacing.xs),
+                    horizontalArrangement = Arrangement.SpaceBetween,
+                ) {
+                    TwoToneNumber("${w.items.size}", "exerc.")
+                    TwoToneNumber("$sets", "séries")
+                    TwoToneNumber("$minutes", "min")
+                }
                 if (primary) {
                     PrimaryButton(
                         text = "Iniciar treino",
                         onClick = onStart,
                         icon = Icons.Filled.PlayArrow,
                         hero = true,
-                        modifier = Modifier.fillMaxWidth().padding(top = Spacing.xs),
+                        modifier = Modifier.fillMaxWidth().padding(top = Spacing.sm),
                     )
                 } else {
                     SecondaryButton(
@@ -420,7 +493,10 @@ private fun HeroCard(
     }
 }
 
-/** "Treinos nesta semana: N" com bolinhas de segunda a domingo. Toque abre o Histórico. Sem metas na v1. */
+/**
+ * "Nesta semana: N" com 7 blocos de segunda a domingo: cheio na cor do treino feito, hachurado no dia
+ * planejado e tracejado em hoje. Toque abre o Histórico.
+ */
 @Composable
 private fun WeekCard(
     sessions: List<WorkoutSession>,
@@ -443,17 +519,14 @@ private fun WeekCard(
     Card(
         onClick = onClick,
         modifier = modifier.fillMaxWidth().semantics(mergeDescendants = true) { contentDescription = spoken },
-        shape = MaterialTheme.shapes.medium,
+        shape = MaterialTheme.shapes.large,
         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainer),
     ) {
-        Column(Modifier.padding(Spacing.md), verticalArrangement = Arrangement.spacedBy(Spacing.md)) {
+        Column(Modifier.padding(Spacing.lg), verticalArrangement = Arrangement.spacedBy(Spacing.md)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
-                Column(Modifier.weight(1f)) {
-                    Text(
-                        "Treinos nesta semana",
-                        style = MaterialTheme.typography.titleMedium,
-                    )
-                    Text("$count", style = NumberStyles.Stat)
+                Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(Spacing.xs)) {
+                    BracketLabel("Nesta semana")
+                    TwoToneNumber("$count", if (count == 1) "treino" else "treinos")
                 }
                 Icon(
                     Icons.AutoMirrored.Filled.KeyboardArrowRight,
@@ -461,16 +534,22 @@ private fun WeekCard(
                     tint = TextSecondary,
                 )
             }
-            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
+            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                 for (i in 0..6) {
                     val day = monday.plusDays(i.toLong())
                     val daySessions = byDay[day].orEmpty()
                     val fill = daySessions.firstOrNull()?.let { colorFor(it, workouts) }
-                    DayDot(
+                    val planned = if (fill == null && !day.isBefore(today)) {
+                        workouts.firstOrNull { day.dayOfWeek.value in it.weekdays }?.let { workoutColor(it.colorIndex) }
+                    } else {
+                        null
+                    }
+                    DayBlock(
                         letter = WeekLetters[i],
                         fill = fill,
+                        planned = planned,
                         isToday = day == today,
-                        isWeekend = day.dayOfWeek == DayOfWeek.SATURDAY || day.dayOfWeek == DayOfWeek.SUNDAY,
+                        modifier = Modifier.weight(1f),
                     )
                 }
             }
@@ -479,15 +558,33 @@ private fun WeekCard(
 }
 
 @Composable
-private fun DayDot(letter: String, fill: Color?, isToday: Boolean, isWeekend: Boolean) {
-    val size = 36.dp
-    Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(Spacing.xs)) {
+private fun DayBlock(letter: String, fill: Color?, planned: Color?, isToday: Boolean, modifier: Modifier = Modifier) {
+    val shape = RoundedCornerShape(12.dp)
+    Column(modifier, horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(Spacing.xs)) {
         Box(
             modifier = Modifier
-                .size(size)
-                .clip(CircleShape)
+                .fillMaxWidth()
+                .height(44.dp)
+                .clip(shape)
                 .background(fill ?: CardHigh)
-                .then(if (isToday) Modifier.border(Dimens.strokeSelected, BrandBlue, CircleShape) else Modifier),
+                .drawBehind {
+                    if (planned != null) {
+                        // Hachura na cor do treino planejado.
+                        val step = 7.dp.toPx()
+                        var x = -size.height
+                        while (x < size.width) {
+                            drawLine(planned.copy(alpha = 0.45f), Offset(x, size.height), Offset(x + size.height, 0f), strokeWidth = 1.5.dp.toPx())
+                            x += step
+                        }
+                    }
+                    if (isToday) {
+                        drawRoundRect(
+                            color = BrandBlue,
+                            cornerRadius = CornerRadius(12.dp.toPx()),
+                            style = Stroke(width = 1.5.dp.toPx(), pathEffect = PathEffect.dashPathEffect(floatArrayOf(6f, 5f))),
+                        )
+                    }
+                },
             contentAlignment = Alignment.Center,
         ) {
             if (fill != null) {
@@ -498,7 +595,7 @@ private fun DayDot(letter: String, fill: Color?, isToday: Boolean, isWeekend: Bo
         Text(
             letter,
             style = MaterialTheme.typography.labelMedium,
-            color = if (isToday) MaterialTheme.colorScheme.onSurface else if (isWeekend) TextSecondary else MaterialTheme.colorScheme.onSurfaceVariant,
+            color = if (isToday) TextPrimary else TextTertiary,
         )
     }
 }
@@ -523,8 +620,8 @@ private fun RecentSessionCard(session: WorkoutSession, color: Color, onClick: ()
         shape = MaterialTheme.shapes.medium,
         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainer),
     ) {
-        Row(Modifier.height(IntrinsicSize.Min)) {
-            Box(Modifier.width(4.dp).fillMaxHeight().background(color))
+        Row(Modifier.height(IntrinsicSize.Min), verticalAlignment = Alignment.CenterVertically) {
+            Box(Modifier.padding(start = Spacing.md).size(10.dp).clip(CircleShape).background(color))
             Row(
                 Modifier.weight(1f).padding(Spacing.md),
                 verticalAlignment = Alignment.CenterVertically,

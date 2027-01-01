@@ -120,7 +120,8 @@ fun CreateExerciseSheet(
 
             FormTitle("Categoria")
             FlowRow(horizontalArrangement = Arrangement.spacedBy(Spacing.sm), verticalArrangement = Arrangement.spacedBy(Spacing.xs)) {
-                Category.entries.forEach { c ->
+                // Drills de esporte vêm só da biblioteca (precisam de esporte e posição).
+                Category.entries.filter { it != Category.DRILL }.forEach { c ->
                     Pill(c.label, selected = c == category, color = categoryColor(c), onClick = {
                         category = c
                         tracking = defaultTracking(c)
@@ -277,7 +278,7 @@ private fun defaultMet(c: Category): Double = when (c) {
     Category.CARDIO -> 7.0
     Category.PLIOMETRIA -> 8.0
     Category.FUNCIONAL -> 6.0
-    else -> 4.0
+    Category.DRILL -> 6.5
 }
 
 private fun defaultTracking(c: Category): Tracking = when (c) {
@@ -285,7 +286,7 @@ private fun defaultTracking(c: Category): Tracking = when (c) {
     Category.CALISTENIA, Category.PLIOMETRIA, Category.FUNCIONAL -> Tracking.REPS
     Category.ALONGAMENTO, Category.MOBILIDADE -> Tracking.TEMPO
     Category.CARDIO -> Tracking.DISTANCIA_TEMPO
-    else -> Tracking.REPS
+    Category.DRILL -> Tracking.REPS
 }
 
 private fun <T> List<T>.toggleList(item: T): List<T> = if (item in this) this - item else this + item

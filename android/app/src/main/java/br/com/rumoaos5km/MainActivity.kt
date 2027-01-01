@@ -16,6 +16,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import br.com.rumoaos5km.data.store.AppRepository
+import br.com.rumoaos5km.live.LiveState
 import br.com.rumoaos5km.notify.RestAlarm
 import br.com.rumoaos5km.ui.FullsterkurApp
 import br.com.rumoaos5km.ui.splash.SplashScreen
@@ -30,6 +31,9 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         AppRepository.init(applicationContext)
+        br.com.rumoaos5km.data.store.RunPlanStore.init(applicationContext)
+        // Widgets e aviso ao vivo acompanham o treino em andamento.
+        LiveState.start(applicationContext)
         // Ao recriar a Activity (ex.: girar a tela), o intent antigo não navega de novo.
         val fromNotification = savedInstanceState == null && consumeOpenSession(intent)
         if (fromNotification) openSessionRequests.intValue += 1

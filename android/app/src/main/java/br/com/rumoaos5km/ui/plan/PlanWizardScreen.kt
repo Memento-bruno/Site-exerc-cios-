@@ -159,14 +159,25 @@ fun PlanWizardScreen(
     Column(Modifier.fillMaxSize()) {
         TopBarBack(
             title = "Treino sob medida",
-            subtitle = if (step < STEPS) "Passo ${step + 1} de $STEPS · ${stepTitle(step)}" else "Seu plano",
             onBack = ::back,
         )
-        LinearProgressIndicator(
-            progress = { (step + 1f) / (STEPS + 1f) },
+        // "01 / 05" grande e os passos em segmentos.
+        Row(
+            Modifier.fillMaxWidth().padding(horizontal = Spacing.screen).padding(bottom = Spacing.sm),
+            verticalAlignment = Alignment.Bottom,
+        ) {
+            br.com.rumoaos5km.ui.components.TwoToneNumber(
+                "%02d".format((step + 1).coerceAtMost(STEPS)),
+                "/ %02d".format(STEPS),
+                style = br.com.rumoaos5km.ui.theme.NumberStyles.Stat,
+                modifier = Modifier.weight(1f),
+            )
+            br.com.rumoaos5km.ui.components.BracketLabel(if (step < STEPS) stepTitle(step) else "Seu plano", modifier = Modifier.padding(bottom = 6.dp))
+        }
+        br.com.rumoaos5km.ui.components.SegmentedProgress(
+            done = (step + 1).coerceAtMost(STEPS),
+            total = STEPS,
             modifier = Modifier.fillMaxWidth().padding(horizontal = Spacing.screen),
-            color = BrandBlue,
-            trackColor = CardHigh,
         )
         val scroll = rememberScrollState()
         LaunchedEffect(step) { scroll.scrollTo(0) }

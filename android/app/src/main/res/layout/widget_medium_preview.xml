@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Prévia no seletor de widgets. Widget médio (4×2): boneco à esquerda; tempo, exercício atual, próximo e botões à direita. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:id="@+id/content"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/w_bg"
+        android:orientation="horizontal"
+        android:padding="10dp"
+        android:visibility="visible">
+
+        <FrameLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="0.8"
+            android:background="@drawable/w_anim_panel">
+
+            <ImageView
+                android:id="@+id/flipper"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/w_preview_frame"
+                android:scaleType="fitCenter" />
+
+            <TextView
+                android:id="@+id/anim_label"
+                style="@style/W.Tag"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="6dp"
+                android:background="@drawable/w_chip"
+                android:paddingStart="8dp"
+                android:paddingTop="3dp"
+                android:paddingEnd="8dp"
+                android:paddingBottom="3dp"
+                android:text="Próximo"
+                android:textColor="@color/w_white"
+                android:textSize="9.5sp"
+                android:visibility="gone" />
+        </FrameLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginStart="12dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/tag"
+                    style="@style/W.Tag"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="● Exercício" />
+
+                <Chronometer
+                    android:id="@+id/total"
+                    style="@style/W.Tert"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFeatureSettings="tnum" />
+            </LinearLayout>
+
+            <Chronometer
+                android:id="@+id/clock"
+                style="@style/W.Clock"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:textSize="32sp" />
+
+            <TextView
+                android:id="@+id/clock_static"
+                style="@style/W.Clock"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:textSize="32sp"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/title"
+                style="@style/W.Title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:maxLines="1"
+                android:text="Supino reto com barra"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/subtitle"
+                style="@style/W.Muted"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Série 2 de 4 · 60 kg × 10" />
+
+            <TextView
+                android:id="@+id/next"
+                style="@style/W.Tert"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:text="Próximo: Rosca direta" />
+
+            <Space
+                android:layout_width="1dp"
+                android:layout_height="0dp"
+                android:layout_weight="1" />
+
+            <include layout="@layout/widget_buttons" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>
