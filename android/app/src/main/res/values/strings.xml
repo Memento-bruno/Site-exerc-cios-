@@ -1,3 +1,7 @@
 <resources>
     <string name="app_name">Fullsterkur</string>
+    <string name="widget_small_label">Treino · pequeno</string>
+    <string name="widget_medium_label">Treino · agora e depois</string>
+    <string name="widget_large_label">Treino · painel</string>
+    <string name="widget_description">Aparece só durante o treino: tempo da série, descanso, exercício atual e próximo, com o movimento do boneco.</string>
 </resources>

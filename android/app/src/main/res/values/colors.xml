@@ -1,3 +1,18 @@
 <resources>
     <color name="ic_launcher_background">#0B0B0B</color>
+
+    <!-- Widgets e aviso ao vivo do treino (mesma paleta do app, ui/theme/Theme.kt). -->
+    <color name="w_black">#0B0B0B</color>
+    <color name="w_anim_bg">#121A21</color>
+    <color name="w_card_high">#19242D</color>
+    <color name="w_card_highest">#22313C</color>
+    <color name="w_outline">#2F3F4B</color>
+    <color name="w_outline_soft">#1C272F</color>
+    <color name="w_white">#FFFFFF</color>
+    <color name="w_text2">#B4BCC4</color>
+    <color name="w_text3">#8A939C</color>
+    <color name="w_powder">#B9E2F5</color>
+    <color name="w_navy">#002941</color>
+    <color name="w_poppy">#E41C24</color>
+    <color name="w_chip">#BF0B0B0B</color>
 </resources>

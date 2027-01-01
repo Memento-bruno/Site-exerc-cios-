@@ -121,7 +121,8 @@ object RestAlarm {
         val millis = endsAt.toEpochMilli()
         if (millis <= System.currentTimeMillis()) { cancel(ctx); return }
         ensureChannels(ctx)
-        showCountdown(ctx, millis, title, next)
+        // A contagem agora aparece no aviso ao vivo do treino (live/LiveNotification), que dura o treino todo.
+        clearCountdown(ctx)
         // As preferências de alerta vão no próprio alarme: o receiver não precisa carregar o app inteiro.
         val profile = runCatching { AppRepository.profile.value }.getOrNull()
         scheduleAlarm(
@@ -188,6 +189,7 @@ object RestAlarm {
         )
     }.getOrNull()
 
+    @Suppress("unused")
     private fun showCountdown(ctx: Context, endsAtMillis: Long, title: String, next: String?) {
         if (!canNotify(ctx)) return
         val remaining = (endsAtMillis - System.currentTimeMillis()).coerceAtLeast(1_000L)
