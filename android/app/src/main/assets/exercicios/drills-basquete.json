@@ -1,1 +1,1764 @@
-[]
+[
+  {
+    "id": "basquete-drible-pound",
+    "name": "Drible pound parado",
+    "category": "DRILL",
+    "sport": "BASQUETE",
+    "positions": [],
+    "primary": [
+      "ANTEBRACO",
+      "DELTOIDE_ANTERIOR"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "QUADRICEPS",
+      "GLUTEO_MAXIMO",
+      "TRANSVERSO"
+    ],
+    "equipment": [
+      "BOLA_BASQUETE"
+    ],
+    "level": "INICIANTE",
+    "mechanic": "COMPOSTO",
+    "tracking": "TEMPO",
+    "met": 5.0,
+    "unilateral": true,
+    "steps": [
+      "Fique em postura atlética: pés na largura dos ombros, joelhos flexionados, quadril para trás e peito aberto.",
+      "Segure a bola ao lado do pé da mão que vai driblar, um pouco à frente do corpo.",
+      "Bata a bola com força contra o chão usando a ponta dos dedos, sem bater com a palma.",
+      "Mantenha a bola subindo no máximo até a altura da cintura e acompanhe-a com a mão, empurrando de novo a cada volta.",
+      "Drible sem parar durante o tempo da série olhando para a frente; depois troque de mão."
+    ],
+    "tips": [
+      "Quanto mais forte o quique, menos tempo a bola fica longe da mão.",
+      "Olhe para um ponto fixo à frente, não para a bola.",
+      "Progrida fazendo o drible mais baixo (altura do joelho) e mais rápido."
+    ],
+    "mistakes": [
+      "Ficar com as pernas esticadas e o tronco em pé.",
+      "Bater na bola com a palma da mão.",
+      "Olhar para baixo o tempo todo."
+    ],
+    "aliases": [
+      "pound dribble",
+      "drible forte",
+      "drible parado",
+      "drible de controle",
+      "stationary dribble"
+    ],
+    "variationOf": null,
+    "defaultSets": 4,
+    "defaultReps": null,
+    "defaultSeconds": 30,
+    "defaultRestSec": 30
+  },
+  {
+    "id": "basquete-drible-crossover",
+    "name": "Drible crossover parado",
+    "category": "DRILL",
+    "sport": "BASQUETE",
+    "positions": [],
+    "primary": [
+      "ANTEBRACO",
+      "DELTOIDE_ANTERIOR"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "QUADRICEPS",
+      "GLUTEO_MAXIMO",
+      "TRANSVERSO",
+      "OBLIQUOS"
+    ],
+    "equipment": [
+      "BOLA_BASQUETE"
+    ],
+    "level": "INICIANTE",
+    "mechanic": "COMPOSTO",
+    "tracking": "TEMPO",
+    "met": 6.0,
+    "unilateral": false,
+    "steps": [
+      "Fique em postura atlética, pés um pouco mais abertos que os ombros.",
+      "Drible uma vez com a mão direita ao lado do pé direito.",
+      "Empurre a bola na diagonal, em forma de V, para quicar no meio dos pés e subir na mão esquerda.",
+      "Receba com a mão esquerda por cima da bola e devolva com o mesmo V para a direita.",
+      "Siga trocando de mão em ritmo constante durante o tempo da série."
+    ],
+    "tips": [
+      "Mantenha o quique abaixo do joelho para a bola ficar protegida.",
+      "Leve o ombro junto com a bola, como se fosse mudar de direção.",
+      "Aumente a velocidade só quando não errar mais nenhuma troca."
+    ],
+    "mistakes": [
+      "Fazer o V alto e largo demais, fácil de roubar.",
+      "Parar o drible entre as trocas.",
+      "Tirar os olhos da frente."
+    ],
+    "aliases": [
+      "crossover",
+      "cruzado",
+      "troca de mão na frente",
+      "crossover dribble"
+    ],
+    "variationOf": null,
+    "defaultSets": 4,
+    "defaultReps": null,
+    "defaultSeconds": 30,
+    "defaultRestSec": 30
+  },
+  {
+    "id": "basquete-drible-entre-as-pernas",
+    "name": "Drible entre as pernas",
+    "category": "DRILL",
+    "sport": "BASQUETE",
+    "positions": [],
+    "primary": [
+      "ANTEBRACO",
+      "DELTOIDE_ANTERIOR"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "QUADRICEPS",
+      "GLUTEO_MAXIMO",
+      "TRANSVERSO",
+      "ADUTORES"
+    ],
+    "equipment": [
+      "BOLA_BASQUETE"
+    ],
+    "level": "INTERMEDIARIO",
+    "mechanic": "COMPOSTO",
+    "tracking": "TEMPO",
+    "met": 6.5,
+    "unilateral": false,
+    "steps": [
+      "Fique em base aberta com um pé à frente (afundo curto), joelhos flexionados.",
+      "Drible com a mão do lado do pé de trás.",
+      "Empurre a bola para quicar no chão entre os pés, passando por baixo do corpo.",
+      "Receba com a outra mão do lado de fora e troque a posição dos pés para repetir pelo outro lado.",
+      "Alterne os lados em ritmo contínuo durante a série."
+    ],
+    "tips": [
+      "Abra bem a base para a bola ter espaço.",
+      "Quique a bola no meio do triângulo entre os pés.",
+      "Comece devagar, trocando os pés só depois de dominar o quique."
+    ],
+    "mistakes": [
+      "Base estreita, fazendo a bola bater na perna.",
+      "Ficar em pé com os joelhos esticados.",
+      "Quique alto que sobe acima do joelho."
+    ],
+    "aliases": [
+      "between the legs",
+      "drible entre pernas",
+      "between the legs dribble",
+      "entre as pernas"
+    ],
+    "variationOf": null,
+    "defaultSets": 4,
+    "defaultReps": null,
+    "defaultSeconds": 30,
+    "defaultRestSec": 40
+  },
+  {
+    "id": "basquete-drible-por-tras-das-costas",
+    "name": "Drible por trás das costas",
+    "category": "DRILL",
+    "sport": "BASQUETE",
+    "positions": [],
+    "primary": [
+      "ANTEBRACO",
+      "DELTOIDE_ANTERIOR",
+      "DELTOIDE_POSTERIOR"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "QUADRICEPS",
+      "GLUTEO_MAXIMO",
+      "TRANSVERSO",
+      "OBLIQUOS"
+    ],
+    "equipment": [
+      "BOLA_BASQUETE"
+    ],
+    "level": "INTERMEDIARIO",
+    "mechanic": "COMPOSTO",
+    "tracking": "TEMPO",
+    "met": 6.5,
+    "unilateral": false,
+    "steps": [
+      "Fique em postura atlética e drible com a mão direita ao lado do quadril direito.",
+      "Leve a mão com a bola para trás do quadril, envolvendo a bola por trás.",
+      "Empurre a bola atrás das costas para quicar ao lado do pé esquerdo, um pouco à frente.",
+      "Receba com a mão esquerda, dê um drible e faça o mesmo de volta para a direita.",
+      "Repita alternando durante o tempo da série."
+    ],
+    "tips": [
+      "Puxe a bola com o pulso e a mão, não só com o braço.",
+      "Mire o quique um pouco à frente do pé oposto.",
+      "Mantenha o quadril baixo e o peito aberto."
+    ],
+    "mistakes": [
+      "Quicar a bola longe demais para o lado.",
+      "Inclinar o tronco para olhar a bola atrás.",
+      "Perder o ritmo e dar dois dribles parado antes da troca."
+    ],
+    "aliases": [
+      "behind the back",
+      "por trás",
+      "behind the back dribble",
+      "drible nas costas"
+    ],
+    "variationOf": null,
+    "defaultSets": 4,
+    "defaultReps": null,
+    "defaultSeconds": 30,
+    "defaultRestSec": 40
+  },
+  {
+    "id": "basquete-drible-duas-bolas",
+    "name": "Drible com duas bolas",
+    "category": "DRILL",
+    "sport": "BASQUETE",
+    "positions": [],
+    "primary": [
+      "ANTEBRACO",
+      "DELTOIDE_ANTERIOR",
+      "DELTOIDE_LATERAL"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "QUADRICEPS",
+      "GLUTEO_MAXIMO",
+      "TRANSVERSO"
+    ],
+    "equipment": [
+      "BOLA_BASQUETE"
+    ],
+    "level": "INTERMEDIARIO",
+    "mechanic": "COMPOSTO",
+    "tracking": "TEMPO",
+    "met": 6.5,
+    "unilateral": false,
+    "steps": [
+      "Pegue duas bolas de basquete, uma em cada mão, e fique em postura atlética.",
+      "Drible as duas bolas ao mesmo tempo ao lado de cada pé, na altura da cintura.",
+      "Depois de 15 segundos, passe para o drible alternado: uma bola sobe enquanto a outra desce.",
+      "Mantenha o olhar para a frente e o ritmo constante.",
+      "Avance baixando os dribles até a altura do joelho."
+    ],
+    "tips": [
+      "A mão fraca dita o ritmo: comece devagar por ela.",
+      "Use a ponta dos dedos e o pulso.",
+      "Cada bola fica do seu lado, sem cruzar."
+    ],
+    "mistakes": [
+      "Deixar a mão fraca perder o quique e parar.",
+      "Olhar para as bolas.",
+      "Ficar em pé com as pernas esticadas."
+    ],
+    "aliases": [
+      "two ball dribble",
+      "drible duplo",
+      "duas bolas",
+      "drible simultâneo"
+    ],
+    "variationOf": null,
+    "defaultSets": 4,
+    "defaultReps": null,
+    "defaultSeconds": 30,
+    "defaultRestSec": 40
+  },
+  {
+    "id": "basquete-drible-com-bola-de-tenis",
+    "name": "Drible com bola de tênis",
+    "category": "DRILL",
+    "sport": "BASQUETE",
+    "positions": [],
+    "primary": [
+      "ANTEBRACO",
+      "DELTOIDE_ANTERIOR",
+      "BICEPS"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "QUADRICEPS",
+      "GLUTEO_MAXIMO",
+      "TRANSVERSO"
+    ],
+    "equipment": [
+      "BOLA_BASQUETE",
+      "BOLA_TENIS"
+    ],
+    "level": "INTERMEDIARIO",
+    "mechanic": "COMPOSTO",
+    "tracking": "TEMPO",
+    "met": 6.0,
+    "unilateral": true,
+    "steps": [
+      "Segure a bola de basquete na mão direita e a bola de tênis na mão esquerda, em postura atlética.",
+      "Comece o drible pound com a mão direita.",
+      "Sem parar o drible, jogue a bola de tênis para cima (até a altura da cabeça) com a mão esquerda e pegue-a de volta.",
+      "Mantenha o drible constante enquanto a bola de tênis sobe e desce.",
+      "Troque as bolas de mão na metade da série."
+    ],
+    "tips": [
+      "Treina drible sem olhar e coordenação das duas mãos.",
+      "Jogue a bola de tênis sempre no mesmo lugar para pegá-la sem procurar.",
+      "Progrida jogando mais alto ou quicando a bola de tênis no chão."
+    ],
+    "mistakes": [
+      "Parar o drible para pegar a bola de tênis.",
+      "Jogar a bola de tênis longe do corpo.",
+      "Olhar para a bola de basquete."
+    ],
+    "aliases": [
+      "tennis ball dribble",
+      "drible com bolinha",
+      "coordenação de drible",
+      "bola de tênis"
+    ],
+    "variationOf": null,
+    "defaultSets": 4,
+    "defaultReps": null,
+    "defaultSeconds": 30,
+    "defaultRestSec": 30
+  },
+  {
+    "id": "basquete-drible-zigue-zague-cones",
+    "name": "Drible em zigue-zague nos cones",
+    "category": "DRILL",
+    "sport": "BASQUETE",
+    "positions": [],
+    "primary": [
+      "ANTEBRACO",
+      "DELTOIDE_ANTERIOR",
+      "QUADRICEPS"
+    ],
+    "secondary": [
+      "PANTURRILHA",
+      "GLUTEO_MEDIO",
+      "ADUTORES",
+      "TRANSVERSO"
+    ],
+    "equipment": [
+      "BOLA_BASQUETE",
+      "CONES"
+    ],
+    "level": "INICIANTE",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 7.0,
+    "unilateral": false,
+    "steps": [
+      "Coloque 5 a 6 cones em zigue-zague, com cerca de 2 m entre eles.",
+      "Comece no primeiro cone driblando com a mão de fora (a mais longe do cone).",
+      "Ao chegar a cada cone, faça um crossover baixo e troque de direção empurrando com o pé de fora.",
+      "Siga até o último cone e volte driblando da mesma forma.",
+      "Cada ida e volta conta como uma repetição."
+    ],
+    "tips": [
+      "Mude de direção com o quadril baixo, não com o corpo em pé.",
+      "Drible sempre com a mão mais longe do cone (que representa o defensor).",
+      "Cronometre as idas para ver sua evolução."
+    ],
+    "mistakes": [
+      "Fazer a curva larga em vez de cortar perto do cone.",
+      "Driblar com a mão do lado do cone.",
+      "Desacelerar demais antes de cada troca."
+    ],
+    "aliases": [
+      "cone dribble",
+      "zigzag",
+      "zigue-zague",
+      "drible nos cones",
+      "change of direction"
+    ],
+    "variationOf": null,
+    "defaultSets": 4,
+    "defaultReps": 4,
+    "defaultSeconds": null,
+    "defaultRestSec": 45
+  },
+  {
+    "id": "basquete-bola-ao-redor-do-corpo",
+    "name": "Bola ao redor do corpo",
+    "category": "DRILL",
+    "sport": "BASQUETE",
+    "positions": [],
+    "primary": [
+      "ANTEBRACO",
+      "DELTOIDE_ANTERIOR"
+    ],
+    "secondary": [
+      "BICEPS",
+      "OBLIQUOS",
+      "TRANSVERSO"
+    ],
+    "equipment": [
+      "BOLA_BASQUETE"
+    ],
+    "level": "INICIANTE",
+    "mechanic": "COMPOSTO",
+    "tracking": "TEMPO",
+    "met": 3.5,
+    "unilateral": false,
+    "steps": [
+      "Fique em pé com os pés na largura dos ombros e a bola nas duas mãos à frente da cintura.",
+      "Passe a bola de uma mão para a outra em volta da cintura, sem deixar cair.",
+      "Depois de algumas voltas, faça em volta da cabeça e em volta dos joelhos (flexione as pernas).",
+      "Troque o sentido da volta na metade do tempo.",
+      "Aumente a velocidade só quando a bola não escapar mais."
+    ],
+    "tips": [
+      "Use a ponta dos dedos, não a palma.",
+      "Mantenha a bola colada ao corpo.",
+      "Tente fazer olhando para a frente."
+    ],
+    "mistakes": [
+      "Girar o tronco junto em vez de passar a bola com as mãos.",
+      "Deixar a bola bater no corpo.",
+      "Fazer devagar demais sem desafio."
+    ],
+    "aliases": [
+      "ball wraps",
+      "around the body",
+      "volta na cintura",
+      "manejo de bola",
+      "ball handling"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": null,
+    "defaultSeconds": 30,
+    "defaultRestSec": 20
+  },
+  {
+    "id": "basquete-figura-8",
+    "name": "Figura 8 entre as pernas",
+    "category": "DRILL",
+    "sport": "BASQUETE",
+    "positions": [],
+    "primary": [
+      "ANTEBRACO",
+      "DELTOIDE_ANTERIOR"
+    ],
+    "secondary": [
+      "QUADRICEPS",
+      "GLUTEO_MAXIMO",
+      "LOMBAR",
+      "TRANSVERSO"
+    ],
+    "equipment": [
+      "BOLA_BASQUETE"
+    ],
+    "level": "INICIANTE",
+    "mechanic": "COMPOSTO",
+    "tracking": "TEMPO",
+    "met": 4.0,
+    "unilateral": false,
+    "steps": [
+      "Abra as pernas bem além da largura dos ombros e flexione os joelhos, tronco inclinado à frente.",
+      "Segure a bola à frente da perna direita com a mão direita.",
+      "Passe a bola entre as pernas para a mão esquerda, que a recebe por trás.",
+      "Com a mão esquerda, contorne a perna esquerda por fora e passe de novo entre as pernas para a mão direita por trás.",
+      "Siga desenhando um 8 em volta das pernas; na metade do tempo, inverta o sentido."
+    ],
+    "tips": [
+      "Mantenha a bola na altura dos joelhos.",
+      "Olhe para a frente e guie a bola pelo tato.",
+      "Variação: figura 8 com drible (quicando entre as pernas)."
+    ],
+    "mistakes": [
+      "Ficar com as pernas esticadas e curvar a lombar.",
+      "Base estreita que faz a bola bater nas pernas.",
+      "Passar a bola longe do corpo."
+    ],
+    "aliases": [
+      "figure 8",
+      "figura oito",
+      "8 entre as pernas",
+      "ball handling",
+      "manejo"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": null,
+    "defaultSeconds": 30,
+    "defaultRestSec": 20
+  },
+  {
+    "id": "basquete-form-shooting",
+    "name": "Form shooting perto da cesta",
+    "category": "DRILL",
+    "sport": "BASQUETE",
+    "positions": [],
+    "primary": [
+      "TRICEPS",
+      "DELTOIDE_ANTERIOR",
+      "QUADRICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACO",
+      "PANTURRILHA",
+      "GLUTEO_MAXIMO",
+      "TRANSVERSO"
+    ],
+    "equipment": [
+      "BOLA_BASQUETE",
+      "CESTA"
+    ],
+    "level": "INICIANTE",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 3.5,
+    "unilateral": false,
+    "steps": [
+      "Fique a 1 m da cesta, de frente, pés na largura dos ombros e o pé da mão de arremesso um pouco à frente.",
+      "Apoie a bola só na mão de arremesso, dedos abertos, cotovelo embaixo da bola formando um L.",
+      "Flexione os joelhos e suba estendendo pernas e braço num só movimento.",
+      "Solte a bola com um toque do pulso e mantenha o braço esticado, mão 'dentro do aro', até a bola cair.",
+      "Faça 10 arremessos de cada ponto; quando acertar 8 de 10, dê um passo para trás."
+    ],
+    "tips": [
+      "Bola com giro para trás (backspin) e arco alto.",
+      "Mesmo movimento em todo arremesso: a repetição cria memória.",
+      "Alinhe olho, cotovelo e aro na mesma linha."
+    ],
+    "mistakes": [
+      "Cotovelo aberto para fora.",
+      "Arremessar só com o braço, sem usar as pernas.",
+      "Baixar o braço logo depois de soltar a bola."
+    ],
+    "aliases": [
+      "form shooting",
+      "arremesso de mecânica",
+      "one hand form shooting",
+      "arremesso perto da cesta"
+    ],
+    "variationOf": null,
+    "defaultSets": 5,
+    "defaultReps": 10,
+    "defaultSeconds": null,
+    "defaultRestSec": 30
+  },
+  {
+    "id": "basquete-lance-livre",
+    "name": "Lance livre",
+    "category": "DRILL",
+    "sport": "BASQUETE",
+    "positions": [],
+    "primary": [
+      "TRICEPS",
+      "DELTOIDE_ANTERIOR",
+      "QUADRICEPS"
+    ],
+    "secondary": [
+      "ANTEBRACO",
+      "PANTURRILHA",
+      "GLUTEO_MAXIMO",
+      "TRANSVERSO"
+    ],
+    "equipment": [
+      "BOLA_BASQUETE",
+      "CESTA"
+    ],
+    "level": "INICIANTE",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 3.5,
+    "unilateral": false,
+    "steps": [
+      "Posicione-se na linha de lance livre (4,6 m da cesta), pé da mão de arremesso alinhado com o meio do aro.",
+      "Crie uma rotina fixa: por exemplo, 3 dribles, respiração, olhar para o aro.",
+      "Flexione os joelhos levando a bola ao ponto de arremesso, acima da testa.",
+      "Estenda as pernas e o braço juntos, solte com o pulso e segure a finalização.",
+      "Busque o rebote, volte à linha e repita anotando quantos acertou."
+    ],
+    "tips": [
+      "A rotina igual em todos os lances ajuda na pressão do jogo.",
+      "Arremesse cansado também: faça lances livres entre tiros de corrida.",
+      "A mão de apoio só guia, não empurra."
+    ],
+    "mistakes": [
+      "Mudar a rotina a cada arremesso.",
+      "Não flexionar as pernas e forçar com o braço.",
+      "Tirar os olhos do aro antes da bola chegar."
+    ],
+    "aliases": [
+      "free throw",
+      "lance livre",
+      "arremesso de lance livre",
+      "ft"
+    ],
+    "variationOf": "basquete-form-shooting",
+    "defaultSets": 5,
+    "defaultReps": 10,
+    "defaultSeconds": null,
+    "defaultRestSec": 30
+  },
+  {
+    "id": "basquete-catch-and-shoot",
+    "name": "Catch and shoot com autopasse",
+    "category": "DRILL",
+    "sport": "BASQUETE",
+    "positions": [],
+    "primary": [
+      "TRICEPS",
+      "DELTOIDE_ANTERIOR",
+      "QUADRICEPS",
+      "GLUTEO_MAXIMO"
+    ],
+    "secondary": [
+      "ANTEBRACO",
+      "PANTURRILHA",
+      "POSTERIORES",
+      "TRANSVERSO"
+    ],
+    "equipment": [
+      "BOLA_BASQUETE",
+      "CESTA"
+    ],
+    "level": "INTERMEDIARIO",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 5.5,
+    "unilateral": false,
+    "steps": [
+      "Escolha 5 pontos de meia distância em volta da cesta (cantos, alas e frente).",
+      "Jogue a bola à frente com giro para trás (autopasse), para ela quicar e voltar para você.",
+      "Dê um pequeno salto ou passo 1-2 para pegar a bola já de frente para a cesta, joelhos flexionados.",
+      "Da recepção, suba direto para o arremesso em suspensão, sem baixar a bola.",
+      "Pegue o rebote, vá para o próximo ponto e repita."
+    ],
+    "tips": [
+      "Pés prontos antes da bola chegar: mãos altas e joelhos flexionados.",
+      "Recepção e arremesso em um só tempo.",
+      "Conte os acertos por ponto para ver qual treinar mais."
+    ],
+    "mistakes": [
+      "Baixar a bola até a cintura antes de arremessar.",
+      "Receber com as pernas esticadas.",
+      "Arremessar desequilibrado para o lado."
+    ],
+    "aliases": [
+      "catch and shoot",
+      "spin out",
+      "arremesso de meia distância",
+      "mid-range",
+      "recepção e arremesso",
+      "jump shot"
+    ],
+    "variationOf": null,
+    "defaultSets": 5,
+    "defaultReps": 10,
+    "defaultSeconds": null,
+    "defaultRestSec": 45
+  },
+  {
+    "id": "basquete-arremesso-apos-drible",
+    "name": "Arremesso após drible (pull-up)",
+    "category": "DRILL",
+    "sport": "BASQUETE",
+    "positions": [],
+    "primary": [
+      "TRICEPS",
+      "DELTOIDE_ANTERIOR",
+      "QUADRICEPS",
+      "GLUTEO_MAXIMO"
+    ],
+    "secondary": [
+      "ANTEBRACO",
+      "PANTURRILHA",
+      "POSTERIORES",
+      "OBLIQUOS"
+    ],
+    "equipment": [
+      "BOLA_BASQUETE",
+      "CESTA"
+    ],
+    "level": "INTERMEDIARIO",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 6.0,
+    "unilateral": false,
+    "steps": [
+      "Comece no perímetro a cerca de 5 m da cesta com a bola.",
+      "Dê dois dribles fortes em direção à meia distância.",
+      "No último drible, junte a bola nas duas mãos e pare em dois tempos (ou com os dois pés juntos).",
+      "Use a freada para subir direto no arremesso em suspensão.",
+      "Alterne o drible com a mão direita e a esquerda e os lados da quadra."
+    ],
+    "tips": [
+      "Pare equilibrado: ombros e pés virados para a cesta.",
+      "O último drible é mais forte e sobe direto para a mão de arremesso.",
+      "Suba na vertical, sem cair para a frente."
+    ],
+    "mistakes": [
+      "Saltar para a frente em vez de para cima.",
+      "Juntar a bola baixo demais.",
+      "Pressa: arremessar antes de parar o corpo."
+    ],
+    "aliases": [
+      "pull-up jumper",
+      "pull up",
+      "arremesso após drible",
+      "jumper",
+      "drible e arremesso"
+    ],
+    "variationOf": "basquete-catch-and-shoot",
+    "defaultSets": 4,
+    "defaultReps": 8,
+    "defaultSeconds": null,
+    "defaultRestSec": 45
+  },
+  {
+    "id": "basquete-form-shooting-sem-bola",
+    "name": "Mecânica de arremesso sem bola",
+    "category": "DRILL",
+    "sport": "BASQUETE",
+    "positions": [],
+    "primary": [
+      "DELTOIDE_ANTERIOR",
+      "TRICEPS",
+      "QUADRICEPS"
+    ],
+    "secondary": [
+      "PANTURRILHA",
+      "GLUTEO_MAXIMO",
+      "ANTEBRACO"
+    ],
+    "equipment": [
+      "PESO_CORPORAL"
+    ],
+    "level": "INICIANTE",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 3.0,
+    "unilateral": false,
+    "steps": [
+      "Fique de frente para um ponto alto imaginário (o aro), pés na largura dos ombros.",
+      "Posicione a mão de arremesso como se segurasse a bola: cotovelo embaixo, braço em L, mão de apoio ao lado.",
+      "Flexione os joelhos e leve as mãos ao ponto de arremesso, acima da testa.",
+      "Estenda pernas e braço juntos, dê o toque de pulso e congele a finalização por 2 segundos.",
+      "Repita devagar, conferindo o alinhamento em cada repetição."
+    ],
+    "tips": [
+      "Ótimo para aquecer ou treinar em casa.",
+      "Faça na frente de um espelho para ver o cotovelo.",
+      "Pense em 'dedos dentro do aro' na finalização."
+    ],
+    "mistakes": [
+      "Cotovelo aberto para fora.",
+      "Esquecer as pernas e mexer só o braço.",
+      "Movimento apressado sem congelar a finalização."
+    ],
+    "aliases": [
+      "shadow shooting",
+      "arremesso no ar",
+      "mecânica de arremesso",
+      "arremesso imaginário",
+      "form shooting sem bola"
+    ],
+    "variationOf": "basquete-form-shooting",
+    "defaultSets": 3,
+    "defaultReps": 15,
+    "defaultSeconds": null,
+    "defaultRestSec": 30
+  },
+  {
+    "id": "basquete-mikan-drill",
+    "name": "Mikan drill",
+    "category": "DRILL",
+    "sport": "BASQUETE",
+    "positions": [],
+    "primary": [
+      "QUADRICEPS",
+      "GLUTEO_MAXIMO",
+      "PANTURRILHA"
+    ],
+    "secondary": [
+      "FLEXORES_QUADRIL",
+      "DELTOIDE_ANTERIOR",
+      "TRICEPS",
+      "ABDOMEN",
+      "ANTEBRACO"
+    ],
+    "equipment": [
+      "BOLA_BASQUETE",
+      "CESTA"
+    ],
+    "level": "INICIANTE",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 6.0,
+    "unilateral": false,
+    "steps": [
+      "Fique embaixo da cesta, do lado direito, com a bola acima do ombro.",
+      "Faça uma bandeja curta com a mão direita, saltando do pé esquerdo e subindo o joelho direito.",
+      "Pegue a bola caindo da rede com as duas mãos, sem deixá-la tocar o chão.",
+      "Dê um passo para o lado esquerdo e faça a bandeja com a mão esquerda, saltando do pé direito.",
+      "Alterne os lados sem parar até completar as cestas da série."
+    ],
+    "tips": [
+      "Mantenha a bola sempre acima dos ombros.",
+      "Use a tabela no quadradinho.",
+      "Variação: Mikan reverso, finalizando do lado oposto do aro."
+    ],
+    "mistakes": [
+      "Baixar a bola até a cintura entre as bandejas.",
+      "Saltar com o pé errado.",
+      "Afastar-se demais da cesta."
+    ],
+    "aliases": [
+      "mikan",
+      "mikan drill",
+      "bandejas alternadas",
+      "finalização perto da cesta"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": 20,
+    "defaultSeconds": null,
+    "defaultRestSec": 45
+  },
+  {
+    "id": "basquete-bandeja-dois-lados",
+    "name": "Bandeja pelos dois lados",
+    "category": "DRILL",
+    "sport": "BASQUETE",
+    "positions": [],
+    "primary": [
+      "QUADRICEPS",
+      "GLUTEO_MAXIMO",
+      "PANTURRILHA"
+    ],
+    "secondary": [
+      "FLEXORES_QUADRIL",
+      "DELTOIDE_ANTERIOR",
+      "TRICEPS",
+      "ABDOMEN"
+    ],
+    "equipment": [
+      "BOLA_BASQUETE",
+      "CESTA"
+    ],
+    "level": "INICIANTE",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 6.5,
+    "unilateral": false,
+    "steps": [
+      "Comece na ala direita, a cerca de 4 m da cesta, com a bola.",
+      "Dê um ou dois dribles em direção à cesta.",
+      "Pegue a bola e faça os dois passos: direito e depois esquerdo (passada 1-2).",
+      "Salte do pé esquerdo subindo o joelho direito e solte a bola com a mão direita na tabela.",
+      "Volte e repita pela esquerda: passos esquerdo-direito, salto do pé direito e bandeja com a mão esquerda."
+    ],
+    "tips": [
+      "Mão direita pelo lado direito, mão esquerda pelo lado esquerdo.",
+      "Mire o canto de cima do quadrado da tabela.",
+      "Proteja a bola com o corpo na passada."
+    ],
+    "mistakes": [
+      "Saltar com o mesmo pé da mão da bandeja.",
+      "Fazer a bandeja só com a mão forte.",
+      "Jogar a bola com força na tabela em vez de colocar."
+    ],
+    "aliases": [
+      "layup",
+      "bandeja",
+      "lay-up",
+      "bandeja direita e esquerda",
+      "passada"
+    ],
+    "variationOf": null,
+    "defaultSets": 4,
+    "defaultReps": 10,
+    "defaultSeconds": null,
+    "defaultRestSec": 45
+  },
+  {
+    "id": "basquete-bandeja-reversa",
+    "name": "Bandeja reversa",
+    "category": "DRILL",
+    "sport": "BASQUETE",
+    "positions": [],
+    "primary": [
+      "QUADRICEPS",
+      "GLUTEO_MAXIMO",
+      "PANTURRILHA"
+    ],
+    "secondary": [
+      "FLEXORES_QUADRIL",
+      "DELTOIDE_ANTERIOR",
+      "TRICEPS",
+      "ABDOMEN",
+      "OBLIQUOS"
+    ],
+    "equipment": [
+      "BOLA_BASQUETE",
+      "CESTA"
+    ],
+    "level": "INTERMEDIARIO",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 6.5,
+    "unilateral": false,
+    "steps": [
+      "Comece na ala direita com a bola e drible em direção à linha de fundo.",
+      "Faça a passada 1-2 passando por baixo do aro, do lado direito para o esquerdo.",
+      "Salte do pé esquerdo já do outro lado do aro.",
+      "Estenda a mão direita para trás e para cima, com a palma virada para a tabela, e use o aro como proteção.",
+      "Solte a bola com efeito na tabela e repita pelo outro lado com a mão esquerda."
+    ],
+    "tips": [
+      "Use o aro para se proteger do bloqueio.",
+      "Olhe para o quadrado da tabela por cima do ombro.",
+      "Dê efeito com os dedos para a bola subir na tabela."
+    ],
+    "mistakes": [
+      "Passar longe do aro, perdendo o ângulo.",
+      "Saltar para a frente e não para cima.",
+      "Virar o corpo todo de costas para a tabela."
+    ],
+    "aliases": [
+      "reverse layup",
+      "bandeja reversa",
+      "reverso",
+      "reverse"
+    ],
+    "variationOf": "basquete-bandeja-dois-lados",
+    "defaultSets": 4,
+    "defaultReps": 10,
+    "defaultSeconds": null,
+    "defaultRestSec": 45
+  },
+  {
+    "id": "basquete-floater",
+    "name": "Floater",
+    "category": "DRILL",
+    "sport": "BASQUETE",
+    "positions": [],
+    "primary": [
+      "QUADRICEPS",
+      "GLUTEO_MAXIMO",
+      "PANTURRILHA",
+      "TRICEPS"
+    ],
+    "secondary": [
+      "FLEXORES_QUADRIL",
+      "DELTOIDE_ANTERIOR",
+      "ANTEBRACO",
+      "ABDOMEN"
+    ],
+    "equipment": [
+      "BOLA_BASQUETE",
+      "CESTA"
+    ],
+    "level": "AVANCADO",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 6.0,
+    "unilateral": false,
+    "steps": [
+      "Comece no perímetro e drible em direção ao garrafão.",
+      "A cerca de 2 a 3 m da cesta, faça a passada curta e salte de um pé, sem chegar embaixo do aro.",
+      "Suba a bola com uma mão, palma embaixo, braço estendido à frente e para cima.",
+      "Solte a bola com um toque suave de dedos em arco bem alto, acima de um bloqueio imaginário.",
+      "Alterne o pé de salto e a mão de finalização a cada série."
+    ],
+    "tips": [
+      "O arco alto é o segredo: a bola cai no aro 'de cima'.",
+      "Toque leve: é um empurrão de dedos, não um arremesso.",
+      "Treine também saltando dos dois pés."
+    ],
+    "mistakes": [
+      "Arremessar forte e sem arco.",
+      "Avançar até embaixo da cesta, onde o floater perde o sentido.",
+      "Saltar para a frente e cair desequilibrado."
+    ],
+    "aliases": [
+      "floater",
+      "teardrop",
+      "runner",
+      "bola flutuante",
+      "bandeja alta"
+    ],
+    "variationOf": null,
+    "defaultSets": 4,
+    "defaultReps": 10,
+    "defaultSeconds": null,
+    "defaultRestSec": 45
+  },
+  {
+    "id": "basquete-bandeja-sem-bola",
+    "name": "Passada de bandeja sem bola",
+    "category": "DRILL",
+    "sport": "BASQUETE",
+    "positions": [],
+    "primary": [
+      "QUADRICEPS",
+      "GLUTEO_MAXIMO",
+      "PANTURRILHA"
+    ],
+    "secondary": [
+      "FLEXORES_QUADRIL",
+      "DELTOIDE_ANTERIOR",
+      "ABDOMEN",
+      "GLUTEO_MEDIO"
+    ],
+    "equipment": [
+      "PESO_CORPORAL"
+    ],
+    "level": "INICIANTE",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 6.0,
+    "unilateral": false,
+    "steps": [
+      "Marque um ponto no chão como se fosse a cesta e afaste-se uns 3 m.",
+      "Dê um passo com o pé direito e outro com o esquerdo (passada 1-2), com as mãos juntas como se segurasse a bola.",
+      "Salte do pé esquerdo subindo o joelho direito bem alto.",
+      "Estenda o braço direito para cima como se colocasse a bola na tabela e aterrisse nos dois pés com os joelhos flexionados.",
+      "Repita pela esquerda: passos esquerdo-direito, salto do pé direito, braço esquerdo."
+    ],
+    "tips": [
+      "Ótimo para aprender o ritmo 1-2 antes de usar a bola.",
+      "O último passo é mais curto, para converter a velocidade em altura.",
+      "Conte em voz alta: 'um, dois, sobe'."
+    ],
+    "mistakes": [
+      "Saltar com o mesmo pé do braço que sobe.",
+      "Passada longa no último passo, jogando o corpo para a frente.",
+      "Aterrissar com as pernas esticadas."
+    ],
+    "aliases": [
+      "layup footwork",
+      "passada de bandeja",
+      "bandeja sem bola",
+      "1-2 step",
+      "layup drill"
+    ],
+    "variationOf": "basquete-bandeja-dois-lados",
+    "defaultSets": 3,
+    "defaultReps": 10,
+    "defaultSeconds": null,
+    "defaultRestSec": 45
+  },
+  {
+    "id": "basquete-euro-step-sem-bola",
+    "name": "Euro step sem bola",
+    "category": "DRILL",
+    "sport": "BASQUETE",
+    "positions": [],
+    "primary": [
+      "QUADRICEPS",
+      "GLUTEO_MAXIMO",
+      "GLUTEO_MEDIO"
+    ],
+    "secondary": [
+      "PANTURRILHA",
+      "ADUTORES",
+      "OBLIQUOS",
+      "FLEXORES_QUADRIL"
+    ],
+    "equipment": [
+      "PESO_CORPORAL"
+    ],
+    "level": "INTERMEDIARIO",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 6.5,
+    "unilateral": false,
+    "steps": [
+      "Afaste-se uns 4 m de um ponto no chão que representa a cesta, mãos juntas como se segurasse a bola.",
+      "Avance e dê o primeiro passo com o pé direito na diagonal para a direita.",
+      "Dê o segundo passo longo com o pé esquerdo para a esquerda, cruzando na frente do 'defensor'.",
+      "Leve as mãos para o lado oposto ao passo para proteger a bola imaginária.",
+      "Salte do pé esquerdo e finalize com o braço para cima; repita começando pelo outro pé."
+    ],
+    "tips": [
+      "Os dois passos têm direções bem diferentes: é isso que engana o defensor.",
+      "Baixe o quadril no segundo passo para não perder o equilíbrio.",
+      "Depois de dominar, faça com bola."
+    ],
+    "mistakes": [
+      "Dar os dois passos na mesma direção.",
+      "Arrastar o pé (andar), em vez de passos firmes.",
+      "Tronco alto e desequilibrado no segundo passo."
+    ],
+    "aliases": [
+      "euro step",
+      "eurostep",
+      "passo europeu",
+      "zigue-zague de bandeja"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": 10,
+    "defaultSeconds": null,
+    "defaultRestSec": 45
+  },
+  {
+    "id": "basquete-jab-step-triple-threat",
+    "name": "Jab step na tripla ameaça",
+    "category": "DRILL",
+    "sport": "BASQUETE",
+    "positions": [],
+    "primary": [
+      "QUADRICEPS",
+      "GLUTEO_MAXIMO"
+    ],
+    "secondary": [
+      "PANTURRILHA",
+      "ADUTORES",
+      "GLUTEO_MEDIO",
+      "TRANSVERSO"
+    ],
+    "equipment": [
+      "PESO_CORPORAL"
+    ],
+    "level": "INICIANTE",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 4.5,
+    "unilateral": false,
+    "steps": [
+      "Assuma a tripla ameaça: pés na largura dos ombros, joelhos flexionados, mãos juntas no quadril do lado da mão forte, como se protegesse a bola.",
+      "Escolha o pé de pivô (esquerdo para destros) e mantenha-o fixo no chão.",
+      "Dê um passo curto e rápido (jab) com o pé direito à frente, inclinando o ombro como se fosse atacar.",
+      "Volte rápido à posição, faça de novo e, na terceira, dê um passo longo e explosivo como se saísse driblando.",
+      "Volte, reequilibre e repita; troque o pé de pivô na série seguinte."
+    ],
+    "tips": [
+      "O jab é curto (uns 30 cm): passo longo tira o equilíbrio.",
+      "O pé de pivô nunca sai do lugar.",
+      "Venda o jab com os olhos e o ombro."
+    ],
+    "mistakes": [
+      "Arrastar ou levantar o pé de pivô (andada).",
+      "Ficar em pé entre os jabs.",
+      "Passo lento que não engana ninguém."
+    ],
+    "aliases": [
+      "jab step",
+      "tripla ameaça",
+      "triple threat",
+      "jab and go",
+      "finta de passo"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": 12,
+    "defaultSeconds": null,
+    "defaultRestSec": 30
+  },
+  {
+    "id": "basquete-jump-stop-e-pivo",
+    "name": "Jump stop e pivô",
+    "category": "DRILL",
+    "sport": "BASQUETE",
+    "positions": [],
+    "primary": [
+      "QUADRICEPS",
+      "GLUTEO_MAXIMO"
+    ],
+    "secondary": [
+      "PANTURRILHA",
+      "ADUTORES",
+      "GLUTEO_MEDIO",
+      "TRANSVERSO",
+      "OBLIQUOS"
+    ],
+    "equipment": [
+      "PESO_CORPORAL"
+    ],
+    "level": "INICIANTE",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 5.0,
+    "unilateral": false,
+    "steps": [
+      "Dê dois passos de corrida leve e pare com um pequeno salto, caindo nos dois pés ao mesmo tempo (jump stop).",
+      "Aterrisse com joelhos flexionados, quadril baixo e peito aberto.",
+      "Escolha o pé de pivô e gire sobre a ponta dele, levando o outro pé para a frente (pivô frontal) até ficar virado para trás.",
+      "Volte fazendo o pivô reverso (o pé livre vai por trás).",
+      "Repita trocando o pé de pivô a cada repetição."
+    ],
+    "tips": [
+      "Gire sobre a ponta do pé de pivô, sem arrastar o calcanhar.",
+      "Mantenha a altura do quadril durante todo o giro.",
+      "Imagine que está protegendo a bola com os cotovelos."
+    ],
+    "mistakes": [
+      "Cair em um pé só no jump stop.",
+      "Tirar o pé de pivô do chão.",
+      "Ficar em pé durante o giro."
+    ],
+    "aliases": [
+      "jump stop",
+      "parada em dois tempos",
+      "pivô",
+      "pivot",
+      "front pivot",
+      "reverse pivot"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": 10,
+    "defaultSeconds": null,
+    "defaultRestSec": 30
+  },
+  {
+    "id": "basquete-slide-defensivo",
+    "name": "Deslocamento defensivo lateral",
+    "category": "DRILL",
+    "sport": "BASQUETE",
+    "positions": [],
+    "primary": [
+      "QUADRICEPS",
+      "GLUTEO_MEDIO",
+      "GLUTEO_MAXIMO"
+    ],
+    "secondary": [
+      "ADUTORES",
+      "PANTURRILHA",
+      "ABDUTORES",
+      "TRANSVERSO"
+    ],
+    "equipment": [
+      "PESO_CORPORAL"
+    ],
+    "level": "INICIANTE",
+    "mechanic": "COMPOSTO",
+    "tracking": "TEMPO",
+    "met": 7.0,
+    "unilateral": false,
+    "steps": [
+      "Use duas linhas da quadra (ou duas marcas no chão) a uns 4 m uma da outra.",
+      "Fique em postura defensiva: pés além da largura dos ombros, quadril baixo, costas retas, mãos ativas.",
+      "Empurre com o pé de trás e dê um passo lateral com o pé da frente, sem cruzar as pernas.",
+      "Traga o outro pé sem juntar os pés, mantendo a mesma altura do quadril.",
+      "Vá de uma linha à outra e volte durante o tempo da série."
+    ],
+    "tips": [
+      "Empurre o chão com o pé de trás em vez de puxar com o da frente.",
+      "A cabeça não sobe e desce: altura constante.",
+      "Toque a linha com a mão de fora ao chegar para trabalhar a parada."
+    ],
+    "mistakes": [
+      "Cruzar ou juntar os pés.",
+      "Ficar em pé no meio do deslocamento.",
+      "Inclinar o tronco demais para a frente."
+    ],
+    "aliases": [
+      "defensive slide",
+      "slide",
+      "deslocamento lateral",
+      "defesa",
+      "shuffle"
+    ],
+    "variationOf": null,
+    "defaultSets": 4,
+    "defaultReps": null,
+    "defaultSeconds": 30,
+    "defaultRestSec": 30
+  },
+  {
+    "id": "basquete-closeout",
+    "name": "Closeout",
+    "category": "DRILL",
+    "sport": "BASQUETE",
+    "positions": [],
+    "primary": [
+      "QUADRICEPS",
+      "GLUTEO_MEDIO",
+      "GLUTEO_MAXIMO",
+      "PANTURRILHA"
+    ],
+    "secondary": [
+      "ADUTORES",
+      "POSTERIORES",
+      "DELTOIDE_ANTERIOR",
+      "TRANSVERSO"
+    ],
+    "equipment": [
+      "PESO_CORPORAL"
+    ],
+    "level": "INTERMEDIARIO",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 8.0,
+    "unilateral": false,
+    "steps": [
+      "Comece no garrafão em postura defensiva, de frente para um ponto na linha de três (o 'arremessador').",
+      "Corra forte na direção do ponto nos primeiros dois terços do caminho.",
+      "No fim, faça passos curtos e rápidos (chop steps), baixando o quadril para frear.",
+      "Pare em postura defensiva a um braço de distância, com uma mão alta para contestar o arremesso.",
+      "Volte de costas ao ponto inicial e repita, variando a direção."
+    ],
+    "tips": [
+      "Chegue rápido, mas controlado: quem chega desequilibrado toma o drible.",
+      "Mão alta na linha da bola, a outra baixa para proteger o drible.",
+      "Peso na ponta dos pés ao frear."
+    ],
+    "mistakes": [
+      "Chegar correndo e passar direto.",
+      "Saltar para contestar antes da hora.",
+      "Frear com o tronco em pé."
+    ],
+    "aliases": [
+      "closeout",
+      "close out",
+      "contestar arremesso",
+      "fechamento"
+    ],
+    "variationOf": null,
+    "defaultSets": 4,
+    "defaultReps": 8,
+    "defaultSeconds": null,
+    "defaultRestSec": 40
+  },
+  {
+    "id": "basquete-postura-defensiva-isometrica",
+    "name": "Postura defensiva isométrica",
+    "category": "DRILL",
+    "sport": "BASQUETE",
+    "positions": [],
+    "primary": [
+      "QUADRICEPS",
+      "GLUTEO_MEDIO",
+      "GLUTEO_MAXIMO"
+    ],
+    "secondary": [
+      "ADUTORES",
+      "LOMBAR",
+      "TRANSVERSO",
+      "DELTOIDE_LATERAL"
+    ],
+    "equipment": [
+      "PESO_CORPORAL"
+    ],
+    "level": "INICIANTE",
+    "mechanic": "COMPOSTO",
+    "tracking": "TEMPO",
+    "met": 4.0,
+    "unilateral": false,
+    "steps": [
+      "Abra os pés além da largura dos ombros, pontas levemente para fora.",
+      "Desça o quadril até as coxas ficarem perto de paralelas ao chão, costas retas e peito aberto.",
+      "Peso na parte da frente dos pés, calcanhares levemente apoiados.",
+      "Mantenha as mãos ativas: uma à frente na altura da bola e outra ao lado, mexendo-as sem parar.",
+      "Segure a posição pelo tempo da série, respirando devagar."
+    ],
+    "tips": [
+      "Fortalece a resistência das pernas para defender o jogo todo.",
+      "Progrida aumentando o tempo ou fazendo pequenos passos no lugar.",
+      "Cabeça acima dos joelhos, olhar para a frente."
+    ],
+    "mistakes": [
+      "Subir o quadril conforme cansa.",
+      "Joelhos caindo para dentro.",
+      "Prender a respiração."
+    ],
+    "aliases": [
+      "defensive stance",
+      "postura de defesa",
+      "isometria defensiva",
+      "stance hold"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": null,
+    "defaultSeconds": 40,
+    "defaultRestSec": 30
+  },
+  {
+    "id": "basquete-suicide",
+    "name": "Suicide (linhas da quadra)",
+    "category": "DRILL",
+    "sport": "BASQUETE",
+    "positions": [],
+    "primary": [
+      "QUADRICEPS",
+      "POSTERIORES",
+      "GLUTEO_MAXIMO"
+    ],
+    "secondary": [
+      "PANTURRILHA",
+      "FLEXORES_QUADRIL",
+      "ADUTORES",
+      "ABDOMEN"
+    ],
+    "equipment": [
+      "PESO_CORPORAL"
+    ],
+    "level": "INTERMEDIARIO",
+    "mechanic": "COMPOSTO",
+    "tracking": "TEMPO",
+    "met": 10.0,
+    "unilateral": false,
+    "steps": [
+      "Comece na linha de fundo da quadra.",
+      "Corra até a linha de lance livre, toque a linha com a mão e volte à linha de fundo.",
+      "Corra até o meio da quadra, toque e volte.",
+      "Corra até a linha de lance livre do outro lado, toque e volte; por fim, vá até a linha de fundo oposta e volte.",
+      "Descanse e repita; anote o tempo de cada série."
+    ],
+    "tips": [
+      "Freie baixando o quadril, em afundo, para tocar a linha.",
+      "Gire para o mesmo lado a cada volta para equilibrar as pernas.",
+      "Meta comum: menos de 35 segundos por série."
+    ],
+    "mistakes": [
+      "Virar sem tocar a linha.",
+      "Frear com o tronco em pé, forçando os joelhos.",
+      "Sair rápido demais e não terminar a série."
+    ],
+    "aliases": [
+      "suicide",
+      "suicídio",
+      "linhas",
+      "line drill",
+      "sprint de linhas"
+    ],
+    "variationOf": null,
+    "defaultSets": 4,
+    "defaultReps": null,
+    "defaultSeconds": 35,
+    "defaultRestSec": 90
+  },
+  {
+    "id": "basquete-sprint-de-quadra",
+    "name": "Sprint de fundo a fundo",
+    "category": "DRILL",
+    "sport": "BASQUETE",
+    "positions": [],
+    "primary": [
+      "QUADRICEPS",
+      "POSTERIORES",
+      "GLUTEO_MAXIMO"
+    ],
+    "secondary": [
+      "PANTURRILHA",
+      "FLEXORES_QUADRIL",
+      "ADUTORES",
+      "ABDOMEN"
+    ],
+    "equipment": [
+      "PESO_CORPORAL"
+    ],
+    "level": "INICIANTE",
+    "mechanic": "COMPOSTO",
+    "tracking": "DISTANCIA_TEMPO",
+    "met": 10.0,
+    "unilateral": false,
+    "steps": [
+      "Comece na linha de fundo em posição de arrancada, um pé à frente.",
+      "Corra em velocidade máxima até a outra linha de fundo (cerca de 28 m).",
+      "Reduza a velocidade só depois da linha e volte trotando ou andando.",
+      "Descanse o tempo indicado e repita.",
+      "Mantenha o mesmo tempo em todos os tiros."
+    ],
+    "tips": [
+      "Braços fortes, cotovelos a 90°, do quadril ao queixo.",
+      "Primeiros passos curtos e potentes, depois alongue a passada.",
+      "Progrida diminuindo o descanso, não aumentando a distância."
+    ],
+    "mistakes": [
+      "Frear antes de passar a linha.",
+      "Correr tenso com ombros elevados.",
+      "Descansar pouco e perder qualidade do tiro."
+    ],
+    "aliases": [
+      "sprint",
+      "baseline to baseline",
+      "tiro de quadra",
+      "fundo a fundo",
+      "corrida de quadra"
+    ],
+    "variationOf": null,
+    "defaultSets": 6,
+    "defaultReps": null,
+    "defaultSeconds": 6,
+    "defaultRestSec": 45
+  },
+  {
+    "id": "basquete-agilidade-garrafao",
+    "name": "Agilidade no garrafão",
+    "category": "DRILL",
+    "sport": "BASQUETE",
+    "positions": [],
+    "primary": [
+      "QUADRICEPS",
+      "GLUTEO_MEDIO",
+      "GLUTEO_MAXIMO"
+    ],
+    "secondary": [
+      "ADUTORES",
+      "PANTURRILHA",
+      "POSTERIORES",
+      "TRANSVERSO"
+    ],
+    "equipment": [
+      "PESO_CORPORAL"
+    ],
+    "level": "INTERMEDIARIO",
+    "mechanic": "COMPOSTO",
+    "tracking": "TEMPO",
+    "met": 9.0,
+    "unilateral": false,
+    "steps": [
+      "Use os quatro cantos do garrafão (ou quatro marcas no chão formando um retângulo).",
+      "Comece no canto da linha de fundo e corra de frente até a linha de lance livre.",
+      "Faça deslocamento defensivo lateral pela linha de lance livre até o outro canto.",
+      "Corra de costas até a linha de fundo e deslize lateralmente de volta ao início.",
+      "Repita o circuito no sentido contrário; cada circuito conta como uma série."
+    ],
+    "tips": [
+      "Transições rápidas: mude de movimento sem parar nos cantos.",
+      "Quadril baixo nos deslizamentos e nas trocas.",
+      "Cronometre: atletas bem treinados fazem em 11 a 12 segundos."
+    ],
+    "mistakes": [
+      "Cruzar os pés no deslocamento lateral.",
+      "Virar de lado na corrida de costas.",
+      "Cortar os cantos."
+    ],
+    "aliases": [
+      "lane agility",
+      "agilidade",
+      "4 cantos",
+      "garrafão",
+      "combine drill"
+    ],
+    "variationOf": null,
+    "defaultSets": 4,
+    "defaultReps": null,
+    "defaultSeconds": 15,
+    "defaultRestSec": 45
+  },
+  {
+    "id": "basquete-salto-de-rebote",
+    "name": "Saltos de rebote",
+    "category": "DRILL",
+    "sport": "BASQUETE",
+    "positions": [],
+    "primary": [
+      "QUADRICEPS",
+      "GLUTEO_MAXIMO",
+      "PANTURRILHA"
+    ],
+    "secondary": [
+      "POSTERIORES",
+      "DELTOIDE_ANTERIOR",
+      "LOMBAR",
+      "ABDOMEN"
+    ],
+    "equipment": [
+      "PESO_CORPORAL"
+    ],
+    "level": "INTERMEDIARIO",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 8.0,
+    "unilateral": false,
+    "steps": [
+      "Fique em postura atlética com os pés na largura dos quadris.",
+      "Desça rápido flexionando joelhos e quadril e balance os braços para trás.",
+      "Salte o mais alto possível levando as duas mãos para cima, como se pegasse a bola no alto.",
+      "Aterrisse suave nos dois pés, joelhos flexionados, trazendo as mãos ao queixo (proteger o rebote).",
+      "Salte de novo assim que estabilizar; faça a série com qualidade máxima."
+    ],
+    "tips": [
+      "Tempo de chão curto entre os saltos, mas sempre aterrissando controlado.",
+      "Braços participam: eles ajudam a subir.",
+      "Progrida tocando um ponto alto na parede ou na tabela."
+    ],
+    "mistakes": [
+      "Joelhos caindo para dentro na aterrissagem.",
+      "Aterrissar com as pernas esticadas.",
+      "Saltar cansado demais, perdendo altura e técnica."
+    ],
+    "aliases": [
+      "rebound jumps",
+      "saltos de rebote",
+      "pliometria",
+      "salto vertical",
+      "rebote"
+    ],
+    "variationOf": null,
+    "defaultSets": 4,
+    "defaultReps": 8,
+    "defaultSeconds": null,
+    "defaultRestSec": 60
+  },
+  {
+    "id": "basquete-salto-de-aproximacao",
+    "name": "Salto de aproximação",
+    "category": "DRILL",
+    "sport": "BASQUETE",
+    "positions": [],
+    "primary": [
+      "QUADRICEPS",
+      "GLUTEO_MAXIMO",
+      "PANTURRILHA"
+    ],
+    "secondary": [
+      "POSTERIORES",
+      "DELTOIDE_ANTERIOR",
+      "LOMBAR",
+      "ABDOMEN",
+      "FLEXORES_QUADRIL"
+    ],
+    "equipment": [
+      "PESO_CORPORAL"
+    ],
+    "level": "AVANCADO",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 8.5,
+    "unilateral": false,
+    "steps": [
+      "Afaste-se três passos de um ponto no chão que representa a cesta.",
+      "Dê um passo de aceleração e um passo longo e baixo (penúltimo passo), levando os braços para trás.",
+      "Plante os dois pés quase juntos e flexione joelhos e quadril rapidamente.",
+      "Salte explodindo para cima com os dois braços, como na enterrada.",
+      "Aterrisse nos dois pés com joelhos flexionados, volte ao início e repita."
+    ],
+    "tips": [
+      "O penúltimo passo baixa o quadril e prepara o salto.",
+      "Converta a velocidade em altura: o salto é para cima, não para a frente.",
+      "Pouco volume e descanso completo: é um treino de potência."
+    ],
+    "mistakes": [
+      "Passos lentos que não geram velocidade.",
+      "Aterrissar com as pernas esticadas ou em um pé só.",
+      "Braços parados durante o salto."
+    ],
+    "aliases": [
+      "approach jump",
+      "salto com corrida",
+      "salto para enterrar",
+      "vertical jump",
+      "dunk training"
+    ],
+    "variationOf": "basquete-salto-de-rebote",
+    "defaultSets": 4,
+    "defaultReps": 6,
+    "defaultSeconds": null,
+    "defaultRestSec": 90
+  },
+  {
+    "id": "basquete-passe-na-parede",
+    "name": "Passes contra a parede",
+    "category": "DRILL",
+    "sport": "BASQUETE",
+    "positions": [],
+    "primary": [
+      "PEITORAL",
+      "TRICEPS"
+    ],
+    "secondary": [
+      "DELTOIDE_ANTERIOR",
+      "ANTEBRACO",
+      "ABDOMEN",
+      "QUADRICEPS"
+    ],
+    "equipment": [
+      "BOLA_BASQUETE",
+      "PAREDE"
+    ],
+    "level": "INICIANTE",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 4.5,
+    "unilateral": false,
+    "steps": [
+      "Fique a 2 ou 3 m de uma parede lisa, em postura atlética com a bola no peito.",
+      "Passe de peito: empurre a bola com as duas mãos, polegares para baixo no final, mirando a altura do peito na parede.",
+      "Receba com as mãos em 'W' e passe de novo imediatamente.",
+      "Alterne com passe picado (quicando no chão uns 2/3 do caminho) e passe por cima da cabeça.",
+      "Dê um passo à frente em cada passe e conte as repetições."
+    ],
+    "tips": [
+      "Passe firme e reto, sem arco.",
+      "Mãos prontas antes da bola voltar.",
+      "Variação: passes com uma mão de cada lado."
+    ],
+    "mistakes": [
+      "Passar só com os braços, sem passo e sem pernas.",
+      "Receber com os braços esticados e duros.",
+      "Passe picado quicando perto demais de você."
+    ],
+    "aliases": [
+      "wall passes",
+      "passe de peito",
+      "chest pass",
+      "bounce pass",
+      "passe picado",
+      "passe na parede"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": 20,
+    "defaultSeconds": null,
+    "defaultRestSec": 30
+  },
+  {
+    "id": "basquete-escada-de-agilidade",
+    "name": "Footwork na escada de agilidade",
+    "category": "DRILL",
+    "sport": "BASQUETE",
+    "positions": [],
+    "primary": [
+      "PANTURRILHA",
+      "QUADRICEPS"
+    ],
+    "secondary": [
+      "FLEXORES_QUADRIL",
+      "GLUTEO_MEDIO",
+      "TIBIAL",
+      "ADUTORES"
+    ],
+    "equipment": [
+      "ESCADA_AGILIDADE"
+    ],
+    "level": "INICIANTE",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 8.0,
+    "unilateral": false,
+    "steps": [
+      "Estique a escada de agilidade no chão.",
+      "Corra pela escada pisando com os dois pés em cada quadrado, na ponta dos pés.",
+      "Na volta, faça de lado: entra-entra, sai-sai, em cada quadrado.",
+      "Mantenha os braços ativos, cotovelos a 90°, e o tronco levemente inclinado à frente.",
+      "Cada ida e volta conta como uma repetição; no fim, arranque 3 passos de sprint."
+    ],
+    "tips": [
+      "Velocidade vem depois da precisão: não pise nas fitas.",
+      "Contato curto e leve com o chão.",
+      "Termine com um movimento de basquete (slide ou sprint) para transferir para o jogo."
+    ],
+    "mistakes": [
+      "Olhar para os pés o tempo todo.",
+      "Passos pesados no calcanhar.",
+      "Pular quadrados para ir mais rápido."
+    ],
+    "aliases": [
+      "agility ladder",
+      "escada",
+      "escadinha",
+      "footwork",
+      "coordenação"
+    ],
+    "variationOf": null,
+    "defaultSets": 4,
+    "defaultReps": 4,
+    "defaultSeconds": null,
+    "defaultRestSec": 40
+  }
+]

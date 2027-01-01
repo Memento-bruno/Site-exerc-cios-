@@ -1,1 +1,1302 @@
-[]
+[
+ {
+  "id": "boxe-guarda-e-base",
+  "name": "Guarda e base de boxe",
+  "category": "DRILL",
+  "sport": "BOXE",
+  "positions": [],
+  "primary": [
+   "QUADRICEPS",
+   "PANTURRILHA"
+  ],
+  "secondary": [
+   "GLUTEO_MEDIO",
+   "DELTOIDE_ANTERIOR",
+   "TRAPEZIO",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 4.0,
+  "unilateral": false,
+  "steps": [
+   "Escolha um espaço livre de uns 2 × 2 m, sem objetos por perto, e imagine um adversário da sua altura à frente (ou use um ponto na parede como alvo para os olhos).",
+   "Pare de frente para o alvo, dê meio passo à frente com o pé esquerdo e gire os dois pés uns 30–45° para a direita (canhotos: tudo espelhado).",
+   "Dobre levemente os joelhos, distribua o peso entre as duas pernas e erga um pouco o calcanhar de trás.",
+   "Suba as mãos fechadas até o queixo: a esquerda um palmo à frente, a direita encostada na bochecha; cotovelos fechados protegendo as costelas.",
+   "Baixe o queixo, olhe por cima das luvas imaginárias e faça pequenos quiques na ponta dos pés mantendo a base durante o tempo da série."
+  ],
+  "tips": [
+   "Confira a base: se alguém empurrasse você pela frente ou de lado, você não perderia o equilíbrio.",
+   "Respire pelo nariz, ombros soltos; tensão só nas mãos e no abdômen.",
+   "Treine em frente a um espelho nas primeiras vezes para checar a altura das mãos."
+  ],
+  "mistakes": [
+   "Pés na mesma linha (base estreita, sem equilíbrio para frente e para trás).",
+   "Pernas esticadas e travadas.",
+   "Mãos caindo para a altura do peito e queixo levantado."
+  ],
+  "aliases": [
+   "stance",
+   "boxing stance",
+   "base de boxe",
+   "guarda alta",
+   "posição de luta"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 60,
+  "defaultRestSec": 30
+ },
+ {
+  "id": "boxe-jab",
+  "name": "Jab no ar",
+  "category": "DRILL",
+  "sport": "BOXE",
+  "positions": [],
+  "primary": [
+   "DELTOIDE_ANTERIOR",
+   "TRICEPS"
+  ],
+  "secondary": [
+   "PEITORAL",
+   "SERRATIL",
+   "OBLIQUOS",
+   "ABDOMEN",
+   "PANTURRILHA"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Fique na base de guarda: pé esquerdo à frente (destros), pés na largura dos ombros, joelhos levemente dobrados e calcanhar de trás erguido; mãos fechadas na altura do queixo, cotovelos junto às costelas e queixo baixo.",
+   "Mire no queixo do adversário imaginário, na altura dos seus próprios olhos.",
+   "Estenda o braço da frente em linha reta, girando o punho até a palma ficar para baixo no final, e leve o ombro da frente até proteger o queixo.",
+   "Dê um pequeno impulso com o pé de trás no mesmo instante do soco, sem inclinar o tronco à frente.",
+   "Volte a mão para o queixo pelo mesmo caminho, tão rápido quanto saiu. Conte cada jab como uma repetição."
+  ],
+  "tips": [
+   "Solte o ar curto pela boca (\"tss\") em cada soco.",
+   "Velocidade e retorno valem mais que força: o jab é a sua régua de distância.",
+   "Progrida com jab duplo e jab andando para a frente."
+  ],
+  "mistakes": [
+   "Esticar o cotovelo até travar a articulação.",
+   "Baixar a mão de trás enquanto o jab sai.",
+   "Abrir o cotovelo para o lado (soco em arco, não em linha)."
+  ],
+  "aliases": [
+   "jab",
+   "soco de frente",
+   "direto de esquerda",
+   "shadow jab"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 20,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "boxe-direto",
+  "name": "Direto (cross) no ar",
+  "category": "DRILL",
+  "sport": "BOXE",
+  "positions": [],
+  "primary": [
+   "DELTOIDE_ANTERIOR",
+   "TRICEPS",
+   "OBLIQUOS"
+  ],
+  "secondary": [
+   "PEITORAL",
+   "SERRATIL",
+   "GLUTEO_MAXIMO",
+   "PANTURRILHA",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 5.5,
+  "unilateral": false,
+  "steps": [
+   "Fique na base de guarda: pé esquerdo à frente (destros), pés na largura dos ombros, joelhos levemente dobrados e calcanhar de trás erguido; mãos fechadas na altura do queixo, cotovelos junto às costelas e queixo baixo.",
+   "Gire o pé de trás na ponta (como se apagasse um cigarro) e leve o quadril de trás para a frente.",
+   "Deixe o giro do quadril passar para o ombro e estenda a mão de trás em linha reta até o queixo imaginário.",
+   "No final, o ombro de trás protege o queixo e a mão da frente continua colada no rosto.",
+   "Volte girando o quadril de volta para a guarda. Cada direto conta uma repetição."
+  ],
+  "tips": [
+   "A força nasce do pé e do quadril; o braço só termina o movimento.",
+   "Expire forte a cada soco e mantenha o abdômen firme.",
+   "Faça devagar para acertar o giro antes de acelerar."
+  ],
+  "mistakes": [
+   "Socar só com o braço, sem girar o pé de trás.",
+   "Inclinar o tronco à frente passando o joelho da frente.",
+   "Levantar o queixo no final do golpe."
+  ],
+  "aliases": [
+   "cross",
+   "direto de direita",
+   "straight right",
+   "soco reto"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 20,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "boxe-cruzado",
+  "name": "Cruzado (hook) no ar",
+  "category": "DRILL",
+  "sport": "BOXE",
+  "positions": [],
+  "primary": [
+   "OBLIQUOS",
+   "DELTOIDE_ANTERIOR"
+  ],
+  "secondary": [
+   "PEITORAL",
+   "DELTOIDE_LATERAL",
+   "ABDOMEN",
+   "QUADRICEPS",
+   "PANTURRILHA"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 5.5,
+  "unilateral": false,
+  "steps": [
+   "Fique na base de guarda: pé esquerdo à frente (destros), pés na largura dos ombros, joelhos levemente dobrados e calcanhar de trás erguido; mãos fechadas na altura do queixo, cotovelos junto às costelas e queixo baixo.",
+   "Com a mão da frente, dobre o cotovelo em cerca de 90° e erga-o até a altura do punho, braço paralelo ao chão.",
+   "Gire o pé da frente, o quadril e o ombro juntos para a direita; o punho passa em arco na altura do queixo imaginário.",
+   "Pare o golpe quando o punho chegar à linha do centro do corpo, sem passar dela. A mão de trás fica no rosto.",
+   "Volte à guarda e repita. Faça metade das repetições com a mão da frente e metade com a de trás (girando para a esquerda)."
+  ],
+  "tips": [
+   "Pense em girar o corpo inteiro como uma porta; o braço fica \"travado\" em 90°.",
+   "Golpe curto: o cruzado é para a curta distância.",
+   "Expire no impacto imaginário."
+  ],
+  "mistakes": [
+   "Abrir demais o braço (soco em arco longo e lento).",
+   "Girar só o ombro, com os pés parados.",
+   "Abaixar a mão oposta."
+  ],
+  "aliases": [
+   "hook",
+   "gancho",
+   "cruzado de esquerda",
+   "lead hook",
+   "rear hook"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 20,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "boxe-uppercut",
+  "name": "Upper (uppercut) no ar",
+  "category": "DRILL",
+  "sport": "BOXE",
+  "positions": [],
+  "primary": [
+   "DELTOIDE_ANTERIOR",
+   "BICEPS",
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "OBLIQUOS",
+   "GLUTEO_MAXIMO",
+   "ABDOMEN",
+   "PANTURRILHA"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 5.5,
+  "unilateral": false,
+  "steps": [
+   "Fique na base de guarda: pé esquerdo à frente (destros), pés na largura dos ombros, joelhos levemente dobrados e calcanhar de trás erguido; mãos fechadas na altura do queixo, cotovelos junto às costelas e queixo baixo.",
+   "Dobre um pouco mais os joelhos e leve o peso para o lado da mão que vai golpear, baixando levemente o ombro.",
+   "Estenda as pernas e gire o quadril enquanto a mão sobe de baixo para cima, palma virada para você, cotovelo dobrado em 90°.",
+   "O punho para na altura do queixo imaginário, à frente do seu corpo; a outra mão segue no rosto.",
+   "Volte à guarda e alterne: upper de trás, upper da frente. Cada upper conta uma repetição."
+  ],
+  "tips": [
+   "O upper sai das pernas: abaixe e \"empurre o chão\".",
+   "Não derrube a mão antes do golpe: o movimento de preparo é curto.",
+   "Mantenha o cotovelo perto do corpo."
+  ],
+  "mistakes": [
+   "Baixar a mão até a cintura antes de subir (golpe telegrafado).",
+   "Jogar a cabeça para trás no final.",
+   "Esticar o braço para cima como um arremesso."
+  ],
+  "aliases": [
+   "uppercut",
+   "upper",
+   "gancho de baixo para cima"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 20,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "boxe-combinacao-1-2",
+  "name": "Combinação 1-2 (jab-direto)",
+  "category": "DRILL",
+  "sport": "BOXE",
+  "positions": [],
+  "primary": [
+   "DELTOIDE_ANTERIOR",
+   "TRICEPS",
+   "OBLIQUOS"
+  ],
+  "secondary": [
+   "PEITORAL",
+   "SERRATIL",
+   "ABDOMEN",
+   "PANTURRILHA",
+   "QUADRICEPS"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 6.0,
+  "unilateral": false,
+  "steps": [
+   "Escolha um espaço livre de uns 2 × 2 m, sem objetos por perto, e imagine um adversário da sua altura à frente (ou use um ponto na parede como alvo para os olhos).",
+   "Fique na base de guarda: pé esquerdo à frente (destros), pés na largura dos ombros, joelhos levemente dobrados e calcanhar de trás erguido; mãos fechadas na altura do queixo, cotovelos junto às costelas e queixo baixo.",
+   "Solte o jab (1) e, quando a mão da frente estiver voltando, dispare o direto (2) girando o pé e o quadril de trás.",
+   "As duas mãos passam uma pela outra: uma sai enquanto a outra volta ao queixo.",
+   "Termine de volta na guarda, pés no lugar. Cada 1-2 completo conta uma repetição."
+  ],
+  "tips": [
+   "Ritmo: \"pa-pá\", o segundo soco mais forte que o primeiro.",
+   "Expire em cada golpe.",
+   "Progrida dando um passo à frente no jab."
+  ],
+  "mistakes": [
+   "Esperar o jab voltar inteiro para soltar o direto (perde velocidade).",
+   "Inclinar o corpo no direto.",
+   "Baixar a guarda entre os golpes."
+  ],
+  "aliases": [
+   "1-2",
+   "one-two",
+   "jab direto",
+   "jab cross"
+  ],
+  "variationOf": "boxe-jab",
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "boxe-combinacao-1-2-3",
+  "name": "Combinação 1-2-3 (jab-direto-cruzado)",
+  "category": "DRILL",
+  "sport": "BOXE",
+  "positions": [],
+  "primary": [
+   "DELTOIDE_ANTERIOR",
+   "TRICEPS",
+   "OBLIQUOS"
+  ],
+  "secondary": [
+   "PEITORAL",
+   "SERRATIL",
+   "ABDOMEN",
+   "PANTURRILHA",
+   "QUADRICEPS"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 6.5,
+  "unilateral": false,
+  "steps": [
+   "Fique na base de guarda: pé esquerdo à frente (destros), pés na largura dos ombros, joelhos levemente dobrados e calcanhar de trás erguido; mãos fechadas na altura do queixo, cotovelos junto às costelas e queixo baixo.",
+   "Solte o jab (1) e o direto (2) como na combinação 1-2.",
+   "O giro do direto deixa o peso no pé da frente: aproveite e gire de volta para soltar o cruzado de esquerda (3).",
+   "O cruzado sai curto, cotovelo a 90° e na altura do ombro, com a mão de trás já de volta ao rosto.",
+   "Volte à guarda. Cada sequência 1-2-3 conta uma repetição."
+  ],
+  "tips": [
+   "O direto \"carrega\" o cruzado: o quadril vai e volta como uma mola.",
+   "Conte em voz alta no início para manter o ritmo.",
+   "Depois de dominar, acrescente um passo para o lado ao final."
+  ],
+  "mistakes": [
+   "Abrir o cruzado em arco grande.",
+   "Perder a base por girar demais no direto.",
+   "Socar com o queixo para cima."
+  ],
+  "aliases": [
+   "1-2-3",
+   "jab direto cruzado",
+   "jab cross hook",
+   "one-two-three"
+  ],
+  "variationOf": "boxe-combinacao-1-2",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "boxe-combinacao-1-1-2",
+  "name": "Combinação 1-1-2 (jab duplo e direto)",
+  "category": "DRILL",
+  "sport": "BOXE",
+  "positions": [],
+  "primary": [
+   "DELTOIDE_ANTERIOR",
+   "TRICEPS"
+  ],
+  "secondary": [
+   "PEITORAL",
+   "OBLIQUOS",
+   "ABDOMEN",
+   "PANTURRILHA",
+   "QUADRICEPS"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 6.0,
+  "unilateral": false,
+  "steps": [
+   "Fique na base de guarda: pé esquerdo à frente (destros), pés na largura dos ombros, joelhos levemente dobrados e calcanhar de trás erguido; mãos fechadas na altura do queixo, cotovelos junto às costelas e queixo baixo.",
+   "Solte um jab curto, volte a mão só até a metade e solte o segundo jab, mais longo, avançando meio passo.",
+   "Logo em seguida dispare o direto, girando o pé de trás.",
+   "Recoloque o pé de trás para refazer a base e volte as duas mãos ao queixo.",
+   "Cada 1-1-2 completo conta uma repetição."
+  ],
+  "tips": [
+   "O primeiro jab mede a distância, o segundo fecha o espaço, o direto finaliza.",
+   "Mantenha a mão de trás colada no rosto durante os dois jabs.",
+   "Expire em cada golpe."
+  ],
+  "mistakes": [
+   "Fazer os dois jabs iguais e parados.",
+   "Passo grande demais que desmonta a base.",
+   "Baixar a mão de trás antes do direto."
+  ],
+  "aliases": [
+   "1-1-2",
+   "jab duplo direto",
+   "double jab cross"
+  ],
+  "variationOf": "boxe-combinacao-1-2",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "boxe-combinacao-1-2-3-2",
+  "name": "Combinação 1-2-3-2",
+  "category": "DRILL",
+  "sport": "BOXE",
+  "positions": [],
+  "primary": [
+   "DELTOIDE_ANTERIOR",
+   "TRICEPS",
+   "OBLIQUOS"
+  ],
+  "secondary": [
+   "PEITORAL",
+   "SERRATIL",
+   "ABDOMEN",
+   "PANTURRILHA",
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 7.0,
+  "unilateral": false,
+  "steps": [
+   "Fique na base de guarda: pé esquerdo à frente (destros), pés na largura dos ombros, joelhos levemente dobrados e calcanhar de trás erguido; mãos fechadas na altura do queixo, cotovelos junto às costelas e queixo baixo.",
+   "Solte jab (1), direto (2) e cruzado de esquerda (3) girando o quadril de um lado para o outro.",
+   "O cruzado deixa o quadril carregado para a direita: solte mais um direto (2) aproveitando o giro.",
+   "Volte à guarda e dê um pequeno passo para trás ou para o lado, como se saísse da linha do adversário.",
+   "Cada sequência completa conta uma repetição."
+  ],
+  "tips": [
+   "Pense em \"esquerda-direita-esquerda-direita\" com o quadril ditando o ritmo.",
+   "Comece devagar e técnico; velocidade vem depois.",
+   "Expire em cada golpe e inspire ao sair."
+  ],
+  "mistakes": [
+   "Ficar parado na frente do adversário imaginário ao terminar.",
+   "Perder a postura e inclinar o tronco à frente.",
+   "Braços fazendo todo o trabalho sem giro dos pés."
+  ],
+  "aliases": [
+   "1-2-3-2",
+   "jab direto cruzado direto",
+   "jab cross hook cross"
+  ],
+  "variationOf": "boxe-combinacao-1-2-3",
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "boxe-shadowboxing-rounds",
+  "name": "Shadowboxing por rounds (3 min)",
+  "category": "DRILL",
+  "sport": "BOXE",
+  "positions": [],
+  "primary": [
+   "DELTOIDE_ANTERIOR",
+   "OBLIQUOS",
+   "PANTURRILHA"
+  ],
+  "secondary": [
+   "TRICEPS",
+   "PEITORAL",
+   "QUADRICEPS",
+   "ABDOMEN",
+   "GLUTEO_MEDIO"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 6.0,
+  "unilateral": false,
+  "steps": [
+   "Escolha um espaço livre de uns 2 × 2 m, sem objetos por perto, e imagine um adversário da sua altura à frente (ou use um ponto na parede como alvo para os olhos).",
+   "Programe um cronômetro de rounds: 3 minutos de trabalho e 1 minuto de descanso.",
+   "Durante o round, movimente-se em base de guarda e solte golpes e combinações contra o adversário imaginário: jab, 1-2, cruzado, upper.",
+   "A cada 3–4 golpes faça uma defesa (esquiva, pêndulo ou bob and weave) e mude de posição com os pés.",
+   "No último minuto aumente o ritmo. No descanso, caminhe e respire pelo nariz."
+  ],
+  "tips": [
+   "Imagine o adversário respondendo: cada combinação termina com defesa ou saída.",
+   "Mantenha as mãos voltando ao queixo depois de cada golpe.",
+   "Progrida de 3 para 6 rounds, ou reduza o descanso para 30 s."
+  ],
+  "mistakes": [
+   "Ficar parado no mesmo lugar só socando.",
+   "Golpes \"largados\" sem intenção, braço caindo.",
+   "Prender a respiração durante as sequências."
+  ],
+  "aliases": [
+   "shadowboxing",
+   "shadow",
+   "sombra",
+   "luta de sombra",
+   "boxe na sombra"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 180,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "boxe-esquiva-slip",
+  "name": "Esquiva lateral (slip)",
+  "category": "DRILL",
+  "sport": "BOXE",
+  "positions": [],
+  "primary": [
+   "OBLIQUOS",
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "ABDOMEN",
+   "GLUTEO_MEDIO",
+   "PANTURRILHA",
+   "ADUTORES"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Fique na base de guarda: pé esquerdo à frente (destros), pés na largura dos ombros, joelhos levemente dobrados e calcanhar de trás erguido; mãos fechadas na altura do queixo, cotovelos junto às costelas e queixo baixo.",
+   "Imagine um jab vindo na direção do seu rosto.",
+   "Dobre levemente os joelhos e gire o tronco para a direita, levando a cabeça uns 15 cm para fora da linha do soco (slip por fora).",
+   "Volte ao centro e imagine o direto: gire para a esquerda levando a cabeça para o outro lado (slip por dentro).",
+   "Mantenha as mãos no rosto o tempo todo. Cada lado esquivado conta uma repetição; depois, responda cada slip com um soco."
+  ],
+  "tips": [
+   "A cabeça sai da linha apenas o suficiente: movimento curto e rápido.",
+   "O movimento vem dos joelhos e do quadril, não só do pescoço.",
+   "Olhe sempre para a frente, nunca para o chão."
+  ],
+  "mistakes": [
+   "Inclinar só o pescoço para o lado.",
+   "Dobrar o tronco demais e perder o equilíbrio.",
+   "Fechar os olhos ou virar o rosto."
+  ],
+  "aliases": [
+   "slip",
+   "esquiva",
+   "esquiva lateral",
+   "pêndulo lateral"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 20,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "boxe-esquiva-pendulo",
+  "name": "Pêndulo para trás com contra-ataque",
+  "category": "DRILL",
+  "sport": "BOXE",
+  "positions": [],
+  "primary": [
+   "QUADRICEPS",
+   "ABDOMEN"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO",
+   "PANTURRILHA",
+   "TRICEPS",
+   "DELTOIDE_ANTERIOR",
+   "OBLIQUOS"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 5.5,
+  "unilateral": false,
+  "steps": [
+   "Fique na base de guarda: pé esquerdo à frente (destros), pés na largura dos ombros, joelhos levemente dobrados e calcanhar de trás erguido; mãos fechadas na altura do queixo, cotovelos junto às costelas e queixo baixo.",
+   "Imagine um jab vindo no seu rosto.",
+   "Leve o peso para a perna de trás, inclinando o tronco alguns centímetros para trás sem tirar os pés do lugar (pull back ou pêndulo).",
+   "Assim que o golpe imaginário passar, devolva o peso para a frente e responda com um direto.",
+   "Volte à guarda. Cada pêndulo com contra-ataque conta uma repetição."
+  ],
+  "tips": [
+   "O queixo continua baixo e as mãos no rosto enquanto você recua.",
+   "Pense numa mola: o recuo carrega o direto.",
+   "Comece devagar e acelere quando o equilíbrio estiver firme."
+  ],
+  "mistakes": [
+   "Jogar a cabeça para trás olhando para o teto.",
+   "Dar um passo para trás em vez de transferir o peso.",
+   "Recuar para trás em linha reta sem voltar com o contra-ataque."
+  ],
+  "aliases": [
+   "pull back",
+   "pêndulo",
+   "roll",
+   "esquiva para trás",
+   "pull counter"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "boxe-bob-and-weave",
+  "name": "Bob and weave (passar por baixo)",
+  "category": "DRILL",
+  "sport": "BOXE",
+  "positions": [],
+  "primary": [
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "OBLIQUOS",
+   "ADUTORES",
+   "PANTURRILHA",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 6.0,
+  "unilateral": false,
+  "steps": [
+   "Escolha um espaço livre de uns 2 × 2 m, sem objetos por perto, e imagine um adversário da sua altura à frente (ou use um ponto na parede como alvo para os olhos).",
+   "Imagine uma corda esticada na altura dos seus ombros, atravessando o espaço à sua frente.",
+   "Fique na base de guarda: pé esquerdo à frente (destros), pés na largura dos ombros, joelhos levemente dobrados e calcanhar de trás erguido; mãos fechadas na altura do queixo, cotovelos junto às costelas e queixo baixo.",
+   "Dobre os joelhos e desça o corpo em forma de \"U\": passe por baixo da corda imaginária, da esquerda para a direita, subindo do outro lado.",
+   "Suba de novo em guarda, agora do outro lado da corda, e faça o caminho de volta. Cada passagem conta uma repetição."
+  ],
+  "tips": [
+   "Desça com as pernas, não curvando as costas: tronco quase reto.",
+   "Olhe para a frente e mantenha as mãos no rosto.",
+   "Depois de dominar, solte um cruzado ao subir de cada lado."
+  ],
+  "mistakes": [
+   "Curvar a coluna e olhar para o chão.",
+   "Descer sem deslocar o corpo para o lado (vira só um agachamento).",
+   "Abrir as mãos para equilibrar."
+  ],
+  "aliases": [
+   "bob and weave",
+   "bob weave",
+   "esquiva pendular",
+   "roll",
+   "passar por baixo do cruzado"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 16,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "boxe-pes-frente-tras",
+  "name": "Trabalho de pés: frente e trás (in-and-out)",
+  "category": "DRILL",
+  "sport": "BOXE",
+  "positions": [],
+  "primary": [
+   "PANTURRILHA",
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO",
+   "GLUTEO_MEDIO",
+   "ADUTORES",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 6.5,
+  "unilateral": false,
+  "steps": [
+   "Escolha um espaço livre de uns 2 × 2 m, sem objetos por perto, e imagine um adversário da sua altura à frente (ou use um ponto na parede como alvo para os olhos).",
+   "Fique na base de guarda: pé esquerdo à frente (destros), pés na largura dos ombros, joelhos levemente dobrados e calcanhar de trás erguido; mãos fechadas na altura do queixo, cotovelos junto às costelas e queixo baixo.",
+   "Para avançar: empurre com o pé de trás e deslize o pé da frente uns 20–30 cm; o pé de trás vem atrás na mesma distância, refazendo a base.",
+   "Para recuar: empurre com o pé da frente e deslize primeiro o de trás; o da frente acompanha.",
+   "Faça entradas e saídas rápidas (in-and-out): entre com um jab e saia em seguida. Continue durante o tempo da série."
+  ],
+  "tips": [
+   "Os pés nunca se cruzam nem se juntam; a distância entre eles não muda.",
+   "Movimente-se na ponta dos pés, passos curtos.",
+   "Marque uma linha imaginária no chão e tente não sair dela."
+  ],
+  "mistakes": [
+   "Pular com os dois pés ao mesmo tempo.",
+   "Passos longos que desmontam a base.",
+   "Baixar as mãos para se equilibrar."
+  ],
+  "aliases": [
+   "footwork",
+   "in and out",
+   "trabalho de pernas",
+   "step drag",
+   "deslocamento"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 60,
+  "defaultRestSec": 30
+ },
+ {
+  "id": "boxe-pes-pivo",
+  "name": "Trabalho de pés: pivô",
+  "category": "DRILL",
+  "sport": "BOXE",
+  "positions": [],
+  "primary": [
+   "PANTURRILHA",
+   "GLUTEO_MEDIO"
+  ],
+  "secondary": [
+   "QUADRICEPS",
+   "ADUTORES",
+   "OBLIQUOS",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 5.5,
+  "unilateral": false,
+  "steps": [
+   "Escolha um espaço livre de uns 2 × 2 m, sem objetos por perto, e imagine um adversário da sua altura à frente (ou use um ponto na parede como alvo para os olhos).",
+   "Fique na base de guarda: pé esquerdo à frente (destros), pés na largura dos ombros, joelhos levemente dobrados e calcanhar de trás erguido; mãos fechadas na altura do queixo, cotovelos junto às costelas e queixo baixo.",
+   "Mantenha a ponta do pé da frente fixa no chão como um eixo.",
+   "Gire o corpo uns 45–90° para a direita, levando o pé de trás em arco pelo chão (pivô).",
+   "Termine de novo em base, agora de frente para um novo ângulo. Solte um jab para confirmar a direção.",
+   "Volte à posição inicial e repita. Cada pivô conta uma repetição."
+  ],
+  "tips": [
+   "O pivô serve para sair da linha de ataque mudando de ângulo.",
+   "Gire sobre a ponta do pé da frente, sem tirá-lo do chão.",
+   "Mantenha os joelhos levemente dobrados durante o giro."
+  ],
+  "mistakes": [
+   "Girar sobre o calcanhar.",
+   "Esticar as pernas durante o giro.",
+   "Terminar com os pés na mesma linha."
+  ],
+  "aliases": [
+   "pivot",
+   "pivô",
+   "giro",
+   "mudança de ângulo"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "boxe-pes-lateral",
+  "name": "Trabalho de pés: passo lateral",
+  "category": "DRILL",
+  "sport": "BOXE",
+  "positions": [],
+  "primary": [
+   "GLUTEO_MEDIO",
+   "PANTURRILHA"
+  ],
+  "secondary": [
+   "ADUTORES",
+   "ABDUTORES",
+   "QUADRICEPS",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 6.0,
+  "unilateral": false,
+  "steps": [
+   "Escolha um espaço livre de uns 2 × 2 m, sem objetos por perto, e imagine um adversário da sua altura à frente (ou use um ponto na parede como alvo para os olhos).",
+   "Fique na base de guarda: pé esquerdo à frente (destros), pés na largura dos ombros, joelhos levemente dobrados e calcanhar de trás erguido; mãos fechadas na altura do queixo, cotovelos junto às costelas e queixo baixo.",
+   "Para ir para a esquerda: empurre com o pé direito e dê um passo curto com o esquerdo; o direito acompanha a mesma distância.",
+   "Para ir para a direita: comece pelo pé direito e o esquerdo acompanha.",
+   "Alterne 2–3 passos para cada lado, soltando um jab a cada parada. Continue durante o tempo da série."
+  ],
+  "tips": [
+   "Sempre mova primeiro o pé do lado para onde você vai.",
+   "Passos curtos e rápidos, sem cruzar as pernas.",
+   "Mantenha a altura do quadril constante."
+  ],
+  "mistakes": [
+   "Cruzar um pé na frente do outro.",
+   "Juntar os pés no meio do passo.",
+   "Subir e descer o corpo a cada passo."
+  ],
+  "aliases": [
+   "lateral movement",
+   "passo lateral",
+   "side step",
+   "deslocamento lateral"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 60,
+  "defaultRestSec": 30
+ },
+ {
+  "id": "boxe-bloqueio-e-parry",
+  "name": "Defesa: bloqueio e parry no ar",
+  "category": "DRILL",
+  "sport": "BOXE",
+  "positions": [],
+  "primary": [
+   "DELTOIDE_ANTERIOR",
+   "ANTEBRACO"
+  ],
+  "secondary": [
+   "TRICEPS",
+   "BICEPS",
+   "ABDOMEN",
+   "OBLIQUOS"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 4.5,
+  "unilateral": false,
+  "steps": [
+   "Fique na base de guarda: pé esquerdo à frente (destros), pés na largura dos ombros, joelhos levemente dobrados e calcanhar de trás erguido; mãos fechadas na altura do queixo, cotovelos junto às costelas e queixo baixo.",
+   "Bloqueio alto: imagine um cruzado vindo da direita e cole a luva direita na têmpora, cotovelo fechado; repita do lado esquerdo.",
+   "Parry: imagine um jab no rosto e dê um tapa curto com a palma direita, desviando o soco para o seu lado esquerdo, sem esticar o braço.",
+   "Logo depois do parry, responda com um jab.",
+   "Cada ciclo (bloqueio esquerdo, bloqueio direito, parry e jab) conta uma repetição."
+  ],
+  "tips": [
+   "Defesas curtas: as mãos não saem do perímetro do rosto.",
+   "Contraia o abdômen e mantenha o queixo baixo ao bloquear.",
+   "Sempre termine a defesa com um contra-ataque."
+  ],
+  "mistakes": [
+   "Abrir o braço para buscar o soco longe do rosto.",
+   "Fechar os olhos ou virar o rosto.",
+   "Bloquear com a mão solta, longe da cabeça."
+  ],
+  "aliases": [
+   "block",
+   "parry",
+   "bloqueio",
+   "aparar",
+   "defesa alta",
+   "high guard"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "boxe-sprawl-e-golpes",
+  "name": "Sprawl com golpes (condicionamento)",
+  "category": "DRILL",
+  "sport": "BOXE",
+  "positions": [],
+  "primary": [
+   "QUADRICEPS",
+   "PEITORAL",
+   "DELTOIDE_ANTERIOR"
+  ],
+  "secondary": [
+   "ABDOMEN",
+   "GLUTEO_MAXIMO",
+   "TRICEPS",
+   "FLEXORES_QUADRIL",
+   "OBLIQUOS"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 8.0,
+  "unilateral": false,
+  "steps": [
+   "Escolha um espaço livre de uns 2 × 2 m, sem objetos por perto, e imagine um adversário da sua altura à frente (ou use um ponto na parede como alvo para os olhos).",
+   "Fique na base de guarda: pé esquerdo à frente (destros), pés na largura dos ombros, joelhos levemente dobrados e calcanhar de trás erguido; mãos fechadas na altura do queixo, cotovelos junto às costelas e queixo baixo.",
+   "Apoie as mãos no chão e jogue as pernas para trás abertas, baixando o quadril perto do chão (sprawl).",
+   "Traga os pés de volta para perto das mãos com um salto e levante-se já em guarda.",
+   "Solte um 1-2 forte assim que ficar em pé. Cada sprawl + 1-2 conta uma repetição."
+  ],
+  "tips": [
+   "Volte rápido para a guarda: é o que importa numa luta real.",
+   "Expire no sprawl e nos golpes.",
+   "Faça em intervalos: 30 s de trabalho, 30 s de descanso."
+  ],
+  "mistakes": [
+   "Bater os joelhos no chão ao descer.",
+   "Levantar com as mãos baixas e o queixo alto.",
+   "Deixar a lombar afundar no sprawl."
+  ],
+  "aliases": [
+   "sprawl",
+   "sprawl and punch",
+   "condicionamento de lutador",
+   "sprawl 1-2"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "boxe-burpee-com-combinacao",
+  "name": "Burpee com combinação",
+  "category": "DRILL",
+  "sport": "BOXE",
+  "positions": [],
+  "primary": [
+   "QUADRICEPS",
+   "PEITORAL",
+   "DELTOIDE_ANTERIOR"
+  ],
+  "secondary": [
+   "TRICEPS",
+   "ABDOMEN",
+   "GLUTEO_MAXIMO",
+   "PANTURRILHA",
+   "OBLIQUOS"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 8.0,
+  "unilateral": false,
+  "steps": [
+   "Escolha um espaço livre de uns 2 × 2 m, sem objetos por perto, e imagine um adversário da sua altura à frente (ou use um ponto na parede como alvo para os olhos).",
+   "Comece em pé em guarda.",
+   "Agache, apoie as mãos no chão, salte os pés para trás até a prancha e faça uma flexão.",
+   "Traga os pés de volta, levante-se e assuma a guarda.",
+   "Solte um 1-2-3-2 rápido. Cada burpee + combinação conta uma repetição."
+  ],
+  "tips": [
+   "Mantenha a técnica dos socos mesmo cansado: é o treino do final do round.",
+   "Sem flexão para facilitar; com salto no final para dificultar.",
+   "Respire em ritmo: expire em cada golpe."
+  ],
+  "mistakes": [
+   "Socar sem base, com os pés juntos depois do burpee.",
+   "Deixar o quadril cair na prancha.",
+   "Pular a guarda e socar com as mãos baixas."
+  ],
+  "aliases": [
+   "burpee",
+   "burpee boxe",
+   "burpee and punch",
+   "condicionamento"
+  ],
+  "variationOf": "boxe-sprawl-e-golpes",
+  "defaultSets": 3,
+  "defaultReps": 8,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "boxe-saco-potencia",
+  "name": "Saco de pancada: rounds de potência",
+  "category": "DRILL",
+  "sport": "BOXE",
+  "positions": [],
+  "primary": [
+   "DELTOIDE_ANTERIOR",
+   "OBLIQUOS",
+   "TRICEPS"
+  ],
+  "secondary": [
+   "PEITORAL",
+   "GLUTEO_MAXIMO",
+   "QUADRICEPS",
+   "PANTURRILHA",
+   "ANTEBRACO"
+  ],
+  "equipment": [
+   "SACO_PANCADA",
+   "LUVAS_BOXE"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 7.5,
+  "unilateral": false,
+  "steps": [
+   "Enfaixe as mãos, calce as luvas e confira se o saco está bem preso e parado.",
+   "Fique em guarda a um braço de distância do saco (o jab esticado encosta nele).",
+   "Solte golpes isolados com força total (direto, cruzado, upper), um por vez, girando bem o quadril.",
+   "Entre um golpe e outro, volte à guarda e mova os pés ao redor do saco. Round de 2–3 min."
+  ],
+  "tips": [
+   "Bata \"através\" do saco, sem empurrar; volte a mão rápido.",
+   "Potência vem do giro do quadril; mantenha o punho alinhado com o antebraço.",
+   "Pare o round se sentir dor no punho."
+  ],
+  "mistakes": [
+   "Bater sem bandagem ou com o punho dobrado.",
+   "Ficar encostado no saco empurrando.",
+   "Prender a respiração nos golpes fortes."
+  ],
+  "aliases": [
+   "heavy bag",
+   "saco pesado",
+   "power round",
+   "bag work"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 180,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "boxe-saco-volume",
+  "name": "Saco de pancada: rounds de volume",
+  "category": "DRILL",
+  "sport": "BOXE",
+  "positions": [],
+  "primary": [
+   "DELTOIDE_ANTERIOR",
+   "TRICEPS"
+  ],
+  "secondary": [
+   "PEITORAL",
+   "OBLIQUOS",
+   "PANTURRILHA",
+   "ABDOMEN",
+   "ANTEBRACO"
+  ],
+  "equipment": [
+   "SACO_PANCADA",
+   "LUVAS_BOXE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 8.0,
+  "unilateral": false,
+  "steps": [
+   "Enfaixe as mãos, calce as luvas e fique em guarda a um braço de distância do saco.",
+   "Solte socos retos rápidos e leves, sem parar: jab, direto, jab, direto, a uns 60–70% da força.",
+   "A cada 10–15 segundos mude de posição com os pés ou faça uma esquiva.",
+   "Mantenha o ritmo até o fim do round (1–3 min)."
+  ],
+  "tips": [
+   "Objetivo é resistência e velocidade, não força.",
+   "Respire curto a cada soco, sem prender o ar.",
+   "Progrida aumentando o tempo do round ou reduzindo o descanso."
+  ],
+  "mistakes": [
+   "Deixar as mãos caírem com o cansaço.",
+   "Socar com os pés parados o round inteiro.",
+   "Esticar o cotovelo até travar."
+  ],
+  "aliases": [
+   "volume",
+   "saco volume",
+   "speed round",
+   "bag sprint"
+  ],
+  "variationOf": "boxe-saco-potencia",
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 120,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "boxe-saco-combinacoes",
+  "name": "Saco de pancada: combinações",
+  "category": "DRILL",
+  "sport": "BOXE",
+  "positions": [],
+  "primary": [
+   "DELTOIDE_ANTERIOR",
+   "OBLIQUOS",
+   "TRICEPS"
+  ],
+  "secondary": [
+   "PEITORAL",
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO",
+   "PANTURRILHA",
+   "ANTEBRACO"
+  ],
+  "equipment": [
+   "SACO_PANCADA",
+   "LUVAS_BOXE"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 7.5,
+  "unilateral": false,
+  "steps": [
+   "Enfaixe as mãos, calce as luvas e fique em guarda a um braço de distância do saco.",
+   "Solte combinações completas: 1-2, 1-2-3, 1-1-2 e 1-2-3-2.",
+   "Depois de cada combinação, faça uma esquiva e saia da frente do saco com um passo lateral ou um pivô.",
+   "Continue alternando as combinações durante o round (2–3 min)."
+  ],
+  "tips": [
+   "Cada combinação termina com defesa e saída.",
+   "Socos retos no centro, cruzados na lateral do saco.",
+   "Mantenha a mão que não golpeia sempre no rosto."
+  ],
+  "mistakes": [
+   "Ficar parado na frente do saco depois das combinações.",
+   "Empurrar o saco em vez de bater e voltar.",
+   "Perder a base por alcançar o saco de longe."
+  ],
+  "aliases": [
+   "combos no saco",
+   "bag combos",
+   "combinações no saco"
+  ],
+  "variationOf": "boxe-saco-potencia",
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 180,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "boxe-corda-de-pular",
+  "name": "Corda de pular de boxeador",
+  "category": "DRILL",
+  "sport": "BOXE",
+  "positions": [],
+  "primary": [
+   "PANTURRILHA"
+  ],
+  "secondary": [
+   "QUADRICEPS",
+   "DELTOIDE_ANTERIOR",
+   "ANTEBRACO",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "CORDA_PULAR"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 11.0,
+  "unilateral": false,
+  "steps": [
+   "Ajuste a corda: pisando no meio, as manoplas chegam na altura das axilas.",
+   "Segure as manoplas ao lado do quadril, cotovelos junto ao corpo; a corda gira com os punhos, não com os braços.",
+   "Pule baixo na ponta dos pés, alternando o apoio de um pé para o outro (passo de boxeador).",
+   "Mantenha um ritmo contínuo por rounds de 3 min, como no ringue."
+  ],
+  "tips": [
+   "Saltos de 1–2 cm: leveza e ritmo são o objetivo.",
+   "Varie: pés juntos, alternados, mudando a base para a frente e para trás.",
+   "Use piso de madeira ou borracha para proteger as articulações."
+  ],
+  "mistakes": [
+   "Pular alto e cair com o calcanhar.",
+   "Girar a corda com os braços abertos.",
+   "Olhar para os pés."
+  ],
+  "aliases": [
+   "jump rope",
+   "pular corda",
+   "boxer skip",
+   "corda de boxe"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 180,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "boxe-shadow-com-halteres",
+  "name": "Shadowboxing com halteres leves",
+  "category": "DRILL",
+  "sport": "BOXE",
+  "positions": [],
+  "primary": [
+   "DELTOIDE_ANTERIOR",
+   "TRICEPS"
+  ],
+  "secondary": [
+   "DELTOIDE_LATERAL",
+   "PEITORAL",
+   "TRAPEZIO",
+   "OBLIQUOS",
+   "ANTEBRACO"
+  ],
+  "equipment": [
+   "HALTER"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 6.0,
+  "unilateral": false,
+  "steps": [
+   "Pegue dois halteres bem leves (0,5 a 2 kg) e fique em guarda com eles na altura do queixo.",
+   "Solte socos retos (jab e direto) num ritmo controlado, sem travar os cotovelos.",
+   "Volte sempre à guarda; evite cruzados e uppers com peso.",
+   "Faça séries de 30–60 s e, em seguida, um round sem peso para sentir as mãos leves."
+  ],
+  "tips": [
+   "Peso leve mesmo: o objetivo é resistência dos ombros, não força.",
+   "Controle a volta da mão, sem deixar o peso puxar o braço.",
+   "Expire em cada soco."
+  ],
+  "mistakes": [
+   "Usar halteres pesados e travar o cotovelo no final.",
+   "Fazer cruzados amplos com carga.",
+   "Baixar a guarda entre os socos."
+  ],
+  "aliases": [
+   "shadow com peso",
+   "shadowboxing com halteres",
+   "dumbbell punches",
+   "soco com halter"
+  ],
+  "variationOf": "boxe-shadowboxing-rounds",
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 45,
+  "defaultRestSec": 45
+ }
+]

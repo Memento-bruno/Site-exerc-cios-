@@ -1,1 +1,1056 @@
-[]
+[
+  {
+    "id": "karate-zenkutsu-dachi-deslocamento",
+    "name": "Zenkutsu-dachi com deslocamento",
+    "category": "DRILL",
+    "sport": "KARATE",
+    "positions": [],
+    "primary": [
+      "QUADRICEPS",
+      "GLUTEO_MAXIMO"
+    ],
+    "secondary": [
+      "ADUTORES",
+      "PANTURRILHA",
+      "ABDOMEN"
+    ],
+    "equipment": [
+      "PESO_CORPORAL"
+    ],
+    "level": "INICIANTE",
+    "mechanic": "COMPOSTO",
+    "tracking": "TEMPO",
+    "met": 4.0,
+    "unilateral": false,
+    "steps": [
+      "Libere um corredor de uns 5 m. Comece em zenkutsu-dachi com a perna esquerda à frente: base com cerca de dois ombros de comprimento e uma largura de quadril, joelho da frente dobrado sobre o pé, perna de trás esticada e punhos na cintura (hikite).",
+      "Avance a perna de trás trazendo o pé em meia-lua até passar rente ao pé da frente, sem subir o quadril.",
+      "Continue o arco e apoie o pé à frente na mesma base longa, agora com a perna direita na frente.",
+      "Dê de 6 a 10 passos para a frente e volte recuando do mesmo jeito (o pé da frente passa rente ao de trás).",
+      "Confira de vez em quando: joelho da frente não passa da ponta do pé, calcanhar de trás no chão e tronco ereto."
+    ],
+    "tips": [
+      "Mantenha a cabeça na mesma altura durante todo o passo, como se andasse sob um teto baixo.",
+      "Empurre o chão com a perna de trás para avançar; o quadril chega junto com o pé.",
+      "Para progredir, faça o mesmo trajeto mais baixo e mais rápido, parando firme em cada base."
+    ],
+    "mistakes": [
+      "Subir e descer o quadril a cada passo.",
+      "Base estreita demais (pés na mesma linha), que tira o equilíbrio.",
+      "Deixar o joelho da frente cair para dentro."
+    ],
+    "aliases": [
+      "front stance",
+      "base avançada",
+      "zenkutsu",
+      "kihon de bases"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": null,
+    "defaultSeconds": 60,
+    "defaultRestSec": 45
+  },
+  {
+    "id": "karate-kokutsu-dachi-deslocamento",
+    "name": "Kokutsu-dachi com deslocamento",
+    "category": "DRILL",
+    "sport": "KARATE",
+    "positions": [],
+    "primary": [
+      "QUADRICEPS",
+      "GLUTEO_MAXIMO"
+    ],
+    "secondary": [
+      "ADUTORES",
+      "GLUTEO_MEDIO",
+      "OBLIQUOS"
+    ],
+    "equipment": [
+      "PESO_CORPORAL"
+    ],
+    "level": "INTERMEDIARIO",
+    "mechanic": "COMPOSTO",
+    "tracking": "TEMPO",
+    "met": 4.0,
+    "unilateral": false,
+    "steps": [
+      "Em um corredor livre, monte kokutsu-dachi com a perna esquerda à frente: cerca de 70% do peso na perna de trás, joelho de trás dobrado e apontando para fora, pé de trás virado para o lado e calcanhares na mesma linha.",
+      "Deixe o quadril e o tronco de lado (meia-guarda), com o braço da frente à frente do corpo e a mão de trás diante do plexo solar.",
+      "Para avançar, traga o pé de trás rente ao pé da frente, mantendo os joelhos dobrados e a altura do quadril.",
+      "Leve esse pé à frente e monte a base do outro lado, girando o quadril para a nova meia-guarda.",
+      "Avance 6 a 8 passos e volte recuando com o mesmo cuidado."
+    ],
+    "tips": [
+      "Sinta o peso sobre a perna de trás: o pé da frente deve conseguir se erguer sem você perder a base.",
+      "Joelho de trás empurra para fora, na direção dos dedos do pé.",
+      "Faça devagar no começo; a velocidade vem depois que a base estiver estável."
+    ],
+    "mistakes": [
+      "Jogar o peso para a perna da frente (vira zenkutsu).",
+      "Joelho de trás entrando para dentro.",
+      "Inclinar o tronco para trás em vez de sentar no quadril."
+    ],
+    "aliases": [
+      "back stance",
+      "base recuada",
+      "kokutsu"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": null,
+    "defaultSeconds": 60,
+    "defaultRestSec": 45
+  },
+  {
+    "id": "karate-kiba-dachi-deslocamento-lateral",
+    "name": "Kiba-dachi com deslocamento lateral e soco",
+    "category": "DRILL",
+    "sport": "KARATE",
+    "positions": [],
+    "primary": [
+      "QUADRICEPS",
+      "ADUTORES",
+      "GLUTEO_MAXIMO"
+    ],
+    "secondary": [
+      "GLUTEO_MEDIO",
+      "DELTOIDE_ANTERIOR",
+      "TRICEPS"
+    ],
+    "equipment": [
+      "PESO_CORPORAL"
+    ],
+    "level": "INICIANTE",
+    "mechanic": "COMPOSTO",
+    "tracking": "TEMPO",
+    "met": 4.5,
+    "unilateral": false,
+    "steps": [
+      "Fique de frente para uma direção fixa em kiba-dachi: pés paralelos, afastados cerca de duas larguras de ombro, joelhos dobrados e empurrados para fora, tronco ereto e punhos na cintura.",
+      "Olhe para a esquerda e abra o pé esquerdo para o lado, sem subir o quadril.",
+      "Arraste o pé direito atrás dele (yori-ashi) até voltar à mesma largura de base e, ao parar, soque à frente com o braço esquerdo (choku-zuki).",
+      "Olhe para a direita e repita o deslocamento para o outro lado, socando com o braço direito ao parar.",
+      "Faça 3 a 4 deslocamentos para cada lado, sempre na mesma altura."
+    ],
+    "tips": [
+      "Imagine que está sentado num cavalo: quadril encaixado e costas retas.",
+      "O soco sai do quadril (hikite) e o outro punho volta à cintura ao mesmo tempo.",
+      "Progrida descendo um pouco mais a base ou segurando 3 s em cada parada."
+    ],
+    "mistakes": [
+      "Pés virados para fora, que levam os joelhos para dentro.",
+      "Inclinar o tronco para a frente.",
+      "Subir o quadril ao deslocar."
+    ],
+    "aliases": [
+      "horse stance",
+      "base do cavaleiro",
+      "kiba dachi",
+      "yori-ashi"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": null,
+    "defaultSeconds": 45,
+    "defaultRestSec": 45
+  },
+  {
+    "id": "karate-oi-zuki-deslocamento",
+    "name": "Oi-zuki com deslocamento",
+    "category": "DRILL",
+    "sport": "KARATE",
+    "positions": [],
+    "primary": [
+      "DELTOIDE_ANTERIOR",
+      "QUADRICEPS"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "PEITORAL",
+      "GLUTEO_MAXIMO",
+      "OBLIQUOS"
+    ],
+    "equipment": [
+      "PESO_CORPORAL"
+    ],
+    "level": "INICIANTE",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 5.0,
+    "unilateral": false,
+    "steps": [
+      "Comece em zenkutsu-dachi com a perna esquerda à frente, braço esquerdo socando à frente na altura do plexo solar e punho direito na cintura.",
+      "Avance a perna de trás em meia-lua, mantendo o quadril na mesma altura.",
+      "Ao apoiar o pé à frente, soque com o braço do mesmo lado da perna que avançou (direito) e puxe o outro punho para a cintura no mesmo instante.",
+      "Pare firme na base e expire curto no momento do golpe (kime).",
+      "Faça 5 a 8 passos para a frente, volte recuando e conte cada soco como uma repetição."
+    ],
+    "tips": [
+      "O pé e o punho chegam juntos: o soco termina quando a base termina.",
+      "Punho fechado com o polegar por fora, pulso reto e dois primeiros nós dos dedos à frente.",
+      "Cotovelo passa rente ao corpo; o ombro não sobe."
+    ],
+    "mistakes": [
+      "Socar antes de o pé tocar o chão.",
+      "Girar o punho e o ombro para cima (ombro encolhido).",
+      "Esquecer o hikite, deixando a outra mão parada."
+    ],
+    "aliases": [
+      "lunge punch",
+      "soco avançando",
+      "oizuki",
+      "choku-zuki em movimento"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": 10,
+    "defaultSeconds": null,
+    "defaultRestSec": 45
+  },
+  {
+    "id": "karate-gyaku-zuki",
+    "name": "Gyaku-zuki (soco reverso) no lugar",
+    "category": "DRILL",
+    "sport": "KARATE",
+    "positions": [],
+    "primary": [
+      "OBLIQUOS",
+      "DELTOIDE_ANTERIOR"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "PEITORAL",
+      "GLUTEO_MAXIMO",
+      "QUADRICEPS"
+    ],
+    "equipment": [
+      "PESO_CORPORAL"
+    ],
+    "level": "INICIANTE",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 5.0,
+    "unilateral": true,
+    "steps": [
+      "Monte zenkutsu-dachi com a perna esquerda à frente e o quadril em meia-guarda (virado uns 45°), braço esquerdo estendido à frente e punho direito na cintura.",
+      "Empurre o chão com a perna de trás e gire o quadril para a frente.",
+      "Deixe o giro levar o soco direito até o centro do corpo, na altura do plexo solar, enquanto o punho esquerdo volta à cintura.",
+      "Expire curto no impacto, segure meio segundo e volte o quadril para a meia-guarda.",
+      "Faça as repetições de um lado e troque a base para a perna direita à frente."
+    ],
+    "tips": [
+      "O quadril gira primeiro, o ombro depois e o punho por último.",
+      "Calcanhar de trás fica no chão; é ele que dá a base para o giro.",
+      "Progrida fazendo séries curtas e rápidas, sem perder a postura."
+    ],
+    "mistakes": [
+      "Socar só com o braço, sem girar o quadril.",
+      "Inclinar o tronco à frente para alcançar mais longe.",
+      "Levantar o calcanhar de trás."
+    ],
+    "aliases": [
+      "reverse punch",
+      "soco reverso",
+      "gyakuzuki"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": 12,
+    "defaultSeconds": null,
+    "defaultRestSec": 45
+  },
+  {
+    "id": "karate-kizami-gyaku-zuki",
+    "name": "Kizami-zuki + gyaku-zuki (combinação de kumite)",
+    "category": "DRILL",
+    "sport": "KARATE",
+    "positions": [],
+    "primary": [
+      "DELTOIDE_ANTERIOR",
+      "OBLIQUOS"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "PANTURRILHA",
+      "QUADRICEPS",
+      "PEITORAL"
+    ],
+    "equipment": [
+      "PESO_CORPORAL"
+    ],
+    "level": "INTERMEDIARIO",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 7.0,
+    "unilateral": false,
+    "steps": [
+      "Fique em guarda de kumite: base curta com a perna esquerda à frente, quadril meio de lado, calcanhares levemente soltos e mãos em guarda (esquerda à frente, direita perto do queixo).",
+      "Deslize o pé da frente uns 15 cm e solte o kizami-zuki com a mão esquerda na altura do rosto, sem girar o quadril para a frente.",
+      "Logo em seguida gire o quadril e solte o gyaku-zuki com a mão direita na altura do abdômen.",
+      "Volte à guarda com um pequeno passo para trás.",
+      "Conte cada combinação como uma repetição; faça metade com a guarda invertida."
+    ],
+    "tips": [
+      "O kizami é rápido e curto; o gyaku é o golpe forte, com o quadril.",
+      "As mãos voltam para a guarda logo depois de cada golpe.",
+      "Imagine um alvo à frente e mantenha a distância: entra, golpeia e sai."
+    ],
+    "mistakes": [
+      "Baixar a mão de trás enquanto faz o kizami.",
+      "Dar um passo longo e perder a guarda.",
+      "Ficar parado depois do golpe, sem voltar."
+    ],
+    "aliases": [
+      "jab reverse punch",
+      "kizami gyaku",
+      "combinação jab e direto",
+      "kumite solo"
+    ],
+    "variationOf": null,
+    "defaultSets": 4,
+    "defaultReps": 10,
+    "defaultSeconds": null,
+    "defaultRestSec": 45
+  },
+  {
+    "id": "karate-gedan-barai-e-age-uke",
+    "name": "Gedan-barai e age-uke no lugar",
+    "category": "DRILL",
+    "sport": "KARATE",
+    "positions": [],
+    "primary": [
+      "DELTOIDE_ANTERIOR",
+      "DELTOIDE_LATERAL"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "OBLIQUOS",
+      "TRAPEZIO",
+      "QUADRICEPS"
+    ],
+    "equipment": [
+      "PESO_CORPORAL"
+    ],
+    "level": "INICIANTE",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 3.5,
+    "unilateral": true,
+    "steps": [
+      "Fique em zenkutsu-dachi com a perna esquerda à frente.",
+      "Gedan-barai: leve o punho esquerdo até perto da orelha direita, com o braço direito estendido à frente e para baixo; desça o braço esquerdo em diagonal até parar um palmo acima do joelho da frente, puxando o direito para a cintura e girando o quadril para a meia-guarda.",
+      "Age-uke: leve o braço esquerdo para baixo e cruzando à frente do corpo enquanto o direito sobe à frente do rosto.",
+      "Suba o antebraço esquerdo girando até ficar um palmo acima e à frente da testa, inclinado, enquanto o direito volta à cintura.",
+      "Alterne as duas defesas; depois troque a perna da frente e faça com o outro braço."
+    ],
+    "tips": [
+      "Os dois braços trabalham juntos: um defende e o outro puxa (hikite).",
+      "No age-uke o cotovelo fica mais baixo que o punho, para o golpe escorregar.",
+      "Expire ao terminar cada defesa e pare o braço firme."
+    ],
+    "mistakes": [
+      "Parar o gedan-barai longe da perna ou baixo demais.",
+      "Age-uke colado na testa ou com o antebraço na horizontal acima da cabeça.",
+      "Ombros encolhidos."
+    ],
+    "aliases": [
+      "downward block",
+      "rising block",
+      "gedan barai",
+      "age uke",
+      "jodan uke",
+      "defesa baixa",
+      "defesa alta"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": 10,
+    "defaultSeconds": null,
+    "defaultRestSec": 45
+  },
+  {
+    "id": "karate-soto-uke-e-uchi-uke",
+    "name": "Soto-uke e uchi-uke no lugar",
+    "category": "DRILL",
+    "sport": "KARATE",
+    "positions": [],
+    "primary": [
+      "DELTOIDE_ANTERIOR",
+      "PEITORAL"
+    ],
+    "secondary": [
+      "DELTOIDE_POSTERIOR",
+      "OBLIQUOS",
+      "TRICEPS",
+      "QUADRICEPS"
+    ],
+    "equipment": [
+      "PESO_CORPORAL"
+    ],
+    "level": "INICIANTE",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 3.5,
+    "unilateral": true,
+    "steps": [
+      "Fique em zenkutsu-dachi com a perna esquerda à frente e o braço direito estendido à frente.",
+      "Soto-uke (de fora para dentro): leve o braço esquerdo dobrado para trás e para o lado, na altura da cabeça, e traga o antebraço num arco até a frente do corpo, na vertical, com o punho na altura do ombro, enquanto o braço direito volta à cintura.",
+      "Estenda de novo o braço direito e leve o punho esquerdo até embaixo da axila direita.",
+      "Uchi-uke (de dentro para fora): abra o antebraço esquerdo à frente até a linha do ombro, na vertical, girando o quadril para a meia-guarda e puxando o braço direito.",
+      "Alterne as duas defesas e depois troque o lado."
+    ],
+    "tips": [
+      "O cotovelo termina a um palmo do corpo; o antebraço protege o tronco.",
+      "O giro do quadril acompanha as duas defesas.",
+      "Faça devagar para acertar o caminho, depois acelere o final."
+    ],
+    "mistakes": [
+      "Abrir demais o braço, passando da linha do ombro.",
+      "Cotovelo colado no corpo ou muito longe dele.",
+      "Esquecer o braço que puxa para a cintura."
+    ],
+    "aliases": [
+      "outside block",
+      "inside block",
+      "soto uke",
+      "uchi uke",
+      "defesa média"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": 10,
+    "defaultSeconds": null,
+    "defaultRestSec": 45
+  },
+  {
+    "id": "karate-mae-geri",
+    "name": "Mae-geri (chute frontal)",
+    "category": "DRILL",
+    "sport": "KARATE",
+    "positions": [],
+    "primary": [
+      "QUADRICEPS",
+      "FLEXORES_QUADRIL"
+    ],
+    "secondary": [
+      "ABDOMEN",
+      "GLUTEO_MEDIO",
+      "PANTURRILHA",
+      "GLUTEO_MAXIMO"
+    ],
+    "equipment": [
+      "PESO_CORPORAL"
+    ],
+    "level": "INICIANTE",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 6.0,
+    "unilateral": true,
+    "steps": [
+      "Em zenkutsu-dachi com a perna esquerda à frente, mãos em guarda.",
+      "Passe o peso para a perna da frente e suba o joelho de trás bem alto, com o calcanhar junto da coxa (recolhimento).",
+      "Estenda a perna à frente e chute com a sola da frente do pé (koshi), dedos puxados para cima, na altura do abdômen.",
+      "Recolha o joelho de novo rapidamente antes de apoiar o pé.",
+      "Devolva o pé para trás na mesma base. Faça as repetições com uma perna e depois troque."
+    ],
+    "tips": [
+      "Joelho sobe primeiro, o pé só sai depois.",
+      "Puxe os dedos para trás para não machucá-los.",
+      "Comece devagar e baixo; suba a altura quando o equilíbrio estiver firme."
+    ],
+    "mistakes": [
+      "Chutar com a perna esticada desde o chão, como um balanço.",
+      "Inclinar o tronco muito para trás.",
+      "Largar a perna depois do chute, sem recolher."
+    ],
+    "aliases": [
+      "front kick",
+      "chute frontal",
+      "maegeri"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": 10,
+    "defaultSeconds": null,
+    "defaultRestSec": 45
+  },
+  {
+    "id": "karate-mawashi-geri",
+    "name": "Mawashi-geri (chute circular)",
+    "category": "DRILL",
+    "sport": "KARATE",
+    "positions": [],
+    "primary": [
+      "QUADRICEPS",
+      "GLUTEO_MEDIO"
+    ],
+    "secondary": [
+      "FLEXORES_QUADRIL",
+      "OBLIQUOS",
+      "ADUTORES",
+      "PANTURRILHA"
+    ],
+    "equipment": [
+      "PESO_CORPORAL"
+    ],
+    "level": "INTERMEDIARIO",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 7.0,
+    "unilateral": true,
+    "steps": [
+      "Comece em zenkutsu-dachi com a perna esquerda à frente e mãos em guarda.",
+      "Gire sobre a planta do pé da frente, levando o calcanhar para a frente, e suba o joelho de trás para o lado, com a coxa na horizontal e o calcanhar junto da coxa.",
+      "Com o quadril virado, estenda a perna num arco à frente, acertando com o peito do pé (ou a planta) na altura do abdômen ou do rosto.",
+      "Recolha o joelho pelo mesmo caminho.",
+      "Apoie o pé atrás na base inicial e repita. Troque a perna no fim da série."
+    ],
+    "tips": [
+      "O giro do pé de apoio é o que abre o quadril: sem ele o joelho sofre.",
+      "Mantenha as mãos na guarda; o tronco inclina só o necessário.",
+      "Faça primeiro na altura da cintura; suba aos poucos."
+    ],
+    "mistakes": [
+      "Não girar o pé de apoio.",
+      "Chutar com o joelho apontando para a frente (vira um mae-geri torto).",
+      "Deixar a guarda cair com o giro."
+    ],
+    "aliases": [
+      "roundhouse kick",
+      "chute circular",
+      "mawashi"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": 10,
+    "defaultSeconds": null,
+    "defaultRestSec": 45
+  },
+  {
+    "id": "karate-yoko-geri-kekomi",
+    "name": "Yoko-geri kekomi (chute lateral)",
+    "category": "DRILL",
+    "sport": "KARATE",
+    "positions": [],
+    "primary": [
+      "GLUTEO_MEDIO",
+      "QUADRICEPS"
+    ],
+    "secondary": [
+      "GLUTEO_MAXIMO",
+      "OBLIQUOS",
+      "ABDUTORES",
+      "FLEXORES_QUADRIL"
+    ],
+    "equipment": [
+      "PESO_CORPORAL"
+    ],
+    "level": "INTERMEDIARIO",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 6.5,
+    "unilateral": true,
+    "steps": [
+      "Fique em kiba-dachi olhando para o lado do chute (direito).",
+      "Passe o peso para a perna esquerda e suba o joelho direito à frente do corpo, com o pé perto do joelho de apoio.",
+      "Empurre a perna para o lado, em linha reta, acertando com a borda externa do pé e o calcanhar (sokuto), dedos apontando para a frente.",
+      "Recolha o joelho pelo mesmo caminho.",
+      "Apoie de volta em kiba-dachi. Faça as repetições de um lado e troque."
+    ],
+    "tips": [
+      "O tronco inclina para o lado contrário só o necessário para alinhar quadril, joelho e pé.",
+      "Pense em empurrar uma porta pesada com o calcanhar.",
+      "Progrida segurando 2 s com a perna estendida."
+    ],
+    "mistakes": [
+      "Chutar com a ponta do pé virada para cima.",
+      "Empurrar o tronco demais para trás e perder a guarda.",
+      "Chutar em arco, como um mawashi."
+    ],
+    "aliases": [
+      "side kick",
+      "chute lateral",
+      "yoko geri",
+      "kekomi"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": 8,
+    "defaultSeconds": null,
+    "defaultRestSec": 45
+  },
+  {
+    "id": "karate-ushiro-geri",
+    "name": "Ushiro-geri (chute para trás)",
+    "category": "DRILL",
+    "sport": "KARATE",
+    "positions": [],
+    "primary": [
+      "GLUTEO_MAXIMO",
+      "POSTERIORES"
+    ],
+    "secondary": [
+      "QUADRICEPS",
+      "LOMBAR",
+      "OBLIQUOS",
+      "PANTURRILHA"
+    ],
+    "equipment": [
+      "PESO_CORPORAL"
+    ],
+    "level": "AVANCADO",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 7.0,
+    "unilateral": true,
+    "steps": [
+      "Em guarda de kumite com a perna esquerda à frente, escolha um alvo imaginário à frente.",
+      "Gire sobre o pé da frente de costas para o alvo, olhando por cima do ombro direito.",
+      "Recolha o joelho direito junto ao corpo e empurre o calcanhar em linha reta para trás, na direção do alvo, com os dedos apontando para o chão.",
+      "Recolha a perna e desfaça o giro até voltar à guarda.",
+      "Faça devagar até o equilíbrio ficar firme; depois aumente a velocidade."
+    ],
+    "tips": [
+      "Olhe o alvo antes de chutar: o giro da cabeça vem primeiro.",
+      "O joelho passa rente ao joelho de apoio; o chute é reto, não em arco.",
+      "Use um espaço livre e um piso que não escorregue."
+    ],
+    "mistakes": [
+      "Chutar sem olhar para trás.",
+      "Abrir a perna para o lado no caminho.",
+      "Cair para a frente depois do chute por inclinar demais o tronco."
+    ],
+    "aliases": [
+      "back kick",
+      "chute para trás",
+      "ushiro geri"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": 6,
+    "defaultSeconds": null,
+    "defaultRestSec": 60
+  },
+  {
+    "id": "karate-kihon-sequencia-age-uke-gyaku-zuki",
+    "name": "Kihon em sequência: age-uke, gyaku-zuki e gedan-barai",
+    "category": "DRILL",
+    "sport": "KARATE",
+    "positions": [],
+    "primary": [
+      "DELTOIDE_ANTERIOR",
+      "QUADRICEPS"
+    ],
+    "secondary": [
+      "OBLIQUOS",
+      "TRICEPS",
+      "GLUTEO_MAXIMO",
+      "TRAPEZIO"
+    ],
+    "equipment": [
+      "PESO_CORPORAL"
+    ],
+    "level": "INTERMEDIARIO",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 5.5,
+    "unilateral": false,
+    "steps": [
+      "Comece em zenkutsu-dachi com a perna esquerda à frente fazendo gedan-barai com o braço esquerdo.",
+      "Avance um passo em zenkutsu-dachi e faça age-uke com o braço do lado da perna que avançou (direito).",
+      "Sem mexer os pés, gire o quadril e solte gyaku-zuki com o braço esquerdo.",
+      "Recue um passo de volta à base inicial fazendo gedan-barai.",
+      "Conte a sequência inteira como uma repetição; na série seguinte comece com a perna direita à frente."
+    ],
+    "tips": [
+      "Cada técnica termina parada e firme antes da próxima.",
+      "Diga o nome de cada técnica em voz baixa para fixar a ordem.",
+      "Quando souber a ordem, faça 3 sequências seguidas sem pausa."
+    ],
+    "mistakes": [
+      "Pressa, emendando as técnicas sem terminar nenhuma.",
+      "Perder a base no recuo.",
+      "Socar com o braço do mesmo lado da perna da frente no gyaku-zuki."
+    ],
+    "aliases": [
+      "combinação de kihon",
+      "sanbon kihon",
+      "age uke gyaku zuki",
+      "kihon combination"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": 6,
+    "defaultSeconds": null,
+    "defaultRestSec": 60
+  },
+  {
+    "id": "karate-padrao-kihon-em-h",
+    "name": "Padrão de kihon em H (embusen)",
+    "category": "DRILL",
+    "sport": "KARATE",
+    "positions": [],
+    "primary": [
+      "QUADRICEPS",
+      "DELTOIDE_ANTERIOR"
+    ],
+    "secondary": [
+      "GLUTEO_MAXIMO",
+      "OBLIQUOS",
+      "ADUTORES",
+      "TRICEPS"
+    ],
+    "equipment": [
+      "PESO_CORPORAL"
+    ],
+    "level": "INTERMEDIARIO",
+    "mechanic": "COMPOSTO",
+    "tracking": "TEMPO",
+    "met": 5.0,
+    "unilateral": false,
+    "steps": [
+      "Marque mentalmente um H no chão: uma linha central de uns 3 passos e duas barras laterais, cada uma com um passo para cada lado do centro.",
+      "Comece no centro da barra de baixo. Vire 90° para a esquerda em zenkutsu-dachi com gedan-barai e avance um passo com oi-zuki.",
+      "Gire 180° para trás (para a direita) movendo o pé de trás, faça gedan-barai e avance um passo com oi-zuki.",
+      "Volte ao centro, suba a linha central com passos de oi-zuki ou age-uke e repita as viradas na barra de cima.",
+      "Desça pela linha central e termine no ponto de partida. Repita o padrão sem parar durante o tempo da série."
+    ],
+    "tips": [
+      "É um padrão genérico de kihon, não uma kata oficial: serve para treinar giros, bases e técnicas em sequência.",
+      "Nos giros o pé que se move passa perto do pé parado e o olhar chega antes do corpo.",
+      "Quando estiver fluido, mantenha uma cadência constante, técnica a cada 2 s."
+    ],
+    "mistakes": [
+      "Girar sobre os dois pés e terminar com a base torta.",
+      "Perder a noção do H e sair do espaço marcado.",
+      "Técnicas sem parada firme (kime)."
+    ],
+    "aliases": [
+      "embusen",
+      "padrão em H",
+      "kihon em H",
+      "linha de kata",
+      "heian"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": null,
+    "defaultSeconds": 90,
+    "defaultRestSec": 60
+  },
+  {
+    "id": "karate-chute-alto-flexibilidade-ativa",
+    "name": "Flexibilidade ativa para chute alto",
+    "category": "DRILL",
+    "sport": "KARATE",
+    "positions": [],
+    "primary": [
+      "FLEXORES_QUADRIL",
+      "GLUTEO_MEDIO"
+    ],
+    "secondary": [
+      "QUADRICEPS",
+      "ABDOMEN",
+      "ADUTORES",
+      "POSTERIORES"
+    ],
+    "equipment": [
+      "PESO_CORPORAL"
+    ],
+    "level": "INICIANTE",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 3.5,
+    "unilateral": true,
+    "steps": [
+      "Fique de pé em guarda, peso sobre a perna esquerda, joelho de apoio levemente solto.",
+      "Suba a perna direita esticada à frente o mais alto que conseguir sem curvar as costas, segure 1 s no alto.",
+      "Desça devagar, controlando a perna até o chão.",
+      "Agora suba a mesma perna esticada para o lado, com o joelho e os dedos apontando para a frente, segure 1 s e desça devagar.",
+      "Alterne frente e lado; faça as repetições de uma perna e troque."
+    ],
+    "tips": [
+      "A força é da própria perna: não é um balanço solto.",
+      "Tronco alto e abdômen firme; quem sobe é a perna, não o quadril.",
+      "Aumente a altura aos poucos, semana a semana."
+    ],
+    "mistakes": [
+      "Jogar a perna e deixá-la cair sem controle.",
+      "Arredondar as costas para a perna parecer mais alta.",
+      "Dobrar o joelho de apoio demais."
+    ],
+    "aliases": [
+      "active flexibility",
+      "elevação de perna controlada",
+      "chute alto",
+      "kick flexibility"
+    ],
+    "variationOf": null,
+    "defaultSets": 2,
+    "defaultReps": 8,
+    "defaultSeconds": null,
+    "defaultRestSec": 30
+  },
+  {
+    "id": "karate-footwork-kumite",
+    "name": "Footwork de kumite: pulos de base, entrada e saída",
+    "category": "DRILL",
+    "sport": "KARATE",
+    "positions": [],
+    "primary": [
+      "PANTURRILHA",
+      "QUADRICEPS"
+    ],
+    "secondary": [
+      "GLUTEO_MEDIO",
+      "ADUTORES",
+      "ABDOMEN",
+      "DELTOIDE_ANTERIOR"
+    ],
+    "equipment": [
+      "PESO_CORPORAL"
+    ],
+    "level": "INICIANTE",
+    "mechanic": "COMPOSTO",
+    "tracking": "TEMPO",
+    "met": 8.0,
+    "unilateral": false,
+    "steps": [
+      "Fique em guarda de kumite: base curta, perna esquerda à frente, calcanhares levemente soltos e mãos em guarda.",
+      "Faça pequenos pulos no lugar na planta dos pés (pulos de base), mantendo a guarda e a distância entre os pés.",
+      "No ritmo dos pulos, entre à frente uns 30–40 cm deslizando os dois pés juntos e solte um kizami-zuki.",
+      "Saia imediatamente para trás com o mesmo deslize e continue pulando.",
+      "Trabalhe em rounds: por exemplo, 60 s de trabalho e 30 s de descanso; troque a guarda a cada round."
+    ],
+    "tips": [
+      "Pulos baixos e leves, como se o chão estivesse quente.",
+      "A entrada é explosiva e a saída é ainda mais rápida.",
+      "Varie o ritmo para não ficar previsível."
+    ],
+    "mistakes": [
+      "Pular alto demais e gastar energia.",
+      "Cruzar os pés ou juntar as pernas.",
+      "Baixar a guarda ao entrar ou sair."
+    ],
+    "aliases": [
+      "kumite footwork",
+      "ashi sabaki",
+      "movimentação de kumite",
+      "bounce"
+    ],
+    "variationOf": null,
+    "defaultSets": 4,
+    "defaultReps": null,
+    "defaultSeconds": 60,
+    "defaultRestSec": 30
+  },
+  {
+    "id": "karate-mae-geri-no-saco",
+    "name": "Mae-geri no saco de pancada",
+    "category": "DRILL",
+    "sport": "KARATE",
+    "positions": [],
+    "primary": [
+      "QUADRICEPS",
+      "FLEXORES_QUADRIL"
+    ],
+    "secondary": [
+      "GLUTEO_MAXIMO",
+      "ABDOMEN",
+      "PANTURRILHA"
+    ],
+    "equipment": [
+      "SACO_PANCADA"
+    ],
+    "level": "INTERMEDIARIO",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 7.5,
+    "unilateral": true,
+    "steps": [
+      "Fique em zenkutsu-dachi de frente para o saco, a uma distância em que a perna quase estica ao tocá-lo.",
+      "Suba o joelho de trás bem alto, calcanhar junto da coxa.",
+      "Estenda a perna e acerte o saco com a sola da frente do pé (koshi), dedos puxados para cima, empurrando através dele.",
+      "Recolha o joelho antes de apoiar e volte à base.",
+      "Faça as repetições de uma perna e troque."
+    ],
+    "tips": [
+      "Comece a 50% da força até acertar sempre o ponto certo do pé.",
+      "Fique de olho no balanço do saco e espere ele parar se estiver sozinho.",
+      "Puxe os dedos para trás para não bater com eles."
+    ],
+    "mistakes": [
+      "Chutar com a ponta dos dedos.",
+      "Ficar longe demais e acertar com o pé estendido no fim do alcance.",
+      "Deixar a guarda cair ao chutar."
+    ],
+    "aliases": [
+      "front kick heavy bag",
+      "chute frontal no saco",
+      "mae geri saco"
+    ],
+    "variationOf": "karate-mae-geri",
+    "defaultSets": 3,
+    "defaultReps": 10,
+    "defaultSeconds": null,
+    "defaultRestSec": 60
+  },
+  {
+    "id": "karate-mawashi-geri-no-saco",
+    "name": "Mawashi-geri no saco de pancada",
+    "category": "DRILL",
+    "sport": "KARATE",
+    "positions": [],
+    "primary": [
+      "QUADRICEPS",
+      "GLUTEO_MEDIO"
+    ],
+    "secondary": [
+      "OBLIQUOS",
+      "FLEXORES_QUADRIL",
+      "ADUTORES",
+      "PANTURRILHA"
+    ],
+    "equipment": [
+      "SACO_PANCADA"
+    ],
+    "level": "INTERMEDIARIO",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 8.0,
+    "unilateral": true,
+    "steps": [
+      "Fique em guarda ao lado do saco, a uma distância em que o peito do pé alcança o centro dele com a perna quase esticada.",
+      "Gire o pé de apoio, levando o calcanhar para a frente, e suba o joelho de trás para o lado.",
+      "Estenda a perna num arco e acerte o saco com o peito do pé ou a canela, na altura da cintura.",
+      "Recolha a perna e volte à base com a guarda no lugar.",
+      "Faça as repetições de um lado e troque a base."
+    ],
+    "tips": [
+      "Use o giro do quadril para dar força, não só a perna.",
+      "Comece leve e aumente a força aos poucos para acostumar o peito do pé.",
+      "Mantenha as mãos em guarda e o queixo baixo."
+    ],
+    "mistakes": [
+      "Bater com os dedos do pé.",
+      "Não girar o pé de apoio.",
+      "Chutar alto demais antes de dominar a técnica na cintura."
+    ],
+    "aliases": [
+      "roundhouse kick heavy bag",
+      "chute circular no saco",
+      "mawashi geri saco"
+    ],
+    "variationOf": "karate-mawashi-geri",
+    "defaultSets": 3,
+    "defaultReps": 10,
+    "defaultSeconds": null,
+    "defaultRestSec": 60
+  },
+  {
+    "id": "karate-kizami-gyaku-zuki-no-saco",
+    "name": "Kizami-zuki + gyaku-zuki no saco",
+    "category": "DRILL",
+    "sport": "KARATE",
+    "positions": [],
+    "primary": [
+      "DELTOIDE_ANTERIOR",
+      "OBLIQUOS"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "PEITORAL",
+      "QUADRICEPS",
+      "PANTURRILHA"
+    ],
+    "equipment": [
+      "SACO_PANCADA",
+      "LUVAS_BOXE"
+    ],
+    "level": "INTERMEDIARIO",
+    "mechanic": "COMPOSTO",
+    "tracking": "TEMPO",
+    "met": 8.0,
+    "unilateral": false,
+    "steps": [
+      "Coloque as luvas e fique em guarda de kumite de frente para o saco, a uma distância em que o gyaku-zuki o acerta com o braço quase estendido.",
+      "Deslize o pé da frente e acerte o kizami-zuki na altura do rosto do saco.",
+      "Gire o quadril e acerte o gyaku-zuki no meio do saco.",
+      "Volte à guarda com um passo curto para trás.",
+      "Trabalhe em rounds (por exemplo, 60 s de trabalho e 30 s de descanso), trocando a guarda a cada round."
+    ],
+    "tips": [
+      "Punho alinhado com o antebraço no impacto; pulso reto evita lesão.",
+      "Expire curto a cada golpe.",
+      "Qualidade antes de força: golpes limpos e volta para a guarda."
+    ],
+    "mistakes": [
+      "Socar sem luvas ou com o pulso dobrado.",
+      "Empurrar o saco em vez de golpear e voltar.",
+      "Ficar parado colado no saco depois da combinação."
+    ],
+    "aliases": [
+      "jab reverse punch heavy bag",
+      "combinação no saco",
+      "kizami gyaku saco"
+    ],
+    "variationOf": "karate-kizami-gyaku-zuki",
+    "defaultSets": 4,
+    "defaultReps": null,
+    "defaultSeconds": 60,
+    "defaultRestSec": 30
+  },
+  {
+    "id": "karate-yoko-geri-lento-mini-band",
+    "name": "Yoko-geri lento com mini band",
+    "category": "DRILL",
+    "sport": "KARATE",
+    "positions": [],
+    "primary": [
+      "GLUTEO_MEDIO",
+      "ABDUTORES"
+    ],
+    "secondary": [
+      "QUADRICEPS",
+      "GLUTEO_MAXIMO",
+      "OBLIQUOS",
+      "FLEXORES_QUADRIL"
+    ],
+    "equipment": [
+      "MINI_BAND"
+    ],
+    "level": "INTERMEDIARIO",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 5.0,
+    "unilateral": true,
+    "steps": [
+      "Coloque uma mini band leve em volta dos tornozelos e fique em kiba-dachi olhando para o lado do chute.",
+      "Passe o peso para a perna de apoio e suba devagar o joelho do chute à frente do corpo, segurando 1 s.",
+      "Empurre a perna para o lado em 3 s, contra a resistência da faixa, até estender, e segure 2 s.",
+      "Recolha devagar o joelho e apoie o pé de volta na base.",
+      "Faça todas as repetições de um lado e troque."
+    ],
+    "tips": [
+      "Lento e controlado: o objetivo é força e equilíbrio na posição do chute.",
+      "Quadril, joelho e calcanhar na mesma linha na extensão.",
+      "Se perder o equilíbrio, faça perto de um ponto de apoio ou baixe a altura do chute."
+    ],
+    "mistakes": [
+      "Faixa forte demais, que tira a técnica.",
+      "Girar a ponta do pé para cima.",
+      "Compensar inclinando muito o tronco."
+    ],
+    "aliases": [
+      "side kick mini band",
+      "yoko geri com faixa",
+      "chute lateral resistido"
+    ],
+    "variationOf": "karate-yoko-geri-kekomi",
+    "defaultSets": 3,
+    "defaultReps": 6,
+    "defaultSeconds": null,
+    "defaultRestSec": 60
+  }
+]

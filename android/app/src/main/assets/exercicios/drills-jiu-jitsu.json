@@ -1,1 +1,959 @@
-[]
+[
+  {
+    "id": "jj-fuga-de-quadril",
+    "name": "Fuga de quadril (shrimp)",
+    "category": "DRILL",
+    "sport": "JIU_JITSU",
+    "positions": [],
+    "primary": [
+      "OBLIQUOS",
+      "GLUTEO_MAXIMO"
+    ],
+    "secondary": [
+      "ABDOMEN",
+      "QUADRICEPS",
+      "DORSAL",
+      "GLUTEO_MEDIO"
+    ],
+    "equipment": [
+      "PESO_CORPORAL"
+    ],
+    "level": "INICIANTE",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 6.0,
+    "unilateral": false,
+    "steps": [
+      "Faça sobre um chão macio (tatame, grama, tapete grosso) e sem objetos por perto. Deite de costas com os joelhos dobrados e os pés apoiados.",
+      "Coloque os antebraços à frente do peito, como se afastasse alguém (enquadramento).",
+      "Empurre o chão com um pé e gire para o lado, apoiando-se no ombro.",
+      "Leve o quadril para trás, longe dos pés, formando um \"C\" com o corpo, e empurre as mãos na direção dos pés.",
+      "Volte de costas e repita para o outro lado; cada fuga conta uma repetição. Em um espaço comprido, vá avançando pelo chão."
+    ],
+    "tips": [
+      "Quem se move é o quadril: a cabeça e os ombros ficam quase no lugar.",
+      "Fique de lado no fim, nunca de costas chapado.",
+      "Expire ao empurrar; acelere quando a técnica estiver limpa."
+    ],
+    "mistakes": [
+      "Ficar de costas e só arrastar o quadril.",
+      "Esquecer os braços (sem enquadramento).",
+      "Empurrar com os dois pés ao mesmo tempo."
+    ],
+    "aliases": [
+      "shrimp",
+      "hip escape",
+      "fuga de quadril",
+      "camarão"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": 16,
+    "defaultSeconds": null,
+    "defaultRestSec": 45
+  },
+  {
+    "id": "jj-ponte-upa",
+    "name": "Ponte (upa) com giro de ombro",
+    "category": "DRILL",
+    "sport": "JIU_JITSU",
+    "positions": [],
+    "primary": [
+      "GLUTEO_MAXIMO",
+      "POSTERIORES"
+    ],
+    "secondary": [
+      "LOMBAR",
+      "OBLIQUOS",
+      "TRAPEZIO",
+      "QUADRICEPS"
+    ],
+    "equipment": [
+      "PESO_CORPORAL"
+    ],
+    "level": "INICIANTE",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 5.0,
+    "unilateral": false,
+    "steps": [
+      "Faça sobre um chão macio (tatame, grama, tapete grosso) e sem objetos por perto. Deite de costas, joelhos dobrados e calcanhares perto do quadril.",
+      "Mantenha os braços junto ao corpo, cotovelos fechados.",
+      "Empurre os pés no chão e suba o quadril bem alto, explosivo, ficando na ponta dos ombros.",
+      "No alto, gire para um lado olhando por cima do ombro, como se jogasse alguém por cima dele, levando o braço do lado de cima cruzando.",
+      "Desça controlando e repita para o outro lado."
+    ],
+    "tips": [
+      "A força vem dos glúteos; não empurre com o pescoço.",
+      "Pés firmes e na largura do quadril.",
+      "Progrida com 3 upas seguidas explosivas e uma pausa."
+    ],
+    "mistakes": [
+      "Apoiar o peso na cabeça ou no pescoço.",
+      "Pés longe do quadril, que tira a força da ponte.",
+      "Subir sem girar (vira só uma ponte de glúteo)."
+    ],
+    "aliases": [
+      "upa",
+      "bridge",
+      "bridge and roll",
+      "ponte de jiu-jitsu"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": 12,
+    "defaultSeconds": null,
+    "defaultRestSec": 45
+  },
+  {
+    "id": "jj-technical-stand-up",
+    "name": "Technical stand-up (levantada técnica)",
+    "category": "DRILL",
+    "sport": "JIU_JITSU",
+    "positions": [],
+    "primary": [
+      "QUADRICEPS",
+      "GLUTEO_MAXIMO"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "OBLIQUOS",
+      "DELTOIDE_POSTERIOR",
+      "ABDOMEN"
+    ],
+    "equipment": [
+      "PESO_CORPORAL"
+    ],
+    "level": "INICIANTE",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 5.5,
+    "unilateral": true,
+    "steps": [
+      "Faça sobre um chão macio (tatame, grama, tapete grosso) e sem objetos por perto. Sente no chão com a perna esquerda dobrada (pé apoiado) e a direita estendida.",
+      "Apoie a mão direita atrás do corpo e leve a mão esquerda à frente do rosto, protegendo.",
+      "Empurre a mão de apoio e o pé esquerdo e tire o quadril do chão.",
+      "Passe a perna direita por baixo do corpo e apoie o pé bem atrás, numa base larga.",
+      "Tire a mão do chão e fique de pé em guarda, de frente para o adversário imaginário. Sente de novo e repita; troque o lado na metade."
+    ],
+    "tips": [
+      "Olhos sempre para a frente, onde estaria o oponente.",
+      "A perna passa por baixo; o tronco não gira de costas.",
+      "Termine numa base firme, não com os pés juntos."
+    ],
+    "mistakes": [
+      "Levantar de frente, com as duas mãos no chão.",
+      "Trazer a perna para a frente em vez de levá-la para trás.",
+      "Baixar a mão de proteção."
+    ],
+    "aliases": [
+      "technical stand up",
+      "levantada técnica",
+      "stand up in base"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": 10,
+    "defaultSeconds": null,
+    "defaultRestSec": 45
+  },
+  {
+    "id": "jj-sprawl",
+    "name": "Sprawl",
+    "category": "DRILL",
+    "sport": "JIU_JITSU",
+    "positions": [],
+    "primary": [
+      "QUADRICEPS",
+      "ABDOMEN"
+    ],
+    "secondary": [
+      "PEITORAL",
+      "TRICEPS",
+      "GLUTEO_MAXIMO",
+      "DELTOIDE_ANTERIOR",
+      "LOMBAR"
+    ],
+    "equipment": [
+      "PESO_CORPORAL"
+    ],
+    "level": "INICIANTE",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 9.0,
+    "unilateral": false,
+    "steps": [
+      "Faça sobre um chão macio (tatame, grama, tapete grosso) e sem objetos por perto. Fique em base de luta: joelhos dobrados, tronco levemente à frente e mãos à frente.",
+      "Imagine uma entrada de queda nas suas pernas e abaixe rápido, apoiando as mãos no chão.",
+      "Jogue as pernas para trás e afastadas, baixando o quadril até perto do chão, peito pesado sobre o adversário imaginário.",
+      "Traga os pés de volta para baixo do corpo.",
+      "Fique de pé em base. Repita sem pausa durante a série."
+    ],
+    "tips": [
+      "As pernas vão para trás e para os lados, não só para trás.",
+      "O quadril cai no chão, pesado; a cabeça fica alta.",
+      "Faça em blocos: 20 s de sprawls e 10 s de descanso."
+    ],
+    "mistakes": [
+      "Ficar em prancha com o quadril alto.",
+      "Bater os joelhos no chão.",
+      "Voltar devagar para a base."
+    ],
+    "aliases": [
+      "sprawl",
+      "defesa de queda",
+      "esparramar"
+    ],
+    "variationOf": null,
+    "defaultSets": 4,
+    "defaultReps": 10,
+    "defaultSeconds": null,
+    "defaultRestSec": 45
+  },
+  {
+    "id": "jj-penetration-step-double-leg",
+    "name": "Penetration step / double leg no ar",
+    "category": "DRILL",
+    "sport": "JIU_JITSU",
+    "positions": [],
+    "primary": [
+      "QUADRICEPS",
+      "GLUTEO_MAXIMO"
+    ],
+    "secondary": [
+      "POSTERIORES",
+      "ADUTORES",
+      "LOMBAR",
+      "ABDOMEN",
+      "BICEPS"
+    ],
+    "equipment": [
+      "PESO_CORPORAL"
+    ],
+    "level": "INTERMEDIARIO",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 7.0,
+    "unilateral": true,
+    "steps": [
+      "Faça sobre um chão macio (tatame, grama, tapete grosso) e sem objetos por perto. Fique em base de luta com a perna esquerda à frente.",
+      "Baixe o nível dobrando os joelhos, com o tronco reto e a cabeça alta.",
+      "Dê um passo longo com o pé da frente e deixe o joelho da frente tocar o chão de leve, empurrando com a perna de trás; os braços vão à frente como se abraçassem as coxas de alguém.",
+      "Traga a perna de trás à frente, ao lado do corpo, e suba abraçando, empurrando o quadril para a frente (double leg).",
+      "Volte para a base e repita. Faça metade das repetições com a outra perna à frente."
+    ],
+    "tips": [
+      "A cabeça fica alta e as costas retas: não olhe para o chão.",
+      "O joelho encosta no chão sem bater; se o chão for duro, use joelheira ou faça sem tocar.",
+      "Primeiro devagar para acertar o caminho, depois explosivo."
+    ],
+    "mistakes": [
+      "Curvar as costas e baixar a cabeça.",
+      "Passo curto, que deixa você longe do alvo.",
+      "Bater o joelho com força no chão."
+    ],
+    "aliases": [
+      "penetration step",
+      "double leg",
+      "baiana",
+      "entrada de queda",
+      "shot"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": 10,
+    "defaultSeconds": null,
+    "defaultRestSec": 60
+  },
+  {
+    "id": "jj-troca-de-base-hip-switch",
+    "name": "Troca de base (hip switch) no ar",
+    "category": "DRILL",
+    "sport": "JIU_JITSU",
+    "positions": [],
+    "primary": [
+      "OBLIQUOS",
+      "ABDOMEN"
+    ],
+    "secondary": [
+      "DELTOIDE_ANTERIOR",
+      "TRICEPS",
+      "GLUTEO_MEDIO",
+      "QUADRICEPS"
+    ],
+    "equipment": [
+      "PESO_CORPORAL"
+    ],
+    "level": "INTERMEDIARIO",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 6.0,
+    "unilateral": false,
+    "steps": [
+      "Faça sobre um chão macio (tatame, grama, tapete grosso) e sem objetos por perto. Fique de frente para o chão com as mãos apoiadas à frente (como se estivesse sobre o peito de alguém), pernas bem abertas na ponta dos pés e peito baixo.",
+      "Passe a perna direita por baixo da esquerda, girando o quadril para o lado e apoiando a lateral do pé no chão.",
+      "Fique virado para o lado com o quadril baixo e o peso nas mãos, como numa pegada de cem quilos invertida.",
+      "Volte à posição inicial pelo mesmo caminho.",
+      "Repita para o outro lado; cada troca conta uma repetição."
+    ],
+    "tips": [
+      "As mãos não saem do lugar: o peso fica nelas o tempo todo.",
+      "Quadril baixo durante a troca, sem subir como num salto.",
+      "Ganhe ritmo aos poucos; a troca deve ser fluida."
+    ],
+    "mistakes": [
+      "Subir o quadril e perder o peso sobre o adversário imaginário.",
+      "Pernas juntas, que tiram a base.",
+      "Torcer o joelho em vez de girar o quadril."
+    ],
+    "aliases": [
+      "hip switch",
+      "base switch",
+      "troca de base",
+      "sit through"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": 12,
+    "defaultSeconds": null,
+    "defaultRestSec": 45
+  },
+  {
+    "id": "jj-bear-crawl",
+    "name": "Bear crawl (caminhada do urso)",
+    "category": "DRILL",
+    "sport": "JIU_JITSU",
+    "positions": [],
+    "primary": [
+      "DELTOIDE_ANTERIOR",
+      "QUADRICEPS"
+    ],
+    "secondary": [
+      "ABDOMEN",
+      "TRICEPS",
+      "SERRATIL",
+      "GLUTEO_MAXIMO",
+      "TRANSVERSO"
+    ],
+    "equipment": [
+      "PESO_CORPORAL"
+    ],
+    "level": "INICIANTE",
+    "mechanic": "COMPOSTO",
+    "tracking": "TEMPO",
+    "met": 7.0,
+    "unilateral": false,
+    "steps": [
+      "Em um espaço de 3 a 5 m, fique de quatro apoios: mãos sob os ombros, pés no chão e joelhos um palmo acima do chão.",
+      "Mantenha as costas retas e o quadril na altura dos ombros.",
+      "Ande para a frente movendo a mão direita junto com o pé esquerdo e depois a mão esquerda com o pé direito.",
+      "Volte andando para trás do mesmo jeito.",
+      "Continue pelo tempo da série."
+    ],
+    "tips": [
+      "Passos curtos e quadril estável, sem balançar.",
+      "Joelhos perto do chão e cabeça em linha com a coluna.",
+      "Progrida andando para os lados ou aumentando o tempo."
+    ],
+    "mistakes": [
+      "Quadril muito alto, virando um V.",
+      "Joelhos encostando no chão.",
+      "Mover mão e pé do mesmo lado juntos."
+    ],
+    "aliases": [
+      "bear crawl",
+      "caminhada do urso",
+      "quadrupedia"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": null,
+    "defaultSeconds": 30,
+    "defaultRestSec": 45
+  },
+  {
+    "id": "jj-caminhada-de-gorila",
+    "name": "Caminhada de gorila (lateral)",
+    "category": "DRILL",
+    "sport": "JIU_JITSU",
+    "positions": [],
+    "primary": [
+      "QUADRICEPS",
+      "GLUTEO_MAXIMO"
+    ],
+    "secondary": [
+      "ADUTORES",
+      "DELTOIDE_ANTERIOR",
+      "ABDOMEN",
+      "PANTURRILHA"
+    ],
+    "equipment": [
+      "PESO_CORPORAL"
+    ],
+    "level": "INICIANTE",
+    "mechanic": "COMPOSTO",
+    "tracking": "TEMPO",
+    "met": 7.5,
+    "unilateral": false,
+    "steps": [
+      "Em um espaço livre de uns 4 m para o lado, agache fundo com os pés afastados e as mãos no chão à frente.",
+      "Leve as duas mãos para a esquerda.",
+      "Com o peso nas mãos, dê um pequeno salto levando os pés também para a esquerda, aterrissando agachado.",
+      "Repita alguns deslocamentos para a esquerda e depois volte para a direita.",
+      "Continue pelo tempo da série."
+    ],
+    "tips": [
+      "Aterrisse leve, na ponta dos pés, e mantenha o agachamento baixo.",
+      "Braços firmes: os ombros ficam sobre as mãos durante o salto.",
+      "Bom para aquecer antes do treino de chão."
+    ],
+    "mistakes": [
+      "Ficar em pé entre os saltos.",
+      "Aterrissar batendo os calcanhares.",
+      "Pés e mãos juntos demais, que tira o equilíbrio."
+    ],
+    "aliases": [
+      "gorilla walk",
+      "caminhada de gorila",
+      "quadrupedia lateral"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": null,
+    "defaultSeconds": 30,
+    "defaultRestSec": 45
+  },
+  {
+    "id": "jj-movimentacao-de-guarda",
+    "name": "Movimentação de guarda (pernas e quadril)",
+    "category": "DRILL",
+    "sport": "JIU_JITSU",
+    "positions": [],
+    "primary": [
+      "ABDOMEN",
+      "FLEXORES_QUADRIL"
+    ],
+    "secondary": [
+      "OBLIQUOS",
+      "ADUTORES",
+      "QUADRICEPS",
+      "GLUTEO_MEDIO"
+    ],
+    "equipment": [
+      "PESO_CORPORAL"
+    ],
+    "level": "INICIANTE",
+    "mechanic": "COMPOSTO",
+    "tracking": "TEMPO",
+    "met": 5.0,
+    "unilateral": false,
+    "steps": [
+      "Faça sobre um chão macio (tatame, grama, tapete grosso) e sem objetos por perto. Deite de costas com as pernas no ar, joelhos dobrados e as mãos à frente como se segurassem a gola e a manga de alguém.",
+      "Pedale as pernas no ar, uma estende e a outra dobra, mantendo os pés à frente do corpo.",
+      "Gire o quadril para um lado, ficando de lado, com a perna de cima estendida e a de baixo dobrada, como se mantivesse o adversário longe.",
+      "Volte ao centro e gire para o outro lado.",
+      "Continue o ciclo de forma fluida pelo tempo da série."
+    ],
+    "tips": [
+      "Os pés nunca \"morrem\": estão sempre à frente, prontos para empurrar ou enganchar.",
+      "Use o quadril, não só as pernas.",
+      "Mantenha o queixo perto do peito e os ombros leves no chão."
+    ],
+    "mistakes": [
+      "Deixar as pernas caírem no chão.",
+      "Ficar chapado de costas sem girar o quadril.",
+      "Prender a respiração."
+    ],
+    "aliases": [
+      "guard movement",
+      "guard retention drill",
+      "movimentação de guarda",
+      "pedalada"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": null,
+    "defaultSeconds": 45,
+    "defaultRestSec": 30
+  },
+  {
+    "id": "jj-passagem-toreando-no-ar",
+    "name": "Passagem toreando no ar",
+    "category": "DRILL",
+    "sport": "JIU_JITSU",
+    "positions": [],
+    "primary": [
+      "QUADRICEPS",
+      "DELTOIDE_ANTERIOR"
+    ],
+    "secondary": [
+      "GLUTEO_MEDIO",
+      "OBLIQUOS",
+      "ANTEBRACO",
+      "PANTURRILHA"
+    ],
+    "equipment": [
+      "PESO_CORPORAL"
+    ],
+    "level": "INICIANTE",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 6.0,
+    "unilateral": false,
+    "steps": [
+      "Fique em pé em base, tronco inclinado à frente, como se estivesse diante de alguém deitado com os pés no seu quadril.",
+      "Imagine segurar a calça na altura dos joelhos dele com as duas mãos.",
+      "Empurre as mãos firmes para a direita, prendendo as pernas imaginárias no chão.",
+      "Ao mesmo tempo, dê passos rápidos contornando pela esquerda e baixe o quadril, chegando ao lado dele.",
+      "Volte ao centro e repita para o outro lado; cada passagem conta uma repetição."
+    ],
+    "tips": [
+      "Braços e pés trabalham juntos: empurra e anda ao mesmo tempo.",
+      "Fique baixo no fim, como se fosse encaixar o peito no adversário.",
+      "Aumente a velocidade sem perder a base."
+    ],
+    "mistakes": [
+      "Empurrar só com os braços, parado.",
+      "Ficar alto no fim da passagem.",
+      "Cruzar os pés ao contornar."
+    ],
+    "aliases": [
+      "toreando",
+      "bullfighter pass",
+      "passagem de guarda solo",
+      "toreada"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": 12,
+    "defaultSeconds": null,
+    "defaultRestSec": 45
+  },
+  {
+    "id": "jj-passagem-toreando-no-boneco",
+    "name": "Passagem toreando no boneco de grappling",
+    "category": "DRILL",
+    "sport": "JIU_JITSU",
+    "positions": [],
+    "primary": [
+      "QUADRICEPS",
+      "DELTOIDE_ANTERIOR"
+    ],
+    "secondary": [
+      "ANTEBRACO",
+      "OBLIQUOS",
+      "GLUTEO_MEDIO",
+      "DORSAL"
+    ],
+    "equipment": [
+      "BONECO_GRAPPLING",
+      "COLCHONETE"
+    ],
+    "level": "INTERMEDIARIO",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 6.5,
+    "unilateral": false,
+    "steps": [
+      "Deite o boneco de costas no colchonete, com as pernas dobradas na sua direção.",
+      "Segure as pernas do boneco na altura dos joelhos (ou a calça do kimono, se ele estiver vestido).",
+      "Empurre os joelhos dele para um lado até o chão e contorne pelo outro lado com passos rápidos.",
+      "Baixe o quadril e encaixe o peito na lateral do boneco (cem quilos); segure 2 s.",
+      "Volte ao centro, reposicione as pernas do boneco e repita para o outro lado. Como variação, faça o leg drag: puxe uma perna para o lado e prenda-a com o quadril antes de passar."
+    ],
+    "tips": [
+      "Empurre as pernas do boneco para baixo e para o lado, não só para o lado.",
+      "Chegue ao lado com o peito pesado e os joelhos perto do corpo dele.",
+      "Com o tempo, faça séries cronometradas alternando lados."
+    ],
+    "mistakes": [
+      "Ficar de frente para as pernas sem contornar.",
+      "Soltar as pernas antes de chegar ao lado.",
+      "Passar alto, sem pressão de peito."
+    ],
+    "aliases": [
+      "toreando dummy",
+      "passagem de guarda no boneco",
+      "leg drag no boneco",
+      "grappling dummy drill"
+    ],
+    "variationOf": "jj-passagem-toreando-no-ar",
+    "defaultSets": 3,
+    "defaultReps": 10,
+    "defaultSeconds": null,
+    "defaultRestSec": 60
+  },
+  {
+    "id": "jj-rolamento-para-frente",
+    "name": "Rolamento para a frente (sobre o ombro)",
+    "category": "DRILL",
+    "sport": "JIU_JITSU",
+    "positions": [],
+    "primary": [
+      "ABDOMEN",
+      "QUADRICEPS"
+    ],
+    "secondary": [
+      "TRAPEZIO",
+      "DELTOIDE_POSTERIOR",
+      "GLUTEO_MAXIMO",
+      "LOMBAR"
+    ],
+    "equipment": [
+      "COLCHONETE"
+    ],
+    "level": "INICIANTE",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 5.0,
+    "unilateral": false,
+    "steps": [
+      "Coloque o colchonete ou tatame num espaço livre. Comece agachado ou com um joelho no chão.",
+      "Apoie as mãos no colchonete à frente, encoste o queixo no peito e olhe para o umbigo.",
+      "Role por cima de um ombro na diagonal até o quadril do outro lado, com as costas arredondadas; a cabeça não toca o chão.",
+      "Use o embalo para voltar agachado ou ficar de pé.",
+      "Volte ao início e repita, alternando o ombro."
+    ],
+    "tips": [
+      "Costas arredondadas como uma bola: é isso que deixa o rolamento macio.",
+      "Comece bem devagar, de joelhos, antes de rolar de pé.",
+      "Se sentir dor no pescoço, pare e reveja a posição do queixo."
+    ],
+    "mistakes": [
+      "Rolar sobre a cabeça ou a nuca.",
+      "Costas retas, que batem no chão.",
+      "Abrir as pernas no fim e cair sentado."
+    ],
+    "aliases": [
+      "forward roll",
+      "mae ukemi",
+      "rolamento",
+      "shoulder roll",
+      "zenpo kaiten"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": 6,
+    "defaultSeconds": null,
+    "defaultRestSec": 45
+  },
+  {
+    "id": "jj-rolamento-para-tras",
+    "name": "Rolamento para trás (sobre o ombro)",
+    "category": "DRILL",
+    "sport": "JIU_JITSU",
+    "positions": [],
+    "primary": [
+      "ABDOMEN",
+      "QUADRICEPS"
+    ],
+    "secondary": [
+      "TRAPEZIO",
+      "DELTOIDE_POSTERIOR",
+      "GLUTEO_MAXIMO",
+      "TRICEPS"
+    ],
+    "equipment": [
+      "COLCHONETE"
+    ],
+    "level": "INICIANTE",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 5.0,
+    "unilateral": false,
+    "steps": [
+      "Sobre o colchonete, comece agachado com os braços à frente.",
+      "Sente perto dos calcanhares e role para trás com as costas arredondadas e o queixo no peito.",
+      "Leve os joelhos por cima de um ombro (vire a cabeça para o outro lado), empurrando o chão com as mãos ao lado da cabeça.",
+      "Apoie os joelhos ou os pés do outro lado e volte agachado.",
+      "Repita alternando o ombro."
+    ],
+    "tips": [
+      "A cabeça vira para o lado oposto ao ombro do rolamento, livrando o pescoço.",
+      "As mãos empurram o chão para tirar o peso da cabeça.",
+      "Aprenda primeiro só a sentar e rolar de costas, sem passar por cima."
+    ],
+    "mistakes": [
+      "Passar por cima da cabeça, reto.",
+      "Costas retas que batem no chão.",
+      "Soltar o queixo e bater a cabeça."
+    ],
+    "aliases": [
+      "backward roll",
+      "ushiro ukemi roll",
+      "rolamento para trás",
+      "back shoulder roll"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": 6,
+    "defaultSeconds": null,
+    "defaultRestSec": 45
+  },
+  {
+    "id": "jj-granby-roll",
+    "name": "Granby roll",
+    "category": "DRILL",
+    "sport": "JIU_JITSU",
+    "positions": [],
+    "primary": [
+      "OBLIQUOS",
+      "ABDOMEN"
+    ],
+    "secondary": [
+      "TRAPEZIO",
+      "DELTOIDE_POSTERIOR",
+      "LOMBAR",
+      "QUADRICEPS"
+    ],
+    "equipment": [
+      "COLCHONETE"
+    ],
+    "level": "INTERMEDIARIO",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 6.0,
+    "unilateral": false,
+    "steps": [
+      "No colchonete, comece de joelhos e mãos no chão (ou agachado em base).",
+      "Leve um ombro ao chão por dentro, encaixando a cabeça para o lado para não apoiar o peso nela.",
+      "Com as pernas encolhidas, role sobre a parte de cima das costas, de um ombro para o outro, girando o corpo.",
+      "Termine de volta de joelhos e mãos, virado para a direção oposta.",
+      "Repita para o outro lado."
+    ],
+    "tips": [
+      "O peso passa pelos ombros e pela parte alta das costas, nunca pelo pescoço.",
+      "Pernas juntas e encolhidas deixam o giro mais curto e rápido.",
+      "Aprenda devagar; use como aquecimento antes de treinar fugas."
+    ],
+    "mistakes": [
+      "Apoiar o peso na cabeça.",
+      "Pernas esticadas, que travam o giro.",
+      "Rolar para a frente em vez de girar de lado."
+    ],
+    "aliases": [
+      "granby",
+      "granby roll",
+      "rolamento de ombro lateral",
+      "wrestling roll"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": 6,
+    "defaultSeconds": null,
+    "defaultRestSec": 60
+  },
+  {
+    "id": "jj-inversao",
+    "name": "Inversão (giro invertido) controlada",
+    "category": "DRILL",
+    "sport": "JIU_JITSU",
+    "positions": [],
+    "primary": [
+      "ABDOMEN",
+      "OBLIQUOS"
+    ],
+    "secondary": [
+      "TRAPEZIO",
+      "FLEXORES_QUADRIL",
+      "LOMBAR",
+      "ADUTORES"
+    ],
+    "equipment": [
+      "COLCHONETE"
+    ],
+    "level": "AVANCADO",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 5.0,
+    "unilateral": false,
+    "steps": [
+      "Sobre o colchonete, deite de costas com os joelhos dobrados.",
+      "Role o quadril para cima, levando os joelhos sobre o peito, apoiado na parte alta das costas e nos ombros, queixo no peito.",
+      "Gire o corpo sobre os ombros, caminhando com os pés no ar, até ficar de frente para o lado oposto.",
+      "Desça de costas com controle e volte pelo mesmo caminho.",
+      "Comece só com meio giro e aumente conforme ganhar conforto."
+    ],
+    "tips": [
+      "Cuidado com o pescoço: a cabeça vira levemente para o lado e o peso fica nos ombros.",
+      "Não force: se sentir pressão na cervical, desfaça e diminua a amplitude.",
+      "Aqueça bem o pescoço e as costas antes."
+    ],
+    "mistakes": [
+      "Apoiar o peso no topo da cabeça.",
+      "Girar rápido demais e sem controle.",
+      "Fazer no chão duro ou com pescoço frio."
+    ],
+    "aliases": [
+      "inversion",
+      "inverted guard",
+      "giro invertido"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": 6,
+    "defaultSeconds": null,
+    "defaultRestSec": 60
+  },
+  {
+    "id": "jj-ukemi-queda-para-tras",
+    "name": "Ukemi: queda para trás",
+    "category": "DRILL",
+    "sport": "JIU_JITSU",
+    "positions": [],
+    "primary": [
+      "ABDOMEN",
+      "QUADRICEPS"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "DELTOIDE_POSTERIOR",
+      "GLUTEO_MAXIMO",
+      "PESCOCO"
+    ],
+    "equipment": [
+      "COLCHONETE"
+    ],
+    "level": "INICIANTE",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 4.0,
+    "unilateral": false,
+    "steps": [
+      "No colchonete, fique em pé com os braços à frente.",
+      "Agache fundo e sente perto dos calcanhares, com o queixo colado no peito.",
+      "Role para trás com as costas arredondadas e, quando os ombros chegarem ao chão, bata os braços estendidos no colchonete a uns 45° do corpo, palmas para baixo.",
+      "Mantenha a cabeça sem tocar o chão e use o embalo para voltar sentado.",
+      "Levante e repita."
+    ],
+    "tips": [
+      "Queixo no peito o tempo todo: a cabeça nunca bate.",
+      "A batida dos braços é firme e ao mesmo tempo que as costas chegam ao chão.",
+      "Comece sentado, depois agachado e só então de pé."
+    ],
+    "mistakes": [
+      "Soltar o queixo e bater a cabeça.",
+      "Cair com as costas retas.",
+      "Apoiar as mãos para amortecer (risco para punhos e cotovelos)."
+    ],
+    "aliases": [
+      "ushiro ukemi",
+      "breakfall",
+      "queda para trás",
+      "back breakfall"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": 8,
+    "defaultSeconds": null,
+    "defaultRestSec": 45
+  },
+  {
+    "id": "jj-ukemi-queda-lateral",
+    "name": "Ukemi: queda lateral",
+    "category": "DRILL",
+    "sport": "JIU_JITSU",
+    "positions": [],
+    "primary": [
+      "OBLIQUOS",
+      "QUADRICEPS"
+    ],
+    "secondary": [
+      "ABDOMEN",
+      "DELTOIDE_LATERAL",
+      "TRICEPS",
+      "GLUTEO_MEDIO"
+    ],
+    "equipment": [
+      "COLCHONETE"
+    ],
+    "level": "INICIANTE",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 4.5,
+    "unilateral": false,
+    "steps": [
+      "No colchonete, fique em pé com espaço livre para os dois lados.",
+      "Agache na perna esquerda enquanto a perna direita varre cruzando à frente, e leve o braço direito cruzando o peito.",
+      "Role para o lado direito, chegando ao chão pela lateral da perna, do quadril e das costas, com o queixo no peito.",
+      "Bata o braço direito estendido no colchonete a uns 45° do corpo, palma para baixo; a perna esquerda fica dobrada com o pé no chão.",
+      "Levante e repita para o outro lado."
+    ],
+    "tips": [
+      "Chegue ao chão de lado, nunca com a mão ou o cotovelo.",
+      "A cabeça fica levantada e virada para longe do chão.",
+      "Treine baixo e devagar antes de cair de pé."
+    ],
+    "mistakes": [
+      "Espalmar a mão para amortecer.",
+      "Cair de costas chapado.",
+      "Deixar a cabeça bater."
+    ],
+    "aliases": [
+      "yoko ukemi",
+      "side breakfall",
+      "queda lateral",
+      "amortecimento lateral"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": 8,
+    "defaultSeconds": null,
+    "defaultRestSec": 45
+  },
+  {
+    "id": "jj-pegada-kimono-barra-fixa",
+    "name": "Pegada no kimono na barra fixa",
+    "category": "DRILL",
+    "sport": "JIU_JITSU",
+    "positions": [],
+    "primary": [
+      "ANTEBRACO",
+      "DORSAL"
+    ],
+    "secondary": [
+      "BICEPS",
+      "ROMBOIDES",
+      "TRAPEZIO",
+      "BRAQUIAL"
+    ],
+    "equipment": [
+      "KIMONO",
+      "BARRA_FIXA"
+    ],
+    "level": "INTERMEDIARIO",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 6.0,
+    "unilateral": false,
+    "steps": [
+      "Pendure um kimono velho (ou a faixa) dobrado sobre a barra fixa, deixando as duas mangas ou pontas caídas na largura dos ombros.",
+      "Segure firme o tecido com as duas mãos, como numa pegada de gola e manga, e fique pendurado com os braços estendidos e os joelhos dobrados.",
+      "Puxe o corpo para cima até o queixo chegar perto das mãos, levando os cotovelos para baixo.",
+      "Desça devagar até estender os braços, sem soltar a pegada.",
+      "Se ainda não faz barra, fique só pendurado apertando o tecido por 20–30 s (é o mesmo treino de pegada)."
+    ],
+    "tips": [
+      "Aperte o tecido com os dedos e o polegar: a pegada é o foco.",
+      "Confira que a barra e o tecido aguentam seu peso antes de começar.",
+      "Alterne as mãos entre gola e manga para variar a pegada."
+    ],
+    "mistakes": [
+      "Balançar o corpo para subir.",
+      "Soltar a pegada na descida e deixar o corpo cair.",
+      "Usar tecido fino ou rasgado."
+    ],
+    "aliases": [
+      "gi pull-up",
+      "barra no kimono",
+      "pegada de kimono",
+      "gi grip training",
+      "towel pull-up"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": 6,
+    "defaultSeconds": null,
+    "defaultRestSec": 90
+  }
+]

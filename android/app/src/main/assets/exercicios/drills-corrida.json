@@ -1,1 +1,1922 @@
-[]
+[
+ {
+  "id": "corrida-caminhada-trote",
+  "name": "Caminhada e trote alternados",
+  "category": "DRILL",
+  "sport": "CORRIDA",
+  "positions": [],
+  "primary": [
+   "QUADRICEPS",
+   "POSTERIORES",
+   "GLUTEO_MAXIMO",
+   "PANTURRILHA"
+  ],
+  "secondary": [
+   "FLEXORES_QUADRIL",
+   "GLUTEO_MEDIO",
+   "TIBIAL",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "DISTANCIA_TEMPO",
+  "met": 6.0,
+  "unilateral": false,
+  "steps": [
+   "Comece com 5 min de caminhada rápida para aquecer.",
+   "Trote 1 min em ritmo bem leve, em que você consegue conversar frases inteiras (esforço 3–4 de 10).",
+   "Caminhe 2 min, respirando com calma, até se sentir recuperado.",
+   "Repita os blocos de trote + caminhada até completar o tempo do treino.",
+   "Termine com 5 min de caminhada e alongamentos leves de panturrilha e coxas."
+  ],
+  "tips": [
+   "A cada semana aumente 30 s de trote ou tire 30 s de caminhada, nunca os dois de uma vez.",
+   "Quando conseguir trotar 5 min seguidos com conforto, passe para blocos de 5 min trote / 1 min caminhada até correr 20–30 min contínuos.",
+   "Se não conseguir falar enquanto trota, diminua a velocidade: o objetivo é ir longe, não rápido."
+  ],
+  "mistakes": [
+   "Trotar rápido demais nos primeiros blocos e não conseguir terminar o treino.",
+   "Aumentar o tempo total e o tempo de trote na mesma semana.",
+   "Pular o aquecimento de caminhada."
+  ],
+  "aliases": [
+   "walk run",
+   "correr e caminhar",
+   "intervalado para iniciantes",
+   "run walk",
+   "método galloway"
+  ],
+  "variationOf": null,
+  "defaultSets": 1,
+  "defaultReps": null,
+  "defaultSeconds": 1500,
+  "defaultRestSec": 0
+ },
+ {
+  "id": "corrida-rodagem-leve",
+  "name": "Rodagem leve (ritmo de conversa)",
+  "category": "DRILL",
+  "sport": "CORRIDA",
+  "positions": [],
+  "primary": [
+   "QUADRICEPS",
+   "POSTERIORES",
+   "GLUTEO_MAXIMO",
+   "PANTURRILHA"
+  ],
+  "secondary": [
+   "FLEXORES_QUADRIL",
+   "GLUTEO_MEDIO",
+   "TIBIAL",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "DISTANCIA_TEMPO",
+  "met": 8.0,
+  "unilateral": false,
+  "steps": [
+   "Aqueça com 5–10 min de caminhada rápida ou trote bem leve e alguns educativos (skipping, anfersen).",
+   "Corra em ritmo confortável, no qual você consegue conversar frases completas (esforço 4–5 de 10).",
+   "Mantenha passadas curtas e leves, pé tocando o chão embaixo do quadril, olhar à frente.",
+   "Se a respiração acelerar a ponto de não falar, reduza o ritmo ou caminhe 1 min e retome.",
+   "Desaqueça com 5 min de trote leve ou caminhada e termine com alongamentos leves de panturrilha, quadríceps e posteriores."
+  ],
+  "tips": [
+   "A maior parte da semana (cerca de 80%) deve ser neste ritmo; é ele que constrói a base para distâncias maiores.",
+   "Para aumentar a distância, acrescente 5 min por semana à rodagem, sem mexer no ritmo.",
+   "Respire pelo nariz e boca de forma ritmada, por exemplo 3 passos inspirando e 2–3 expirando."
+  ],
+  "mistakes": [
+   "Transformar toda rodagem em treino forte.",
+   "Olhar o relógio e forçar o ritmo em vez de respeitar a sensação de conversa.",
+   "Passadas longas demais, com o calcanhar muito à frente do corpo."
+  ],
+  "aliases": [
+   "easy run",
+   "corrida leve",
+   "corrida contínua",
+   "rodagem",
+   "base aeróbica",
+   "zona 2"
+  ],
+  "variationOf": null,
+  "defaultSets": 1,
+  "defaultReps": null,
+  "defaultSeconds": 1800,
+  "defaultRestSec": 0
+ },
+ {
+  "id": "corrida-longao",
+  "name": "Longão (corrida longa e lenta)",
+  "category": "DRILL",
+  "sport": "CORRIDA",
+  "positions": [],
+  "primary": [
+   "QUADRICEPS",
+   "POSTERIORES",
+   "GLUTEO_MAXIMO",
+   "PANTURRILHA"
+  ],
+  "secondary": [
+   "FLEXORES_QUADRIL",
+   "GLUTEO_MEDIO",
+   "TIBIAL",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "DISTANCIA_TEMPO",
+  "met": 8.3,
+  "unilateral": false,
+  "steps": [
+   "Aqueça com 5–10 min de caminhada rápida ou trote bem leve e alguns educativos (skipping, anfersen).",
+   "Corra devagar, mais lento que a rodagem: esforço 3–4 de 10, conversando sem dificuldade.",
+   "Planeje o percurso com pontos de água; em treinos acima de 60–75 min leve água e, se quiser, carboidrato.",
+   "Se precisar, faça pausas curtas de caminhada (1 min a cada 10 min) — elas ajudam a completar a distância.",
+   "Desaqueça com 5 min de trote leve ou caminhada e termine com alongamentos leves de panturrilha, quadríceps e posteriores."
+  ],
+  "tips": [
+   "É o treino-chave para atingir distâncias maiores: aumente o longão 1–2 km (ou 10 min) por semana.",
+   "Não aumente o volume semanal mais que cerca de 10% e, a cada 3–4 semanas, faça uma semana mais leve.",
+   "O longão não deve passar de um terço do volume semanal para quem está começando.",
+   "Faça o longão em um dia com descanso ou treino leve no dia seguinte."
+  ],
+  "mistakes": [
+   "Correr o longão em ritmo de prova.",
+   "Saltar de 10 km para 16 km de uma semana para outra.",
+   "Não se hidratar em treinos longos e no calor."
+  ],
+  "aliases": [
+   "long run",
+   "longo",
+   "corrida longa",
+   "LSD",
+   "long slow distance"
+  ],
+  "variationOf": null,
+  "defaultSets": 1,
+  "defaultReps": null,
+  "defaultSeconds": 3600,
+  "defaultRestSec": 0
+ },
+ {
+  "id": "corrida-progressiva",
+  "name": "Corrida progressiva",
+  "category": "DRILL",
+  "sport": "CORRIDA",
+  "positions": [],
+  "primary": [
+   "QUADRICEPS",
+   "POSTERIORES",
+   "GLUTEO_MAXIMO",
+   "PANTURRILHA"
+  ],
+  "secondary": [
+   "FLEXORES_QUADRIL",
+   "GLUTEO_MEDIO",
+   "TIBIAL",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "DISTANCIA_TEMPO",
+  "met": 9.5,
+  "unilateral": false,
+  "steps": [
+   "Aqueça com 5–10 min de caminhada rápida ou trote bem leve e alguns educativos (skipping, anfersen).",
+   "Divida o tempo em 3 partes iguais.",
+   "Primeiro terço: ritmo leve de conversa (esforço 4 de 10).",
+   "Segundo terço: ritmo moderado, falando só frases curtas (esforço 6 de 10).",
+   "Último terço: ritmo forte e controlado, falando poucas palavras (esforço 7–8 de 10).",
+   "Desaqueça com 5 min de trote leve ou caminhada e termine com alongamentos leves de panturrilha, quadríceps e posteriores."
+  ],
+  "tips": [
+   "Aumente o ritmo aos poucos: quem começa rápido não consegue acelerar no final.",
+   "Ótimo treino para aprender a terminar bem provas e longões.",
+   "Quando estiver fácil, aumente a duração total antes de aumentar a velocidade."
+  ],
+  "mistakes": [
+   "Começar já no ritmo forte.",
+   "Aumentar o ritmo de forma brusca em vez de gradual.",
+   "Esquecer o desaquecimento depois do trecho forte."
+  ],
+  "aliases": [
+   "progressive run",
+   "progressivo",
+   "negative split",
+   "corrida em progressão"
+  ],
+  "variationOf": null,
+  "defaultSets": 1,
+  "defaultReps": null,
+  "defaultSeconds": 2400,
+  "defaultRestSec": 0
+ },
+ {
+  "id": "corrida-ritmo-limiar",
+  "name": "Ritmo de limiar (tempo run)",
+  "category": "DRILL",
+  "sport": "CORRIDA",
+  "positions": [],
+  "primary": [
+   "QUADRICEPS",
+   "POSTERIORES",
+   "GLUTEO_MAXIMO",
+   "PANTURRILHA"
+  ],
+  "secondary": [
+   "FLEXORES_QUADRIL",
+   "GLUTEO_MEDIO",
+   "TIBIAL",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "DISTANCIA_TEMPO",
+  "met": 10.5,
+  "unilateral": false,
+  "steps": [
+   "Aqueça com 10–15 min de trote leve e 3–4 acelerações curtas.",
+   "Corra o bloco principal em ritmo 'confortavelmente difícil': esforço 7 de 10, falando apenas 2–3 palavras.",
+   "Mantenha o ritmo constante do começo ao fim do bloco; use a respiração como guia.",
+   "Iniciantes no treino: divida em 2–3 blocos de 8–10 min com 2 min de trote entre eles.",
+   "Desaqueça com 10 min de trote leve e alongamentos leves."
+  ],
+  "tips": [
+   "É o ritmo que você aguentaria por cerca de 1 hora de prova; melhora a capacidade de sustentar velocidade em distâncias maiores.",
+   "Progrida de 15 para 30–40 min de limiar ao longo de semanas.",
+   "Faça no máximo 1 treino de limiar por semana se você corre 3–4 vezes."
+  ],
+  "mistakes": [
+   "Transformar o limiar em tiro e terminar exausto.",
+   "Começar forte e perder ritmo no final do bloco.",
+   "Fazer sem aquecimento."
+  ],
+  "aliases": [
+   "tempo run",
+   "limiar",
+   "threshold",
+   "ritmo forte contínuo",
+   "corrida de limiar anaeróbio"
+  ],
+  "variationOf": null,
+  "defaultSets": 1,
+  "defaultReps": null,
+  "defaultSeconds": 1200,
+  "defaultRestSec": 0
+ },
+ {
+  "id": "corrida-tiros-400m",
+  "name": "Tiros de 400 m",
+  "category": "DRILL",
+  "sport": "CORRIDA",
+  "positions": [],
+  "primary": [
+   "QUADRICEPS",
+   "POSTERIORES",
+   "GLUTEO_MAXIMO",
+   "PANTURRILHA"
+  ],
+  "secondary": [
+   "FLEXORES_QUADRIL",
+   "GLUTEO_MEDIO",
+   "TIBIAL",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "DISTANCIA_TEMPO",
+  "met": 11.5,
+  "unilateral": false,
+  "steps": [
+   "Aqueça com 10–15 min de trote leve, educativos e 3 acelerações.",
+   "Marque 400 m (uma volta de pista ou um trecho plano medido pelo GPS).",
+   "Corra cada tiro em ritmo forte e constante (esforço 8–9 de 10), sem sprint total.",
+   "Recupere caminhando ou trotando bem leve por 1:30–2 min, até a respiração se acalmar.",
+   "Repita o número de tiros e desaqueça com 10 min de trote leve."
+  ],
+  "tips": [
+   "Todos os tiros devem ter tempo parecido: se o último for muito mais lento, o ritmo estava forte demais.",
+   "Comece com 4–6 tiros e progrida até 8–12.",
+   "Mantenha braços ativos a 90°, tronco alto e passada rápida."
+  ],
+  "mistakes": [
+   "Correr o primeiro tiro no máximo e quebrar nos seguintes.",
+   "Encurtar a recuperação antes de conseguir manter o ritmo.",
+   "Fazer tiros mais de 1–2 vezes por semana."
+  ],
+  "aliases": [
+   "intervalado 400",
+   "tiros curtos",
+   "400m repeats",
+   "interval training",
+   "treino intervalado"
+  ],
+  "variationOf": null,
+  "defaultSets": 6,
+  "defaultReps": null,
+  "defaultSeconds": 110,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "corrida-tiros-1000m",
+  "name": "Tiros de 1000 m",
+  "category": "DRILL",
+  "sport": "CORRIDA",
+  "positions": [],
+  "primary": [
+   "QUADRICEPS",
+   "POSTERIORES",
+   "GLUTEO_MAXIMO",
+   "PANTURRILHA"
+  ],
+  "secondary": [
+   "FLEXORES_QUADRIL",
+   "GLUTEO_MEDIO",
+   "TIBIAL",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "DISTANCIA_TEMPO",
+  "met": 11.0,
+  "unilateral": false,
+  "steps": [
+   "Aqueça com 15 min de trote leve, educativos e 3–4 acelerações.",
+   "Marque 1 km plano (pista, parque ou GPS).",
+   "Corra cada 1000 m em ritmo forte mas sustentável (esforço 8 de 10), um pouco mais rápido que o limiar.",
+   "Recupere 2–3 min trotando bem leve.",
+   "Repita 3–6 vezes e desaqueça com 10 min de trote."
+  ],
+  "tips": [
+   "Ritmo típico de prova de 5 km: forte, mas você deve terminar o último tiro inteiro.",
+   "Progrida aumentando o número de tiros, não a velocidade.",
+   "Use o mesmo percurso para comparar seus tempos ao longo das semanas."
+  ],
+  "mistakes": [
+   "Parar totalmente na recuperação (prefira trote leve).",
+   "Começar o tiro rápido demais nos primeiros 200 m.",
+   "Fazer na semana seguinte a aumentar muito o volume."
+  ],
+  "aliases": [
+   "intervalado 1000",
+   "tiros de 1 km",
+   "1000m repeats",
+   "intervalado longo",
+   "km repeats"
+  ],
+  "variationOf": null,
+  "defaultSets": 4,
+  "defaultReps": null,
+  "defaultSeconds": 300,
+  "defaultRestSec": 150
+ },
+ {
+  "id": "corrida-fartlek",
+  "name": "Fartlek",
+  "category": "DRILL",
+  "sport": "CORRIDA",
+  "positions": [],
+  "primary": [
+   "QUADRICEPS",
+   "POSTERIORES",
+   "GLUTEO_MAXIMO",
+   "PANTURRILHA"
+  ],
+  "secondary": [
+   "FLEXORES_QUADRIL",
+   "GLUTEO_MEDIO",
+   "TIBIAL",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "DISTANCIA_TEMPO",
+  "met": 9.5,
+  "unilateral": false,
+  "steps": [
+   "Aqueça com 5–10 min de caminhada rápida ou trote bem leve e alguns educativos (skipping, anfersen).",
+   "Corra em ritmo leve e, no meio do treino, alterne trechos mais rápidos com trechos leves.",
+   "Exemplo: 1 min forte (esforço 7–8) e 2 min leve (esforço 4), repetindo 6–8 vezes.",
+   "Use o terreno como guia se preferir: acelere até o próximo poste, árvore ou esquina e volte ao trote.",
+   "Desaqueça com 5 min de trote leve ou caminhada e termine com alongamentos leves de panturrilha, quadríceps e posteriores."
+  ],
+  "tips": [
+   "'Fartlek' quer dizer brincar com a velocidade: é um jeito leve de começar treinos de ritmo.",
+   "Os trechos leves são trote, não caminhada.",
+   "Progrida aumentando o tempo dos trechos fortes ou o número de repetições."
+  ],
+  "mistakes": [
+   "Fazer os trechos fortes em sprint total.",
+   "Esquecer de voltar ao ritmo leve entre as acelerações."
+  ],
+  "aliases": [
+   "fartlek",
+   "jogo de velocidade",
+   "speed play",
+   "corrida variada"
+  ],
+  "variationOf": null,
+  "defaultSets": 1,
+  "defaultReps": null,
+  "defaultSeconds": 1800,
+  "defaultRestSec": 0
+ },
+ {
+  "id": "corrida-subidas",
+  "name": "Tiros em subida",
+  "category": "DRILL",
+  "sport": "CORRIDA",
+  "positions": [],
+  "primary": [
+   "QUADRICEPS",
+   "POSTERIORES",
+   "GLUTEO_MAXIMO",
+   "PANTURRILHA",
+   "FLEXORES_QUADRIL"
+  ],
+  "secondary": [
+   "GLUTEO_MEDIO",
+   "ABDOMEN",
+   "TIBIAL"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "DISTANCIA_TEMPO",
+  "met": 11.0,
+  "unilateral": false,
+  "steps": [
+   "Aqueça 10–15 min em plano com trote leve e educativos.",
+   "Escolha uma subida moderada e segura de 60–100 m (cerca de 20–40 s de corrida).",
+   "Suba forte (esforço 8 de 10): tronco inclinado a partir dos tornozelos, joelhos altos e braços vigorosos.",
+   "Desça caminhando ou trotando bem leve; a descida é a recuperação.",
+   "Repita 6–10 vezes e desaqueça 10 min no plano."
+  ],
+  "tips": [
+   "Passadas curtas e rápidas na subida; olhe alguns metros à frente, não para os pés.",
+   "Fortalece glúteos e panturrilhas com menos impacto que os tiros no plano.",
+   "Comece com 4–6 subidas e acrescente 1–2 por semana."
+  ],
+  "mistakes": [
+   "Inclinar só o tronco dobrando a cintura.",
+   "Descer correndo rápido, aumentando o impacto.",
+   "Escolher uma ladeira íngreme demais no começo."
+  ],
+  "aliases": [
+   "hill repeats",
+   "subidas",
+   "tiros na ladeira",
+   "treino de rampa",
+   "hill sprints"
+  ],
+  "variationOf": null,
+  "defaultSets": 8,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "corrida-trote-regenerativo",
+  "name": "Trote regenerativo",
+  "category": "DRILL",
+  "sport": "CORRIDA",
+  "positions": [],
+  "primary": [
+   "QUADRICEPS",
+   "POSTERIORES",
+   "GLUTEO_MAXIMO",
+   "PANTURRILHA"
+  ],
+  "secondary": [
+   "FLEXORES_QUADRIL",
+   "TIBIAL"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "DISTANCIA_TEMPO",
+  "met": 6.5,
+  "unilateral": false,
+  "steps": [
+   "Comece caminhando 3–5 min.",
+   "Trote muito leve, mais devagar que a rodagem (esforço 2–3 de 10), respirando só pelo nariz se conseguir.",
+   "Mantenha passadas curtas e relaxadas, ombros soltos.",
+   "Se sentir dor (não apenas cansaço), troque por caminhada.",
+   "Termine com 5 min de caminhada e alongamentos leves."
+  ],
+  "tips": [
+   "Use no dia seguinte a treinos fortes ou longões: ajuda a recuperar sem somar cansaço.",
+   "Se estiver com dúvida entre mais rápido e mais lento, vá mais lento."
+  ],
+  "mistakes": [
+   "Transformar o regenerativo em rodagem normal ou treino de ritmo.",
+   "Fazer mais longo que 30–40 min."
+  ],
+  "aliases": [
+   "recovery run",
+   "regenerativo",
+   "trote leve",
+   "corrida de recuperação"
+  ],
+  "variationOf": null,
+  "defaultSets": 1,
+  "defaultReps": null,
+  "defaultSeconds": 1500,
+  "defaultRestSec": 0
+ },
+ {
+  "id": "corrida-aceleracoes",
+  "name": "Acelerações (strides)",
+  "category": "DRILL",
+  "sport": "CORRIDA",
+  "positions": [],
+  "primary": [
+   "QUADRICEPS",
+   "POSTERIORES",
+   "GLUTEO_MAXIMO",
+   "PANTURRILHA"
+  ],
+  "secondary": [
+   "FLEXORES_QUADRIL",
+   "ABDOMEN",
+   "TIBIAL"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "DISTANCIA_TEMPO",
+  "met": 9.0,
+  "unilateral": false,
+  "steps": [
+   "Faça depois de uma rodagem leve ou do aquecimento, num trecho plano de 80–100 m.",
+   "Saia trotando e acelere de forma gradual até cerca de 85–90% da sua velocidade máxima.",
+   "Mantenha 5–8 s nessa velocidade, relaxado, e desacelere aos poucos (15–20 s no total).",
+   "Volte caminhando até o ponto de partida (cerca de 1 min) e repita 4–8 vezes."
+  ],
+  "tips": [
+   "Foco em técnica: tronco alto, braços a 90° e pés caindo embaixo do quadril.",
+   "Não é sprint máximo: rosto e ombros soltos.",
+   "Ótimo jeito de melhorar a passada sem cansar para o próximo treino."
+  ],
+  "mistakes": [
+   "Arrancar de uma vez em vez de acelerar aos poucos.",
+   "Tensionar ombros, punhos e mandíbula.",
+   "Recuperar pouco entre as repetições."
+  ],
+  "aliases": [
+   "strides",
+   "educativo de aceleração",
+   "progressivos curtos",
+   "acelerações",
+   "tiros curtos de técnica"
+  ],
+  "variationOf": null,
+  "defaultSets": 6,
+  "defaultReps": null,
+  "defaultSeconds": 20,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "corrida-skipping-a",
+  "name": "Skipping A",
+  "category": "DRILL",
+  "sport": "CORRIDA",
+  "positions": [],
+  "primary": [
+   "FLEXORES_QUADRIL",
+   "PANTURRILHA"
+  ],
+  "secondary": [
+   "QUADRICEPS",
+   "ABDOMEN",
+   "TIBIAL",
+   "GLUTEO_MAXIMO"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 8.0,
+  "unilateral": false,
+  "steps": [
+   "Marque 20 m num chão plano (ou faça no lugar, se o espaço for pequeno).",
+   "Em pé, tronco alto, suba um joelho até a altura do quadril com o pé em dorsiflexão (ponta para cima).",
+   "Desça o pé ativamente, tocando o chão com a parte da frente do pé embaixo do quadril, e troque de perna com um pequeno saltito.",
+   "Braços a 90°, coordenados com as pernas (joelho direito sobe, braço esquerdo à frente).",
+   "Percorra a distância, volte caminhando e repita."
+  ],
+  "tips": [
+   "Ritmo antes da velocidade: comece devagar e acelere a frequência aos poucos.",
+   "Pense em 'pisar embaixo do corpo', não à frente.",
+   "Faça antes de treinos de ritmo, como parte do aquecimento."
+  ],
+  "mistakes": [
+   "Inclinar o tronco para trás ao subir o joelho.",
+   "Apoiar o calcanhar primeiro.",
+   "Braços cruzando à frente do corpo."
+  ],
+  "aliases": [
+   "skipping A",
+   "A-skip",
+   "elevação de joelhos com saltito",
+   "educativo A"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 20,
+  "defaultRestSec": 40
+ },
+ {
+  "id": "corrida-skipping-b",
+  "name": "Skipping B",
+  "category": "DRILL",
+  "sport": "CORRIDA",
+  "positions": [],
+  "primary": [
+   "FLEXORES_QUADRIL",
+   "POSTERIORES"
+  ],
+  "secondary": [
+   "QUADRICEPS",
+   "PANTURRILHA",
+   "GLUTEO_MAXIMO",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 8.0,
+  "unilateral": false,
+  "steps": [
+   "Marque 20 m num chão plano (ou faça no lugar).",
+   "Suba o joelho como no skipping A, até a altura do quadril.",
+   "Estenda a perna à frente, como quem abre um compasso, sem travar o joelho.",
+   "Puxe o pé para baixo e para trás ('patada'), tocando o chão com a frente do pé embaixo do quadril.",
+   "Troque de perna com um saltito e mantenha os braços a 90° coordenados."
+  ],
+  "tips": [
+   "Domine o skipping A antes de fazer o B.",
+   "A força está na puxada para trás: é ela que imita a fase de apoio da corrida.",
+   "Comece devagar, quase marchando, e aumente o ritmo quando a coordenação estiver boa."
+  ],
+  "mistakes": [
+   "Chutar a perna para cima sem puxar de volta.",
+   "Tocar o chão à frente do corpo, freando.",
+   "Perder a postura, sentando o quadril."
+  ],
+  "aliases": [
+   "skipping B",
+   "B-skip",
+   "educativo B",
+   "patada"
+  ],
+  "variationOf": "corrida-skipping-a",
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 20,
+  "defaultRestSec": 40
+ },
+ {
+  "id": "corrida-anfersen",
+  "name": "Anfersen (calcanhar ao glúteo)",
+  "category": "DRILL",
+  "sport": "CORRIDA",
+  "positions": [],
+  "primary": [
+   "POSTERIORES",
+   "PANTURRILHA"
+  ],
+  "secondary": [
+   "FLEXORES_QUADRIL",
+   "QUADRICEPS",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 8.0,
+  "unilateral": false,
+  "steps": [
+   "Marque 20 m de chão plano (ou faça no lugar).",
+   "Corra em passos curtos levando o calcanhar em direção ao glúteo, com a coxa apontando para o chão.",
+   "Apoie a parte da frente do pé embaixo do quadril, de forma leve e rápida.",
+   "Braços a 90°, tronco alto, olhar à frente.",
+   "Percorra a distância e volte caminhando."
+  ],
+  "tips": [
+   "A coxa fica quase vertical: o movimento é do joelho para baixo.",
+   "Priorize a frequência rápida em vez da altura do calcanhar."
+  ],
+  "mistakes": [
+   "Levar o joelho para a frente como no skipping.",
+   "Inclinar o tronco para a frente demais.",
+   "Bater o calcanhar no chão."
+  ],
+  "aliases": [
+   "butt kicks",
+   "anfersen",
+   "calcanhar no glúteo",
+   "chute atrás",
+   "heel kicks"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 20,
+  "defaultRestSec": 40
+ },
+ {
+  "id": "corrida-dribbling",
+  "name": "Dribbling (educativo de tornozelo)",
+  "category": "DRILL",
+  "sport": "CORRIDA",
+  "positions": [],
+  "primary": [
+   "PANTURRILHA",
+   "TIBIAL"
+  ],
+  "secondary": [
+   "FLEXORES_QUADRIL",
+   "QUADRICEPS"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 6.5,
+  "unilateral": false,
+  "steps": [
+   "Marque 15–20 m de chão plano (ou faça no lugar).",
+   "Com os joelhos levemente dobrados, tire um calcanhar do chão e passe o tornozelo junto à canela da outra perna.",
+   "Apoie a frente do pé e deixe o calcanhar tocar de leve, trocando de perna muito rápido.",
+   "Avance poucos centímetros a cada passo, com braços curtos e rápidos."
+  ],
+  "tips": [
+   "É um educativo de pés rápidos e reativos: pense em 'chão quente'.",
+   "Comece com amplitude bem pequena e aumente a velocidade aos poucos."
+  ],
+  "mistakes": [
+   "Fazer passos longos e lentos.",
+   "Pisar com o pé inteiro fazendo barulho."
+  ],
+  "aliases": [
+   "dribbling",
+   "ankling",
+   "educativo de tornozelo",
+   "pés rápidos"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 20,
+  "defaultRestSec": 40
+ },
+ {
+  "id": "corrida-marcha-a",
+  "name": "Marcha A",
+  "category": "DRILL",
+  "sport": "CORRIDA",
+  "positions": [],
+  "primary": [
+   "FLEXORES_QUADRIL",
+   "PANTURRILHA"
+  ],
+  "secondary": [
+   "QUADRICEPS",
+   "ABDOMEN",
+   "GLUTEO_MEDIO"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 4.5,
+  "unilateral": false,
+  "steps": [
+   "Marque 20 m de chão plano (ou faça no lugar).",
+   "Caminhe subindo um joelho até a altura do quadril, pé em dorsiflexão (ponta para cima).",
+   "Fique na ponta do pé de apoio, com o tronco alto e quadril 'encaixado'.",
+   "Desça o pé embaixo do quadril e suba o outro joelho, sem saltar.",
+   "Braços a 90°, opostos às pernas."
+  ],
+  "tips": [
+   "É a versão lenta do skipping A: ótima para aprender a postura.",
+   "Pense em ficar alto, como se um fio puxasse a cabeça para cima."
+  ],
+  "mistakes": [
+   "Inclinar o tronco para trás.",
+   "Deixar o pé da perna elevada 'caído' (ponta para baixo)."
+  ],
+  "aliases": [
+   "A-march",
+   "marcha A",
+   "caminhada com joelho alto",
+   "educativo de marcha"
+  ],
+  "variationOf": "corrida-skipping-a",
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 30
+ },
+ {
+  "id": "corrida-bounding",
+  "name": "Passada saltada (bounding)",
+  "category": "DRILL",
+  "sport": "CORRIDA",
+  "positions": [],
+  "primary": [
+   "GLUTEO_MAXIMO",
+   "QUADRICEPS",
+   "PANTURRILHA"
+  ],
+  "secondary": [
+   "POSTERIORES",
+   "FLEXORES_QUADRIL",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 9.0,
+  "unilateral": false,
+  "steps": [
+   "Marque 20–30 m num chão plano e macio (grama ou pista).",
+   "Faça passadas longas saltadas, empurrando o chão com força e levando o joelho da frente alto.",
+   "Mantenha a fase no ar com a perna de trás estendida e aterrisse com a frente do pé embaixo do quadril.",
+   "Braços fortes e opostos às pernas, ajudando a subir.",
+   "Volte caminhando e repita."
+  ],
+  "tips": [
+   "Comece com poucos saltos e baixa altura; é um exercício pliométrico de alto impacto.",
+   "Faça descansado, no começo do treino, depois do aquecimento.",
+   "Progrida aumentando a distância de cada passada, depois o número de repetições."
+  ],
+  "mistakes": [
+   "Aterrissar de calcanhar com a perna travada.",
+   "Fazer cansado, com perda de técnica.",
+   "Passadas baixas, parecendo corrida comum."
+  ],
+  "aliases": [
+   "bounding",
+   "passada saltada",
+   "saltos alternados",
+   "multissaltos"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 15,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "corrida-deslocamento-lateral",
+  "name": "Corrida lateral (deslocamento lateral)",
+  "category": "DRILL",
+  "sport": "CORRIDA",
+  "positions": [],
+  "primary": [
+   "GLUTEO_MEDIO",
+   "ABDUTORES",
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "ADUTORES",
+   "PANTURRILHA",
+   "GLUTEO_MAXIMO"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 7.0,
+  "unilateral": false,
+  "steps": [
+   "Marque 10–15 m com duas marcas no chão (risco, linha da quadra ou calçada).",
+   "Fique em postura atlética: joelhos e quadril levemente dobrados, peito aberto.",
+   "Desloque-se de lado com passos rápidos, afastando e aproximando os pés sem cruzá-los.",
+   "Mantenha o quadril na mesma altura, sem subir e descer.",
+   "Chegue à marca e volte pelo outro lado, liderando com a outra perna."
+  ],
+  "tips": [
+   "Empurre o chão com a perna de trás; a da frente só guia.",
+   "Fortalece o glúteo médio, que estabiliza o joelho na corrida."
+  ],
+  "mistakes": [
+   "Bater um pé no outro ou cruzar as pernas.",
+   "Ficar com as pernas esticadas."
+  ],
+  "aliases": [
+   "side shuffle",
+   "deslocamento lateral",
+   "corrida de lado",
+   "passo lateral"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 20,
+  "defaultRestSec": 40
+ },
+ {
+  "id": "corrida-cruzado-carioca",
+  "name": "Cruzado (carioca)",
+  "category": "DRILL",
+  "sport": "CORRIDA",
+  "positions": [],
+  "primary": [
+   "OBLIQUOS",
+   "ABDUTORES",
+   "ADUTORES"
+  ],
+  "secondary": [
+   "GLUTEO_MEDIO",
+   "FLEXORES_QUADRIL",
+   "PANTURRILHA"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 7.0,
+  "unilateral": false,
+  "steps": [
+   "Marque 15–20 m em chão plano.",
+   "De lado para a direção do deslocamento, braços abertos na altura dos ombros.",
+   "Cruze a perna de trás pela frente da outra, dê um passo lateral, cruze por trás e dê outro passo lateral.",
+   "Deixe o quadril girar enquanto os ombros ficam de frente.",
+   "Volte para o outro lado."
+  ],
+  "tips": [
+   "Comece devagar até pegar a coordenação; depois acelere.",
+   "Fique na ponta dos pés e mantenha passos leves."
+  ],
+  "mistakes": [
+   "Girar os ombros junto com o quadril.",
+   "Olhar para os pés o tempo todo."
+  ],
+  "aliases": [
+   "carioca",
+   "grapevine",
+   "cruzado",
+   "trançado"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 20,
+  "defaultRestSec": 40
+ },
+ {
+  "id": "corrida-de-costas",
+  "name": "Corrida de costas",
+  "category": "DRILL",
+  "sport": "CORRIDA",
+  "positions": [],
+  "primary": [
+   "QUADRICEPS",
+   "PANTURRILHA"
+  ],
+  "secondary": [
+   "TIBIAL",
+   "GLUTEO_MAXIMO",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 7.0,
+  "unilateral": false,
+  "steps": [
+   "Escolha um trecho plano, livre de obstáculos, de 15–20 m; confira o caminho antes.",
+   "Fique com o tronco levemente inclinado para a frente e os joelhos dobrados.",
+   "Corra de costas com passos curtos, apoiando a frente do pé primeiro.",
+   "Olhe por cima do ombro de vez em quando para manter a direção.",
+   "Vire, volte caminhando e repita."
+  ],
+  "tips": [
+   "Fortalece quadríceps e panturrilhas com pouco impacto no joelho.",
+   "Comece devagar; a velocidade vem com a confiança."
+  ],
+  "mistakes": [
+   "Inclinar o tronco para trás e perder o equilíbrio.",
+   "Fazer em lugar com buracos, degraus ou pessoas passando."
+  ],
+  "aliases": [
+   "backpedal",
+   "corrida de costas",
+   "retro running",
+   "correr para trás"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 20,
+  "defaultRestSec": 40
+ },
+ {
+  "id": "corrida-bracos-no-lugar",
+  "name": "Movimento de braços no lugar",
+  "category": "DRILL",
+  "sport": "CORRIDA",
+  "positions": [],
+  "primary": [
+   "DELTOIDE_ANTERIOR",
+   "DELTOIDE_POSTERIOR"
+  ],
+  "secondary": [
+   "ABDOMEN",
+   "OBLIQUOS",
+   "TRAPEZIO"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Fique em pé com um pé à frente do outro, joelhos levemente dobrados e tronco alto.",
+   "Dobre os cotovelos a cerca de 90°, mãos relaxadas (como se segurasse um papel sem amassar).",
+   "Balance os braços para a frente e para trás a partir do ombro: mão vai até a altura do peito e volta até o quadril.",
+   "Mantenha os ombros baixos e os braços sem cruzar a linha do meio do corpo.",
+   "Aumente a velocidade aos poucos até o ritmo de corrida rápida."
+  ],
+  "tips": [
+   "Os braços ditam o ritmo das pernas: braço rápido ajuda a passada rápida.",
+   "Troque o pé da frente na metade da série."
+  ],
+  "mistakes": [
+   "Cruzar os braços na frente do corpo, girando o tronco.",
+   "Encolher os ombros e fechar as mãos com força."
+  ],
+  "aliases": [
+   "arm swing",
+   "braços de corrida",
+   "balanço de braços",
+   "arm drill"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 30
+ },
+ {
+  "id": "corrida-passos-rapidos-cadencia",
+  "name": "Passos rápidos no lugar (cadência)",
+  "category": "DRILL",
+  "sport": "CORRIDA",
+  "positions": [],
+  "primary": [
+   "PANTURRILHA",
+   "FLEXORES_QUADRIL"
+  ],
+  "secondary": [
+   "QUADRICEPS",
+   "TIBIAL",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 8.5,
+  "unilateral": false,
+  "steps": [
+   "Fique em pé, joelhos levemente dobrados, peso na frente dos pés.",
+   "Corra no lugar com passos muito curtos e rápidos, tirando os pés poucos centímetros do chão.",
+   "Braços curtos e rápidos a 90°, no mesmo ritmo dos pés.",
+   "Mantenha a velocidade máxima de pés pelo tempo da série, sem perder a postura."
+  ],
+  "tips": [
+   "Treina a cadência: a maioria dos corredores se beneficia de passos mais curtos e frequentes (em torno de 170–180 por minuto na corrida).",
+   "Conte os toques do pé direito por 15 s e multiplique por 8 para estimar sua cadência.",
+   "Depois do exercício, faça 1–2 min de trote tentando manter os passos curtos."
+  ],
+  "mistakes": [
+   "Levantar muito os joelhos e ficar lento.",
+   "Apoiar os calcanhares."
+  ],
+  "aliases": [
+   "fast feet",
+   "passos rápidos",
+   "cadência",
+   "quick feet",
+   "corrida estacionária rápida"
+  ],
+  "variationOf": null,
+  "defaultSets": 4,
+  "defaultReps": null,
+  "defaultSeconds": 15,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "corrida-escada-agilidade",
+  "name": "Escada de agilidade (um pé em cada espaço)",
+  "category": "DRILL",
+  "sport": "CORRIDA",
+  "positions": [],
+  "primary": [
+   "PANTURRILHA",
+   "FLEXORES_QUADRIL"
+  ],
+  "secondary": [
+   "QUADRICEPS",
+   "TIBIAL",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "ESCADA_AGILIDADE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 8.0,
+  "unilateral": false,
+  "steps": [
+   "Estique a escada de agilidade num chão plano e antiderrapante.",
+   "Comece parado antes do primeiro espaço, em postura de corrida.",
+   "Corra pela escada pisando um pé em cada espaço, com a frente do pé e braços de corrida.",
+   "Ao sair, volte trotando (de costas ou pela lateral) até o início.",
+   "Repita, aumentando a velocidade quando não estiver mais errando os espaços."
+  ],
+  "tips": [
+   "Precisão primeiro, velocidade depois.",
+   "Olhe à frente, não para os pés, quando já tiver o ritmo.",
+   "Variação: dois pés em cada espaço para mais frequência."
+  ],
+  "mistakes": [
+   "Pisar nos degraus (fitas) da escada.",
+   "Apoiar o calcanhar."
+  ],
+  "aliases": [
+   "agility ladder",
+   "escada de agilidade",
+   "one foot in each",
+   "escada de coordenação"
+  ],
+  "variationOf": null,
+  "defaultSets": 4,
+  "defaultReps": 4,
+  "defaultSeconds": null,
+  "defaultRestSec": 40
+ },
+ {
+  "id": "corrida-mini-barreiras",
+  "name": "Mini barreiras com joelho alto",
+  "category": "DRILL",
+  "sport": "CORRIDA",
+  "positions": [],
+  "primary": [
+   "FLEXORES_QUADRIL",
+   "PANTURRILHA"
+  ],
+  "secondary": [
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO",
+   "ABDOMEN",
+   "TIBIAL"
+  ],
+  "equipment": [
+   "MINI_BARREIRAS"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 8.5,
+  "unilateral": false,
+  "steps": [
+   "Coloque 4–6 mini barreiras (15–20 cm) em linha, a cerca de 80 cm uma da outra.",
+   "Corra passando por cima delas com um apoio entre cada barreira.",
+   "Suba o joelho e passe o pé por cima em dorsiflexão, tocando o chão embaixo do quadril.",
+   "Braços de corrida ativos, tronco alto.",
+   "Volte caminhando pela lateral e repita."
+  ],
+  "tips": [
+   "Aumente a distância entre as barreiras conforme ganhar velocidade.",
+   "Mantenha os passos leves: se bater as barreiras, diminua o ritmo."
+  ],
+  "mistakes": [
+   "Saltar as barreiras com os dois pés em vez de correr.",
+   "Inclinar o tronco para trás para subir o joelho.",
+   "Olhar para baixo o tempo todo."
+  ],
+  "aliases": [
+   "mini hurdles",
+   "mini barreiras",
+   "barreirinhas",
+   "hurdle run"
+  ],
+  "variationOf": null,
+  "defaultSets": 4,
+  "defaultReps": 4,
+  "defaultSeconds": null,
+  "defaultRestSec": 40
+ },
+ {
+  "id": "corrida-corda-de-pular",
+  "name": "Corda de pular alternando os pés",
+  "category": "DRILL",
+  "sport": "CORRIDA",
+  "positions": [],
+  "primary": [
+   "PANTURRILHA"
+  ],
+  "secondary": [
+   "TIBIAL",
+   "QUADRICEPS",
+   "DELTOIDE_ANTERIOR",
+   "ANTEBRACO"
+  ],
+  "equipment": [
+   "CORDA_PULAR"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 10.0,
+  "unilateral": false,
+  "steps": [
+   "Ajuste a corda: pisando no meio, os pegadores chegam à altura das axilas.",
+   "Gire a corda com os punhos, cotovelos perto do corpo.",
+   "A cada volta, troque o pé de apoio como numa corrida no lugar, tocando o chão só com a frente do pé.",
+   "Saltos baixos (2–3 cm), ritmo constante."
+  ],
+  "tips": [
+   "Fortalece panturrilhas e tendões de Aquiles para suportar mais quilômetros.",
+   "Comece com séries curtas de 30 s e progrida até 2–3 min."
+  ],
+  "mistakes": [
+   "Saltar alto demais.",
+   "Girar a corda com os braços inteiros."
+  ],
+  "aliases": [
+   "jump rope",
+   "pular corda correndo",
+   "corda alternada",
+   "running step rope"
+  ],
+  "variationOf": null,
+  "defaultSets": 4,
+  "defaultReps": null,
+  "defaultSeconds": 45,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "corrida-ativacao-gluteo-mini-band",
+  "name": "Ativação de glúteo com mini band (passos laterais)",
+  "category": "DRILL",
+  "sport": "CORRIDA",
+  "positions": [],
+  "primary": [
+   "GLUTEO_MEDIO",
+   "ABDUTORES"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO",
+   "QUADRICEPS"
+  ],
+  "equipment": [
+   "MINI_BAND"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 4.0,
+  "unilateral": false,
+  "steps": [
+   "Coloque a mini band acima dos joelhos ou nos tornozelos.",
+   "Fique em semiagachamento, pés na largura do quadril e joelhos alinhados com os pés.",
+   "Dê passos laterais curtos mantendo a tensão no elástico; o pé de trás acompanha sem juntar totalmente.",
+   "Faça o número de passos para um lado e volte para o outro."
+  ],
+  "tips": [
+   "Ótimo para o aquecimento antes de correr: 'acorda' o glúteo que estabiliza o quadril.",
+   "Mantenha o tronco parado, sem balançar de um lado para o outro."
+  ],
+  "mistakes": [
+   "Deixar os joelhos caírem para dentro.",
+   "Juntar os pés e perder a tensão do elástico."
+  ],
+  "aliases": [
+   "monster walk",
+   "band walk",
+   "passo lateral com mini band",
+   "ativação de glúteo"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 30
+ },
+ {
+  "id": "corrida-step-up-caixa",
+  "name": "Subida na caixa (step-up) para corredor",
+  "category": "DRILL",
+  "sport": "CORRIDA",
+  "positions": [],
+  "primary": [
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "POSTERIORES",
+   "PANTURRILHA",
+   "GLUTEO_MEDIO"
+  ],
+  "equipment": [
+   "CAIXA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 6.0,
+  "unilateral": false,
+  "steps": [
+   "Fique de frente para uma caixa firme ou step na altura do meio da canela ao joelho.",
+   "Apoie o pé inteiro de uma perna sobre a caixa.",
+   "Empurre pelo calcanhar desse pé e suba, levando o outro pé para cima da caixa.",
+   "Desça controlando, primeiro a perna que subiu por último, e troque a perna que lidera."
+  ],
+  "tips": [
+   "Mantenha o joelho alinhado com o pé, sem cair para dentro.",
+   "Progrida a altura da caixa ou o ritmo; depois, faça sem apoiar o pé de trás para mais desafio."
+  ],
+  "mistakes": [
+   "Empurrar com o pé que está no chão em vez da perna de cima.",
+   "Caixa instável ou escorregadia."
+  ],
+  "aliases": [
+   "step-up",
+   "subida no banco",
+   "subida na caixa",
+   "step"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "corrida-esteira-inclinada",
+  "name": "Corrida na esteira inclinada",
+  "category": "DRILL",
+  "sport": "CORRIDA",
+  "positions": [],
+  "primary": [
+   "QUADRICEPS",
+   "POSTERIORES",
+   "GLUTEO_MAXIMO",
+   "PANTURRILHA"
+  ],
+  "secondary": [
+   "FLEXORES_QUADRIL",
+   "GLUTEO_MEDIO",
+   "TIBIAL",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "ESTEIRA"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "DISTANCIA_TEMPO",
+  "met": 10.0,
+  "unilateral": false,
+  "steps": [
+   "Aqueça 5–10 min caminhando e trotando com a esteira plana (1% de inclinação imita a corrida na rua).",
+   "Suba a inclinação para 4–6% e ajuste a velocidade para um esforço de 6–7 de 10 (frases curtas).",
+   "Corra com o tronco levemente inclinado a partir dos tornozelos, passos curtos e sem segurar no corrimão.",
+   "Para intervalos: alterne 2 min inclinado com 2 min plano e leve.",
+   "Desaqueça 5 min com a esteira plana e caminhada."
+  ],
+  "tips": [
+   "Boa alternativa a treinos de subida quando não há ladeira perto.",
+   "Aumente primeiro o tempo em inclinação, depois o grau."
+  ],
+  "mistakes": [
+   "Segurar no corrimão, o que anula o esforço.",
+   "Subir a inclinação e a velocidade ao mesmo tempo."
+  ],
+  "aliases": [
+   "treadmill incline",
+   "esteira inclinada",
+   "subida na esteira",
+   "incline run"
+  ],
+  "variationOf": null,
+  "defaultSets": 1,
+  "defaultReps": null,
+  "defaultSeconds": 1200,
+  "defaultRestSec": 0
+ },
+ {
+  "id": "corrida-treno",
+  "name": "Empurrar trenó (força para corredor)",
+  "category": "DRILL",
+  "sport": "CORRIDA",
+  "positions": [],
+  "primary": [
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO",
+   "PANTURRILHA"
+  ],
+  "secondary": [
+   "POSTERIORES",
+   "ABDOMEN",
+   "TRICEPS",
+   "DELTOIDE_ANTERIOR"
+  ],
+  "equipment": [
+   "TRENO"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 9.0,
+  "unilateral": false,
+  "steps": [
+   "Coloque carga moderada no trenó, numa pista de grama sintética ou piso próprio.",
+   "Segure as hastes com os braços estendidos e incline o corpo à frente, formando uma linha dos calcanhares à cabeça.",
+   "Empurre com passos curtos e fortes, joelho à frente e pé empurrando o chão para trás.",
+   "Percorra 15–20 m e recupere caminhando."
+  ],
+  "tips": [
+   "Imita a fase de aceleração da corrida com pouco impacto.",
+   "Carga que permita passadas contínuas; se arrastar parando, está pesado demais."
+  ],
+  "mistakes": [
+   "Arredondar a lombar ou deixar o quadril alto demais.",
+   "Dar passos longos e lentos."
+  ],
+  "aliases": [
+   "sled push",
+   "prowler",
+   "trenó",
+   "empurrada de trenó"
+  ],
+  "variationOf": null,
+  "defaultSets": 4,
+  "defaultReps": null,
+  "defaultSeconds": 20,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "corrida-panturrilha-unilateral",
+  "name": "Panturrilha unilateral em pé",
+  "category": "DRILL",
+  "sport": "CORRIDA",
+  "positions": [],
+  "primary": [
+   "PANTURRILHA"
+  ],
+  "secondary": [
+   "TIBIAL",
+   "GLUTEO_MEDIO"
+  ],
+  "equipment": [
+   "PAREDE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.5,
+  "unilateral": true,
+  "steps": [
+   "Fique de lado para uma parede e apoie a mão nela só para equilíbrio.",
+   "Fique apoiado em um pé só, no chão plano; dobre a outra perna para trás.",
+   "Suba na ponta do pé o mais alto possível, contando 1 s.",
+   "Desça devagar, em 2–3 s, até o calcanhar encostar no chão.",
+   "Faça todas as repetições e troque de lado."
+  ],
+  "tips": [
+   "Panturrilhas e tendão de Aquiles fortes aguentam mais quilômetros: corredores devem fazer 2–3 vezes por semana.",
+   "Progrida até 3 séries de 20–25 por perna; depois segure um peso na mão livre.",
+   "Mantenha o joelho estendido (mas não travado)."
+  ],
+  "mistakes": [
+   "Fazer rápido e sem amplitude completa.",
+   "Deixar o tornozelo virar para fora na subida."
+  ],
+  "aliases": [
+   "single leg calf raise",
+   "panturrilha em um pé",
+   "elevação de calcanhar unilateral",
+   "gêmeos unilateral"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "corrida-elevacao-pelvica-unilateral",
+  "name": "Elevação pélvica unilateral",
+  "category": "DRILL",
+  "sport": "CORRIDA",
+  "positions": [],
+  "primary": [
+   "GLUTEO_MAXIMO",
+   "POSTERIORES"
+  ],
+  "secondary": [
+   "GLUTEO_MEDIO",
+   "LOMBAR",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.5,
+  "unilateral": true,
+  "steps": [
+   "Deite de costas, braços ao lado do corpo, um pé apoiado no chão perto do glúteo.",
+   "Estenda a outra perna à frente, um pouco elevada.",
+   "Empurre o chão com o calcanhar do pé apoiado e suba o quadril até alinhar ombros, quadril e joelho.",
+   "Segure 1–2 s no alto, sem deixar o quadril inclinar para um lado.",
+   "Desça devagar e repita; depois troque de lado."
+  ],
+  "tips": [
+   "Glúteos fortes ajudam a manter o quadril estável e protegem joelhos e lombar.",
+   "Se sentir câimbra atrás da coxa, aproxime o pé do glúteo."
+  ],
+  "mistakes": [
+   "Arquear a lombar no alto em vez de contrair o glúteo.",
+   "Deixar o quadril do lado da perna estendida cair."
+  ],
+  "aliases": [
+   "single leg glute bridge",
+   "ponte unilateral",
+   "elevação de quadril unilateral",
+   "ponte de glúteo em uma perna"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "corrida-afundo-bulgaro",
+  "name": "Afundo búlgaro",
+  "category": "DRILL",
+  "sport": "CORRIDA",
+  "positions": [],
+  "primary": [
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "POSTERIORES",
+   "ADUTORES",
+   "GLUTEO_MEDIO",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "BANCO_RETO"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 5.0,
+  "unilateral": true,
+  "steps": [
+   "Fique de costas para um banco firme, a cerca de um passo largo dele.",
+   "Apoie o peito do pé de trás sobre o banco; o pé da frente fica firme no chão.",
+   "Desça dobrando o joelho da frente até a coxa ficar quase paralela ao chão, tronco levemente inclinado.",
+   "Suba empurrando o chão com o pé da frente.",
+   "Complete as repetições e troque de perna."
+  ],
+  "tips": [
+   "Treina força e equilíbrio em uma perna, como na corrida.",
+   "Joelho da frente alinhado com o segundo dedo do pé.",
+   "Progrida com halteres nas mãos quando fizer 12 boas repetições."
+  ],
+  "mistakes": [
+   "Pé da frente perto demais do banco, levando o joelho muito à frente.",
+   "Empurrar com a perna de trás.",
+   "Joelho da frente caindo para dentro."
+  ],
+  "aliases": [
+   "bulgarian split squat",
+   "búlgaro",
+   "agachamento búlgaro",
+   "afundo com pé elevado"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "corrida-prancha-elevacao-joelho",
+  "name": "Prancha com elevação de joelho",
+  "category": "DRILL",
+  "sport": "CORRIDA",
+  "positions": [],
+  "primary": [
+   "ABDOMEN",
+   "TRANSVERSO"
+  ],
+  "secondary": [
+   "FLEXORES_QUADRIL",
+   "OBLIQUOS",
+   "DELTOIDE_ANTERIOR",
+   "SERRATIL"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 4.0,
+  "unilateral": false,
+  "steps": [
+   "Fique em prancha alta: mãos embaixo dos ombros, corpo em linha reta dos calcanhares à cabeça.",
+   "Contraia abdômen e glúteos.",
+   "Leve um joelho devagar em direção ao peito, sem mexer o quadril.",
+   "Segure 1 s, volte o pé ao lugar e troque de perna."
+  ],
+  "tips": [
+   "Imita a subida do joelho da corrida com o tronco estável.",
+   "Movimento lento e controlado; a versão rápida é o escalador (mountain climber)."
+  ],
+  "mistakes": [
+   "Subir o quadril quando o joelho vem à frente.",
+   "Deixar a lombar afundar."
+  ],
+  "aliases": [
+   "plank knee drive",
+   "prancha com joelho ao peito",
+   "escalador lento",
+   "knee to chest plank"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "corrida-tibial-na-parede",
+  "name": "Elevação de tibial na parede",
+  "category": "DRILL",
+  "sport": "CORRIDA",
+  "positions": [],
+  "primary": [
+   "TIBIAL"
+  ],
+  "secondary": [
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "PAREDE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 2.5,
+  "unilateral": false,
+  "steps": [
+   "Encoste costas e glúteos numa parede, com os calcanhares cerca de 30 cm à frente dela.",
+   "Pernas estendidas, peso do corpo apoiado na parede.",
+   "Suba as pontas dos pés o mais alto possível, mantendo os calcanhares no chão.",
+   "Desça devagar e repita em ritmo constante."
+  ],
+  "tips": [
+   "Fortalece a frente da canela e ajuda a prevenir canelite.",
+   "Para mais dificuldade, afaste mais os calcanhares da parede."
+  ],
+  "mistakes": [
+   "Tirar os calcanhares do chão.",
+   "Fazer com amplitude pequena."
+  ],
+  "aliases": [
+   "tibialis raise",
+   "tibial na parede",
+   "elevação de ponta dos pés",
+   "canelite prevenção"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 20,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "corrida-equilibrio-unipodal",
+  "name": "Equilíbrio unipodal (postura de corrida)",
+  "category": "DRILL",
+  "sport": "CORRIDA",
+  "positions": [],
+  "primary": [
+   "GLUTEO_MEDIO",
+   "PANTURRILHA"
+  ],
+  "secondary": [
+   "TIBIAL",
+   "ABDOMEN",
+   "FLEXORES_QUADRIL"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 2.5,
+  "unilateral": true,
+  "steps": [
+   "Fique em pé sobre um pé, com o joelho de apoio levemente dobrado.",
+   "Suba o outro joelho até a altura do quadril, como numa passada.",
+   "Posicione os braços como na corrida: braço oposto ao joelho à frente, cotovelos a 90°.",
+   "Segure a posição pelo tempo da série, com o quadril nivelado; troque de lado."
+  ],
+  "tips": [
+   "Progrida fechando os olhos ou ficando na ponta do pé de apoio.",
+   "Fixe o olhar num ponto à frente para ajudar o equilíbrio."
+  ],
+  "mistakes": [
+   "Deixar o quadril do lado da perna elevada cair.",
+   "Travar o joelho de apoio."
+  ],
+  "aliases": [
+   "single leg balance",
+   "equilíbrio em um pé",
+   "apoio unipodal",
+   "stork stand"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 20
+ },
+ {
+  "id": "corrida-balanco-de-perna",
+  "name": "Balanço de perna (aquecimento)",
+  "category": "DRILL",
+  "sport": "CORRIDA",
+  "positions": [],
+  "primary": [
+   "FLEXORES_QUADRIL",
+   "POSTERIORES"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO",
+   "QUADRICEPS",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "PAREDE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.0,
+  "unilateral": true,
+  "steps": [
+   "Fique de lado para uma parede e apoie a mão nela.",
+   "Com o peso em uma perna, balance a outra para a frente e para trás como um pêndulo.",
+   "Comece com amplitude pequena e aumente a cada balanço, sem forçar.",
+   "Mantenha o tronco alto; faça as repetições e troque de lado."
+  ],
+  "tips": [
+   "Faça antes de correr; alongamentos estáticos longos ficam para depois do treino.",
+   "Movimento solto e ritmado, sem chutar com força."
+  ],
+  "mistakes": [
+   "Arredondar as costas para levar a perna mais alto.",
+   "Fazer muito rápido, sem controle."
+  ],
+  "aliases": [
+   "leg swing",
+   "balanço de perna",
+   "pêndulo de perna",
+   "aquecimento dinâmico"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 15
+ },
+ {
+  "id": "corrida-abertura-de-quadril",
+  "name": "Abertura de quadril (abrir o portão)",
+  "category": "DRILL",
+  "sport": "CORRIDA",
+  "positions": [],
+  "primary": [
+   "GLUTEO_MEDIO",
+   "FLEXORES_QUADRIL"
+  ],
+  "secondary": [
+   "ADUTORES",
+   "ABDUTORES",
+   "GLUTEO_MAXIMO"
+  ],
+  "equipment": [
+   "PAREDE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.0,
+  "unilateral": true,
+  "steps": [
+   "Fique de lado para uma parede, com uma mão apoiada nela.",
+   "Suba o joelho de fora à frente, até a altura do quadril.",
+   "Leve o joelho para o lado, abrindo o quadril, e desça a perna — como quem abre um portão.",
+   "Faça as repetições e depois inverta o sentido (de fora para dentro, fechando o portão).",
+   "Troque de perna."
+  ],
+  "tips": [
+   "Mantenha o tronco de frente e parado; só o quadril gira.",
+   "Ótimo para aquecer antes de educativos e tiros."
+  ],
+  "mistakes": [
+   "Girar o tronco junto com a perna.",
+   "Fazer rápido e com amplitude pequena."
+  ],
+  "aliases": [
+   "hip opener",
+   "abrir e fechar o portão",
+   "open the gate",
+   "rotação de quadril em pé"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 15
+ }
+]
