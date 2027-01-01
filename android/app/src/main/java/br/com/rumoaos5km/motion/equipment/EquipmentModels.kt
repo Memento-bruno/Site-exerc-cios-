@@ -25,8 +25,8 @@ import kotlin.math.sin
 
 /*
  * Aparelhos da academia em 3D, no mesmo estilo (e com o mesmo motor) do boneco das animações.
- * Cada equipamento do catálogo tem um modelo; o `when` sem `else` obriga todo equipamento novo a
- * ganhar o seu (o teste EquipmentModelsTest confere que nenhum sai vazio).
+ * Cada equipamento do catálogo tem um modelo: no `when` abaixo ou, pelo nome, em [byName] (para
+ * equipamentos que chegam por outro PR). O teste EquipmentModelsTest falha se algum sair vazio.
  *
  * Medidas em metros, y = 0 é o chão, z = frente de quem usa o aparelho, x = lado esquerdo.
  * A câmera 3/4 olha da frente-direita: deixe o que identifica o aparelho virado para +z.
@@ -56,6 +56,7 @@ object EquipmentModels {
 
     private val cache = HashMap<Equipment, List<Shape>>()
 
+    @Suppress("REDUNDANT_ELSE_IN_WHEN")
     private fun build(e: Equipment): List<Shape> = when (e) {
         Equipment.PESO_CORPORAL -> bodyweight()
 
@@ -140,7 +141,32 @@ object EquipmentModels {
         Equipment.ESCADA -> stairClimber()
         Equipment.AIR_BIKE -> airBike()
         Equipment.SKI_ERG -> skiErg()
+        else -> byName[e.name]?.invoke().orEmpty()
     }
+
+    /**
+     * Modelos por nome do enum, para equipamentos do PR de esportes e lutas (PAREDE e o tipo ESPORTE).
+     * Quando os dois PRs estiverem juntos, pode mover cada um para o `when`.
+     */
+    val byName: Map<String, () -> List<Shape>> = mapOf(
+        "PAREDE" to ::wall,
+        "CONES" to ::cones,
+        "ESCADA_AGILIDADE" to ::agilityLadder,
+        "MINI_BARREIRAS" to ::miniHurdles,
+        "BOLA_FUTEBOL_AMERICANO" to ::americanFootball,
+        "BOLA_BASQUETE" to ::basketball,
+        "CESTA" to ::hoop,
+        "BOLA_FUTEBOL" to ::soccerBall,
+        "GOL" to ::goal,
+        "BOLA_TENIS" to ::tennis,
+        "SACO_PANCADA" to ::heavyBag,
+        "LUVAS_BOXE" to ::boxingGloves,
+        "BONECO_GRAPPLING" to ::grapplingDummy,
+        "KIMONO" to ::kimono,
+    )
+
+    /** Mesmo que [of], pelo nome (prévia e testes dos modelos de [byName]). */
+    fun ofName(name: String): List<Shape> = byName[name]?.invoke().orEmpty().map(::recolor)
 
     // ================================================================ Cores extras
 
@@ -1132,6 +1158,200 @@ object EquipmentModels {
             out += Cable(p, h + v(0, 0.08, 0))
             out += grip(h + v(0, 0.08, 0), h + v(0, -0.08, 0))
         }
+        return out
+    }
+
+    // ================================================================ Esportes e lutas
+
+    private val ORANGE = 0xFFF26A1B.toInt()
+    private val YELLOW = 0xFFE0B234.toInt()
+    private val WHITE = 0xFFE4E9EC.toInt()
+    private val LEATHER = 0xFF7A4326.toInt()
+
+    private fun wall(): List<Shape> = listOf(
+        box(v(-0.7, 0, -0.12), v(0.7, 2.4, 0), 0xFF3B4A56.toInt()),
+        box(v(-0.7, 0, 0), v(0.7, 0.1, 0.02), Palette.DARK_METAL), // rodapé
+    )
+
+    /** Cone de treino (discos empilhados afinando). */
+    private fun cone(at: V3, h: Float = 0.24f): List<Shape> {
+        val out = mutableListOf<Shape>(box(at + v(-0.09, 0, -0.09), at + v(0.09, 0.015, 0.09), ORANGE))
+        val n = 8
+        for (i in 0 until n) {
+            val t = i.toFloat() / n
+            out += disc(at + v(0, 0.02 + t * h, 0), V3.UP, 0.075f * (1 - t) + 0.012f, h / n + 0.005f, if (i == 3) WHITE else ORANGE, seeThrough = false)
+        }
+        return out
+    }
+
+    private fun cones(): List<Shape> = cone(v(-0.35, 0, 0.2)) + cone(v(0.0, 0, -0.15)) + cone(v(0.35, 0, 0.2)) + cone(v(0.0, 0, 0.45), 0.2f)
+
+    private fun agilityLadder(): List<Shape> {
+        val out = mutableListOf<Shape>()
+        for (x in listOf(-0.22f, 0.22f)) out += box(v(x - 0.012, 0, -1.0), v(x + 0.012, 0.01, 1.0), Palette.DARK_METAL)
+        for (i in 0..4) {
+            val z = -0.9f + i * 0.45f
+            out += box(v(-0.22, 0.004, z - 0.018), v(0.22, 0.016, z + 0.018), YELLOW)
+        }
+        return out
+    }
+
+    private fun miniHurdles(): List<Shape> {
+        val out = mutableListOf<Shape>()
+        for (i in 0 until 3) {
+            val z = -0.5f + i * 0.5f
+            for (x in listOf(-0.25f, 0.25f)) {
+                out += Rod(v(x, 0, z), v(x, 0.22, z), 0.014f, ORANGE)
+                out += Rod(v(x, 0.005, z - 0.08), v(x, 0.005, z + 0.08), 0.012f, ORANGE)
+            }
+            out += Rod(v(-0.25, 0.22, z), v(0.25, 0.22, z), 0.014f, YELLOW)
+        }
+        return out
+    }
+
+    private fun americanFootball(): List<Shape> {
+        val axes = Rot.y(75f) * Rot.x(-12f)
+        val c = v(0, 0.1, 0)
+        val out = mutableListOf<Shape>(Ellipsoid(c, axes, v(0.085, 0.085, 0.145), LEATHER))
+        val top = c + axes.apply(v(0, 0.085, 0))
+        out += Rod(top + axes.apply(v(0, 0.002, -0.05)), top + axes.apply(v(0, 0.002, 0.05)), 0.005f, WHITE)
+        for (i in -2..2) out += Rod(top + axes.apply(v(-0.015, 0.002, i * 0.02)), top + axes.apply(v(0.015, 0.002, i * 0.02)), 0.004f, WHITE)
+        return out
+    }
+
+    /** Costuras: anéis finos em volta da bola (disco cheio cobriria a bola). */
+    private fun seams(c: V3, r: Float, color: Int, vararg normals: V3): List<Shape> =
+        normals.flatMap { ring(c, r * 1.01f, it, color, 0.004f) }
+
+    private fun basketball(): List<Shape> {
+        val c = v(0, 0.12, 0)
+        return listOf(sphere(c, 0.12f, ORANGE)) + seams(c, 0.12f, RUBBER, V3.UP, V3.LEFT, v(0, 0.3, 1))
+    }
+
+    private fun hoop(): List<Shape> {
+        val out = mutableListOf<Shape>()
+        out += box(v(-0.3, 0, -0.9), v(0.3, 0.12, -0.5), RUBBER) // base
+        out += tube(v(0, 0.12, -0.7), v(0, 3.0, -0.7), 0.05f, Palette.DARK_METAL)
+        out += tube(v(0, 2.85, -0.7), v(0, 2.85, -0.35), 0.035f, Palette.DARK_METAL)
+        out += box(v(-0.6, 2.6, -0.35), v(0.6, 3.3, -0.31), WHITE) // tabela
+        out += box(v(-0.15, 2.75, -0.31), v(0.15, 2.95, -0.305), RED)
+        val c = v(0, 2.75, -0.08)
+        out += ring(c, 0.23f, V3.UP, ORANGE, 0.012f)
+        out += tube(v(0, 2.75, -0.31), c + v(0, 0, -0.2), 0.012f, ORANGE)
+        for (i in 0 until 10) {
+            val a = 2 * Math.PI * i / 10
+            val p = c + v(cos(a) * 0.23, 0, sin(a) * 0.23)
+            out += Cable(p, c + v(cos(a) * 0.13, -0.4, sin(a) * 0.13), 1.2f, WHITE)
+        }
+        return out
+    }
+
+    private fun soccerBall(): List<Shape> {
+        val c = v(0, 0.11, 0)
+        val r = 0.11f
+        val out = mutableListOf<Shape>(sphere(c, r, WHITE))
+        // Gomos pretos (pentágonos) como discos sobre a esfera.
+        val dirs = listOf(v(0, 1, 0), v(0.95, 0.3, 0), v(-0.3, 0.3, 0.9), v(-0.8, 0.3, -0.5), v(0.3, 0.3, -0.9), v(0.6, -0.5, 0.6), v(-0.6, -0.5, 0.6))
+        for (d in dirs) {
+            val n = d.norm()
+            out += disc(c + n * (r * 0.93f), n, r * 0.36f, 0.012f, RUBBER, seeThrough = false)
+        }
+        return out
+    }
+
+    private fun goal(): List<Shape> {
+        val out = mutableListOf<Shape>()
+        val w = 1.5f; val h = 2.0f; val d = 0.9f
+        for (x in listOf(-w, w)) {
+            out += Rod(v(x, 0, 0), v(x, h, 0), 0.04f, WHITE)
+            out += Rod(v(x, h, 0), v(x, h * 0.8f, -d * 0.5f), 0.02f, Palette.METAL)
+            out += Rod(v(x, h * 0.8f, -d * 0.5f), v(x, 0, -d), 0.02f, Palette.METAL)
+            out += Rod(v(x, 0, 0), v(x, 0, -d), 0.02f, Palette.METAL)
+        }
+        out += Rod(v(-w, h, 0), v(w, h, 0), 0.04f, WHITE)
+        out += Rod(v(-w, 0, -d), v(w, 0, -d), 0.02f, Palette.METAL)
+        // Rede: linhas verticais e horizontais no fundo.
+        val net = 0xFF9DAAB4.toInt()
+        for (i in 0..10) {
+            val x = -w + 2 * w * i / 10
+            out += Cable(v(x, h, 0), v(x, h * 0.8f, -d * 0.5f), 0.8f, net)
+            out += Cable(v(x, h * 0.8f, -d * 0.5f), v(x, 0, -d), 0.8f, net)
+        }
+        for (j in 1..5) {
+            val t = j / 6f
+            val y = h * 0.8f * (1 - t); val z = -d * 0.5f - d * 0.5f * t
+            out += Cable(v(-w, y, z), v(w, y, z), 0.8f, net)
+        }
+        return out
+    }
+
+    private fun tennis(): List<Shape> {
+        val ball = 0xFFD4E157.toInt()
+        val out = mutableListOf<Shape>()
+        for ((i, p) in listOf(v(0.25, 0.034, 0.15), v(0.33, 0.034, 0.05), v(0.2, 0.034, -0.02)).withIndex()) {
+            out += sphere(p, 0.034f, ball)
+            out += seams(p, 0.034f, WHITE, if (i % 2 == 0) v(0.3, 1, 0.2) else v(1, 0.2, 0.3))
+        }
+        // Raquete deitada.
+        val head = v(-0.1, 0.02, -0.05)
+        out += (0 until 20).map { i ->
+            val a0 = 2 * Math.PI * i / 20; val a1 = 2 * Math.PI * (i + 1) / 20
+            Rod(head + v(cos(a0) * 0.12, 0, sin(a0) * 0.15), head + v(cos(a1) * 0.12, 0, sin(a1) * 0.15), 0.012f, RED)
+        }
+        for (k in -3..3) {
+            out += Cable(head + v(k * 0.03, 0, -kotlin.math.sqrt(1 - (k * 0.03f / 0.12f).let { it * it }) * 0.15), head + v(k * 0.03, 0, kotlin.math.sqrt(1 - (k * 0.03f / 0.12f).let { it * it }) * 0.15), 0.8f, WHITE)
+        }
+        out += Rod(head + v(0, 0, 0.15), head + v(0, 0, 0.42), 0.016f, RUBBER)
+        return out
+    }
+
+    private fun heavyBag(): List<Shape> {
+        val out = mutableListOf<Shape>()
+        // Suporte em L.
+        out += box(v(-0.35, 0, -0.75), v(0.35, 0.05, -0.45), Palette.FRAME)
+        out += tube(v(0, 0.05, -0.6), v(0, 2.3, -0.6), 0.04f)
+        out += tube(v(0, 2.3, -0.6), v(0, 2.3, 0.05), 0.035f)
+        val top = v(0, 1.62, 0.05)
+        for (a in listOf(0.0, 2.1, 4.2)) out += Cable(v(0, 2.28, 0.05), top + v(cos(a) * 0.14, 0, sin(a) * 0.14), 1.5f, Palette.METAL)
+        out += capsule(v(0, 0.55, 0.05), v(0, 1.6, 0.05), 0.18f, RUBBER, extra = 0.02f)
+        out += disc(v(0, 1.35, 0.05), V3.UP, 0.183f, 0.06f, RED, seeThrough = false)
+        return out
+    }
+
+    private fun glove(c: V3, side: Float): List<Shape> {
+        val axes = Rot.y(side * 20f)
+        return listOf(
+            Ellipsoid(c, axes, v(0.065, 0.08, 0.1), RED),
+            Ellipsoid(c + axes.apply(v(side * 0.06, -0.01, 0.02)), axes, v(0.025, 0.03, 0.045), RED),
+            Ellipsoid(c + axes.apply(v(0, -0.02, -0.1)), axes, v(0.055, 0.055, 0.05), WHITE),
+        )
+    }
+
+    private fun boxingGloves(): List<Shape> = glove(v(-0.1, 0.08, 0), -1f) + glove(v(0.1, 0.08, 0.04), 1f)
+
+    private fun grapplingDummy(): List<Shape> {
+        val out = mutableListOf<Shape>()
+        val c = LEATHER
+        // Sentado no chão, pernas à frente, braços curtos.
+        out += capsule(v(0, 0.18, -0.1), v(0, 0.72, -0.2), 0.16f, c, rz = 0.11f)
+        out += sphere(v(0, 0.86, -0.22), 0.1f, c)
+        for (s in listOf(-1f, 1f)) {
+            out += capsule(v(s * 0.09f, 0.1f, -0.12f), v(s * 0.13f, 0.08f, 0.55f), 0.08f, c)
+            out += capsule(v(s * 0.16f, 0.62f, -0.18f), v(s * 0.3f, 0.48f, 0.0f), 0.055f, c)
+        }
+        out += disc(v(0, 0.42, -0.15), V3.UP, 0.17f, 0.04f, RUBBER, seeThrough = false)
+        return out
+    }
+
+    private fun kimono(): List<Shape> {
+        val out = mutableListOf<Shape>()
+        out += box(v(-0.2, 0, -0.16), v(0.2, 0.06, 0.16), WHITE)
+        out += box(v(-0.19, 0.06, -0.15), v(0.19, 0.11, 0.15), 0xFFD5DADD.toInt())
+        // Faixa preta passando por cima e pontas caídas.
+        out += box(v(-0.205, 0.0, -0.025), v(0.205, 0.115, 0.025), RUBBER)
+        out += box(v(0.05, 0.115, -0.03), v(0.11, 0.125, 0.03), RUBBER)
+        out += slab(v(0.08, 0.12, 0.02), v(0.14, 0.02, 0.25), 0.045f, 0.01f, RUBBER)
+        out += slab(v(0.08, 0.12, 0.02), v(0.02, 0.02, 0.27), 0.045f, 0.01f, RUBBER)
         return out
     }
 }

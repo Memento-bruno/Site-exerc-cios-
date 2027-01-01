@@ -21,8 +21,10 @@ class EquipmentModelsTest {
 
     @Test
     fun todoEquipamentoTemModelo() {
-        for (e in Equipment.entries) {
-            val shapes = EquipmentModels.of(e)
+        val all = Equipment.entries.map { it.name to EquipmentModels.of(it) } +
+            EquipmentModels.byName.keys.map { it to EquipmentModels.ofName(it) }
+        for ((name, shapes) in all) {
+            val e = object { val name = name }
             assertTrue("${e.name} sem formas", shapes.isNotEmpty())
             val (lo, hi) = MotionRenderer.bounds(shapes)
             val floor = shapes.minOf { lowestY(it) }

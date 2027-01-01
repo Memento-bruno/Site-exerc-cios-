@@ -124,7 +124,11 @@ fun main(args: Array<String>) {
         }
         "equipamentos" -> {
             // Todos os aparelhos em 3D, na câmera 3/4, com o nome (revisão da tela "Minha academia").
-            val list = Equipment.entries.filter { a -> args.size < 2 || a.name in args.drop(1) }
+            // "extras" = modelos por nome (EquipmentModels.byName), de equipamentos de outro PR.
+            val extras = args.getOrNull(1) == "extras"
+            val list: List<Pair<String, List<br.com.rumoaos5km.motion.Shape>>> =
+                if (extras) EquipmentModels.byName.keys.map { it to EquipmentModels.ofName(it) }
+                else Equipment.entries.filter { a -> args.size < 2 || a.name in args.drop(1) }.map { it.label to EquipmentModels.of(it) }
             val cell = 220; val cols = 6
             val rows = (list.size + cols - 1) / cols
             val img = BufferedImage(cols * cell, rows * (cell + 18), BufferedImage.TYPE_INT_RGB)
@@ -132,19 +136,18 @@ fun main(args: Array<String>) {
             g.color = Color(Palette.BG); g.fillRect(0, 0, img.width, img.height)
             g.setRenderingHint(RenderingHints.KEY_TEXT_ANTIALIASING, RenderingHints.VALUE_TEXT_ANTIALIAS_ON)
             val cam = Camera(View.DESTAQUE.yaw, 18f)
-            list.forEachIndexed { i, e ->
-                val shapes = EquipmentModels.of(e)
+            list.forEachIndexed { i, (label, shapes) ->
                 val fit = MotionRenderer.fit(MotionRenderer.bounds(shapes), cam, cell.toFloat(), cell.toFloat(), pad = 0.1f)
                 val x0 = (i % cols) * cell; val y0 = (i / cols) * (cell + 18)
                 val sub = g.create(x0, y0 + 18, cell, cell) as Graphics2D
                 draw(sub, MotionRenderer.still(shapes, cam, fit))
                 sub.dispose()
                 g.color = Color.WHITE; g.font = Font(Font.SANS_SERIF, Font.BOLD, 12)
-                g.drawString(e.label, x0 + 4, y0 + 14)
+                g.drawString(label, x0 + 4, y0 + 14)
                 g.color = Color(255, 255, 255, 40); g.drawRect(x0, y0, cell - 1, cell + 17)
             }
             g.dispose()
-            val f = File(outDir, "equipamentos.png"); ImageIO.write(img, "png", f); println(f.path)
+            val f = File(outDir, if (extras) "equipamentos-extras.png" else "equipamentos.png"); ImageIO.write(img, "png", f); println(f.path)
         }
         "equipamento-gif" -> {
             // Aparelho girando (como no app ao tocar): equipamento-gif LEG_PRESS_45 [px]
