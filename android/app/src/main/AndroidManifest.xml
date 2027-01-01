@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
 
     <!-- Vibrar no fim do descanso. -->
     <uses-permission android:name="android.permission.VIBRATE" />
@@ -10,6 +11,8 @@
     <uses-permission
         android:name="android.permission.SCHEDULE_EXACT_ALARM"
         android:maxSdkVersion="32" />
+    <!-- Android 16: o aviso do treino ao vivo vira "Live Update" (chip no topo, tela bloqueada, Now Bar). -->
+    <uses-permission android:name="android.permission.POST_PROMOTED_NOTIFICATIONS" />
 
     <application
         android:allowBackup="true"
@@ -32,6 +35,53 @@
         <receiver
             android:name=".notify.RestAlarmReceiver"
             android:exported="false" />
+
+        <!-- Widgets do treino em andamento (vazios e transparentes fora do treino). -->
+        <receiver
+            android:name=".live.LiveWidgetSmall"
+            android:exported="true"
+            android:label="@string/widget_small_label">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_info_small" />
+        </receiver>
+        <receiver
+            android:name=".live.LiveWidgetMedium"
+            android:exported="true"
+            android:label="@string/widget_medium_label">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_info_medium" />
+        </receiver>
+        <receiver
+            android:name=".live.LiveWidgetLarge"
+            android:exported="true"
+            android:label="@string/widget_large_label">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_info_large" />
+        </receiver>
+
+        <!-- Botões dos widgets e do aviso ao vivo (série feita, +30 s, pular descanso). -->
+        <receiver
+            android:name=".live.LiveActionReceiver"
+            android:exported="false" />
+
+        <!-- Quadros do boneco para o launcher desenhar a animação no widget (só imagens, só leitura). -->
+        <provider
+            android:name=".live.FrameProvider"
+            android:authorities="${applicationId}.quadros"
+            android:exported="true"
+            tools:ignore="ExportedContentProvider" />
 
         <!-- Compartilhar a imagem do relatório e o backup com outros apps. -->
         <provider

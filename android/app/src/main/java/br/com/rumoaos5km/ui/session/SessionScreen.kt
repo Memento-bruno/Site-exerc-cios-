@@ -127,6 +127,7 @@ import br.com.rumoaos5km.domain.SessionFlow
 import br.com.rumoaos5km.domain.SetRef
 import br.com.rumoaos5km.domain.Stats
 import br.com.rumoaos5km.domain.Suggestion
+import br.com.rumoaos5km.live.LiveActions
 import br.com.rumoaos5km.notify.RestAlarm
 import br.com.rumoaos5km.motion.library.MotionLibrary
 import br.com.rumoaos5km.ui.motion.ExerciseAnimation
@@ -223,45 +224,14 @@ fun SessionScreen(onMinimize: () -> Unit, onFinished: (sessionId: String) -> Uni
     fun isResumed() = lifecycleOwner.lifecycle.currentState.isAtLeast(Lifecycle.State.RESUMED)
 
     fun complete(ref: SetRef, done: Boolean) {
-        val cur = AppRepository.active.value ?: return
-        if (ref.entry !in cur.entries.indices) return
-        val updated = SessionFlow.setDone(cur.entries, ref, done)
-        AppRepository.updateActive { it.copy(entries = updated) }
-        if (!done) return
+        if (!LiveActions.complete(context, ref, done) || !done) return
         haptic.performHapticFeedback(HapticFeedbackType.LongPress)
         lastDone = ref
-        // Com o cronômetro de outra série correndo, não começa descanso (o alarme é o do cronômetro).
-        if (SetTimerStore.timer.value != null) return
-        // Uma série nova encerra o descanso anterior; o novo só começa no fim da rodada do bi-set.
-        val secs = SessionFlow.restAfter(updated, ref)
-        if (secs > 0) {
-            AppRepository.startRest(secs, updated[ref.entry].id)
-            val ends = AppRepository.rest.value.endsAt
-            val nextText = describeRef(updated, SessionFlow.nextPending(updated, ref))?.let { "Próxima: $it" }
-            if (ends != null) RestAlarm.schedule(context, ends, "Descanso · ${exerciseName(updated[ref.entry].exerciseId)}", nextText)
-        } else if (AppRepository.rest.value.endsAt != null) {
-            AppRepository.skipRest()
-            RestAlarm.cancel(context)
-        }
     }
 
-    fun adjustRest(delta: Int) {
-        AppRepository.addRest(delta)
-        val ends = AppRepository.rest.value.endsAt
-        if (ends == null) {
-            RestAlarm.cancel(context)
-        } else {
-            val cur = AppRepository.active.value?.entries.orEmpty()
-            val nextText = describeRef(cur, SessionFlow.nextPending(cur, lastDone))?.let { "Próxima: $it" }
-            val entryName = AppRepository.rest.value.entryId?.let { id -> cur.firstOrNull { it.id == id } }?.let { exerciseName(it.exerciseId) }
-            RestAlarm.schedule(context, ends, entryName?.let { "Descanso · $it" } ?: "Descanso", nextText)
-        }
-    }
+    fun adjustRest(delta: Int) = LiveActions.adjustRest(context, delta)
 
-    fun skipRest() {
-        AppRepository.skipRest()
-        RestAlarm.cancel(context)
-    }
+    fun skipRest() = LiveActions.skipRest(context)
 
     // ---- Cronômetro das séries por tempo ----
 

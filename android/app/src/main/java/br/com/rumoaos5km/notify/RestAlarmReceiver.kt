@@ -5,6 +5,9 @@ import android.content.Context
 import android.content.Intent
 import androidx.core.app.NotificationCompat
 import androidx.core.app.NotificationManagerCompat
+import br.com.rumoaos5km.live.LiveState
+import br.com.rumoaos5km.live.LiveWidgets
+import kotlinx.coroutines.launch
 
 /**
  * Disparado pelo alarme no fim do descanso (ou do cronômetro de uma série por tempo): tira a contagem,
@@ -51,6 +54,17 @@ open class RestAlarmReceiver : BroadcastReceiver() {
         if (!notified) {
             if (vibrateOn) RestAlarm.vibrate(ctx)
             if (soundOn) RestAlarm.playSound(ctx)
+        }
+        // Widgets e aviso ao vivo: o descanso acabou, a próxima série começa agora.
+        val pending = goAsync()
+        LiveWidgets.io.launch {
+            try {
+                LiveState.start(ctx)
+                LiveState.markExerciseStart()
+                LiveState.refreshNow(ctx)
+            } finally {
+                pending.finish()
+            }
         }
     }
 }
