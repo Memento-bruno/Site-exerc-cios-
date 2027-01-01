@@ -119,12 +119,14 @@ private fun setTypeColor(t: SetType): Color = when (t) {
 
 @Composable
 internal fun ColorChooser(selected: Int, onSelect: (Int) -> Unit, modifier: Modifier = Modifier) {
-    FlowRow(modifier = modifier, horizontalArrangement = Arrangement.spacedBy(Spacing.xxs)) {
+    // As 8 cores numa linha só (antes a lavanda caía sozinha na segunda linha).
+    Row(modifier = modifier.fillMaxWidth()) {
         WorkoutColors.forEachIndexed { i, c ->
             val isSel = i == Math.floorMod(selected, WorkoutColors.size)
             Box(
                 modifier = Modifier
-                    .size(Dimens.touch)
+                    .weight(1f)
+                    .height(Dimens.touch)
                     .clip(CircleShape)
                     .clickable(role = Role.RadioButton) { onSelect(i) }
                     .semantics {
@@ -135,7 +137,7 @@ internal fun ColorChooser(selected: Int, onSelect: (Int) -> Unit, modifier: Modi
             ) {
                 Box(
                     modifier = Modifier
-                        .size(32.dp)
+                        .size(30.dp)
                         .clip(CircleShape)
                         .background(c)
                         .then(if (isSel) Modifier.border(Dimens.strokeSelected, PalePine, CircleShape) else Modifier),
@@ -561,5 +563,33 @@ internal fun SupersetConnector(modifier: Modifier = Modifier) {
         Icon(Icons.Filled.Link, contentDescription = null, tint = BrandBlueLight, modifier = Modifier.size(16.dp))
         Spacer(Modifier.width(Spacing.xs))
         Text("sem descanso entre eles", style = MaterialTheme.typography.labelMedium, color = BrandBlueLight)
+    }
+}
+
+/** Os 7 dias em blocos iguais numa linha (antes o "Dom" quebrava para a linha de baixo). */
+@Composable
+internal fun WeekdayBlocks(selected: Set<Int>, color: Color, onToggle: (Int) -> Unit, modifier: Modifier = Modifier) {
+    Row(modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+        WeekdayLabels.forEachIndexed { i, label ->
+            val day = i + 1
+            val sel = day in selected
+            Box(
+                Modifier
+                    .weight(1f)
+                    .height(Dimens.touch)
+                    .clip(MaterialTheme.shapes.small)
+                    .background(if (sel) color else br.com.rumoaos5km.ui.theme.CardHigh)
+                    .clickable(role = Role.Checkbox) { onToggle(day) }
+                    .semantics { this.selected = sel },
+                contentAlignment = Alignment.Center,
+            ) {
+                Text(
+                    label,
+                    style = MaterialTheme.typography.labelMedium,
+                    color = if (sel) onFill(color) else TextSecondary,
+                    maxLines = 1,
+                )
+            }
+        }
     }
 }

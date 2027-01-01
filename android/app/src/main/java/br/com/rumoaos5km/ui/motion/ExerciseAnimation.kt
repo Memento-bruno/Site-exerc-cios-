@@ -1,5 +1,6 @@
 package br.com.rumoaos5km.ui.motion
 
+import br.com.rumoaos5km.ui.theme.sceneBackground
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.tween
@@ -155,14 +156,13 @@ private fun MotionPlayer(exercise: Exercise, motion: Motion, modifier: Modifier)
         Box(
             Modifier
                 .fillMaxWidth()
-                .height(320.dp)
-                .clip(MaterialTheme.shapes.large)
-                .background(Color(Palette.BG)),
+                .height(340.dp)
+                .sceneBackground(shape = MaterialTheme.shapes.large, glowX = 0.5f, glowY = 0.35f, glowAlpha = 0.24f),
         ) {
             Canvas(
                 Modifier
                     .fillMaxWidth()
-                    .height(320.dp)
+                    .height(340.dp)
                     .semantics { contentDescription = description }
                     .pointerInput(motion) {
                         detectHorizontalDragGestures { change, dx ->

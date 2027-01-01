@@ -2,6 +2,7 @@
 
 package br.com.rumoaos5km.ui.drills
 
+import br.com.rumoaos5km.ui.theme.sceneBackground
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -93,9 +94,9 @@ fun DrillsEntryCard(onClick: () -> Unit, modifier: Modifier = Modifier) {
     val total = remember { ExerciseCatalog.all.count { it.category == Category.DRILL } }
     Card(
         onClick = onClick,
-        modifier = modifier.fillMaxWidth(),
-        shape = MaterialTheme.shapes.medium,
-        colors = CardDefaults.cardColors(containerColor = BrandBlueDark),
+        modifier = modifier.fillMaxWidth().sceneBackground(shape = MaterialTheme.shapes.large, glowX = 0.1f, glowY = 0.5f, glowAlpha = 0.3f),
+        shape = MaterialTheme.shapes.large,
+        colors = CardDefaults.cardColors(containerColor = androidx.compose.ui.graphics.Color.Transparent),
     ) {
         Row(
             modifier = Modifier.padding(horizontal = Spacing.md, vertical = Spacing.sm),
@@ -291,9 +292,9 @@ fun DrillSportScreen(
 fun RunPlanEntryCard(onClick: () -> Unit, modifier: Modifier = Modifier) {
     Card(
         onClick = onClick,
-        modifier = modifier.fillMaxWidth(),
-        shape = MaterialTheme.shapes.medium,
-        colors = CardDefaults.cardColors(containerColor = BrandBlueDark),
+        modifier = modifier.fillMaxWidth().sceneBackground(shape = MaterialTheme.shapes.large, glowX = 0.1f, glowY = 0.5f, glowAlpha = 0.3f),
+        shape = MaterialTheme.shapes.large,
+        colors = CardDefaults.cardColors(containerColor = androidx.compose.ui.graphics.Color.Transparent),
     ) {
         Row(
             modifier = Modifier.padding(Spacing.md),

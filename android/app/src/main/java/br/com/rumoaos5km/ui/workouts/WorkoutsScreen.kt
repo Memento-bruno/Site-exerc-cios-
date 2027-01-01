@@ -2,6 +2,9 @@
 
 package br.com.rumoaos5km.ui.workouts
 
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.ui.draw.clip
+import br.com.rumoaos5km.ui.theme.sceneBackground
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.background
@@ -208,19 +211,10 @@ fun WorkoutsScreen(
                 )
             }
         },
-        floatingActionButton = {
-            ExtendedFloatingActionButton(
-                onClick = onCreate,
-                containerColor = BrandBlue,
-                contentColor = Black,
-                icon = { Icon(Icons.Filled.Add, contentDescription = null) },
-                text = { Text("Novo treino") },
-            )
-        },
     ) { inner ->
         LazyColumn(
             modifier = Modifier.fillMaxSize().padding(inner),
-            contentPadding = PaddingValues(bottom = 112.dp),
+            contentPadding = PaddingValues(bottom = Spacing.xl),
             verticalArrangement = Arrangement.spacedBy(Spacing.list),
         ) {
             item(key = "header") {
@@ -232,7 +226,19 @@ fun WorkoutsScreen(
                             1 -> "1 treino salvo"
                             else -> "${workouts.size} treinos salvos"
                         },
+                        eyebrow = "Seus treinos",
                         actions = {
+                            // "Novo" fica no topo (o botão flutuante cobria o último cartão).
+                            androidx.compose.material3.Button(
+                                onClick = onCreate,
+                                shape = br.com.rumoaos5km.ui.theme.PillShape,
+                                colors = androidx.compose.material3.ButtonDefaults.buttonColors(containerColor = BrandBlue, contentColor = Black),
+                                contentPadding = PaddingValues(start = 12.dp, end = 16.dp),
+                                modifier = Modifier.heightIn(min = 40.dp),
+                            ) {
+                                Icon(Icons.Filled.Add, contentDescription = null, modifier = Modifier.size(18.dp))
+                                Text("Novo", style = MaterialTheme.typography.labelLarge, modifier = Modifier.padding(start = 4.dp))
+                            }
                             if (workouts.isNotEmpty()) {
                                 IconButton(onClick = {
                                     searching = !searching
@@ -339,9 +345,9 @@ fun WorkoutsScreen(
 private fun GeneratorCard(onClick: () -> Unit, modifier: Modifier = Modifier) {
     Card(
         onClick = onClick,
-        modifier = modifier.fillMaxWidth(),
-        shape = MaterialTheme.shapes.medium,
-        colors = CardDefaults.cardColors(containerColor = BrandBlueDark),
+        modifier = modifier.fillMaxWidth().sceneBackground(shape = MaterialTheme.shapes.large, glowX = 0.1f, glowY = 0.5f, glowAlpha = 0.3f),
+        shape = MaterialTheme.shapes.large,
+        colors = CardDefaults.cardColors(containerColor = androidx.compose.ui.graphics.Color.Transparent),
     ) {
         Row(
             modifier = Modifier.padding(Spacing.md),
@@ -415,11 +421,25 @@ private fun WorkoutCard(
     Card(
         onClick = onOpen,
         modifier = modifier.fillMaxWidth(),
-        shape = MaterialTheme.shapes.medium,
+        shape = MaterialTheme.shapes.large,
         colors = CardDefaults.cardColors(containerColor = CardBg, contentColor = TextPrimary),
     ) {
         Row(Modifier.fillMaxWidth().height(IntrinsicSize.Min)) {
-            Box(Modifier.width(4.dp).fillMaxHeight().background(color))
+            // Bloco grande com a letra do treino, na cor escolhida.
+            Box(
+                Modifier
+                    .padding(start = Spacing.md, top = Spacing.md)
+                    .size(56.dp)
+                    .clip(MaterialTheme.shapes.medium)
+                    .background(color),
+                contentAlignment = Alignment.Center,
+            ) {
+                Text(
+                    workoutLetter(workout.name),
+                    style = MaterialTheme.typography.headlineMedium,
+                    color = br.com.rumoaos5km.ui.theme.onFill(color),
+                )
+            }
             Column(
                 Modifier.weight(1f).padding(start = Spacing.md, top = Spacing.md, bottom = Spacing.md, end = Spacing.xs),
                 verticalArrangement = Arrangement.spacedBy(Spacing.xs),
@@ -440,28 +460,39 @@ private fun WorkoutCard(
                         groups.forEach { g -> Tag(g.label, color = BrandBlueLight) }
                     }
                 }
-                Text(
-                    lastDoneText(lastDone),
-                    style = MaterialTheme.typography.bodySmall,
-                    color = TextSecondary,
-                    modifier = Modifier.padding(top = Spacing.xxs),
-                )
+                Row(
+                    Modifier.padding(top = Spacing.xs),
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(3.dp),
+                ) {
+                    // Dias planejados: 7 quadradinhos, cheios nos dias do treino.
+                    for (d in 1..7) {
+                        Box(
+                            Modifier
+                                .size(10.dp)
+                                .clip(androidx.compose.foundation.shape.RoundedCornerShape(3.dp))
+                                .background(if (d in workout.weekdays) color else CardHighest),
+                        )
+                    }
+                    Text(
+                        lastDoneText(lastDone),
+                        style = MaterialTheme.typography.bodySmall,
+                        color = TextSecondary,
+                        modifier = Modifier.padding(start = Spacing.sm),
+                    )
+                }
             }
             Column(
                 Modifier.padding(end = Spacing.xs, top = Spacing.sm, bottom = Spacing.sm),
                 horizontalAlignment = Alignment.CenterHorizontally,
                 verticalArrangement = Arrangement.SpaceBetween,
             ) {
-                FilledIconButton(
+                androidx.compose.material3.OutlinedIconButton(
                     onClick = onStart,
                     enabled = workout.items.isNotEmpty(),
                     modifier = Modifier.size(48.dp),
-                    colors = IconButtonDefaults.filledIconButtonColors(
-                        containerColor = BrandBlue,
-                        contentColor = Black,
-                        disabledContainerColor = CardHighest,
-                        disabledContentColor = TextTertiary,
-                    ),
+                    border = androidx.compose.foundation.BorderStroke(1.dp, if (workout.items.isNotEmpty()) BrandBlue else CardHighest),
+                    colors = IconButtonDefaults.outlinedIconButtonColors(contentColor = BrandBlue, disabledContentColor = TextTertiary),
                 ) {
                     Icon(Icons.Filled.PlayArrow, contentDescription = "Iniciar ${workout.name}")
                 }
@@ -569,4 +600,11 @@ private fun TemplateCard(
             )
         }
     }
+}
+
+/** Letra do bloco do cartão: "Treino A · Peito" → "A"; senão a primeira letra do nome. */
+internal fun workoutLetter(name: String): String {
+    val m = Regex("""(?i)^treino\s+([A-Z0-9])\b""").find(name.trim())
+    if (m != null) return m.groupValues[1].uppercase()
+    return name.trim().firstOrNull { it.isLetterOrDigit() }?.uppercase() ?: "•"
 }

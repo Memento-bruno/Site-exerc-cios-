@@ -53,7 +53,7 @@ fun LibraryScreen(onOpenExercise: (id: String) -> Unit, onOpenDrills: () -> Unit
     Column(Modifier.fillMaxSize()) {
         ScreenHeader(
             title = "Exercícios",
-            subtitle = exerciseCount(ExerciseCatalog.all.size),
+            eyebrow = "Biblioteca",
             actions = {
                 IconButton(onClick = { showCreate = true }) {
                     Icon(Icons.Filled.Add, contentDescription = "Criar exercício", tint = BrandBlueLight)

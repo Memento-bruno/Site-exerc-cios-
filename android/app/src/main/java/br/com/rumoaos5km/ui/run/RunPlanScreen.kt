@@ -2,6 +2,7 @@
 
 package br.com.rumoaos5km.ui.run
 
+import br.com.rumoaos5km.ui.theme.sceneBackground
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -293,7 +294,11 @@ private fun RunPlanView(plan: RunPlan, onBack: () -> Unit, onEdit: () -> Unit, o
             verticalArrangement = Arrangement.spacedBy(Spacing.sm),
         ) {
             item(key = "resumo") {
-                Card(colors = CardDefaults.cardColors(containerColor = BrandBlueDark), shape = MaterialTheme.shapes.medium) {
+                Card(
+                    modifier = Modifier.sceneBackground(shape = MaterialTheme.shapes.large, glowX = 0.15f, glowY = 0.4f, glowAlpha = 0.28f),
+                    colors = CardDefaults.cardColors(containerColor = androidx.compose.ui.graphics.Color.Transparent),
+                    shape = MaterialTheme.shapes.large,
+                ) {
                     Column(Modifier.fillMaxWidth().padding(Spacing.md)) {
                         val doneCount = plan.weeks.sumOf { w -> w.sessions.count { plan.sessionId(it) in done } }
                         val total = plan.weeks.sumOf { it.sessions.size }

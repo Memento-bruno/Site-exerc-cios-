@@ -2,6 +2,7 @@
 
 package br.com.rumoaos5km.ui.library
 
+import androidx.compose.foundation.border
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.expandVertically
@@ -211,9 +212,8 @@ private fun ExerciseDetailContent(
     Box(Modifier.fillMaxSize()) {
         Column(Modifier.fillMaxSize()) {
             TopBarBack(
-                title = ex.name,
+                title = ex.sport?.let { "Drill de ${it.label.lowercase()}" } ?: ex.category.label,
                 onBack = onBack,
-                subtitle = ex.sport?.let { "Drill de ${it.label.lowercase()}" } ?: ex.category.label,
                 actions = {
                     if (ex.custom) {
                         IconButton(onClick = { confirmDelete = true }) {
@@ -248,20 +248,24 @@ private fun ExerciseDetailContent(
                     }
                 }
 
-                // Etiquetas: categoria, nível, mecânica.
+                // Nome grande e a ficha: nível, tipo e aparelho.
+                Text(
+                    ex.name,
+                    style = MaterialTheme.typography.headlineMedium,
+                    color = TextPrimary,
+                    modifier = Modifier
+                        .padding(horizontal = Spacing.screen)
+                        .padding(top = Spacing.md)
+                        .semantics { heading() },
+                )
+                FactsGrid(ex, Modifier.padding(horizontal = Spacing.screen, vertical = Spacing.md))
                 FlowRow(
-                    modifier = Modifier.padding(horizontal = Spacing.screen, vertical = Spacing.md),
+                    modifier = Modifier.padding(horizontal = Spacing.screen).padding(bottom = Spacing.md),
                     horizontalArrangement = Arrangement.spacedBy(Spacing.sm),
                     verticalArrangement = Arrangement.spacedBy(Spacing.xs),
                 ) {
                     val sport = ex.sport
-                    if (sport != null) {
-                        Tag(sport.label, color = sportColor(sport))
-                        Tag(if (ex.noEquipment) "Sem equipamento" else "Com equipamento")
-                    } else {
-                        Tag(ex.category.label, color = categoryColor(ex.category))
-                    }
-                    Tag(ex.level.label, color = levelColor(ex.level))
+                    if (sport != null) Tag(if (ex.noEquipment) "Sem equipamento" else "Com equipamento")
                     ex.mechanic?.let { Tag(it.label) }
                     if (ex.unilateral) Tag("Unilateral")
                     if (ex.custom) Tag("Próprio", color = PalePine)
@@ -272,7 +276,8 @@ private fun ExerciseDetailContent(
                     else ex.positions.forEach { Tag(it.label, color = sportColor(it.sport)) }
                 }
                 InfoBlock("Músculos principais", visible = ex.primary.isNotEmpty()) {
-                    ex.primary.forEach { Tag(it.label, color = PowderBlue) }
+                    // Principal em vermelho (a mesma cor do boneco e do mapa muscular).
+                    ex.primary.forEach { Tag(it.label, color = br.com.rumoaos5km.ui.theme.PoppyRed) }
                 }
                 InfoBlock("Músculos secundários", visible = ex.secondary.isNotEmpty()) {
                     ex.secondary.forEach { Tag(it.label, color = TextSecondary) }
@@ -395,15 +400,49 @@ private fun ExerciseDetailContent(
 
 @Composable
 private fun BlockTitle(text: String) {
-    Text(
+    br.com.rumoaos5km.ui.components.BracketLabel(
         text,
-        style = MaterialTheme.typography.titleMedium,
-        color = TextPrimary,
+        heading = true,
         modifier = Modifier
             .padding(horizontal = Spacing.screen)
-            .padding(top = Spacing.lg, bottom = Spacing.sm)
-            .semantics { heading() },
+            .padding(top = Spacing.lg, bottom = Spacing.sm),
     )
+}
+
+/** Ficha em 3 células: nível (barras), tipo e aparelho. */
+@Composable
+private fun FactsGrid(ex: Exercise, modifier: Modifier = Modifier) {
+    val eq = ex.equipment.firstOrNull { it != br.com.rumoaos5km.data.catalog.Equipment.PESO_CORPORAL } ?: ex.equipment.firstOrNull()
+    Row(
+        modifier
+            .fillMaxWidth()
+            .clip(MaterialTheme.shapes.medium)
+            .background(CardBg)
+            .padding(vertical = Spacing.md),
+    ) {
+        Fact("Nível", Modifier.weight(1f)) {
+            Row(verticalAlignment = Alignment.Bottom, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                br.com.rumoaos5km.ui.components.LevelBars(ex.level)
+                Text(ex.level.label, style = MaterialTheme.typography.titleSmall, color = TextPrimary, maxLines = 1)
+            }
+        }
+        Fact("Tipo", Modifier.weight(1f)) {
+            Text(ex.sport?.label ?: ex.category.label, style = MaterialTheme.typography.titleSmall, color = TextPrimary, maxLines = 1,
+                overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis)
+        }
+        Fact("Aparelho", Modifier.weight(1f)) {
+            Text(eq?.label ?: "Nenhum", style = MaterialTheme.typography.titleSmall, color = TextPrimary, maxLines = 2,
+                overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis)
+        }
+    }
+}
+
+@Composable
+private fun Fact(label: String, modifier: Modifier, content: @Composable () -> Unit) {
+    Column(modifier.padding(horizontal = Spacing.md), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+        Text(label.uppercase(), style = br.com.rumoaos5km.ui.theme.CapsLabel, color = TextTertiary)
+        content()
+    }
 }
 
 /** Título + etiquetas; não desenha nada quando não há conteúdo. */
@@ -411,12 +450,7 @@ private fun BlockTitle(text: String) {
 private fun InfoBlock(title: String, visible: Boolean, content: @Composable () -> Unit) {
     if (!visible) return
     Column(Modifier.padding(horizontal = Spacing.screen).padding(bottom = Spacing.md)) {
-        Text(
-            title,
-            style = MaterialTheme.typography.labelMedium,
-            color = TextTertiary,
-            modifier = Modifier.padding(bottom = Spacing.xs).semantics { heading() },
-        )
+        br.com.rumoaos5km.ui.components.BracketLabel(title, heading = true, modifier = Modifier.padding(bottom = Spacing.sm))
         FlowRow(
             horizontalArrangement = Arrangement.spacedBy(Spacing.sm),
             verticalArrangement = Arrangement.spacedBy(Spacing.xs),
@@ -464,12 +498,12 @@ private fun HowTo(steps: List<String>, breathing: List<String>) {
             Row(verticalAlignment = Alignment.Top) {
                 Box(
                     Modifier
-                        .size(28.dp)
+                        .size(32.dp)
                         .clip(CircleShape)
-                        .background(BrandBlue),
+                        .border(1.dp, BrandBlue.copy(alpha = 0.6f), CircleShape),
                     contentAlignment = Alignment.Center,
                 ) {
-                    Text("${i + 1}", style = MaterialTheme.typography.labelLarge, color = Black)
+                    Text("%02d".format(i + 1), style = MaterialTheme.typography.labelMedium, color = BrandBlue)
                 }
                 Text(
                     step,

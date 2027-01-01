@@ -2,6 +2,8 @@
 
 package br.com.rumoaos5km.ui.library
 
+import br.com.rumoaos5km.ui.theme.sceneBackground
+import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -537,20 +539,26 @@ fun ExerciseRow(
     Row(
         modifier = modifier
             .fillMaxWidth()
-            .heightIn(min = 72.dp)
+            .heightIn(min = 92.dp)
             .background(if (selected) MaterialTheme.colorScheme.secondaryContainer.copy(alpha = 0.55f) else Color.Transparent)
             .clickable(onClick = onClick)
             .padding(horizontal = Spacing.screen, vertical = Spacing.sm),
         verticalAlignment = Alignment.CenterVertically,
     ) {
+        val hasMotion = androidx.compose.runtime.remember(exercise.id) {
+            br.com.rumoaos5km.motion.library.MotionLibrary.has(exercise.id)
+        }
         Box(
             modifier = Modifier
-                .size(width = 44.dp, height = 56.dp)
-                .clip(MaterialTheme.shapes.small)
-                .background(CardBg),
+                .size(76.dp)
+                .sceneBackground(shape = MaterialTheme.shapes.medium, glowX = 0.5f, glowY = 0.4f, glowAlpha = 0.2f),
             contentAlignment = Alignment.Center,
         ) {
-            MuscleThumb(exercise.primary, exercise.secondary, Modifier.size(width = 40.dp, height = 52.dp))
+            if (hasMotion) {
+                br.com.rumoaos5km.ui.motion.Mannequin(exercise, Modifier.fillMaxSize().padding(4.dp), animate = false, floor = false)
+            } else {
+                MuscleThumb(exercise.primary, exercise.secondary, Modifier.size(width = 44.dp, height = 60.dp))
+            }
         }
         Column(
             Modifier
@@ -572,16 +580,25 @@ fun ExerciseRow(
                 overflow = TextOverflow.Ellipsis,
             )
             Row(
-                modifier = Modifier.padding(top = Spacing.xs),
+                modifier = Modifier.padding(top = 6.dp),
                 horizontalArrangement = Arrangement.spacedBy(Spacing.xs),
+                verticalAlignment = Alignment.CenterVertically,
             ) {
-                Tag(exercise.level.label, color = levelColor(exercise.level))
+                // Nível em 3 barras (não mais verde/âmbar/vermelho) e um ponto na cor da categoria.
+                br.com.rumoaos5km.ui.components.LevelBars(exercise.level)
+                Text(
+                    exercise.level.label,
+                    style = MaterialTheme.typography.labelMedium,
+                    color = TextSecondary,
+                    modifier = Modifier.padding(start = 2.dp, end = Spacing.xs),
+                )
                 val sport = exercise.sport
                 if (sport != null) {
                     Tag(sport.label, color = sportColor(sport))
                     if (exercise.noEquipment && exercise.positions.isNotEmpty()) Tag("Sem equip.", color = TextSecondary)
-                } else if (exercise.category != Category.MUSCULACAO) {
-                    Tag(exercise.category.label, color = categoryColor(exercise.category))
+                } else {
+                    Box(Modifier.size(6.dp).clip(androidx.compose.foundation.shape.CircleShape).background(categoryColor(exercise.category)))
+                    Text(exercise.category.label, style = MaterialTheme.typography.labelMedium, color = TextSecondary)
                 }
                 if (exercise.custom) Tag("Próprio", color = PalePine)
             }
