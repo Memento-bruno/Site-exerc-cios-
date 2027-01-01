@@ -76,6 +76,8 @@ import br.com.rumoaos5km.data.model.WorkoutSession
 import br.com.rumoaos5km.data.store.AppRepository
 import br.com.rumoaos5km.domain.Calories
 import br.com.rumoaos5km.domain.Stats
+import br.com.rumoaos5km.domain.plan.Goal
+import androidx.compose.ui.platform.LocalContext
 import br.com.rumoaos5km.ui.components.EmptyState
 import br.com.rumoaos5km.ui.components.PrimaryButton
 import br.com.rumoaos5km.ui.components.ScreenHeader
@@ -120,7 +122,10 @@ fun HomeScreen(
     onOpenReport: (sessionId: String) -> Unit,
     // Abre o construtor direto (sem passar pela aba Treinos). Sem ele, cai na aba Treinos.
     onCreateWorkout: (() -> Unit)? = null,
+    // "Treino sob medida": abre o questionário (com o objetivo já escolhido, se a pessoa tocou num).
+    onTailoredPlan: (goal: Goal?) -> Unit = {},
 ) {
+    val context = LocalContext.current
     val profile by AppRepository.profile.collectAsStateWithLifecycle()
     val workouts by AppRepository.workouts.collectAsStateWithLifecycle()
     val sessions by AppRepository.sessions.collectAsStateWithLifecycle()
@@ -137,6 +142,8 @@ fun HomeScreen(
     val today = Stats.localDate(now)
 
     val suggestion = remember(workouts, sessions, today) { suggestWorkout(workouts, sessions, today) }
+    // Depois de montado, o plano sob medida fica na aba Treinos; aqui só a jornada para quem não tem.
+    val tailored = remember(workouts) { savedTailoredPlan(context, workouts) }
     val activeSession = active
 
     LazyColumn(
@@ -162,29 +169,28 @@ fun HomeScreen(
             }
         }
 
+        // Sem plano sob medida ainda: a jornada começa aqui, no topo do Início.
+        if (tailored == null) {
+            item(key = "tailored") {
+                TailoredPlanStartCard(
+                    onStart = onTailoredPlan,
+                    modifier = Modifier.padding(horizontal = Spacing.screen).padding(bottom = Spacing.lg),
+                )
+            }
+        }
+
         item(key = "hero") {
             Column(Modifier.padding(horizontal = Spacing.screen)) {
                 if (suggestion == null) {
-                    Card(
-                        shape = MaterialTheme.shapes.large,
-                        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainer),
-                    ) {
-                        Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                            EmptyState(
-                                icon = Icons.Filled.FitnessCenter,
-                                title = "Comece por um modelo ou monte o seu",
-                                message = "Escolha os exercícios, as séries e o descanso. O Fullsterkur acompanha você na academia.",
-                                actionLabel = "Criar treino",
-                                onAction = onCreateWorkout ?: onOpenWorkouts,
-                                actionIcon = Icons.Filled.Add,
-                            )
-                            TextButton(
-                                onClick = onOpenWorkouts,
-                                modifier = Modifier.padding(bottom = Spacing.md),
-                            ) {
-                                Text("Ver modelos prontos", color = BrandBlueLight)
-                            }
-                        }
+                    // O cartão do sob medida acima é o caminho principal; aqui ficam os outros jeitos.
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Text(
+                            "Prefere montar do seu jeito?",
+                            style = MaterialTheme.typography.bodyMedium,
+                            color = TextSecondary,
+                            modifier = Modifier.weight(1f),
+                        )
+                        TextButton(onClick = onOpenWorkouts) { Text("Modelos prontos", color = BrandBlueLight) }
                     }
                 } else if (activeSession?.workoutId == suggestion.workout.id) {
                     // O treino sugerido já está aberto no cartão de cima: não repete.
@@ -213,6 +219,13 @@ fun HomeScreen(
                             text = "Trocar treino",
                             onClick = onOpenWorkouts,
                             icon = Icons.Filled.SwapHoriz,
+                            modifier = Modifier.weight(1f),
+                        )
+                    } else {
+                        SecondaryButton(
+                            text = "Criar do zero",
+                            onClick = onCreateWorkout ?: onOpenWorkouts,
+                            icon = Icons.Filled.Add,
                             modifier = Modifier.weight(1f),
                         )
                     }

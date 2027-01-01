@@ -114,7 +114,12 @@ import java.util.Locale
 
 private const val PREFS = "treino_sob_medida"
 private const val KEY_LAST = "ultimas_respostas"
-private const val STEPS = 5
+/** Perguntas essenciais: objetivo, equipamentos e quantas vezes por semana. */
+private const val STEPS = 3
+/** Passo opcional "Mais detalhes" (experiência, dores, corpo e meta). */
+private const val DETAILS = 3
+/** Resultado. */
+private const val RESULT = 4
 
 private val RequestSaver = Saver<PlanRequest, String>(
     save = { PlanJson.toJson(it) },
@@ -122,23 +127,41 @@ private val RequestSaver = Saver<PlanRequest, String>(
 )
 
 /**
- * "Treino sob medida": questionário em 5 passos (objetivo, experiência, rotina, onde treina, corpo e
- * meta) e o resultado com a leitura da meta e os treinos prontos para salvar.
+ * "Treino sob medida": três perguntas (objetivo, equipamentos disponíveis e quantas vezes por semana),
+ * um passo opcional de detalhes (experiência, dores, corpo e meta) e o resultado com a leitura da meta
+ * e os treinos prontos para salvar. [initialGoal] vem do Início, quando a pessoa já tocou num objetivo:
+ * o questionário abre direto na segunda pergunta.
  */
 @Composable
 fun PlanWizardScreen(
     onBack: () -> Unit,
     onSaved: (count: Int) -> Unit,
     onOpenExercise: (String) -> Unit,
+    initialGoal: Goal? = null,
 ) {
     val context = LocalContext.current
     val profile by AppRepository.profile.collectAsStateWithLifecycle()
-    var request by rememberSaveable(stateSaver = RequestSaver) { mutableStateOf(initialRequest(context, AppRepository.profile.value)) }
-    var step by rememberSaveable { mutableIntStateOf(0) }
+    var request by rememberSaveable(stateSaver = RequestSaver) {
+        val base = initialRequest(context, AppRepository.profile.value)
+        mutableStateOf(if (initialGoal != null) withGoal(base, initialGoal) else base)
+    }
+    var step by rememberSaveable { mutableIntStateOf(if (initialGoal != null) 1 else 0) }
+    // De onde a pessoa chegou no resultado: Voltar no resultado volta para lá.
+    var cameFromDetails by rememberSaveable { mutableStateOf(false) }
     var showEquipment by rememberSaveable { mutableStateOf(false) }
 
     fun back() {
-        if (step > 0) step-- else onBack()
+        when {
+            step == RESULT -> step = if (cameFromDetails) DETAILS else STEPS - 1
+            step == DETAILS -> step = STEPS - 1
+            initialGoal != null && step == 1 -> onBack()
+            step > 0 -> step--
+            else -> onBack()
+        }
+    }
+    fun showResult(fromDetails: Boolean) {
+        cameFromDetails = fromDetails
+        step = RESULT
     }
     BackHandler(onBack = ::back)
 
@@ -153,7 +176,7 @@ fun PlanWizardScreen(
     // O equipamento efetivo depende do conjunto escolhido e da "Minha academia" atual do perfil.
     val resolved = request.copy(equipment = request.preset.equipment(profile.availableEquipment))
     val plan: GeneratedPlan? = remember(resolved, step) {
-        if (step == STEPS) WorkoutGenerator.generate(resolved, ExerciseCatalog.all) else null
+        if (step == RESULT) WorkoutGenerator.generate(resolved, ExerciseCatalog.all) else null
     }
 
     Column(Modifier.fillMaxSize()) {
@@ -161,18 +184,26 @@ fun PlanWizardScreen(
             title = "Treino sob medida",
             onBack = ::back,
         )
-        // "01 / 05" grande e os passos em segmentos.
+        // "01 / 03" grande e os passos em segmentos.
         Row(
             Modifier.fillMaxWidth().padding(horizontal = Spacing.screen).padding(bottom = Spacing.sm),
             verticalAlignment = Alignment.Bottom,
         ) {
-            br.com.rumoaos5km.ui.components.TwoToneNumber(
-                "%02d".format((step + 1).coerceAtMost(STEPS)),
-                "/ %02d".format(STEPS),
-                style = br.com.rumoaos5km.ui.theme.NumberStyles.Stat,
-                modifier = Modifier.weight(1f),
-            )
-            br.com.rumoaos5km.ui.components.BracketLabel(if (step < STEPS) stepTitle(step) else "Seu plano", modifier = Modifier.padding(bottom = 6.dp))
+            if (step < STEPS) {
+                br.com.rumoaos5km.ui.components.TwoToneNumber(
+                    "%02d".format(step + 1),
+                    "/ %02d".format(STEPS),
+                    style = br.com.rumoaos5km.ui.theme.NumberStyles.Stat,
+                    modifier = Modifier.weight(1f),
+                )
+            } else {
+                Text(
+                    if (step == DETAILS) "Opcional" else "Pronto",
+                    style = MaterialTheme.typography.headlineSmall,
+                    modifier = Modifier.weight(1f),
+                )
+            }
+            br.com.rumoaos5km.ui.components.BracketLabel(stepTitle(step), modifier = Modifier.padding(bottom = 6.dp))
         }
         br.com.rumoaos5km.ui.components.SegmentedProgress(
             done = (step + 1).coerceAtMost(STEPS),
@@ -191,16 +222,24 @@ fun PlanWizardScreen(
         ) {
             when (step) {
                 0 -> GoalStep(request) { request = it }
-                1 -> ExperienceStep(request) { request = it }
-                2 -> RoutineStep(request) { request = it }
-                3 -> PlaceStep(request, profile, onEditGym = { showEquipment = true }) { request = it }
-                4 -> BodyStep(request) { request = it }
+                1 -> PlaceStep(request, profile, onEditGym = { showEquipment = true }) { request = it }
+                2 -> {
+                    RoutineStep(request) { request = it }
+                    DetailsShortcut(onClick = { step = DETAILS })
+                }
+                DETAILS -> {
+                    Hint("Nada aqui é obrigatório. Quanto mais o app souber, mais certeiro fica o treino e a leitura da meta.")
+                    ExperienceStep(request) { request = it }
+                    LimitationsQuestion(request) { request = it }
+                    BodyStep(request) { request = it }
+                }
                 else -> if (plan != null) {
                     ResultStep(
                         plan = plan,
                         onChange = { request = it },
                         onOpenExercise = onOpenExercise,
                     )
+                    if (!cameFromDetails) DetailsShortcut(onClick = { step = DETAILS })
                 }
             }
             Spacer(Modifier.height(Spacing.md))
@@ -213,12 +252,13 @@ fun PlanWizardScreen(
                     .padding(horizontal = Spacing.screen, vertical = Spacing.sm),
                 horizontalArrangement = Arrangement.spacedBy(Spacing.sm),
             ) {
-                if (step < STEPS) {
+                if (step < RESULT) {
                     if (step > 0) SecondaryButton(text = "Voltar", onClick = ::back, modifier = Modifier.weight(1f))
+                    val last = step >= STEPS - 1
                     PrimaryButton(
-                        text = if (step == STEPS - 1) "Montar meus treinos" else "Continuar",
-                        onClick = { step++ },
-                        icon = if (step == STEPS - 1) Icons.Filled.AutoAwesome else Icons.AutoMirrored.Filled.ArrowForward,
+                        text = if (last) "Montar treinos" else "Continuar",
+                        onClick = { if (last) showResult(fromDetails = step == DETAILS) else step++ },
+                        icon = if (last) Icons.Filled.AutoAwesome else Icons.AutoMirrored.Filled.ArrowForward,
                         modifier = Modifier.weight(if (step > 0) 1.6f else 1f),
                     )
                 } else if (plan != null) {
@@ -235,7 +275,7 @@ fun PlanWizardScreen(
                             onSaved(plan.days.size)
                         },
                         icon = Icons.Filled.Save,
-                        modifier = Modifier.weight(1.4f),
+                        modifier = Modifier.weight(1.15f),
                     )
                 }
             }
@@ -245,11 +285,19 @@ fun PlanWizardScreen(
 
 private fun stepTitle(step: Int) = when (step) {
     0 -> "Objetivo"
-    1 -> "Experiência"
-    2 -> "Rotina"
-    3 -> "Onde você treina"
-    else -> "Corpo e meta"
+    1 -> "Equipamentos"
+    2 -> "Vezes por semana"
+    DETAILS -> "Mais detalhes"
+    else -> "Seu plano"
 }
+
+/** Troca o objetivo e tira o peso-alvo quando ele não faz sentido no objetivo novo. */
+internal fun withGoal(r: PlanRequest, g: Goal): PlanRequest =
+    r.copy(goal = g, targetWeightKg = if (g.usesTargetWeight) r.targetWeightKg else null)
+
+/** Últimas respostas salvas do "Treino sob medida" (null = a pessoa nunca salvou um plano). */
+fun lastPlanAnswers(context: Context): PlanRequest? =
+    context.getSharedPreferences(PREFS, Context.MODE_PRIVATE).getString(KEY_LAST, null)?.let { runCatching { PlanJson.fromJson(it) }.getOrNull() }
 
 // ---------------------------------------------------------------------------- Estado inicial e salvar
 
@@ -295,9 +343,7 @@ private fun GoalStep(r: PlanRequest, onChange: (PlanRequest) -> Unit) {
             title = g.label,
             description = g.description,
             selected = r.goal == g,
-            onClick = {
-                onChange(r.copy(goal = g, targetWeightKg = if (g.usesTargetWeight) r.targetWeightKg else null))
-            },
+            onClick = { onChange(withGoal(r, g)) },
         )
     }
 }
@@ -322,7 +368,7 @@ private val WEEKDAY_SHORT = listOf("Seg", "Ter", "Qua", "Qui", "Sex", "Sáb", "D
 
 @Composable
 private fun RoutineStep(r: PlanRequest, onChange: (PlanRequest) -> Unit) {
-    Question("Quantos dias por semana você vai à academia?", "Pode ajustar os dias abaixo.")
+    Question("Quantas vezes por semana você vai treinar?", "O app escolhe a divisão dos treinos por aqui. Pode ajustar os dias abaixo.")
     FlowRow(horizontalArrangement = Arrangement.spacedBy(Spacing.sm), verticalArrangement = Arrangement.spacedBy(Spacing.xs)) {
         (PlanRequest.MIN_DAYS..PlanRequest.MAX_DAYS).forEach { n ->
             Pill(
@@ -359,7 +405,7 @@ private fun RoutineStep(r: PlanRequest, onChange: (PlanRequest) -> Unit) {
 
 @Composable
 private fun PlaceStep(r: PlanRequest, profile: UserProfile, onEditGym: () -> Unit, onChange: (PlanRequest) -> Unit) {
-    Question("Onde você vai treinar?", "Só entram exercícios que dá para fazer com o que você tem.")
+    Question("Quais equipamentos você tem?", "Só entram exercícios que dá para fazer com o que você tem.")
     EquipmentPreset.entries.forEach { p ->
         val description = if (p == EquipmentPreset.MINHA_ACADEMIA) {
             if (profile.availableEquipment.isEmpty()) "Você ainda não marcou nada: conta como academia completa."
@@ -367,16 +413,23 @@ private fun PlaceStep(r: PlanRequest, profile: UserProfile, onEditGym: () -> Uni
         } else {
             p.description
         }
-        OptionCard(p.label, description, r.preset == p, onClick = { onChange(r.copy(preset = p)) }) {
+        OptionCard(p.label, description, r.preset == p, onClick = {
+            onChange(r.copy(preset = p))
+            // Sem nada marcado ainda, "Minha academia" já abre a lista para marcar.
+            if (p == EquipmentPreset.MINHA_ACADEMIA && profile.availableEquipment.isEmpty()) onEditGym()
+        }) {
             if (p == EquipmentPreset.MINHA_ACADEMIA) {
                 TextButton(onClick = {
                     onChange(r.copy(preset = p))
                     onEditGym()
-                }) { Text("Editar lista de equipamentos", color = BrandBlueLight) }
+                }) { Text(if (profile.availableEquipment.isEmpty()) "Marcar meus equipamentos" else "Editar lista de equipamentos", color = BrandBlueLight) }
             }
         }
     }
+}
 
+@Composable
+private fun LimitationsQuestion(r: PlanRequest, onChange: (PlanRequest) -> Unit) {
     Question("Tem alguma dor ou limitação?", "O app tira os exercícios que mais forçam essas regiões.")
     FlowRow(horizontalArrangement = Arrangement.spacedBy(Spacing.sm), verticalArrangement = Arrangement.spacedBy(Spacing.xs)) {
         Pill(text = "Nenhuma", selected = r.limitations.isEmpty(), onClick = { onChange(r.copy(limitations = emptySet())) })
@@ -743,6 +796,28 @@ private fun Question(title: String, subtitle: String?) {
         Text(title, style = MaterialTheme.typography.headlineSmall, modifier = Modifier.semantics { heading() })
         if (subtitle != null) {
             Text(subtitle, style = MaterialTheme.typography.bodyMedium, color = TextSecondary, modifier = Modifier.padding(top = Spacing.xs))
+        }
+    }
+}
+
+/** Link para o passo opcional, no fim da terceira pergunta. */
+@Composable
+private fun DetailsShortcut(onClick: () -> Unit) {
+    Card(
+        colors = CardDefaults.cardColors(containerColor = CardBg),
+        shape = MaterialTheme.shapes.medium,
+        modifier = Modifier.fillMaxWidth().padding(top = Spacing.sm).clickable(onClick = onClick),
+    ) {
+        Row(Modifier.padding(Spacing.md), verticalAlignment = Alignment.CenterVertically) {
+            Column(Modifier.weight(1f)) {
+                Text("Quer deixar ainda mais certeiro?", style = MaterialTheme.typography.titleSmall)
+                Text(
+                    "Opcional: experiência, dores, peso e prazo da meta.",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = TextSecondary,
+                )
+            }
+            Icon(Icons.AutoMirrored.Filled.ArrowForward, contentDescription = null, tint = BrandBlueLight)
         }
     }
 }

@@ -121,6 +121,8 @@ fun WorkoutsScreen(
     onRunPlan: () -> Unit = {},
 ) {
     val workouts by AppRepository.workouts.collectAsStateWithLifecycle()
+    val planContext = androidx.compose.ui.platform.LocalContext.current
+    val tailored = androidx.compose.runtime.remember(workouts) { br.com.rumoaos5km.ui.home.savedTailoredPlan(planContext, workouts) }
     val sessions by AppRepository.sessions.collectAsStateWithLifecycle()
     val host = remember { SnackbarHostState() }
     val scope = rememberCoroutineScope()
@@ -272,7 +274,11 @@ fun WorkoutsScreen(
             }
 
             item(key = "generator") {
-                GeneratorCard(onClick = onGenerate, modifier = Modifier.padding(horizontal = Spacing.screen))
+                if (tailored != null) {
+                    br.com.rumoaos5km.ui.home.TailoredPlanSummaryCard(plan = tailored, onRedo = onGenerate, modifier = Modifier.padding(horizontal = Spacing.screen))
+                } else {
+                    GeneratorCard(onClick = onGenerate, modifier = Modifier.padding(horizontal = Spacing.screen))
+                }
             }
             item(key = "run-plan") {
                 br.com.rumoaos5km.ui.drills.RunPlanEntryCard(

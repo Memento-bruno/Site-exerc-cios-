@@ -54,7 +54,7 @@ data class GeneratedPlan(
     }
 
     private fun planNotes(): String = buildString {
-        append("Treino sob medida · ${request.goal.label} · ${request.daysPerWeek}x por semana · ${GoalCheck.weeksText(request.weeks)}.\n")
+        append("$TAILORED_NOTES_PREFIX · ${request.goal.label} · ${request.daysPerWeek}x por semana · ${GoalCheck.weeksText(request.weeks)}.\n")
         append(GoalCheck.phases(request).firstOrNull { it.title.contains("Progressão") }?.text ?: "")
     }.trim()
 }
@@ -823,3 +823,6 @@ object WorkoutGenerator {
     private fun minutes(items: List<WorkoutItem>, byId: Map<String, Exercise>): Int =
         WARMUP_MIN + (items.sumOf { seconds(it, byId) } + 59) / 60
 }
+
+/** Começo das notas dos treinos salvos pelo "Treino sob medida" (o Início usa para achar o plano). */
+const val TAILORED_NOTES_PREFIX = "Treino sob medida"

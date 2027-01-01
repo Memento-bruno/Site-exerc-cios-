@@ -75,6 +75,7 @@ import br.com.rumoaos5km.ui.home.HomeScreen
 import br.com.rumoaos5km.ui.library.ExerciseDetailScreen
 import br.com.rumoaos5km.ui.library.LibraryScreen
 import br.com.rumoaos5km.ui.plan.PlanWizardScreen
+import br.com.rumoaos5km.domain.plan.Goal
 import br.com.rumoaos5km.ui.report.ReportScreen
 import br.com.rumoaos5km.ui.session.ActiveSessionBar
 import br.com.rumoaos5km.ui.session.SessionScreen
@@ -111,7 +112,8 @@ object Routes {
     const val BUILDER = "montar?id={id}"
     const val SESSION = "sessao"
     const val REPORT = "relatorio/{id}"
-    const val PLAN = "sob-medida"
+    const val PLAN = "sob-medida?objetivo={objetivo}"
+    fun plan(goal: Goal? = null) = if (goal == null) "sob-medida" else "sob-medida?objetivo=${goal.name}"
     const val DRILLS = "drills"
     const val DRILL_SPORT = "drills/{sport}"
     const val RUN_PLAN = "corrida-plano"
@@ -245,12 +247,13 @@ fun FullsterkurApp(openSessionRequest: Int = 0) {
                     onOpenHistory = { nav.goToTab(Tab.Historico) },
                     onOpenReport = { nav.navigate(Routes.report(it)) },
                     onCreateWorkout = { nav.navigate(Routes.builder(null)) },
+                    onTailoredPlan = { nav.navigate(Routes.plan(it)) },
                 )
             }
             composable(Tab.Treinos.route) {
                 WorkoutsScreen(
                     onCreate = { nav.navigate(Routes.builder(null)) },
-                    onGenerate = { nav.navigate(Routes.PLAN) },
+                    onGenerate = { nav.navigate(Routes.plan()) },
                     onRunPlan = { nav.navigate(Routes.RUN_PLAN) },
                     onEdit = { nav.navigate(Routes.builder(it)) },
                     onStart = ::startWorkout,
@@ -287,11 +290,21 @@ fun FullsterkurApp(openSessionRequest: Int = 0) {
                     onOpenExercise = { nav.navigate(Routes.exercise(it)) },
                 )
             }
-            composable(Routes.PLAN) {
+            composable(
+                Routes.PLAN,
+                arguments = listOf(navArgument("objetivo") { type = NavType.StringType; nullable = true; defaultValue = null }),
+            ) { entry ->
+                val goal = Goal.entries.firstOrNull { it.name == entry.arguments?.getString("objetivo") }
                 PlanWizardScreen(
                     onBack = { nav.popBackStack() },
-                    onSaved = { nav.goToTab(Tab.Treinos) },
+                    // Depois de montado, o plano fica na aba Treinos (o Início mostra o treino do dia).
+                    // Fecha o questionário antes: senão ele volta salvo quando a pessoa toca em Início.
+                    onSaved = {
+                        nav.popBackStack()
+                        nav.goToTab(Tab.Treinos)
+                    },
                     onOpenExercise = { nav.navigate(Routes.exercise(it)) },
+                    initialGoal = goal,
                 )
             }
             composable(Routes.DRILLS) {
