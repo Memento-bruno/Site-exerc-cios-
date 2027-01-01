@@ -6,7 +6,7 @@ fun interface Prop {
 }
 
 /** Peça parada no mundo (banco, rack, máquina...). */
-class StaticProp(private val list: List<Shape>) : Prop {
+class StaticProp(val list: List<Shape>) : Prop {
     override fun shapes(s: Skeleton) = list
 }
 
