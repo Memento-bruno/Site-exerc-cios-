@@ -72,6 +72,11 @@ import br.com.rumoaos5km.ui.theme.TextPrimary
 import br.com.rumoaos5km.ui.theme.TextSecondary
 import br.com.rumoaos5km.ui.theme.onFill
 import br.com.rumoaos5km.ui.workouts.WorkoutsScreen
+import br.com.rumoaos5km.ui.drills.DrillSportScreen
+import br.com.rumoaos5km.ui.drills.DrillsHomeScreen
+import br.com.rumoaos5km.ui.run.RunPlanScreen
+import br.com.rumoaos5km.data.catalog.Sport
+import br.com.rumoaos5km.data.model.Workout
 import java.time.Duration
 import java.time.Instant
 
@@ -91,6 +96,10 @@ object Routes {
     const val SESSION = "sessao"
     const val REPORT = "relatorio/{id}"
     const val PLAN = "sob-medida"
+    const val DRILLS = "drills"
+    const val DRILL_SPORT = "drills/{sport}"
+    const val RUN_PLAN = "corrida-plano"
+    fun drillSport(s: Sport) = "drills/${s.name}"
     fun exercise(id: String) = "exercicio/$id"
     fun builder(id: String?) = if (id == null) "montar" else "montar?id=$id"
     fun report(id: String) = "relatorio/$id"
@@ -138,9 +147,9 @@ fun FullsterkurApp(openSessionRequest: Int = 0) {
         runCatching { notificationPermission.launch(Manifest.permission.POST_NOTIFICATIONS) }
     }
 
-    fun beginNew(workoutId: String?) {
+    fun beginNew(workoutId: String?, built: Workout? = null) {
         askNotificationsOnce()
-        AppRepository.startSession(workoutId?.let { AppRepository.workout(it) })
+        AppRepository.startSession(built ?: workoutId?.let { AppRepository.workout(it) })
         openSession()
     }
 
@@ -157,12 +166,22 @@ fun FullsterkurApp(openSessionRequest: Int = 0) {
         }
     }
 
+    /** Começa um treino montado na hora (plano de corrida), que não está salvo em Treinos. */
+    fun startBuilt(w: Workout) {
+        val active = AppRepository.active.value
+        when {
+            active == null -> beginNew(w.id, w)
+            active.workoutId == w.id -> openSession()
+            else -> pendingStart = PendingStart(w.id, w)
+        }
+    }
+
     val activeSession by AppRepository.active.collectAsStateWithLifecycle()
     val pending = pendingStart
     val openSessionNow = activeSession
     // Se o treino aberto terminou enquanto o diálogo estava na tela, não há o que perguntar.
     if (pending != null && openSessionNow != null) {
-        val target = pending.workoutId?.let { AppRepository.workout(it)?.name } ?: "Treino livre"
+        val target = pending.built?.name ?: pending.workoutId?.let { AppRepository.workout(it)?.name } ?: "Treino livre"
         ActiveWorkoutDialog(
             active = openSessionNow,
             targetName = target,
@@ -177,7 +196,7 @@ fun FullsterkurApp(openSessionRequest: Int = 0) {
                 RestAlarm.clearEnd(context)
                 SetTimerStore.clear()
                 AppRepository.discardActive()
-                beginNew(pending.workoutId)
+                beginNew(pending.workoutId, pending.built)
             },
             onDismiss = { pendingStart = null },
         )
@@ -229,12 +248,16 @@ fun FullsterkurApp(openSessionRequest: Int = 0) {
                 WorkoutsScreen(
                     onCreate = { nav.navigate(Routes.builder(null)) },
                     onGenerate = { nav.navigate(Routes.PLAN) },
+                    onRunPlan = { nav.navigate(Routes.RUN_PLAN) },
                     onEdit = { nav.navigate(Routes.builder(it)) },
                     onStart = ::startWorkout,
                 )
             }
             composable(Tab.Exercicios.route) {
-                LibraryScreen(onOpenExercise = { nav.navigate(Routes.exercise(it)) })
+                LibraryScreen(
+                    onOpenExercise = { nav.navigate(Routes.exercise(it)) },
+                    onOpenDrills = { nav.navigate(Routes.DRILLS) },
+                )
             }
             composable(Tab.Historico.route) {
                 HistoryScreen(
@@ -268,6 +291,28 @@ fun FullsterkurApp(openSessionRequest: Int = 0) {
                     onOpenExercise = { nav.navigate(Routes.exercise(it)) },
                 )
             }
+            composable(Routes.DRILLS) {
+                DrillsHomeScreen(
+                    onBack = { nav.popBackStack() },
+                    onOpenSport = { nav.navigate(Routes.drillSport(it)) },
+                )
+            }
+            composable(Routes.DRILL_SPORT) { entry ->
+                val sport = Sport.entries.firstOrNull { it.name == entry.arguments?.getString("sport") } ?: Sport.CORRIDA
+                DrillSportScreen(
+                    sport = sport,
+                    onBack = { nav.popBackStack() },
+                    onOpenExercise = { nav.navigate(Routes.exercise(it)) },
+                    onOpenBuilder = { nav.navigate(Routes.builder(it)) },
+                    onOpenRunPlan = { nav.navigate(Routes.RUN_PLAN) },
+                )
+            }
+            composable(Routes.RUN_PLAN) {
+                RunPlanScreen(
+                    onBack = { nav.popBackStack() },
+                    onStart = ::startBuilt,
+                )
+            }
             composable(Routes.SESSION) {
                 SessionScreen(
                     onMinimize = { nav.popBackStack() },
@@ -290,7 +335,7 @@ fun FullsterkurApp(openSessionRequest: Int = 0) {
 }
 
 /** Treino que a pessoa pediu para começar enquanto outro estava aberto (null = treino livre). */
-private data class PendingStart(val workoutId: String?)
+private data class PendingStart(val workoutId: String?, val built: Workout? = null)
 
 private const val UI_PREFS = "interface"
 private const val KEY_NOTIFICATION_ASKED = "notificacao_pedida"

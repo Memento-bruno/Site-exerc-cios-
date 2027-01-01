@@ -12,6 +12,13 @@ import java.text.Normalizer
  * - [available]: "só o que dá para fazer com isto" (minha academia): todo equipamento do exercício precisa
  *   estar no conjunto; peso corporal sempre conta como disponível.
  */
+/** Filtro rápido "com ou sem equipamento". */
+enum class EquipmentMode(val label: String) {
+    TODOS("Todos"),
+    SEM("Sem equipamento"),
+    COM("Com equipamento"),
+}
+
 data class ExerciseFilter(
     val query: String = "",
     val categories: Set<Category> = emptySet(),
@@ -20,6 +27,10 @@ data class ExerciseFilter(
     val equipment: Set<Equipment> = emptySet(),
     val levels: Set<Level> = emptySet(),
     val available: Set<Equipment> = emptySet(),
+    val sports: Set<Sport> = emptySet(),
+    /** Posições: o drill serve a alguma delas ou é geral do esporte (sem posição). */
+    val positions: Set<Position> = emptySet(),
+    val equipmentMode: EquipmentMode = EquipmentMode.TODOS,
 )
 
 /**
@@ -87,6 +98,7 @@ object ExerciseCatalog {
         val cats = if (ex.category in STRENGTH) STRENGTH else setOf(ex.category)
         return items.asSequence()
             .filter { it.id != id && it.category in cats && it.primary.any { m -> m in main } }
+            .filter { ex.sport == null || it.sport == ex.sport }
             .filter { available.isEmpty() || canDoWith(it, available) }
             .sortedByDescending {
                 it.primary.count { m -> m in main } * 4 +
@@ -102,7 +114,17 @@ object ExerciseCatalog {
 
     /** true se todo equipamento do exercício está em [available] (peso corporal sempre conta). */
     fun canDoWith(e: Exercise, available: Set<Equipment>): Boolean =
-        e.equipment.all { it in available || it == Equipment.PESO_CORPORAL }
+        e.equipment.all { it in available || it.isNone }
+
+    /** Drills de um esporte (e posição, se dada), com o filtro de equipamento. */
+    fun drills(sport: Sport, position: Position? = null, mode: EquipmentMode = EquipmentMode.TODOS): List<Exercise> =
+        search(ExerciseFilter(sports = setOf(sport), positions = setOfNotNull(position), equipmentMode = mode))
+
+    private fun matchesMode(e: Exercise, mode: EquipmentMode) = when (mode) {
+        EquipmentMode.TODOS -> true
+        EquipmentMode.SEM -> e.noEquipment
+        EquipmentMode.COM -> !e.noEquipment
+    }
 
     /** Busca com filtros. Com texto, quem tem o termo no começo do nome vem primeiro. */
     fun search(filter: ExerciseFilter): List<Exercise> {
@@ -115,6 +137,9 @@ object ExerciseCatalog {
                 (filter.muscles.isEmpty() || (e.primary + e.secondary).any { it in filter.muscles }) &&
                 (filter.equipment.isEmpty() || e.equipment.any { it in filter.equipment }) &&
                 (filter.available.isEmpty() || canDoWith(e, filter.available)) &&
+                (filter.sports.isEmpty() || e.sport in filter.sports) &&
+                (filter.positions.isEmpty() || e.positions.isEmpty() || e.positions.any { it in filter.positions }) &&
+                matchesMode(e, filter.equipmentMode) &&
                 (terms.isEmpty() || terms.all { t -> searchText(e).contains(t) })
         }
         if (terms.isEmpty()) return found
@@ -138,6 +163,7 @@ object ExerciseCatalog {
                     e.primary.joinToString(" ") { it.label + " " + it.group.label },
                     e.secondary.joinToString(" ") { it.label },
                     e.equipment.joinToString(" ") { it.label }, e.category.label,
+                    e.sport?.label.orEmpty(), e.positions.joinToString(" ") { it.label },
                 ).joinToString(" "),
             )
         }
@@ -177,6 +203,8 @@ object ExerciseCatalog {
         defaultReps = o.optIntOrNull("defaultReps"),
         defaultSeconds = o.optIntOrNull("defaultSeconds"),
         defaultRestSec = o.optInt("defaultRestSec", 90),
+        sport = o.optStringOrNull("sport")?.let { runCatching { Sport.valueOf(it) }.getOrNull() },
+        positions = enums(o, "positions") { Position.valueOf(it) },
         custom = o.optBoolean("custom", false),
     )
 
@@ -192,6 +220,8 @@ object ExerciseCatalog {
         put("aliases", JSONArray(e.aliases)); e.variationOf?.let { put("variationOf", it) }
         put("defaultSets", e.defaultSets); e.defaultReps?.let { put("defaultReps", it) }
         e.defaultSeconds?.let { put("defaultSeconds", it) }; put("defaultRestSec", e.defaultRestSec)
+        e.sport?.let { put("sport", it.name) }
+        if (e.positions.isNotEmpty()) put("positions", JSONArray(e.positions.map { it.name }))
         put("custom", e.custom)
     }
 

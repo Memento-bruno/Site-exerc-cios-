@@ -62,6 +62,8 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import br.com.rumoaos5km.data.catalog.Category
 import br.com.rumoaos5km.data.catalog.Equipment
+import br.com.rumoaos5km.data.catalog.EquipmentMode
+import br.com.rumoaos5km.data.catalog.Sport
 import br.com.rumoaos5km.data.catalog.EquipmentKind
 import br.com.rumoaos5km.data.catalog.Exercise
 import br.com.rumoaos5km.data.catalog.ExerciseCatalog
@@ -71,6 +73,7 @@ import br.com.rumoaos5km.data.catalog.MuscleGroup
 import br.com.rumoaos5km.ui.components.Pill
 import br.com.rumoaos5km.ui.components.PrimaryButton
 import br.com.rumoaos5km.ui.components.SecondaryButton
+import br.com.rumoaos5km.ui.components.SegmentedTabs
 import br.com.rumoaos5km.ui.components.Tag
 import br.com.rumoaos5km.ui.components.levelColor
 import br.com.rumoaos5km.ui.muscle.MuscleThumb
@@ -83,6 +86,7 @@ import br.com.rumoaos5km.ui.theme.TextPrimary
 import br.com.rumoaos5km.ui.theme.TextSecondary
 import br.com.rumoaos5km.ui.theme.TextTertiary
 import br.com.rumoaos5km.ui.theme.categoryColor
+import br.com.rumoaos5km.ui.theme.sportColor
 
 /**
  * Estado dos filtros da biblioteca, compartilhado pela aba Exercícios e pelo seletor.
@@ -96,9 +100,13 @@ class LibraryFilterState {
     var levels by mutableStateOf(emptySet<Level>())
     /** "Só da minha academia": usa `UserProfile.availableEquipment`. */
     var onlyMine by mutableStateOf(false)
+    var sports by mutableStateOf(emptySet<Sport>())
+    /** Todos / só sem equipamento / só com equipamento. */
+    var equipmentMode by mutableStateOf(EquipmentMode.TODOS)
 
     /** Filtros ativos fora a busca e os grupos musculares (para o contador do botão "Filtros"). */
-    val sheetCount: Int get() = categories.size + equipment.size + levels.size + (if (onlyMine) 1 else 0)
+    val sheetCount: Int get() = categories.size + equipment.size + levels.size + sports.size +
+        (if (onlyMine) 1 else 0) + (if (equipmentMode != EquipmentMode.TODOS) 1 else 0)
 
     val hasAnyFilter: Boolean get() = sheetCount > 0 || groups.isNotEmpty() || query.isNotBlank()
 
@@ -109,6 +117,8 @@ class LibraryFilterState {
         equipment = equipment,
         levels = levels,
         available = if (onlyMine) gym else emptySet(),
+        sports = sports,
+        equipmentMode = equipmentMode,
     )
 
     fun clearAll() {
@@ -122,6 +132,8 @@ class LibraryFilterState {
         equipment = emptySet()
         levels = emptySet()
         onlyMine = false
+        sports = emptySet()
+        equipmentMode = EquipmentMode.TODOS
     }
 
     companion object {
@@ -134,6 +146,8 @@ class LibraryFilterState {
                     s.equipment.joinToString(",") { it.name },
                     s.levels.joinToString(",") { it.name },
                     s.onlyMine,
+                    s.sports.joinToString(",") { it.name },
+                    s.equipmentMode.name,
                 )
             },
             restore = { l ->
@@ -144,6 +158,8 @@ class LibraryFilterState {
                     equipment = decode<Equipment>(l.getOrNull(3) as? String)
                     levels = decode<Level>(l.getOrNull(4) as? String)
                     onlyMine = l.getOrNull(5) as? Boolean ?: false
+                    sports = decode<Sport>(l.getOrNull(6) as? String)
+                    equipmentMode = EquipmentMode.entries.firstOrNull { it.name == l.getOrNull(7) } ?: EquipmentMode.TODOS
                 }
             },
         )
@@ -239,6 +255,15 @@ fun LibraryFilterBar(
                 icon = Icons.Filled.Tune,
             )
         }
+        item(key = "sem-equipamento") {
+            Pill(
+                text = "Sem equipamento",
+                selected = state.equipmentMode == EquipmentMode.SEM,
+                onClick = {
+                    state.equipmentMode = if (state.equipmentMode == EquipmentMode.SEM) EquipmentMode.TODOS else EquipmentMode.SEM
+                },
+            )
+        }
         if (hasGym) {
             item(key = "academia") {
                 Pill(
@@ -272,6 +297,25 @@ fun ActiveFilterPills(state: LibraryFilterState, modifier: Modifier = Modifier) 
             item(key = "a-academia") {
                 Pill("Minha academia", selected = true, onClick = { state.onlyMine = false }, trailingIcon = Icons.Filled.Close)
             }
+        }
+        if (state.equipmentMode != EquipmentMode.TODOS) {
+            item(key = "a-modo") {
+                Pill(
+                    state.equipmentMode.label,
+                    selected = true,
+                    onClick = { state.equipmentMode = EquipmentMode.TODOS },
+                    trailingIcon = Icons.Filled.Close,
+                )
+            }
+        }
+        items(state.sports.toList(), key = { "a-s-" + it.name }) { sp ->
+            Pill(
+                sp.label,
+                selected = true,
+                color = sportColor(sp),
+                onClick = { state.sports = state.sports - sp },
+                trailingIcon = Icons.Filled.Close,
+            )
         }
         items(state.categories.toList(), key = { "a-c-" + it.name }) { c ->
             Pill(
@@ -379,6 +423,18 @@ fun LibraryFiltersSheet(
                 }
             }
 
+            SheetGroupTitle("Esporte e luta")
+            FlowRow(horizontalArrangement = Arrangement.spacedBy(Spacing.sm), verticalArrangement = Arrangement.spacedBy(Spacing.xs)) {
+                Sport.entries.forEach { sp ->
+                    Pill(
+                        sp.label,
+                        selected = sp in state.sports,
+                        color = sportColor(sp),
+                        onClick = { state.sports = state.sports.toggle(sp) },
+                    )
+                }
+            }
+
             SheetGroupTitle("Nível")
             FlowRow(horizontalArrangement = Arrangement.spacedBy(Spacing.sm), verticalArrangement = Arrangement.spacedBy(Spacing.xs)) {
                 Level.entries.forEach { l ->
@@ -392,6 +448,7 @@ fun LibraryFiltersSheet(
             }
 
             SheetGroupTitle("Equipamento")
+            EquipmentModeTabs(state.equipmentMode, onChange = { state.equipmentMode = it })
             EquipmentKind.entries.forEach { kind ->
                 val list = Equipment.entries.filter { it.kind == kind }
                 if (list.isNotEmpty()) {
@@ -426,6 +483,17 @@ fun LibraryFiltersSheet(
     }
 }
 
+/** Seletor "Todos / Sem equipamento / Com equipamento" (biblioteca, seletor e drills). */
+@Composable
+fun EquipmentModeTabs(mode: EquipmentMode, onChange: (EquipmentMode) -> Unit, modifier: Modifier = Modifier) {
+    SegmentedTabs(
+        options = listOf("Todos", "Sem equip.", "Com equip."),
+        selectedIndex = mode.ordinal,
+        onSelect = { onChange(EquipmentMode.entries[it]) },
+        modifier = modifier,
+    )
+}
+
 @Composable
 private fun SheetGroupTitle(text: String) {
     Text(
@@ -441,6 +509,14 @@ private fun SheetGroupTitle(text: String) {
 
 /** "Halteres · Peito" */
 fun exerciseSubtitle(e: Exercise): String {
+    e.sport?.let { sp ->
+        val where = when {
+            e.positions.isNotEmpty() -> e.positions.joinToString(", ") { it.label }
+            e.noEquipment -> "Sem equipamento"
+            else -> e.equipment.firstOrNull { !it.isNone }?.label ?: "Geral"
+        }
+        return "${sp.label} · $where"
+    }
     val eq = e.equipment.firstOrNull { it != Equipment.PESO_CORPORAL } ?: e.equipment.firstOrNull()
     val muscle = e.primary.firstOrNull()
     return listOfNotNull(eq?.label ?: "Sem equipamento", muscle?.group?.label).joinToString(" · ")
@@ -500,7 +576,11 @@ fun ExerciseRow(
                 horizontalArrangement = Arrangement.spacedBy(Spacing.xs),
             ) {
                 Tag(exercise.level.label, color = levelColor(exercise.level))
-                if (exercise.category != Category.MUSCULACAO) {
+                val sport = exercise.sport
+                if (sport != null) {
+                    Tag(sport.label, color = sportColor(sport))
+                    if (exercise.noEquipment && exercise.positions.isNotEmpty()) Tag("Sem equip.", color = TextSecondary)
+                } else if (exercise.category != Category.MUSCULACAO) {
                     Tag(exercise.category.label, color = categoryColor(exercise.category))
                 }
                 if (exercise.custom) Tag("Próprio", color = PalePine)

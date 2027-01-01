@@ -59,11 +59,14 @@ enum class EquipmentKind(val label: String) {
     BANCO("Bancos e estações"),
     ACESSORIO("Acessórios"),
     CARDIO("Cardio"),
+    ESPORTE("Esportes e lutas"),
     NENHUM("Sem equipamento"),
 }
 
 enum class Equipment(val label: String, val kind: EquipmentKind) {
     PESO_CORPORAL("Peso corporal", EquipmentKind.NENHUM),
+    /** Uma parede firme (passes, arremessos, apoio). Conta como "sem equipamento". */
+    PAREDE("Parede", EquipmentKind.NENHUM),
     // Pesos livres
     BARRA("Barra olímpica", EquipmentKind.PESO_LIVRE),
     BARRA_W("Barra W", EquipmentKind.PESO_LIVRE),
@@ -140,6 +143,24 @@ enum class Equipment(val label: String, val kind: EquipmentKind) {
     ESCADA("Simulador de escada", EquipmentKind.CARDIO),
     AIR_BIKE("Air bike", EquipmentKind.CARDIO),
     SKI_ERG("Ski erg", EquipmentKind.CARDIO),
+    // Esportes e lutas
+    CONES("Cones", EquipmentKind.ESPORTE),
+    ESCADA_AGILIDADE("Escada de agilidade", EquipmentKind.ESPORTE),
+    MINI_BARREIRAS("Mini barreiras", EquipmentKind.ESPORTE),
+    BOLA_FUTEBOL_AMERICANO("Bola de futebol americano", EquipmentKind.ESPORTE),
+    BOLA_BASQUETE("Bola de basquete", EquipmentKind.ESPORTE),
+    CESTA("Cesta de basquete", EquipmentKind.ESPORTE),
+    BOLA_FUTEBOL("Bola de futebol", EquipmentKind.ESPORTE),
+    GOL("Gol / trave", EquipmentKind.ESPORTE),
+    BOLA_TENIS("Bola de tênis", EquipmentKind.ESPORTE),
+    SACO_PANCADA("Saco de pancada", EquipmentKind.ESPORTE),
+    LUVAS_BOXE("Luvas de boxe", EquipmentKind.ESPORTE),
+    BONECO_GRAPPLING("Boneco de grappling", EquipmentKind.ESPORTE),
+    KIMONO("Kimono / faixa", EquipmentKind.ESPORTE),
+    ;
+
+    /** Não precisa de nada além do corpo (peso corporal ou uma parede). */
+    val isNone: Boolean get() = kind == EquipmentKind.NENHUM
 }
 
 enum class Category(val label: String) {
@@ -150,6 +171,50 @@ enum class Category(val label: String) {
     CARDIO("Cardio"),
     PLIOMETRIA("Pliometria"),
     FUNCIONAL("Funcional"),
+    /** Drill de esporte ou luta para fazer sozinho (sempre com [Exercise.sport]). */
+    DRILL("Drills de esporte"),
+}
+
+/** Tipo de modalidade, para agrupar os esportes na tela de drills. */
+enum class SportKind(val label: String) {
+    COLETIVO("Esportes com bola"),
+    CORRIDA("Corrida"),
+    LUTA("Lutas"),
+}
+
+/** Esporte ou luta de um drill. */
+enum class Sport(val label: String, val kind: SportKind, val blurb: String) {
+    FUTEBOL_AMERICANO("Futebol americano", SportKind.COLETIVO, "Drills por posição: do quarterback à linha."),
+    BASQUETE("Basquete", SportKind.COLETIVO, "Drible, arremesso, finalização e defesa."),
+    FUTEBOL("Futebol", SportKind.COLETIVO, "Do goleiro ao atacante, treino por posição."),
+    CORRIDA("Corrida", SportKind.CORRIDA, "Técnica, velocidade e fôlego para ir mais longe."),
+    BOXE("Boxe", SportKind.LUTA, "Sombra, saco, esquivas e trabalho de pés."),
+    KARATE("Karatê", SportKind.LUTA, "Kihon, chutes, bases e kata em casa."),
+    JIU_JITSU("Jiu-jitsu", SportKind.LUTA, "Fugas, quedas, guarda e movimentação de solo."),
+    KRAV_MAGA("Krav maga", SportKind.LUTA, "Golpes, defesas e combinações de defesa pessoal."),
+    ;
+
+    val positions: List<Position> get() = Position.entries.filter { it.sport == this }
+}
+
+/** Posição em campo, para os esportes que treinam por posição. */
+enum class Position(val label: String, val sport: Sport) {
+    // Futebol americano
+    QB("Quarterback", Sport.FUTEBOL_AMERICANO),
+    RB("Running back", Sport.FUTEBOL_AMERICANO),
+    WR("Wide receiver", Sport.FUTEBOL_AMERICANO),
+    TE("Tight end", Sport.FUTEBOL_AMERICANO),
+    OL("Linha ofensiva", Sport.FUTEBOL_AMERICANO),
+    DL("Linha defensiva", Sport.FUTEBOL_AMERICANO),
+    LB("Linebacker", Sport.FUTEBOL_AMERICANO),
+    DB("Cornerback e safety", Sport.FUTEBOL_AMERICANO),
+    ST("Kicker e punter", Sport.FUTEBOL_AMERICANO),
+    // Futebol
+    GOLEIRO("Goleiro", Sport.FUTEBOL),
+    ZAGUEIRO("Zagueiro", Sport.FUTEBOL),
+    VOLANTE("Volante", Sport.FUTEBOL),
+    MEIA("Meia", Sport.FUTEBOL),
+    ATACANTE("Atacante", Sport.FUTEBOL),
 }
 
 enum class Level(val label: String) {
@@ -203,6 +268,13 @@ data class Exercise(
     val defaultReps: Int?,
     val defaultSeconds: Int?,
     val defaultRestSec: Int,
+    /** Esporte do drill (só na categoria [Category.DRILL]). */
+    val sport: Sport? = null,
+    /** Posições a que o drill serve. Vazio = todas (drill geral do esporte). */
+    val positions: List<Position> = emptyList(),
     /** true = criado pela pessoa (fica em `exercicios-proprios.json`, pode ser editado e apagado). */
     val custom: Boolean = false,
-)
+) {
+    /** Sem equipamento: só o corpo (ou uma parede). */
+    val noEquipment: Boolean get() = equipment.all { it.isNone }
+}

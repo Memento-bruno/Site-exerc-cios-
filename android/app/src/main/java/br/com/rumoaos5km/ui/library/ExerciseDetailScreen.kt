@@ -110,6 +110,7 @@ import br.com.rumoaos5km.ui.theme.TextSecondary
 import br.com.rumoaos5km.ui.theme.TextTertiary
 import br.com.rumoaos5km.ui.theme.Warning
 import br.com.rumoaos5km.ui.theme.categoryColor
+import br.com.rumoaos5km.ui.theme.sportColor
 import br.com.rumoaos5km.ui.theme.workoutColor
 import java.time.ZoneId
 import java.time.format.DateTimeFormatter
@@ -212,7 +213,7 @@ private fun ExerciseDetailContent(
             TopBarBack(
                 title = ex.name,
                 onBack = onBack,
-                subtitle = ex.category.label,
+                subtitle = ex.sport?.let { "Drill de ${it.label.lowercase()}" } ?: ex.category.label,
                 actions = {
                     if (ex.custom) {
                         IconButton(onClick = { confirmDelete = true }) {
@@ -253,13 +254,23 @@ private fun ExerciseDetailContent(
                     horizontalArrangement = Arrangement.spacedBy(Spacing.sm),
                     verticalArrangement = Arrangement.spacedBy(Spacing.xs),
                 ) {
-                    Tag(ex.category.label, color = categoryColor(ex.category))
+                    val sport = ex.sport
+                    if (sport != null) {
+                        Tag(sport.label, color = sportColor(sport))
+                        Tag(if (ex.noEquipment) "Sem equipamento" else "Com equipamento")
+                    } else {
+                        Tag(ex.category.label, color = categoryColor(ex.category))
+                    }
                     Tag(ex.level.label, color = levelColor(ex.level))
                     ex.mechanic?.let { Tag(it.label) }
                     if (ex.unilateral) Tag("Unilateral")
                     if (ex.custom) Tag("Próprio", color = PalePine)
                 }
 
+                InfoBlock("Posições", visible = ex.sport != null && ex.sport.positions.isNotEmpty()) {
+                    if (ex.positions.isEmpty()) Tag("Todas as posições", color = sportColor(ex.sport!!))
+                    else ex.positions.forEach { Tag(it.label, color = sportColor(it.sport)) }
+                }
                 InfoBlock("Músculos principais", visible = ex.primary.isNotEmpty()) {
                     ex.primary.forEach { Tag(it.label, color = PowderBlue) }
                 }

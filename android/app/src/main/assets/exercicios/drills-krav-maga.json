@@ -1,0 +1,925 @@
+[
+ {
+  "id": "krav-postura-passiva-e-de-luta",
+  "name": "Postura passiva e postura de luta",
+  "category": "DRILL",
+  "sport": "KRAV_MAGA",
+  "positions": [],
+  "primary": [
+   "QUADRICEPS",
+   "PANTURRILHA"
+  ],
+  "secondary": [
+   "GLUTEO_MEDIO",
+   "DELTOIDE_ANTERIOR",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Treine sozinho num espaço livre de uns 2 × 2 m e imagine um agressor à sua frente; os golpes são no ar, sem contato.",
+   "Postura passiva: pés levemente afastados, um meio passo à frente, mãos abertas à frente do peito com as palmas para fora, como quem diz \"calma\".",
+   "Ao sinal (conte 3 ou use um alarme), passe explosivamente para a postura de luta: dobre os joelhos, leve o pé de trás meio passo para trás e suba as mãos até o rosto.",
+   "Segure 2 segundos olhando para o agressor imaginário e volte à postura passiva.",
+   "Cada transição passiva → luta conta uma repetição."
+  ],
+  "tips": [
+   "A postura passiva protege sem parecer agressiva: mãos já entre você e a ameaça.",
+   "Mantenha a respiração controlada e o olhar atento ao redor.",
+   "Progrida reagindo a sinais aleatórios (aplicativo de timer)."
+  ],
+  "mistakes": [
+   "Deixar as mãos baixas na postura passiva.",
+   "Pés na mesma linha, sem base.",
+   "Olhar para o chão na transição."
+  ],
+  "aliases": [
+   "fighting stance",
+   "passive stance",
+   "postura de combate",
+   "guarda passiva"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 30
+ },
+ {
+  "id": "krav-golpe-de-palma",
+  "name": "Golpe de palma (palm strike) no ar",
+  "category": "DRILL",
+  "sport": "KRAV_MAGA",
+  "positions": [],
+  "primary": [
+   "DELTOIDE_ANTERIOR",
+   "TRICEPS"
+  ],
+  "secondary": [
+   "PEITORAL",
+   "SERRATIL",
+   "OBLIQUOS",
+   "PANTURRILHA",
+   "ANTEBRACO"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Treine sozinho num espaço livre de uns 2 × 2 m e imagine um agressor à sua frente; os golpes são no ar, sem contato.",
+   "Fique na postura de luta: pé esquerdo à frente (destros), joelhos dobrados, peso na ponta dos pés, mãos abertas ou fechadas na altura do rosto e queixo baixo.",
+   "Dobre o punho para trás e use a base da palma (parte dura perto do punho) como superfície de impacto, dedos levemente dobrados.",
+   "Empurre a palma em linha reta à altura do queixo do agressor imaginário, girando o quadril e o pé de trás, como num direto.",
+   "Volte a mão rápido para o rosto. Alterne: palma da frente e palma de trás. Cada golpe conta uma repetição."
+  ],
+  "tips": [
+   "A palma protege os ossos da mão e é ideal para autodefesa sem luvas.",
+   "Expire forte em cada golpe.",
+   "Acelere sem perder o retorno da mão."
+  ],
+  "mistakes": [
+   "Bater com os dedos esticados para a frente.",
+   "Socar só com o braço, sem girar o quadril.",
+   "Deixar a outra mão cair."
+  ],
+  "aliases": [
+   "palm strike",
+   "golpe de palma",
+   "palma",
+   "palm heel"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 20,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "krav-martelo",
+  "name": "Golpe de martelo (hammer fist) no ar",
+  "category": "DRILL",
+  "sport": "KRAV_MAGA",
+  "positions": [],
+  "primary": [
+   "DELTOIDE_ANTERIOR",
+   "TRICEPS",
+   "DORSAL"
+  ],
+  "secondary": [
+   "OBLIQUOS",
+   "ABDOMEN",
+   "ANTEBRACO",
+   "QUADRICEPS"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Treine sozinho num espaço livre de uns 2 × 2 m e imagine um agressor à sua frente; os golpes são no ar, sem contato.",
+   "Fique na postura de luta: pé esquerdo à frente (destros), joelhos dobrados, peso na ponta dos pés, mãos abertas ou fechadas na altura do rosto e queixo baixo.",
+   "Feche a mão e use a base do punho (lado do dedo mínimo) como um martelo.",
+   "Erga o punho acima da cabeça, cotovelo dobrado, e desça em arco até a altura do rosto do agressor imaginário, dobrando levemente os joelhos.",
+   "Volte à guarda e repita; depois treine o martelo lateral (em arco horizontal) e para trás, olhando por cima do ombro.",
+   "Cada golpe conta uma repetição; alterne as mãos."
+  ],
+  "tips": [
+   "Use o peso do corpo descendo junto com o golpe.",
+   "Punho firme e alinhado com o antebraço.",
+   "Expire no impacto imaginário."
+  ],
+  "mistakes": [
+   "Bater com os nós dos dedos.",
+   "Esticar o cotovelo até travar.",
+   "Subir a mão longe da cabeça, deixando o rosto aberto."
+  ],
+  "aliases": [
+   "hammer fist",
+   "martelo",
+   "punho martelo",
+   "golpe de martelo"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 16,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "krav-cotovelada-frontal",
+  "name": "Cotovelada horizontal (frente)",
+  "category": "DRILL",
+  "sport": "KRAV_MAGA",
+  "positions": [],
+  "primary": [
+   "PEITORAL",
+   "OBLIQUOS",
+   "DELTOIDE_ANTERIOR"
+  ],
+  "secondary": [
+   "ABDOMEN",
+   "QUADRICEPS",
+   "PANTURRILHA",
+   "TRICEPS"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 5.5,
+  "unilateral": false,
+  "steps": [
+   "Treine sozinho num espaço livre de uns 2 × 2 m e imagine um agressor à sua frente; os golpes são no ar, sem contato.",
+   "Fique na postura de luta: pé esquerdo à frente (destros), joelhos dobrados, peso na ponta dos pés, mãos abertas ou fechadas na altura do rosto e queixo baixo.",
+   "Dobre totalmente o braço de trás, mão aberta perto da orelha, e erga o cotovelo até a altura do ombro.",
+   "Gire o pé de trás e o quadril e passe o cotovelo em arco horizontal à altura do queixo do agressor imaginário, na distância curta.",
+   "Pare o cotovelo na linha do centro e volte à guarda.",
+   "Faça metade das repetições com cada braço (a da frente girando para o outro lado)."
+  ],
+  "tips": [
+   "A cotovelada é golpe de curta distância: imagine o agressor a um palmo.",
+   "O giro do corpo dá a força; o braço fica travado dobrado.",
+   "Proteja o rosto com a mão livre."
+  ],
+  "mistakes": [
+   "Abrir o cotovelo longe do corpo, como um cruzado.",
+   "Girar só o ombro sem girar o pé.",
+   "Olhar para o lado no golpe."
+  ],
+  "aliases": [
+   "elbow strike",
+   "cotovelada",
+   "horizontal elbow",
+   "cotovelada frontal"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 16,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "krav-cotovelada-lateral-e-para-tras",
+  "name": "Cotovelada lateral e para trás",
+  "category": "DRILL",
+  "sport": "KRAV_MAGA",
+  "positions": [],
+  "primary": [
+   "DELTOIDE_POSTERIOR",
+   "TRICEPS",
+   "OBLIQUOS"
+  ],
+  "secondary": [
+   "DELTOIDE_LATERAL",
+   "ROMBOIDES",
+   "ABDOMEN",
+   "QUADRICEPS"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 5.0,
+  "unilateral": true,
+  "steps": [
+   "Treine sozinho num espaço livre de uns 2 × 2 m e imagine um agressor à sua frente; os golpes são no ar, sem contato.",
+   "Imagine um agressor ao seu lado esquerdo: olhe para ele, dobre o braço esquerdo com a mão junto ao peito e empurre o cotovelo para o lado, à altura do rosto dele.",
+   "Agora imagine um agressor atrás de você: olhe por cima do ombro, leve o peso para trás e empurre o cotovelo para trás, à altura das costelas dele.",
+   "Volte à postura de luta de frente.",
+   "Repita com o outro braço. Cada cotovelada conta uma repetição."
+  ],
+  "tips": [
+   "Sempre olhe antes de golpear, como faria numa situação real.",
+   "O movimento é curto e explosivo, com o corpo acompanhando.",
+   "Depois do golpe, vire-se para a ameaça em postura de luta."
+  ],
+  "mistakes": [
+   "Golpear sem olhar para o alvo.",
+   "Esticar o braço (o golpe é com a ponta do cotovelo).",
+   "Perder o equilíbrio jogando o tronco para trás."
+  ],
+  "aliases": [
+   "side elbow",
+   "back elbow",
+   "cotovelada lateral",
+   "cotovelada para trás",
+   "cotovelada reversa"
+  ],
+  "variationOf": "krav-cotovelada-frontal",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "krav-joelhada-direta",
+  "name": "Joelhada direta com clinch no ar",
+  "category": "DRILL",
+  "sport": "KRAV_MAGA",
+  "positions": [],
+  "primary": [
+   "FLEXORES_QUADRIL",
+   "ABDOMEN",
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO",
+   "PANTURRILHA",
+   "DORSAL",
+   "BICEPS"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 6.0,
+  "unilateral": true,
+  "steps": [
+   "Treine sozinho num espaço livre de uns 2 × 2 m e imagine um agressor à sua frente; os golpes são no ar, sem contato.",
+   "Imagine que você segura o agressor pelos ombros ou pela nuca: braços à frente, mãos na altura do rosto dele.",
+   "Puxe as mãos para baixo e, ao mesmo tempo, suba o joelho de trás com força para a frente e para cima, à altura do abdômen dele.",
+   "Projete o quadril à frente no final e fique na ponta do pé de apoio.",
+   "Recoloque o pé atrás e repita; troque a perna na metade. Cada joelhada conta uma repetição."
+  ],
+  "tips": [
+   "Puxe com os braços e empurre com o quadril ao mesmo tempo.",
+   "Expire forte a cada joelhada.",
+   "Mantenha o tronco reto, sem se curvar sobre o joelho."
+  ],
+  "mistakes": [
+   "Inclinar o tronco para trás demais e perder o equilíbrio.",
+   "Subir o joelho sem projetar o quadril.",
+   "Soltar as mãos e baixar a guarda."
+  ],
+  "aliases": [
+   "knee strike",
+   "joelhada",
+   "clinch knee",
+   "joelhada frontal"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 16,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "krav-chute-frontal-baixo",
+  "name": "Chute frontal baixo (groin kick) no ar",
+  "category": "DRILL",
+  "sport": "KRAV_MAGA",
+  "positions": [],
+  "primary": [
+   "QUADRICEPS",
+   "FLEXORES_QUADRIL"
+  ],
+  "secondary": [
+   "ABDOMEN",
+   "GLUTEO_MEDIO",
+   "PANTURRILHA",
+   "TIBIAL"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 6.0,
+  "unilateral": true,
+  "steps": [
+   "Treine sozinho num espaço livre de uns 2 × 2 m e imagine um agressor à sua frente; os golpes são no ar, sem contato.",
+   "Fique na postura de luta: pé esquerdo à frente (destros), joelhos dobrados, peso na ponta dos pés, mãos abertas ou fechadas na altura do rosto e queixo baixo.",
+   "Transfira o peso para a perna da frente e suba o joelho de trás.",
+   "Estenda a perna de baixo para cima como um chicote, mirando a região baixa (virilha) do agressor imaginário com o peito do pé ou a canela.",
+   "Recolha a perna dobrando o joelho e recoloque o pé atrás, de volta à postura de luta.",
+   "Cada chute conta uma repetição; troque a perna na metade das séries."
+  ],
+  "tips": [
+   "Chute rápido e curto: o objetivo é velocidade, não altura.",
+   "Mantenha as mãos no rosto durante o chute.",
+   "Expire no chute e recolha sempre a perna antes de apoiar."
+  ],
+  "mistakes": [
+   "Chutar alto e perder o equilíbrio.",
+   "Deixar a perna esticada no ar depois do chute.",
+   "Inclinar o tronco muito para trás."
+  ],
+  "aliases": [
+   "groin kick",
+   "front kick",
+   "chute frontal",
+   "chute na virilha",
+   "chute baixo"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 16,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "krav-teep-defensivo",
+  "name": "Chute defensivo (teep) no ar",
+  "category": "DRILL",
+  "sport": "KRAV_MAGA",
+  "positions": [],
+  "primary": [
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "FLEXORES_QUADRIL",
+   "ABDOMEN",
+   "PANTURRILHA",
+   "POSTERIORES"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 6.0,
+  "unilateral": true,
+  "steps": [
+   "Treine sozinho num espaço livre de uns 2 × 2 m e imagine um agressor à sua frente; os golpes são no ar, sem contato.",
+   "Fique na postura de luta: pé esquerdo à frente (destros), joelhos dobrados, peso na ponta dos pés, mãos abertas ou fechadas na altura do rosto e queixo baixo.",
+   "Suba o joelho da frente até a altura da cintura, com o pé flexionado (dedos para cima).",
+   "Empurre a sola do pé para a frente, à altura do abdômen do agressor imaginário, estendendo o quadril como quem empurra uma porta.",
+   "Incline levemente o tronco para trás para manter o equilíbrio e recolha a perna dobrando o joelho.",
+   "Recoloque o pé à frente na postura de luta. Cada chute conta uma repetição; troque a base na metade."
+  ],
+  "tips": [
+   "O teep afasta o agressor e cria espaço para fugir.",
+   "Empurre com o calcanhar/sola, não com a ponta dos pés.",
+   "Mantenha a guarda alta no chute."
+  ],
+  "mistakes": [
+   "Chutar só estendendo o joelho, sem empurrar com o quadril.",
+   "Cair para a frente depois do chute.",
+   "Baixar as mãos para se equilibrar."
+  ],
+  "aliases": [
+   "teep",
+   "push kick",
+   "chute de empurrão",
+   "chute defensivo",
+   "front push kick"
+  ],
+  "variationOf": "krav-chute-frontal-baixo",
+  "defaultSets": 3,
+  "defaultReps": 16,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "krav-defesa-360",
+  "name": "Defesa 360 no ar",
+  "category": "DRILL",
+  "sport": "KRAV_MAGA",
+  "positions": [],
+  "primary": [
+   "DELTOIDE_ANTERIOR",
+   "DELTOIDE_LATERAL",
+   "ANTEBRACO"
+  ],
+  "secondary": [
+   "TRICEPS",
+   "OBLIQUOS",
+   "ABDOMEN",
+   "TRAPEZIO"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 4.5,
+  "unilateral": false,
+  "steps": [
+   "Treine sozinho num espaço livre de uns 2 × 2 m e imagine um agressor à sua frente; os golpes são no ar, sem contato.",
+   "Comece na postura passiva, mãos à frente do peito.",
+   "Faça os bloqueios com o antebraço, um de cada vez, voltando à posição inicial: 1) acima da cabeça, 2) diagonal alta, 3) lateral à altura da cabeça, 4) lateral à altura das costelas, 5) diagonal baixa.",
+   "Em cada bloqueio, o antebraço fica firme com o cotovelo dobrado uns 90° e os dedos juntos e esticados.",
+   "Faça a sequência com o braço esquerdo e depois com o direito. Cada sequência de um braço conta uma repetição."
+  ],
+  "tips": [
+   "Bloqueio é um movimento curto e explosivo, como uma batida com o antebraço.",
+   "Mexa o corpo junto, dobrando os joelhos nos bloqueios baixos.",
+   "Progrida chamando as posições fora de ordem."
+  ],
+  "mistakes": [
+   "Esticar o braço no bloqueio.",
+   "Abrir os dedos (risco de machucá-los).",
+   "Olhar para o braço em vez de olhar para a ameaça."
+  ],
+  "aliases": [
+   "360 defense",
+   "defesa 360",
+   "bloqueios externos",
+   "outside defense"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "krav-defende-e-contra-ataca",
+  "name": "Defesa e contra-ataque simultâneo",
+  "category": "DRILL",
+  "sport": "KRAV_MAGA",
+  "positions": [],
+  "primary": [
+   "DELTOIDE_ANTERIOR",
+   "TRICEPS",
+   "OBLIQUOS"
+  ],
+  "secondary": [
+   "PEITORAL",
+   "ANTEBRACO",
+   "ABDOMEN",
+   "QUADRICEPS",
+   "PANTURRILHA"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 6.5,
+  "unilateral": false,
+  "steps": [
+   "Treine sozinho num espaço livre de uns 2 × 2 m e imagine um agressor à sua frente; os golpes são no ar, sem contato.",
+   "Fique na postura de luta: pé esquerdo à frente (destros), joelhos dobrados, peso na ponta dos pés, mãos abertas ou fechadas na altura do rosto e queixo baixo.",
+   "Imagine um soco em arco vindo do lado esquerdo: bloqueie com o antebraço esquerdo na lateral da cabeça (defesa 360).",
+   "No mesmo instante do bloqueio, solte um soco reto ou golpe de palma com a mão direita.",
+   "Emende mais dois contra-ataques (martelo e joelhada, por exemplo) e recue dois passos para trás olhando ao redor.",
+   "Repita do outro lado. Cada sequência conta uma repetição."
+  ],
+  "tips": [
+   "Defesa e ataque saem juntos: não espere o bloqueio terminar.",
+   "Sempre termine saindo de perto e verificando o ambiente.",
+   "Expire em cada golpe."
+  ],
+  "mistakes": [
+   "Bloquear e só depois contra-atacar.",
+   "Ficar parado depois da sequência.",
+   "Girar de costas para a ameaça."
+  ],
+  "aliases": [
+   "burst",
+   "bursting",
+   "defesa e ataque",
+   "contra-ataque simultâneo",
+   "retzev"
+  ],
+  "variationOf": "krav-defesa-360",
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "krav-levantar-tecnico",
+  "name": "Levantar do chão em segurança (technical stand-up)",
+  "category": "DRILL",
+  "sport": "KRAV_MAGA",
+  "positions": [],
+  "primary": [
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO",
+   "TRICEPS"
+  ],
+  "secondary": [
+   "ABDOMEN",
+   "OBLIQUOS",
+   "DELTOIDE_POSTERIOR",
+   "POSTERIORES"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 5.0,
+  "unilateral": true,
+  "steps": [
+   "Sente-se no chão com as pernas à frente, o pé direito apoiado no chão e a mão esquerda apoiada atrás do quadril.",
+   "Proteja o rosto com a mão direita e mantenha os olhos no agressor imaginário.",
+   "Empurre o chão com a mão de apoio e o pé direito e erga o quadril.",
+   "Passe a perna esquerda por baixo do corpo, para trás, apoiando o pé atrás da mão.",
+   "Tire a mão do chão e levante-se já em postura de luta, recuando um passo. Cada levantada conta uma repetição; troque o lado."
+  ],
+  "tips": [
+   "Nunca levante de frente para o agressor com o rosto desprotegido.",
+   "A perna que passa por baixo vai bem para trás para você ficar fora de alcance.",
+   "Faça devagar até o movimento ficar automático."
+  ],
+  "mistakes": [
+   "Levantar para a frente, aproximando-se do agressor.",
+   "Olhar para o chão enquanto levanta.",
+   "Apoiar a mão longe demais e desequilibrar."
+  ],
+  "aliases": [
+   "technical stand-up",
+   "levantada técnica",
+   "stand up in base",
+   "levantar em base"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 8,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "krav-burpee-e-combinacao",
+  "name": "Burpee com combinação (estresse)",
+  "category": "DRILL",
+  "sport": "KRAV_MAGA",
+  "positions": [],
+  "primary": [
+   "QUADRICEPS",
+   "PEITORAL",
+   "DELTOIDE_ANTERIOR"
+  ],
+  "secondary": [
+   "TRICEPS",
+   "ABDOMEN",
+   "GLUTEO_MAXIMO",
+   "FLEXORES_QUADRIL",
+   "OBLIQUOS"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 8.0,
+  "unilateral": false,
+  "steps": [
+   "Treine sozinho num espaço livre de uns 2 × 2 m e imagine um agressor à sua frente; os golpes são no ar, sem contato.",
+   "Comece em pé, em postura de luta.",
+   "Faça um burpee: agache, mãos no chão, salte os pés para trás, volte os pés e levante-se.",
+   "Já na postura de luta, solte com força: golpe de palma, cotovelada e joelhada.",
+   "Recue dois passos olhando ao redor. Cada burpee + combinação conta uma repetição."
+  ],
+  "tips": [
+   "O cansaço imita o estresse de uma situação real: mantenha a técnica.",
+   "Expire em cada golpe.",
+   "Use intervalos de 30 s de trabalho e 30 s de descanso."
+  ],
+  "mistakes": [
+   "Golpes sem base, pés juntos.",
+   "Esquecer de recuar e olhar ao redor no final.",
+   "Deixar a lombar afundar na prancha."
+  ],
+  "aliases": [
+   "burpee",
+   "stress drill",
+   "condicionamento de estresse",
+   "burpee krav maga"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 8,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "krav-sprint-e-golpes",
+  "name": "Sprint no lugar com golpes",
+  "category": "DRILL",
+  "sport": "KRAV_MAGA",
+  "positions": [],
+  "primary": [
+   "QUADRICEPS",
+   "FLEXORES_QUADRIL",
+   "DELTOIDE_ANTERIOR"
+  ],
+  "secondary": [
+   "PANTURRILHA",
+   "TRICEPS",
+   "ABDOMEN",
+   "OBLIQUOS",
+   "GLUTEO_MAXIMO"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 9.0,
+  "unilateral": false,
+  "steps": [
+   "Treine sozinho num espaço livre de uns 2 × 2 m e imagine um agressor à sua frente; os golpes são no ar, sem contato.",
+   "Corra no lugar o mais rápido que puder por 10 segundos, elevando os joelhos e movendo os braços.",
+   "Pare em postura de luta e solte 10 golpes rápidos: socos retos ou golpes de palma alternados.",
+   "Emende de volta a corrida no lugar e repita o ciclo até o fim da série.",
+   "No final da série, caminhe e respire fundo antes da próxima."
+  ],
+  "tips": [
+   "Transições rápidas: da corrida para a postura de luta sem pausa.",
+   "Mantenha o queixo baixo mesmo ofegante.",
+   "Se tiver espaço, troque a corrida no lugar por sprints curtos de 10–15 m."
+  ],
+  "mistakes": [
+   "Socar com os pés juntos logo após a corrida.",
+   "Reduzir a velocidade da corrida a um trote.",
+   "Prender a respiração nos golpes."
+  ],
+  "aliases": [
+   "sprint and strike",
+   "sprint e golpes",
+   "corrida com golpes",
+   "stress drill"
+  ],
+  "variationOf": null,
+  "defaultSets": 4,
+  "defaultReps": null,
+  "defaultSeconds": 45,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "krav-chutes-do-chao",
+  "name": "Chutes do chão (ground kicks)",
+  "category": "DRILL",
+  "sport": "KRAV_MAGA",
+  "positions": [],
+  "primary": [
+   "QUADRICEPS",
+   "ABDOMEN",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "FLEXORES_QUADRIL",
+   "OBLIQUOS",
+   "POSTERIORES",
+   "TRICEPS"
+  ],
+  "equipment": [
+   "COLCHONETE"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 6.0,
+  "unilateral": false,
+  "steps": [
+   "Deite de costas sobre o colchonete, com os pés voltados para o agressor imaginário.",
+   "Proteja o rosto com as mãos e mantenha o queixo no peito, costas apoiadas.",
+   "Recolha o joelho junto ao peito e chute com o calcanhar para a frente e para cima, como quem empurra o joelho de alguém em pé.",
+   "Recolha a perna rápido e alterne as pernas. Cada chute conta uma repetição.",
+   "No final da série, levante-se com a técnica de levantar em segurança."
+  ],
+  "tips": [
+   "Chute com o calcanhar, pé flexionado.",
+   "Gire sobre o quadril para manter os pés voltados para o agressor.",
+   "Expire forte a cada chute."
+  ],
+  "mistakes": [
+   "Levantar a cabeça e soltar a guarda.",
+   "Chutar com a ponta dos pés.",
+   "Deixar a perna esticada no ar."
+  ],
+  "aliases": [
+   "ground kicks",
+   "chutes no chão",
+   "chute deitado",
+   "defesa no chão"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 16,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "krav-saco-palma-e-martelo",
+  "name": "Saco de pancada: palma e martelo",
+  "category": "DRILL",
+  "sport": "KRAV_MAGA",
+  "positions": [],
+  "primary": [
+   "DELTOIDE_ANTERIOR",
+   "TRICEPS",
+   "OBLIQUOS"
+  ],
+  "secondary": [
+   "PEITORAL",
+   "DORSAL",
+   "ANTEBRACO",
+   "QUADRICEPS",
+   "PANTURRILHA"
+  ],
+  "equipment": [
+   "SACO_PANCADA"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 7.0,
+  "unilateral": false,
+  "steps": [
+   "Confira se o saco está firme e fique em postura de luta a um braço de distância.",
+   "Alterne golpes de palma retos no centro do saco, na altura de um rosto.",
+   "Inclua martelos descendo sobre o topo do saco e martelos laterais.",
+   "Trabalhe em rounds de 1–2 min, respirando a cada golpe e movendo os pés entre as sequências."
+  ],
+  "tips": [
+   "Bata com a base da palma, punho firme.",
+   "Golpes que atravessam o alvo e voltam rápido.",
+   "Use luvas ou bandagem se sentir a pele irritar."
+  ],
+  "mistakes": [
+   "Bater com os dedos ou com o punho dobrado.",
+   "Empurrar o saco em vez de golpear.",
+   "Ficar parado colado no saco."
+  ],
+  "aliases": [
+   "palm strike bag",
+   "saco palma",
+   "hammer fist bag",
+   "saco martelo"
+  ],
+  "variationOf": "krav-golpe-de-palma",
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 90,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "krav-saco-joelhada-clinch",
+  "name": "Saco de pancada: joelhadas em clinch",
+  "category": "DRILL",
+  "sport": "KRAV_MAGA",
+  "positions": [],
+  "primary": [
+   "FLEXORES_QUADRIL",
+   "ABDOMEN",
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO",
+   "BICEPS",
+   "DORSAL",
+   "PANTURRILHA"
+  ],
+  "equipment": [
+   "SACO_PANCADA"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 7.5,
+  "unilateral": false,
+  "steps": [
+   "Abrace o saco pela parte de cima com as duas mãos, como se segurasse o agressor pela nuca.",
+   "Puxe o saco levemente para você e suba o joelho de trás com força, acertando o saco na altura do abdômen.",
+   "Recoloque o pé e alterne as pernas, projetando o quadril a cada joelhada.",
+   "Faça rounds de 30–60 s."
+  ],
+  "tips": [
+   "Puxe com os braços e empurre com o quadril ao mesmo tempo.",
+   "Acerte com a parte de cima do joelho.",
+   "Expire a cada golpe."
+  ],
+  "mistakes": [
+   "Se curvar sobre o saco.",
+   "Bater com a canela em vez do joelho.",
+   "Perder o ritmo e apoiar o pé longe."
+  ],
+  "aliases": [
+   "clinch knees",
+   "joelhada no saco",
+   "knee bag",
+   "joelhada clinch"
+  ],
+  "variationOf": "krav-joelhada-direta",
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 45,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "krav-saco-chute-frontal",
+  "name": "Saco de pancada: chute frontal baixo",
+  "category": "DRILL",
+  "sport": "KRAV_MAGA",
+  "positions": [],
+  "primary": [
+   "QUADRICEPS",
+   "FLEXORES_QUADRIL"
+  ],
+  "secondary": [
+   "ABDOMEN",
+   "GLUTEO_MEDIO",
+   "PANTURRILHA",
+   "TIBIAL"
+  ],
+  "equipment": [
+   "SACO_PANCADA"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 7.0,
+  "unilateral": true,
+  "steps": [
+   "Use um saco longo (que chegue perto do chão) e fique em postura de luta a uma perna de distância.",
+   "Suba o joelho de trás e estenda a perna de baixo para cima, acertando a parte baixa do saco com o peito do pé ou a canela.",
+   "Recolha a perna e volte à postura de luta.",
+   "Faça as repetições com uma perna e depois com a outra. Cada chute conta uma repetição."
+  ],
+  "tips": [
+   "Chute rápido e curto, guarda alta.",
+   "Comece com força média para acostumar o pé.",
+   "Expire a cada chute."
+  ],
+  "mistakes": [
+   "Chutar com os dedos (risco de lesão).",
+   "Empurrar o saco em vez de chicotear.",
+   "Ficar longe demais e perder o equilíbrio."
+  ],
+  "aliases": [
+   "groin kick bag",
+   "chute no saco",
+   "front kick bag",
+   "chute baixo no saco"
+  ],
+  "variationOf": "krav-chute-frontal-baixo",
+  "defaultSets": 3,
+  "defaultReps": 16,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ }
+]
