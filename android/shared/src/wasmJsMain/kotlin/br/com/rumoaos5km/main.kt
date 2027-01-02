@@ -36,7 +36,12 @@ import kotlinx.browser.document
 import kotlinx.coroutines.MainScope
 import kotlinx.coroutines.async
 import kotlinx.coroutines.awaitAll
+import kotlinx.coroutines.coroutineScope
 import kotlinx.coroutines.launch
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.withFrameNanos
+import br.com.rumoaos5km.platform.webMarkReady
+import br.com.rumoaos5km.platform.webReportFailure
 
 private val FONT_FILES = listOf(
     "inter_tight_light", "inter_tight_regular", "inter_tight_medium",
@@ -44,11 +49,21 @@ private val FONT_FILES = listOf(
 )
 
 /** Versão web do Fullsterkur (a do iPhone): o mesmo app do Android, desenhado no navegador. */
-@OptIn(ExperimentalComposeUiApi::class)
 fun main() {
     Platform.hooks = WebHooks
     webUnlockAudio()
     MainScope().launch {
+        try {
+            start()
+        } catch (e: Throwable) {
+            webReportFailure("abertura: " + (e.message ?: e.toString()))
+        }
+    }
+}
+
+@OptIn(ExperimentalComposeUiApi::class)
+private suspend fun start() = coroutineScope {
+    run {
         val fonts = FONT_FILES.map { name ->
             async { name to runCatching { Res.readBytes("font/$name.ttf") }.getOrNull() }
         }
@@ -57,7 +72,6 @@ fun main() {
         AppStartup.init(exercises.await())
         val host = document.getElementById("app") ?: document.body!!
         ComposeViewport(host) { WebApp() }
-        document.getElementById("carregando")?.let { it.parentNode?.removeChild(it) }
     }
 }
 
@@ -71,6 +85,12 @@ private fun WebApp() {
         DisposableEffect(Unit) {
             WebToast.listener = { text -> scope.launch { snackbar.currentSnackbarData?.dismiss(); snackbar.showSnackbar(text) } }
             onDispose { WebToast.listener = null }
+        }
+        // A tela "Abrindo…" só sai depois que o app desenhou de verdade.
+        LaunchedEffect(Unit) {
+            withFrameNanos { }
+            withFrameNanos { }
+            webMarkReady()
         }
         Box(Modifier.fillMaxSize()) {
             FullsterkurApp()

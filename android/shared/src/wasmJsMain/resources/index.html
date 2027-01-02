@@ -25,7 +25,15 @@
     #carregando .barra::after { content: ""; display: block; width: 40%; height: 100%; background: #B9E2F5;
       animation: vai 1.1s ease-in-out infinite; }
     @keyframes vai { from { transform: translateX(-100%); } to { transform: translateX(250%); } }
-    #sem-suporte { display: none; padding: 32px; color: #fff; font: 16px/1.5 -apple-system, system-ui, sans-serif; }
+    #sem-suporte { display: none; position: fixed; inset: 0; z-index: 20; background: #0B0B0B; padding: 48px 28px;
+      color: #fff; font: 17px/1.5 -apple-system, system-ui, sans-serif; }
+    #falha { display: none; position: fixed; inset: 0; z-index: 30; overflow: auto; background: #0B0B0B; color: #fff;
+      padding: 48px 20px 32px; font: 15px/1.45 -apple-system, system-ui, sans-serif; -webkit-user-select: text; user-select: text; }
+    #falha b { font-size: 19px; }
+    #falha pre { white-space: pre-wrap; word-break: break-word; font: 11px/1.4 ui-monospace, Menlo, monospace; color: #B9E2F5;
+      background: #111a20; padding: 12px; border-radius: 12px; }
+    #falha button { margin-top: 12px; font: 600 16px -apple-system, system-ui, sans-serif; padding: 12px 20px;
+      border-radius: 999px; border: 0; background: #B9E2F5; color: #0B0B0B; }
   </style>
 </head>
 <body>
@@ -35,23 +43,56 @@
     <div class="barra"></div>
     <div>Abrindo o Fullsterkur…</div>
   </div>
-  <div id="sem-suporte">Este navegador é antigo demais para o Fullsterkur. No iPhone, atualize para o iOS 18.2 ou mais novo e abra no Safari.</div>
+  <div id="sem-suporte">Este iPhone ainda não abre o Fullsterkur. Atualize para o iOS 18.2 ou mais novo (Ajustes › Geral › Atualização de Software) e abra de novo pelo Safari.</div>
+  <div id="falha">
+    <b>O Fullsterkur não conseguiu abrir.</b>
+    <p>Tire um print desta tela e mande para o suporte. Depois tente fechar e abrir de novo.</p>
+    <pre id="falha-detalhes"></pre>
+    <button id="falha-recarregar" type="button">Tentar de novo</button>
+  </div>
   <script>
+    // Diagnóstico: guarda os erros e mostra na tela se o app não abrir (ou sempre, com ?diag no link).
+    (function () {
+      var erros = [];
+      window.__fsErros = erros;
+      function anota(t) { erros.push(String(t).slice(0, 400)); if (window.__fsDiag) mostra(); }
+      window.addEventListener("error", function (e) { anota("erro: " + (e.message || e) + (e.filename ? " @" + e.filename.split("/").pop() + ":" + e.lineno : "")); });
+      window.addEventListener("unhandledrejection", function (e) { anota("promessa: " + (e.reason && (e.reason.stack || e.reason.message) || e.reason)); });
+      var ce = console.error;
+      console.error = function () { try { anota("console: " + Array.prototype.join.call(arguments, " ")); } catch (x) {} return ce.apply(console, arguments); };
+      function info() {
+        var gl = "sem WebGL2";
+        try { var c = document.createElement("canvas"); var g = c.getContext("webgl2"); if (g) gl = "WebGL2 ok"; } catch (x) {}
+        return navigator.userAgent + "\n" + gl + " · tela " + screen.width + "x" + screen.height + " @" + devicePixelRatio +
+          " · janela " + innerWidth + "x" + innerHeight + (navigator.standalone ? " · ícone" : " · navegador");
+      }
+      function mostra() {
+        var f = document.getElementById("falha");
+        document.getElementById("falha-detalhes").textContent = info() + "\n\n" + (erros.length ? erros.join("\n") : "(nenhum erro registrado)");
+        f.style.display = "block";
+      }
+      window.__fsMostraFalha = mostra;
+      window.__fsDiag = /[?&]diag/.test(location.search);
+      document.getElementById("falha-recarregar").onclick = function () { location.reload(); };
+      // Se em 25 s o app não desenhou a primeira tela, mostra o que aconteceu.
+      setTimeout(function () { if (!window.__fsPronto) mostra(); }, 25000);
+      if (window.__fsDiag) setTimeout(mostra, 4000);
+    })();
     // Precisa de WebAssembly com coleta de lixo (Safari 18.2+ no iOS 18.2, Chrome 119+).
     (function () {
       function semSuporte() {
-        document.getElementById("carregando").style.display = "none";
+        var c = document.getElementById("carregando"); if (c) c.style.display = "none";
         document.getElementById("sem-suporte").style.display = "block";
+        window.__fsPronto = true;
       }
-      if (typeof WebAssembly !== "object") { semSuporte(); return; }
-      window.addEventListener("error", function (e) {
-        if (document.getElementById("carregando") && /wasm|WebAssembly|CompileError/i.test(String(e.message))) semSuporte();
-      });
-      window.addEventListener("unhandledrejection", function (e) {
-        if (document.getElementById("carregando") && /wasm|WebAssembly|CompileError/i.test(String(e.reason))) semSuporte();
-      });
+      var gc = false;
+      try {
+        gc = typeof WebAssembly === "object" && WebAssembly.validate(new Uint8Array([0, 97, 115, 109, 1, 0, 0, 0, 1, 5, 1, 95, 1, 120, 0]));
+      } catch (e) {}
+      if (!gc) { semSuporte(); return; }
       var s = document.createElement("script");
       s.src = "fullsterkur.js";
+      s.onerror = function () { window.__fsErros.push("não baixou fullsterkur.js"); window.__fsMostraFalha(); };
       document.body.appendChild(s);
     })();
     if ("serviceWorker" in navigator) {

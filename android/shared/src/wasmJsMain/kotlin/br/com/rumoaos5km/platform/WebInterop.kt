@@ -182,3 +182,25 @@ internal object WebBack {
         if (stack.isNotEmpty()) runCatching { window.history.pushState(null, "", window.location.href) }
     }
 }
+
+// ---------------------------------------------------------------- Abertura
+
+private fun jsMarkReady(): Unit = js(
+    """{
+    window.__fsPronto = true;
+    var c = document.getElementById('carregando');
+    if (c && c.parentNode) c.parentNode.removeChild(c);
+}"""
+)
+
+private fun jsReportFailure(msg: String): Unit = js(
+    """{
+    try { (window.__fsErros || []).push(msg); if (window.__fsMostraFalha) window.__fsMostraFalha(); } catch (e) {}
+}"""
+)
+
+/** O app desenhou a primeira tela: tira o "Abrindo…". */
+internal fun webMarkReady() = jsMarkReady()
+
+/** Mostra a tela de falha com [msg] (ver index.html). */
+internal fun webReportFailure(msg: String) = jsReportFailure(msg)
