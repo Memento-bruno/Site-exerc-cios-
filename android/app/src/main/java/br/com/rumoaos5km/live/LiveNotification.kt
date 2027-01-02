@@ -46,7 +46,7 @@ object LiveNotification {
         ensureChannel(context)
         val cur = snap.current
         val rest = snap.phase == LiveSnapshot.Phase.DESCANSO
-        val now = java.time.Instant.now()
+        val now = br.com.rumoaos5km.kmp.Instant.now()
 
         val title = when {
             cur == null -> "Todas as séries feitas"
@@ -57,7 +57,7 @@ object LiveNotification {
         val after = if (rest) snap.next?.name?.takeIf { it != cur?.name } else snap.next?.name
         val text = listOfNotNull(
             detail.takeIf { it.isNotEmpty() },
-            if (snap.pausedLeftMs != null) "pausado, faltam ${SessionFlow.clock((snap.pausedLeftMs + 999) / 1000)}" else null,
+            snap.pausedLeftMs?.let { left -> "pausado, faltam ${SessionFlow.clock((left + 999) / 1000)}" },
             after?.let { (if (rest) "depois: " else "próximo: ") + it },
         ).joinToString(" · ")
 

@@ -45,7 +45,7 @@ import javax.imageio.metadata.IIOMetadataNode
 class Ex(val id: String, val name: String, val primary: Set<Muscle>, val secondary: Set<Muscle>, val unilateral: Boolean = false)
 
 fun loadExercises(): Map<String, Ex> {
-    val dir = File("../../app/src/main/assets/exercicios")
+    val dir = File("../../shared/src/commonMain/composeResources/files/exercicios")
     val out = LinkedHashMap<String, Ex>()
     dir.listFiles { f -> f.name.endsWith(".json") }!!.sortedBy { it.name }.forEach { f ->
         val arr = JSONArray(f.readText())

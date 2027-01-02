@@ -18,7 +18,7 @@ import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.launch
-import java.time.Instant
+import br.com.rumoaos5km.kmp.Instant
 
 /** Widget pequeno (2×2). */
 class LiveWidgetSmall : LiveWidgetProvider()
@@ -51,12 +51,12 @@ class LiveActionReceiver : BroadcastReceiver() {
         val app = context.applicationContext
         LiveWidgets.io.launch {
             try {
-                AppRepository.init(app)
+                br.com.rumoaos5km.AndroidApp.ensure(app)
                 LiveState.start(app)
                 when (action) {
-                    LiveWidgets.ACTION_DONE -> LiveActions.completeCurrent(app)
-                    LiveWidgets.ACTION_ADD30 -> LiveActions.adjustRest(app, 30)
-                    LiveWidgets.ACTION_SKIP -> LiveActions.skipRest(app)
+                    LiveWidgets.ACTION_DONE -> LiveActions.completeCurrent()
+                    LiveWidgets.ACTION_ADD30 -> LiveActions.adjustRest(30)
+                    LiveWidgets.ACTION_SKIP -> LiveActions.skipRest()
                 }
                 RestAlarm.clearEnd(app)
                 LiveState.refreshNow(app)

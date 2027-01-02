@@ -4,8 +4,8 @@ Cada exercício da biblioteca tem uma animação de um boneco articulado fazendo
 aparelhos, vista por 5 câmeras (3/4, Frente, Lado, Trás, Cima) e com os músculos acesos no corpo
 (principais em vermelho, secundários em azul; eles "acendem" mais na fase de força).
 
-- Motor (Kotlin puro, sem Android): `app/src/main/java/br/com/rumoaos5km/motion/`
-- Animações: `app/src/main/java/br/com/rumoaos5km/motion/library/<Grupo>.kt`
+- Motor (Kotlin puro, sem Android): `shared/src/commonMain/kotlin/br/com/rumoaos5km/motion/`
+- Animações: `shared/src/commonMain/kotlin/br/com/rumoaos5km/motion/library/<Grupo>.kt`
 - Referência: `motion/library/Exemplos.kt` (supino, agachamento, flexão, elevação lateral, pescoço)
 - Ids de cada grupo: `tools/motion-preview/grupos/<Grupo>.txt`
 - Prévia (esta pasta): gera folhas PNG e GIFs no computador, sem Android SDK.

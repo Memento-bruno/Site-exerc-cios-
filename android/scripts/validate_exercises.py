@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
-"""Confere os JSON da biblioteca (app/src/main/assets/exercicios/*.json) contra os enums de Catalog.kt.
+"""Confere os JSON da biblioteca (shared/src/commonMain/composeResources/files/exercicios/*.json) contra os enums de Catalog.kt.
 
 Uso: python3 android/scripts/validate_exercises.py   (sai com código 1 se houver erro)
 """
 import json, re, sys, pathlib, collections
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
-CATALOG = ROOT / "app/src/main/java/br/com/rumoaos5km/data/catalog/Catalog.kt"
-ASSETS = ROOT / "app/src/main/assets/exercicios"
+CATALOG = ROOT / "shared/src/commonMain/kotlin/br/com/rumoaos5km/data/catalog/Catalog.kt"
+ASSETS = ROOT / "shared/src/commonMain/composeResources/files/exercicios"
 
 src = CATALOG.read_text(encoding="utf-8")
 def enum_names(name):
