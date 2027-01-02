@@ -30,8 +30,7 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
-        AppRepository.init(applicationContext)
-        br.com.rumoaos5km.data.store.RunPlanStore.init(applicationContext)
+        AndroidApp.ensure(this)
         // Widgets e aviso ao vivo acompanham o treino em andamento.
         LiveState.start(applicationContext)
         // Ao recriar a Activity (ex.: girar a tela), o intent antigo não navega de novo.

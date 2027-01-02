@@ -1,5 +1,5 @@
 // Prévia das animações do boneco em PNG/GIF, sem precisar do Android SDK.
-// Compila o motor (app/src/main/java/.../motion) e o vocabulário (Catalog.kt) direto do app.
+// Compila o motor (shared/src/commonMain/.../motion) e o vocabulário (Catalog.kt) direto do app.
 plugins {
     kotlin("jvm") version "2.1.0"
     application
@@ -11,8 +11,8 @@ sourceSets {
     main {
         kotlin {
             srcDir("src/main/kotlin")
-            srcDir("../../app/src/main/java")
-            include("br/com/rumoaos5km/motion/**", "**/data/catalog/Catalog.kt", "*.kt", "**/preview/**")
+            srcDir("../../shared/src/commonMain/kotlin")
+            include("br/com/rumoaos5km/motion/**", "**/data/catalog/Catalog.kt", "**/kmp/MathCompat.kt", "**/platform/Synchronized.kt", "*.kt", "**/preview/**")
         }
     }
 }

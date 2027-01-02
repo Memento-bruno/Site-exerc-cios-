@@ -18,7 +18,7 @@ import androidx.core.app.NotificationCompat
 import androidx.core.app.NotificationManagerCompat
 import br.com.rumoaos5km.MainActivity
 import br.com.rumoaos5km.data.store.AppRepository
-import java.time.Instant
+import br.com.rumoaos5km.kmp.Instant
 
 /**
  * Descanso em segundo plano, sem foreground service (decisão da v1):
@@ -262,5 +262,22 @@ object RestAlarm {
             false
         }
         return if (declared(preferred) || !declared(legacy)) preferred else legacy
+    }
+
+    /** Abre a tela de notificações do app nas configurações do Android (cai nos detalhes do app se não houver). */
+    fun openNotificationSettings(context: Context) {
+        val notif = Intent(android.provider.Settings.ACTION_APP_NOTIFICATION_SETTINGS)
+            .putExtra(android.provider.Settings.EXTRA_APP_PACKAGE, context.packageName)
+            .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+        try {
+            context.startActivity(notif)
+        } catch (e: android.content.ActivityNotFoundException) {
+            runCatching {
+                context.startActivity(
+                    Intent(android.provider.Settings.ACTION_APPLICATION_DETAILS_SETTINGS, android.net.Uri.parse("package:" + context.packageName))
+                        .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK),
+                )
+            }
+        }
     }
 }

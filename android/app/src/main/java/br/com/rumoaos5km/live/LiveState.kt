@@ -20,7 +20,7 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
-import java.time.Instant
+import br.com.rumoaos5km.kmp.Instant
 
 /**
  * Liga o treino em andamento aos widgets e ao aviso ao vivo: observa treino, descanso e cronômetro e,
@@ -46,7 +46,7 @@ object LiveState {
         if (started) return
         started = true
         val app = context.applicationContext
-        AppRepository.init(app)
+        br.com.rumoaos5km.AndroidApp.ensure(app)
         scope.launch {
             var lastRest: RestState? = null
             var lastTimer: SetTimer? = null
@@ -90,7 +90,7 @@ object LiveState {
     /** Redesenha widgets e aviso já (de um receiver: chame dentro de `goAsync`). */
     suspend fun refreshNow(context: Context) {
         val app = context.applicationContext
-        AppRepository.init(app)
+        br.com.rumoaos5km.AndroidApp.ensure(app)
         lock.withLock {
             val snap = snapshot()
             val frames = withContext(Dispatchers.Default) {
