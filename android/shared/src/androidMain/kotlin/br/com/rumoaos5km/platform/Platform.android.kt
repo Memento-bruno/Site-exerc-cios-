@@ -89,6 +89,8 @@ actual suspend fun <T> onIo(block: () -> T): T = withContext(Dispatchers.IO) { b
 
 actual val isWeb: Boolean = false
 
+actual val runsInMobileBrowserTab: Boolean = false
+
 actual fun appVersion(): String = runCatching {
     val c = AndroidPlatform.context
     c.packageManager.getPackageInfo(c.packageName, 0).versionName

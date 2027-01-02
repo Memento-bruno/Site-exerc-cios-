@@ -60,11 +60,11 @@ object AppRepository {
     fun init() {
         if (initialized) return
         // Um item corrompido é pulado, não derruba o app na abertura.
-        _workouts.value = Json.safeList(readArray("treinos.json")) { Json.workout(it) }.sortedByDescending { it.updatedAt }
-        _sessions.value = Json.safeList(readArray("sessoes.json")) { Json.session(it) }.sortedByDescending { it.start }
-        _active.value = readObject("em-andamento.json")?.let { runCatching { Json.session(it) }.getOrNull() }
-        _profile.value = readObject("perfil.json")?.let { runCatching { Json.profile(it) }.getOrNull() } ?: UserProfile()
-        _customExercises.value = Json.safeList(readArray("exercicios-proprios.json")) { ExerciseCatalog.fromJson(it) }
+        _workouts.value = readList("treinos.json") { Json.workout(it) }.sortedByDescending { it.updatedAt }
+        _sessions.value = readList("sessoes.json") { Json.session(it) }.sortedByDescending { it.start }
+        _active.value = readOne("em-andamento.json") { Json.session(it) }
+        _profile.value = readOne("perfil.json") { Json.profile(it) } ?: UserProfile()
+        _customExercises.value = readList("exercicios-proprios.json") { ExerciseCatalog.fromJson(it) }
         ExerciseCatalog.setCustom(_customExercises.value)
         initialized = true
     }
@@ -323,13 +323,28 @@ object AppRepository {
         Storage.write(name, text)
     }
 
-    private fun readArray(name: String): List<JSONObject> {
+    /**
+     * Lê uma lista salva. Se o arquivo ou algum item não puder ser lido, guarda o texto original
+     * numa cópia antes de seguir: a próxima gravação não pode apagar de vez o que a pessoa tinha.
+     */
+    private fun <T> readList(name: String, f: (JSONObject) -> T): List<T> {
         val text = Storage.read(name) ?: return emptyList()
-        return runCatching { Json.objects(JSONArray(text)) }.getOrDefault(emptyList())
+        val objects = runCatching { Json.objects(JSONArray(text)) }.getOrNull()
+        val items = objects?.let { Json.safeList(it, f) }
+        if (items == null || items.size < objects.size) keepUnreadable(name, text)
+        return items ?: emptyList()
     }
 
-    private fun readObject(name: String): JSONObject? {
+    private fun <T> readOne(name: String, f: (JSONObject) -> T): T? {
         val text = Storage.read(name) ?: return null
-        return runCatching { JSONObject(text) }.getOrNull()
+        val item = runCatching { f(JSONObject(text)) }.getOrNull()
+        if (item == null) keepUnreadable(name, text)
+        return item
+    }
+
+    /** Cópia de segurança de um arquivo que não deu para ler (a primeira fica, não é trocada). */
+    private fun keepUnreadable(name: String, text: String) {
+        if (text.isBlank() || Storage.read("$name.nao-lido") != null) return
+        runCatching { Storage.write("$name.nao-lido", text) }
     }
 }

@@ -175,6 +175,11 @@ fun HomeScreen(
             }
         }
 
+        // Versão web aberta no navegador do celular: pede para instalar pelo ícone (os dados ficam guardados de vez).
+        item(key = "install") {
+            InstallHintCard(Modifier.padding(horizontal = Spacing.screen, vertical = Spacing.sm))
+        }
+
         if (activeSession != null) {
             item(key = "active") {
                 ActiveCard(

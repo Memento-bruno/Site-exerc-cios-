@@ -35,6 +35,13 @@ expect val isWeb: Boolean
 /** Versão do app para a tela de Perfil. */
 expect fun appVersion(): String
 
+/**
+ * true quando o app está aberto numa aba do navegador do celular, e não pelo ícone instalado.
+ * No iPhone isso importa: o que fica só no Safari pode ser apagado pelo sistema depois de alguns
+ * dias sem abrir o site, e não passa para o app instalado. No Android (APK) é sempre false.
+ */
+expect val runsInMobileBrowserTab: Boolean
+
 /** Ações do sistema que só existem em cada plataforma. O app instala a sua ao abrir. */
 interface PlatformHooks {
     /** Agenda o aviso do fim do descanso (tela bloqueada / app minimizado). */

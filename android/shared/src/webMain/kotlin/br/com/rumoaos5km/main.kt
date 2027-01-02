@@ -27,6 +27,7 @@ import br.com.rumoaos5km.platform.Platform
 import br.com.rumoaos5km.platform.WebHooks
 import br.com.rumoaos5km.platform.WebToast
 import br.com.rumoaos5km.platform.webUnlockAudio
+import br.com.rumoaos5km.platform.webPersistStorage
 import br.com.rumoaos5km.ui.FullsterkurApp
 import br.com.rumoaos5km.ui.splash.SplashScreen
 import br.com.rumoaos5km.ui.theme.FullsterkurTheme
@@ -51,6 +52,7 @@ private val FONT_FILES = listOf(
 fun main() {
     Platform.hooks = WebHooks
     webUnlockAudio()
+    webPersistStorage()
     MainScope().launch {
         try {
             start()

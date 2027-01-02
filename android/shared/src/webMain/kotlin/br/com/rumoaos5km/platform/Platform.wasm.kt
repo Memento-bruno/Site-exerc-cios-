@@ -43,6 +43,8 @@ actual val isWeb: Boolean = true
 
 actual fun appVersion(): String = WEB_VERSION
 
+actual val runsInMobileBrowserTab: Boolean by lazy { jsMobileBrowserTab() }
+
 /** Trocado pelo build (ver shared/build.gradle.kts); "web" quando roda local. */
 internal const val WEB_VERSION = "web"
 

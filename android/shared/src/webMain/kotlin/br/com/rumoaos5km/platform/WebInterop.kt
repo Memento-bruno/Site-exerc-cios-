@@ -204,3 +204,29 @@ internal fun webMarkReady() = jsMarkReady()
 
 /** Mostra a tela de falha com [msg] (ver index.html). */
 internal fun webReportFailure(msg: String) = jsReportFailure(msg)
+
+// ---------------------------------------------------------------- Dados guardados de vez
+
+/**
+ * Pede ao navegador para não apagar os dados do app quando faltar espaço ou depois de dias sem uso
+ * (navigator.storage.persist). No iPhone, o app aberto pelo ícone já fica protegido; no Safari, ajuda.
+ */
+private fun jsPersistStorage(): Unit = js(
+    """{
+    try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(function () {}); } catch (e) {}
+}"""
+)
+
+internal fun webPersistStorage() = jsPersistStorage()
+
+internal fun jsMobileBrowserTab(): Boolean = js(
+    """(function () {
+    try {
+        var standalone = window.navigator.standalone === true ||
+            (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches);
+        var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) ||
+            (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+        return mobile && !standalone;
+    } catch (e) { return false; }
+})()"""
+)
