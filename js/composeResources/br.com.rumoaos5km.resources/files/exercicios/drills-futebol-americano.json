@@ -1,0 +1,2723 @@
+[
+ {
+  "id": "fa-qb-drop-back-3-passos",
+  "name": "Drop back de 3 passos (QB)",
+  "category": "DRILL",
+  "sport": "FUTEBOL_AMERICANO",
+  "positions": [
+   "QB"
+  ],
+  "primary": [
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "PANTURRILHA",
+   "GLUTEO_MEDIO",
+   "OBLIQUOS"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 6.0,
+  "unilateral": false,
+  "steps": [
+   "Marque no chão uma linha de scrimmage imaginária (uma fita, um risco ou a linha da quadra) e fique logo atrás dela, pés na largura do quadril, joelhos levemente flexionados e mãos juntas na altura do peito, como se segurasse a bola.",
+   "Dê o primeiro passo para trás com o pé direito (destros), girando o quadril para a direita e mantendo os ombros apontados para a frente do campo.",
+   "Faça o segundo passo cruzando o pé esquerdo e o terceiro com o pé direito, mais curto, freando o corpo sobre a planta do pé de trás.",
+   "No terceiro passo, transfira o peso para a perna de trás, suba as mãos até a orelha como no início do passe e mantenha os olhos lá na frente.",
+   "Dê um passo curto de ajuste para a frente (hitch) e volte caminhando até a linha. Repita."
+  ],
+  "tips": [
+   "Passos rápidos e baixos, na ponta dos pés; o quadril não sobe e desce.",
+   "Olhar sempre para o campo, nunca para os próprios pés.",
+   "Cronometre: um drop de 3 passos bem feito leva cerca de 1 segundo."
+  ],
+  "mistakes": [
+   "Inclinar o tronco para trás durante o drop.",
+   "Dar o último passo longo demais e perder o equilíbrio.",
+   "Deixar as mãos caírem abaixo do peito."
+  ],
+  "aliases": [
+   "3-step drop",
+   "drop de 3 passos",
+   "quarterback footwork",
+   "drop back curto"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 8,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "fa-qb-drop-back-5-passos",
+  "name": "Drop back de 5 passos com bola (QB)",
+  "category": "DRILL",
+  "sport": "FUTEBOL_AMERICANO",
+  "positions": [
+   "QB"
+  ],
+  "primary": [
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "PANTURRILHA",
+   "GLUTEO_MEDIO",
+   "OBLIQUOS",
+   "ANTEBRACO"
+  ],
+  "equipment": [
+   "BOLA_FUTEBOL_AMERICANO"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 6.5,
+  "unilateral": false,
+  "steps": [
+   "Segure a bola com as duas mãos na altura do peito, ponta para cima, atrás de uma linha marcada no chão.",
+   "Primeiro passo longo para trás com o pé direito (destros), abrindo o quadril; os ombros continuam virados para o campo.",
+   "Passos 2, 3 e 4 em cruzamento, rápidos e na ponta dos pés, com a bola firme no peito.",
+   "Quinto passo curto com o pé de trás para frear: o peso fica na perna de trás e a bola sobe até a orelha.",
+   "Dê um ou dois passos curtos para a frente (hitch) e finalize com o movimento de passe sem soltar a bola, ou lance contra uma rede ou alvo se tiver espaço."
+  ],
+  "tips": [
+   "Bola sempre alta, com as duas mãos, até a hora do passe.",
+   "Os primeiros passos ganham distância; os últimos freiam.",
+   "Grave de lado para ver se o quadril fica na mesma altura."
+  ],
+  "mistakes": [
+   "Cair para trás no último passo em vez de plantar o pé.",
+   "Deixar a bola balançar longe do corpo.",
+   "Ficar olhando para a bola."
+  ],
+  "aliases": [
+   "5-step drop",
+   "drop de 5 passos",
+   "drop back",
+   "QB drop"
+  ],
+  "variationOf": "fa-qb-drop-back-3-passos",
+  "defaultSets": 3,
+  "defaultReps": 8,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "fa-qb-drop-back-7-passos",
+  "name": "Drop back de 7 passos (QB)",
+  "category": "DRILL",
+  "sport": "FUTEBOL_AMERICANO",
+  "positions": [
+   "QB"
+  ],
+  "primary": [
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "PANTURRILHA",
+   "GLUTEO_MEDIO",
+   "POSTERIORES"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 7.0,
+  "unilateral": false,
+  "steps": [
+   "Comece atrás de uma linha no chão, na postura de snap, mãos juntas no peito como se segurasse a bola.",
+   "Saia com o pé direito para trás (destros), abrindo o quadril, e alterne passos cruzados rápidos: 2, 3, 4, 5 e 6.",
+   "Mantenha o tronco um pouco à frente e os ombros voltados para o campo durante todo o recuo.",
+   "No sétimo passo, plante o pé de trás, absorva com o joelho e deixe o peso na perna de trás, mãos subindo até a orelha.",
+   "Faça um hitch (passo curto à frente), simule o passe e volte trotando até a linha."
+  ],
+  "tips": [
+   "Use os passos do meio para ganhar velocidade e os dois últimos para frear.",
+   "Conte em voz alta para manter o ritmo igual.",
+   "Progressão: 3 → 5 → 7 passos, só avance quando o anterior estiver limpo."
+  ],
+  "mistakes": [
+   "Virar as costas para o campo.",
+   "Chegar ao último passo desequilibrado, com o peso na ponta do pé da frente.",
+   "Passos altos demais, que atrasam o drop."
+  ],
+  "aliases": [
+   "7-step drop",
+   "drop de 7 passos",
+   "drop longo",
+   "quarterback footwork"
+  ],
+  "variationOf": "fa-qb-drop-back-3-passos",
+  "defaultSets": 3,
+  "defaultReps": 6,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "fa-qb-pocket-step-up-slide",
+  "name": "Movimentação de pocket: step up e slide (QB)",
+  "category": "DRILL",
+  "sport": "FUTEBOL_AMERICANO",
+  "positions": [
+   "QB"
+  ],
+  "primary": [
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "GLUTEO_MEDIO",
+   "ADUTORES",
+   "PANTURRILHA"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 6.0,
+  "unilateral": false,
+  "steps": [
+   "Marque um quadrado de uns 3 x 3 passos no chão (fita, giz ou linhas da quadra): é o seu pocket.",
+   "Fique no fundo do quadrado na posição de passe: base na largura dos ombros, joelhos flexionados, mãos juntas no peito.",
+   "Step up: dê dois passos curtos para a frente, sem cruzar os pés, como se fugisse de uma pressão pelas pontas.",
+   "Slide: deslize dois passos curtos para a direita e depois para a esquerda, mantendo a base larga e as mãos altas.",
+   "Alterne as direções sem parar durante o tempo da série e termine cada série com um movimento de passe."
+  ],
+  "tips": [
+   "Passos curtos (\"pés de pocket\"), nunca pulando.",
+   "Olhos para a frente o tempo todo, como se lesse a defesa.",
+   "Chame as direções em voz alta de forma aleatória para treinar a reação."
+  ],
+  "mistakes": [
+   "Cruzar os pés no slide.",
+   "Deixar a bola (as mãos) cair abaixo da cintura.",
+   "Sair do quadrado marcado."
+  ],
+  "aliases": [
+   "pocket movement",
+   "step up",
+   "slide in the pocket",
+   "pocket presence"
+  ],
+  "variationOf": null,
+  "defaultSets": 4,
+  "defaultReps": null,
+  "defaultSeconds": 30,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "fa-qb-passe-de-joelho",
+  "name": "Passe de joelho contra a parede (QB)",
+  "category": "DRILL",
+  "sport": "FUTEBOL_AMERICANO",
+  "positions": [
+   "QB"
+  ],
+  "primary": [
+   "DELTOIDE_ANTERIOR",
+   "OBLIQUOS"
+  ],
+  "secondary": [
+   "PEITORAL",
+   "TRICEPS",
+   "MANGUITO_ROTADOR",
+   "DORSAL"
+  ],
+  "equipment": [
+   "BOLA_FUTEBOL_AMERICANO",
+   "PAREDE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Marque um alvo na parede (fita em X, na altura do peito) e ajoelhe-se a uns 5 metros dela, com o joelho direito no chão (destros) e o pé esquerdo à frente.",
+   "Vire o tronco para a direita, com o ombro esquerdo apontado para o alvo, a bola nas duas mãos na altura da orelha.",
+   "Leve a bola para trás com o cotovelo na altura do ombro, formando um \"L\", enquanto a mão esquerda aponta para o alvo.",
+   "Gire o tronco em direção ao alvo, puxe o braço esquerdo para o corpo e solte a bola por cima, terminando com o polegar apontando para baixo e a mão perto do quadril esquerdo.",
+   "Pegue o rebote ou busque a bola e repita. Faça séries com os dois joelhos no chão também."
+  ],
+  "tips": [
+   "Com as pernas paradas, o drill isola a rotação do tronco e o caminho do braço.",
+   "Solte a bola com o dedo indicador por último para a espiral sair limpa.",
+   "Comece a 5 m e afaste-se conforme acertar o alvo."
+  ],
+  "mistakes": [
+   "Lançar só com o braço, sem girar o tronco.",
+   "Cotovelo abaixo do ombro na hora do passe.",
+   "Não terminar o movimento (follow-through curto)."
+  ],
+  "aliases": [
+   "passe ajoelhado",
+   "kneeling throw",
+   "knee drill",
+   "passe na parede"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "fa-qb-rollout",
+  "name": "Rollout com passe em movimento (QB)",
+  "category": "DRILL",
+  "sport": "FUTEBOL_AMERICANO",
+  "positions": [
+   "QB"
+  ],
+  "primary": [
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "OBLIQUOS",
+   "DELTOIDE_ANTERIOR",
+   "PANTURRILHA",
+   "MANGUITO_ROTADOR"
+  ],
+  "equipment": [
+   "BOLA_FUTEBOL_AMERICANO",
+   "CONES"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 7.0,
+  "unilateral": false,
+  "steps": [
+   "Coloque um cone no ponto de partida e outro uns 5 metros atrás e 5 metros à direita (destros); se tiver uma rede ou alvo, deixe-o à frente, no campo.",
+   "Faça um drop de 3 passos com a bola no peito e, no terceiro, saia correndo em arco em direção ao segundo cone.",
+   "Corra com os ombros virados para o campo e a bola alta, perto da orelha.",
+   "Perto do cone, alinhe o ombro esquerdo com o alvo, aponte com a mão esquerda e lance sem parar de correr, deixando o corpo seguir o passe.",
+   "Volte ao início e repita; depois faça o mesmo para a esquerda (mais difícil para destros)."
+  ],
+  "tips": [
+   "Corra ganhando profundidade primeiro e só depois vá para a lateral.",
+   "O quadril \"vira\" na hora do passe, não os pés.",
+   "Sem alvo? Faça o passe simulado sem soltar a bola."
+  ],
+  "mistakes": [
+   "Lançar com o corpo ainda correndo para a lateral, sem alinhar o ombro.",
+   "Baixar a bola durante a corrida.",
+   "Parar completamente antes do passe."
+  ],
+  "aliases": [
+   "roll out",
+   "bootleg",
+   "passe em movimento",
+   "throw on the run"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 6,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "fa-rb-cortes-em-cones",
+  "name": "Zigue-zague com cortes em cones (RB)",
+  "category": "DRILL",
+  "sport": "FUTEBOL_AMERICANO",
+  "positions": [
+   "RB"
+  ],
+  "primary": [
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "ADUTORES",
+   "GLUTEO_MEDIO",
+   "PANTURRILHA",
+   "POSTERIORES"
+  ],
+  "equipment": [
+   "CONES"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 8.0,
+  "unilateral": false,
+  "steps": [
+   "Monte 5 ou 6 cones em zigue-zague, cada um uns 4–5 metros à frente e 3 metros para o lado do anterior.",
+   "Saia em posição de dois pontos e acelere até o primeiro cone.",
+   "Perto do cone, abaixe o quadril e plante o pé de fora (o mais longe do próximo cone) com força.",
+   "Empurre o chão com esse pé e saia em diagonal para o próximo cone, sem dar passos extras.",
+   "Siga até o último cone e volte caminhando. Repita."
+  ],
+  "tips": [
+   "Diminua a velocidade só o necessário no corte: passos curtos antes de plantar.",
+   "Quadril baixo e tronco à frente na hora do corte.",
+   "Olhar para o próximo cone antes de chegar ao atual."
+  ],
+  "mistakes": [
+   "Fazer a curva em arco (\"arredondar\") em vez de cortar.",
+   "Plantar o pé com o joelho para dentro.",
+   "Tronco reto e alto no corte, perdendo tração."
+  ],
+  "aliases": [
+   "cone weave",
+   "zigzag",
+   "cutting drill",
+   "cortes de running back"
+  ],
+  "variationOf": null,
+  "defaultSets": 4,
+  "defaultReps": 4,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "fa-rb-escada-de-agilidade",
+  "name": "Pés rápidos na escada de agilidade (RB)",
+  "category": "DRILL",
+  "sport": "FUTEBOL_AMERICANO",
+  "positions": [
+   "RB"
+  ],
+  "primary": [
+   "PANTURRILHA",
+   "FLEXORES_QUADRIL"
+  ],
+  "secondary": [
+   "QUADRICEPS",
+   "TIBIAL",
+   "GLUTEO_MEDIO"
+  ],
+  "equipment": [
+   "ESCADA_AGILIDADE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 8.0,
+  "unilateral": false,
+  "steps": [
+   "Estenda a escada de agilidade no chão, em lugar plano e sem obstáculos.",
+   "Fique de frente para a escada, braços dobrados a 90° e tronco levemente à frente.",
+   "Passe pela escada pisando com os dois pés dentro de cada quadrado (direito, esquerdo), o mais rápido possível.",
+   "Mantenha os pés na ponta, toques curtos e braços acompanhando o ritmo.",
+   "Ao sair da escada, acelere 5 metros e volte caminhando. Varie com um pé por quadrado e entradas laterais."
+  ],
+  "tips": [
+   "Velocidade só aumenta depois que não pisar mais nas réguas.",
+   "Braços rápidos ajudam os pés a serem rápidos.",
+   "Olhar para a frente, não para a escada, conforme ganhar confiança."
+  ],
+  "mistakes": [
+   "Pisar nos degraus da escada.",
+   "Passos altos demais, calcanhar batendo no chão.",
+   "Tronco para trás."
+  ],
+  "aliases": [
+   "agility ladder",
+   "ladder drill",
+   "two feet in",
+   "pés rápidos"
+  ],
+  "variationOf": null,
+  "defaultSets": 4,
+  "defaultReps": 4,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "fa-rb-ball-security",
+  "name": "Ball security: bola alta e apertada (RB)",
+  "category": "DRILL",
+  "sport": "FUTEBOL_AMERICANO",
+  "positions": [
+   "RB"
+  ],
+  "primary": [
+   "ANTEBRACO",
+   "BICEPS"
+  ],
+  "secondary": [
+   "PEITORAL",
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO",
+   "TRANSVERSO"
+  ],
+  "equipment": [
+   "BOLA_FUTEBOL_AMERICANO"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 7.0,
+  "unilateral": false,
+  "steps": [
+   "Segure a bola com os 5 pontos de pressão: dedos sobre a ponta, palma na bola, antebraço por cima, bíceps de um lado e costelas do outro (\"alta e apertada\").",
+   "Corra em linha reta ou em zigue-zague por 10 jardas (9 m) com a bola no braço direito, o outro braço balançando normalmente.",
+   "A cada 10 jardas, troque a bola para o braço do lado de fora usando a outra mão por cima para proteger a troca.",
+   "Em cada corte ou mudança de direção, aperte a bola contra o peito e cubra a ponta com a outra mão.",
+   "Volte trotando e repita, começando com o outro braço."
+  ],
+  "tips": [
+   "A ponta da bola não deve aparecer por baixo do braço.",
+   "Carregue a bola sempre no braço do lado da linha lateral (o de fora).",
+   "Para testar, tente puxar a bola com a outra mão: ela não pode sair."
+  ],
+  "mistakes": [
+   "Carregar a bola longe do corpo (\"como uma bandeja\").",
+   "Balançar o braço que carrega a bola.",
+   "Trocar de braço sem proteger com a outra mão."
+  ],
+  "aliases": [
+   "ball security",
+   "high and tight",
+   "proteção da bola",
+   "segurar a bola"
+  ],
+  "variationOf": null,
+  "defaultSets": 4,
+  "defaultReps": 4,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "fa-rb-jump-cut",
+  "name": "Jump cut (RB)",
+  "category": "DRILL",
+  "sport": "FUTEBOL_AMERICANO",
+  "positions": [
+   "RB"
+  ],
+  "primary": [
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "ADUTORES",
+   "GLUTEO_MEDIO",
+   "PANTURRILHA"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 8.0,
+  "unilateral": false,
+  "steps": [
+   "Marque um ponto de corte no chão a uns 5 metros do início.",
+   "Corra em direção à marca em velocidade moderada, tronco levemente à frente.",
+   "Ao chegar, salte lateralmente com os dois pés juntos para a esquerda, caindo em base larga, joelhos flexionados e quadril baixo.",
+   "Sem pausa, empurre o chão e acelere na diagonal para a nova direção.",
+   "Volte ao início e faça o corte para a direita. Alterne os lados."
+  ],
+  "tips": [
+   "Aterrisse com os dois pés ao mesmo tempo, pontas para a frente.",
+   "Ombros continuam virados para o campo durante o salto.",
+   "Comece devagar e aumente a velocidade de chegada aos poucos."
+  ],
+  "mistakes": [
+   "Cair com os joelhos para dentro.",
+   "Saltar alto demais e perder tempo.",
+   "Parar depois da aterrissagem em vez de acelerar."
+  ],
+  "aliases": [
+   "jump cut",
+   "corte com salto",
+   "lateral jump cut",
+   "hop cut"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 8,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "fa-rb-spin-move",
+  "name": "Spin move (RB)",
+  "category": "DRILL",
+  "sport": "FUTEBOL_AMERICANO",
+  "positions": [
+   "RB"
+  ],
+  "primary": [
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "OBLIQUOS",
+   "PANTURRILHA",
+   "ADUTORES"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 8.0,
+  "unilateral": false,
+  "steps": [
+   "Marque um ponto no chão a uns 5 metros: é onde estaria o defensor.",
+   "Corra até a marca com os braços balançando e o tronco à frente.",
+   "Plante o pé esquerdo, baixe o quadril e gire o corpo 360° para a direita sobre esse pé, levando as costas para o \"defensor\".",
+   "Durante o giro, mantenha os braços junto ao corpo e o olhar volte para o campo o mais cedo possível.",
+   "Termine o giro com o pé direito à frente e acelere 5 metros. Alterne o lado do giro."
+  ],
+  "tips": [
+   "O giro é curto e compacto; não abra os braços.",
+   "Cabeça gira primeiro, para achar o campo rápido.",
+   "Faça devagar até não sentir tontura nem perder o equilíbrio."
+  ],
+  "mistakes": [
+   "Girar com o corpo alto e as pernas esticadas.",
+   "Girar para longe da marca, perdendo terreno.",
+   "Parar depois do giro."
+  ],
+  "aliases": [
+   "spin move",
+   "giro",
+   "360 spin",
+   "rodopio"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 6,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "fa-wr-saida-3-pontos",
+  "name": "Saída de 3 pontos e em pé (WR)",
+  "category": "DRILL",
+  "sport": "FUTEBOL_AMERICANO",
+  "positions": [
+   "WR"
+  ],
+  "primary": [
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "PANTURRILHA",
+   "POSTERIORES",
+   "FLEXORES_QUADRIL"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 8.0,
+  "unilateral": false,
+  "steps": [
+   "Marque uma linha de largada e outra 10 jardas (9 m) à frente.",
+   "Na saída em pé, coloque o pé de dentro à frente, peso nele, tronco inclinado e braços prontos; na de 3 pontos, apoie uma mão no chão, costas retas.",
+   "Conte \"hut\" para você mesmo e exploda com passos curtos e potentes, empurrando o chão para trás.",
+   "Mantenha o tronco inclinado nos primeiros 3 a 5 passos e vá subindo aos poucos.",
+   "Passe a linha de 10 jardas em velocidade, desacelere e volte caminhando. Alterne os tipos de saída."
+  ],
+  "tips": [
+   "Os braços impulsionam: cotovelos a 90°, mãos do bolso até o queixo.",
+   "O primeiro passo é curto e rápido, não um salto.",
+   "Não dê um passo para trás antes de sair (false step)."
+  ],
+  "mistakes": [
+   "Levantar o tronco logo no primeiro passo.",
+   "Dar um passo de falso para trás.",
+   "Ficar com o peso no pé de trás na largada."
+  ],
+  "aliases": [
+   "WR stance",
+   "release stance",
+   "saída do recebedor",
+   "get off"
+  ],
+  "variationOf": null,
+  "defaultSets": 4,
+  "defaultReps": 5,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "fa-wr-arvore-de-rotas-cones",
+  "name": "Árvore de rotas com cones (WR)",
+  "category": "DRILL",
+  "sport": "FUTEBOL_AMERICANO",
+  "positions": [
+   "WR"
+  ],
+  "primary": [
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "ADUTORES",
+   "POSTERIORES",
+   "PANTURRILHA",
+   "GLUTEO_MEDIO"
+  ],
+  "equipment": [
+   "CONES"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 8.0,
+  "unilateral": false,
+  "steps": [
+   "Coloque um cone na largada e outro 5 jardas (4,5 m) à frente: é o ponto de quebra. Se quiser, marque o destino de cada rota com mais cones.",
+   "Corra o stem (reta) até o cone de quebra em velocidade de jogo, tronco à frente e passos firmes.",
+   "No cone, abaixe o quadril em 2–3 passos curtos e quebre para a rota: slant (45° para dentro), out (90° para fora), curl (vira de volta para o QB), post (45° para o meio, fundo) ou go (segue reto).",
+   "Depois da quebra, acelere 3–5 passos, vire a cabeça e levante as mãos como se recebesse a bola.",
+   "Volte trotando e faça a próxima rota. Faça cada rota dos dois lados."
+  ],
+  "tips": [
+   "Cada rota tem que parecer igual até o ponto de quebra.",
+   "Corte com o pé de fora (o do lado oposto para onde vai).",
+   "Termine cada rota com as mãos prontas, nunca com elas abaixadas."
+  ],
+  "mistakes": [
+   "Arredondar as quebras.",
+   "Diminuir a velocidade muito antes do cone, avisando o defensor.",
+   "Esquecer de olhar para a bola depois da quebra."
+  ],
+  "aliases": [
+   "route tree",
+   "árvore de rotas",
+   "slant out curl post go",
+   "route running"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "fa-wr-hands-drill-parede",
+  "name": "Pegadas contra a parede (WR)",
+  "category": "DRILL",
+  "sport": "FUTEBOL_AMERICANO",
+  "positions": [
+   "WR"
+  ],
+  "primary": [
+   "ANTEBRACO",
+   "BICEPS"
+  ],
+  "secondary": [
+   "DELTOIDE_ANTERIOR",
+   "TRICEPS",
+   "PEITORAL"
+  ],
+  "equipment": [
+   "BOLA_FUTEBOL_AMERICANO",
+   "PAREDE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.5,
+  "unilateral": false,
+  "steps": [
+   "Fique de frente para uma parede lisa, a uns 2–3 metros, com a bola de futebol americano.",
+   "Lance a bola contra a parede com as duas mãos, com força, na altura do peito ou do rosto.",
+   "Receba com as mãos em \"diamante\" (polegares e indicadores formando um triângulo) à frente do corpo, pegando a bola com as mãos, não com o peito.",
+   "Assim que pegar, leve a bola para o braço (tuck: alta e apertada).",
+   "Varie a altura e a força e, conforme melhorar, chegue mais perto da parede para ter menos tempo de reação."
+  ],
+  "tips": [
+   "Olhe a bola até ela entrar nas mãos (\"veja a ponta da bola\").",
+   "Acima da cintura: diamante com os polegares juntos; abaixo: mindinhos juntos.",
+   "Faça séries com uma mão só para ganhar mais controle."
+  ],
+  "mistakes": [
+   "Deixar a bola bater no peito.",
+   "Olhar para a frente antes de completar a pegada.",
+   "Esquecer o tuck depois de pegar."
+  ],
+  "aliases": [
+   "hands drill",
+   "wall catches",
+   "pegada na parede",
+   "diamond catch",
+   "tuck"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 20,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "fa-wr-release-contra-press",
+  "name": "Release contra press no ar (WR)",
+  "category": "DRILL",
+  "sport": "FUTEBOL_AMERICANO",
+  "positions": [
+   "WR"
+  ],
+  "primary": [
+   "DELTOIDE_ANTERIOR",
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "OBLIQUOS",
+   "GLUTEO_MAXIMO",
+   "PANTURRILHA",
+   "DORSAL"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 7.0,
+  "unilateral": false,
+  "steps": [
+   "Marque uma linha de largada e imagine um defensor colado à sua frente (press).",
+   "Na postura de saída em pé, faça um jab step curto e rápido para a esquerda para \"vender\" essa direção.",
+   "Exploda para a direita: o braço direito passa por cima do ombro do defensor imaginário (swim) ou o braço esquerdo sobe de baixo para cima (rip) para tirar as mãos dele.",
+   "Empurre o chão com força e acelere 5 metros para a frente depois de passar.",
+   "Volte e repita para o outro lado, alternando swim e rip."
+  ],
+  "tips": [
+   "O jab step é curto; um passo grande demais atrasa a saída.",
+   "Quadril baixo durante o release; subir cedo demais facilita o contato.",
+   "As mãos trabalham junto com os pés, não depois."
+  ],
+  "mistakes": [
+   "Ficar parado fazendo o movimento de braços sem mover os pés.",
+   "Dar vários passos de finta sem ganhar terreno.",
+   "Abrir demais o braço no swim."
+  ],
+  "aliases": [
+   "press release",
+   "swim release",
+   "rip release",
+   "jab release"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 8,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "fa-te-postura-e-punch",
+  "name": "Postura de bloqueio e punch no ar (TE)",
+  "category": "DRILL",
+  "sport": "FUTEBOL_AMERICANO",
+  "positions": [
+   "TE"
+  ],
+  "primary": [
+   "PEITORAL",
+   "TRICEPS"
+  ],
+  "secondary": [
+   "DELTOIDE_ANTERIOR",
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO",
+   "TRANSVERSO"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Fique em postura de bloqueio: pés na largura dos ombros, joelhos flexionados, quadril baixo, costas retas e mãos junto ao peito com os polegares para cima.",
+   "Dê um passo curto e firme para a frente (power step) com o pé do lado do bloqueio.",
+   "Ao pisar, estenda os braços com força à frente (punch), mãos na altura do peito de um defensor imaginário, cotovelos para dentro.",
+   "Dê mais dois passos curtos como se empurrasse, mantendo o quadril baixo, e volte à postura.",
+   "Repita alternando o pé que dá o primeiro passo."
+  ],
+  "tips": [
+   "Mãos por dentro: imagine acertar o número da camisa do adversário.",
+   "O punch é curto e explosivo, saindo do quadril.",
+   "Cabeça para cima e olhos à frente, nunca abaixe a cabeça."
+  ],
+  "mistakes": [
+   "Abrir os cotovelos, como um abraço.",
+   "Inclinar o tronco à frente e ficar com o peso nas pontas dos pés.",
+   "Passos longos que desmontam a base."
+  ],
+  "aliases": [
+   "blocking stance",
+   "punch drill",
+   "postura de bloqueio",
+   "tight end block"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "fa-te-punch-no-saco",
+  "name": "Punch e drive no saco de pancada (TE)",
+  "category": "DRILL",
+  "sport": "FUTEBOL_AMERICANO",
+  "positions": [
+   "TE"
+  ],
+  "primary": [
+   "PEITORAL",
+   "TRICEPS",
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "DELTOIDE_ANTERIOR",
+   "GLUTEO_MAXIMO",
+   "PANTURRILHA",
+   "TRANSVERSO"
+  ],
+  "equipment": [
+   "SACO_PANCADA"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 6.5,
+  "unilateral": false,
+  "steps": [
+   "Fique em postura de bloqueio a um passo do saco de pancada pendurado, mãos junto ao peito, polegares para cima.",
+   "Dê um passo curto para a frente e acerte o saco com as duas mãos no centro (punch), cotovelos para dentro.",
+   "Mantenha as mãos no saco e empurre com passos curtos e rápidos (\"pés vivos\") por 2–3 segundos, quadril baixo.",
+   "Solte, volte à postura e repita.",
+   "Use um saco pesado e firme e proteja os punhos: mãos abertas, o contato é com a base da palma."
+  ],
+  "tips": [
+   "Bata com a base da palma, punhos firmes.",
+   "Os passos continuam depois do contato: o bloqueio não acaba no punch.",
+   "Costas retas e quadril abaixo dos ombros."
+  ],
+  "mistakes": [
+   "Bater com os dedos ou punhos dobrados.",
+   "Se jogar no saco com o tronco e deixar os pés para trás.",
+   "Levantar o quadril durante o drive."
+  ],
+  "aliases": [
+   "punch no saco",
+   "drive block no saco",
+   "bag punch",
+   "blocking bag"
+  ],
+  "variationOf": "fa-te-postura-e-punch",
+  "defaultSets": 3,
+  "defaultReps": 8,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "fa-te-rota-curta",
+  "name": "Rota curta com stick (TE)",
+  "category": "DRILL",
+  "sport": "FUTEBOL_AMERICANO",
+  "positions": [
+   "TE"
+  ],
+  "primary": [
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "ADUTORES",
+   "POSTERIORES",
+   "PANTURRILHA"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 7.5,
+  "unilateral": false,
+  "steps": [
+   "Marque uma linha de largada e um ponto 5 jardas (4,5 m) à frente com fita ou giz.",
+   "Saia da postura em pé e corra até a marca como se fosse uma rota vertical.",
+   "Na marca, plante o pé de fora com força (stick), baixe o quadril e quebre para dentro a 45° ou vire de frente para o QB (stick/hitch).",
+   "Dê dois passos depois da quebra, vire a cabeça e levante as mãos como alvo grande para o passe.",
+   "Volte e repita dos dois lados."
+  ],
+  "tips": [
+   "O TE é grande: use passos curtos antes da quebra para não \"derrapar\".",
+   "Mãos para cima e abertas depois da quebra, como um alvo.",
+   "Vender a reta até a marca é o que abre espaço."
+  ],
+  "mistakes": [
+   "Arredondar a quebra.",
+   "Chegar à marca com o corpo alto.",
+   "Demorar para virar a cabeça."
+  ],
+  "aliases": [
+   "stick route",
+   "rota curta",
+   "tight end route",
+   "hitch do TE"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 8,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "fa-te-pegada-em-trafego",
+  "name": "Pegada alta em tráfego (TE)",
+  "category": "DRILL",
+  "sport": "FUTEBOL_AMERICANO",
+  "positions": [
+   "TE"
+  ],
+  "primary": [
+   "ANTEBRACO",
+   "DELTOIDE_ANTERIOR"
+  ],
+  "secondary": [
+   "BICEPS",
+   "ABDOMEN",
+   "QUADRICEPS",
+   "PANTURRILHA"
+  ],
+  "equipment": [
+   "BOLA_FUTEBOL_AMERICANO",
+   "PAREDE"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Fique de frente para uma parede alta, a uns 2–3 metros, com a bola.",
+   "Lance a bola com força contra a parede, acima da altura da cabeça.",
+   "Dê um pequeno salto ou estenda-se e pegue a bola no ponto mais alto com as mãos em diamante, braços esticados.",
+   "Ao aterrissar, traga a bola rápido para o peito e cubra com as duas mãos e os antebraços, como se alguém fosse bater nela logo depois.",
+   "Repita variando altura e lado."
+  ],
+  "tips": [
+   "Pegue a bola à frente dos olhos, não atrás da cabeça.",
+   "Proteger a bola com as duas mãos logo após a pegada simula o contato do jogo.",
+   "Aterrisse com os joelhos flexionados e os pés na largura do quadril."
+  ],
+  "mistakes": [
+   "Esperar a bola descer até o peito.",
+   "Aterrissar com as pernas esticadas.",
+   "Deixar a bola longe do corpo após a pegada."
+  ],
+  "aliases": [
+   "contested catch",
+   "catch in traffic",
+   "pegada disputada",
+   "high point"
+  ],
+  "variationOf": "fa-wr-hands-drill-parede",
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "fa-ol-postura-3-pontos",
+  "name": "Postura de 3 pontos e primeiro passo (OL)",
+  "category": "DRILL",
+  "sport": "FUTEBOL_AMERICANO",
+  "positions": [
+   "OL"
+  ],
+  "primary": [
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "POSTERIORES",
+   "LOMBAR",
+   "PANTURRILHA",
+   "TRANSVERSO"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 5.0,
+  "unilateral": false,
+  "steps": [
+   "Pés um pouco além da largura dos ombros, pé do lado da mão de apoio levemente atrás (pé direito para a mão direita).",
+   "Agache como para sentar, coxas quase paralelas ao chão, e apoie a mão direita no chão à frente do ombro, dedos leves; o braço esquerdo fica solto e relaxado ao lado do joelho, pronto para a saída.",
+   "Costas retas, quadril na altura dos ombros ou um pouco abaixo, cabeça para cima olhando à frente; o peso fica distribuído, sem apoiar demais na mão.",
+   "Na sua contagem, saia com um passo curto e potente (6 polegadas, ~15 cm) e suba o tronco mantendo o quadril baixo e as mãos subindo para o peito.",
+   "Dê mais um ou dois passos curtos, pare e volte à postura. Repita."
+  ],
+  "tips": [
+   "Se a mão sair do chão e você cair para a frente, há peso demais na mão.",
+   "O primeiro passo é curto; passo longo faz o quadril subir.",
+   "Mantenha o mesmo tempo de reação em todas as repetições."
+  ],
+  "mistakes": [
+   "Costas arredondadas ou cabeça baixa.",
+   "Quadril muito acima dos ombros.",
+   "Levantar o corpo reto para cima na saída."
+  ],
+  "aliases": [
+   "three point stance",
+   "postura de três apoios",
+   "OL stance",
+   "first step"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "fa-ol-kick-slide",
+  "name": "Pass set: kick slide (OL)",
+  "category": "DRILL",
+  "sport": "FUTEBOL_AMERICANO",
+  "positions": [
+   "OL"
+  ],
+  "primary": [
+   "QUADRICEPS",
+   "GLUTEO_MEDIO"
+  ],
+  "secondary": [
+   "ADUTORES",
+   "GLUTEO_MAXIMO",
+   "PANTURRILHA",
+   "TRANSVERSO"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 6.5,
+  "unilateral": false,
+  "steps": [
+   "Na postura em pé de pass set: pés além da largura dos ombros, pé de fora um pouco atrás, joelhos flexionados, quadril baixo e mãos junto ao peito.",
+   "Kick: o pé de fora (direito, para tackle direito) dá um passo para trás e para fora em diagonal, curto e rápido.",
+   "Slide: o pé de dentro desliza na mesma direção, perto do chão, recuperando a largura da base sem juntar os pés.",
+   "Repita kick e slide 3 ou 4 vezes, mantendo o tronco reto e as mãos prontas, e finalize com um punch à frente.",
+   "Volte ao ponto inicial e repita; faça séries também para o lado esquerdo."
+  ],
+  "tips": [
+   "Os pés nunca se cruzam nem se juntam.",
+   "A cabeça fica na mesma altura durante todo o recuo.",
+   "Peso na parte interna dos pés."
+  ],
+  "mistakes": [
+   "Juntar os pés no slide (base estreita).",
+   "Inclinar o tronco à frente ou para trás.",
+   "Dar o kick para trás demais, abrindo a porta para o defensor."
+  ],
+  "aliases": [
+   "kick slide",
+   "pass set",
+   "pass protection footwork",
+   "vertical set"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 8,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "fa-ol-kick-slide-cones",
+  "name": "Kick slide entre cones (OL)",
+  "category": "DRILL",
+  "sport": "FUTEBOL_AMERICANO",
+  "positions": [
+   "OL"
+  ],
+  "primary": [
+   "QUADRICEPS",
+   "GLUTEO_MEDIO"
+  ],
+  "secondary": [
+   "ADUTORES",
+   "GLUTEO_MAXIMO",
+   "PANTURRILHA"
+  ],
+  "equipment": [
+   "CONES"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 6.5,
+  "unilateral": false,
+  "steps": [
+   "Coloque dois cones em linha diagonal, a uns 3 metros um do outro, indicando o caminho do recuo do seu pass set.",
+   "Comece no primeiro cone em postura de pass set, mãos junto ao peito.",
+   "Faça kick slides seguindo a linha dos cones até chegar ao segundo, base larga o tempo todo.",
+   "No último cone, plante o pé de fora e dê um punch à frente, como se parasse o defensor.",
+   "Volte ao primeiro cone e repita; troque de lado."
+  ],
+  "tips": [
+   "Os cones mostram o ângulo certo: nem reto para trás, nem reto para o lado.",
+   "Contar os passos ajuda a padronizar a profundidade.",
+   "Faça uma série lenta e outra em velocidade de jogo."
+  ],
+  "mistakes": [
+   "Sair da linha dos cones.",
+   "Subir o quadril ao chegar no último cone.",
+   "Cruzar os pés para andar mais rápido."
+  ],
+  "aliases": [
+   "kick slide com cones",
+   "pass set drill",
+   "cone kick slide"
+  ],
+  "variationOf": "fa-ol-kick-slide",
+  "defaultSets": 3,
+  "defaultReps": 8,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "fa-ol-drive-block-saco",
+  "name": "Drive block no saco de pancada (OL)",
+  "category": "DRILL",
+  "sport": "FUTEBOL_AMERICANO",
+  "positions": [
+   "OL"
+  ],
+  "primary": [
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO",
+   "PEITORAL"
+  ],
+  "secondary": [
+   "TRICEPS",
+   "PANTURRILHA",
+   "LOMBAR",
+   "TRANSVERSO"
+  ],
+  "equipment": [
+   "SACO_PANCADA"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 7.0,
+  "unilateral": false,
+  "steps": [
+   "Fique em postura de 3 pontos a um passo curto de um saco de pancada pesado pendurado.",
+   "Na contagem, dê o primeiro passo curto e saia baixo, subindo as mãos do quadril para o peito.",
+   "No segundo passo, acerte o saco com as duas mãos por dentro (base da palma) e estenda os quadris para cima e para a frente.",
+   "Continue empurrando com passos curtos e rápidos por 2–3 segundos, costas retas e cabeça para cima.",
+   "Solte com controle, deixe o saco parar e volte à postura. Repita."
+  ],
+  "tips": [
+   "A força vem das pernas e do quadril, não só dos braços.",
+   "Fique mais baixo que o \"adversário\": ombros abaixo do topo do saco.",
+   "Segure o saco com as mãos se ele balançar demais antes da próxima repetição."
+  ],
+  "mistakes": [
+   "Abaixar a cabeça no contato (perigoso no jogo).",
+   "Pés parados depois do contato.",
+   "Abrir os cotovelos."
+  ],
+  "aliases": [
+   "drive block",
+   "run block",
+   "bloqueio de corrida",
+   "sled drive no saco"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 8,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "fa-ol-punch-medicine-ball",
+  "name": "Punch explosivo com medicine ball na parede (OL)",
+  "category": "DRILL",
+  "sport": "FUTEBOL_AMERICANO",
+  "positions": [
+   "OL"
+  ],
+  "primary": [
+   "PEITORAL",
+   "TRICEPS"
+  ],
+  "secondary": [
+   "DELTOIDE_ANTERIOR",
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO",
+   "SERRATIL"
+  ],
+  "equipment": [
+   "MEDICINE_BALL",
+   "PAREDE"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 6.0,
+  "unilateral": false,
+  "steps": [
+   "Fique em postura de pass set a uns 2 metros de uma parede firme, segurando uma medicine ball leve (2–4 kg) junto ao peito.",
+   "Quadril baixo, costas retas, cotovelos para dentro como no bloqueio.",
+   "Lance a bola contra a parede com os dois braços ao mesmo tempo, num movimento curto e explosivo, estendendo os braços por completo.",
+   "Receba a bola de volta no peito, absorvendo com os braços, e lance de novo sem sair da postura.",
+   "Faça as repetições em ritmo rápido, sem perder a base."
+  ],
+  "tips": [
+   "O movimento imita o punch: curto, reto e com os polegares para cima.",
+   "Use bola leve: velocidade é mais importante que carga.",
+   "Mantenha os pés parados e as pernas firmes como base."
+  ],
+  "mistakes": [
+   "Lançar em arco, por cima da cabeça.",
+   "Ficar em pé reto, sem postura.",
+   "Abrir os cotovelos ao empurrar."
+  ],
+  "aliases": [
+   "medicine ball punch",
+   "chest pass de linha",
+   "punch com bola",
+   "OL punch drill"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 12,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "fa-dl-get-off",
+  "name": "Get-off: largada na contagem (DL)",
+  "category": "DRILL",
+  "sport": "FUTEBOL_AMERICANO",
+  "positions": [
+   "DL"
+  ],
+  "primary": [
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "PANTURRILHA",
+   "POSTERIORES",
+   "FLEXORES_QUADRIL"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 8.0,
+  "unilateral": false,
+  "steps": [
+   "Fique em postura de 3 ou 4 pontos atrás de uma linha marcada no chão, peso um pouco mais à frente que o do OL, quadril acima dos ombros.",
+   "Escolha um gatilho para você: uma contagem aleatória em voz alta, um bipe de aplicativo ou o movimento de uma bola colocada no chão à sua frente quando você a empurra com a mão de apoio.",
+   "No gatilho, exploda para a frente com passos curtos e baixos, tronco quase paralelo ao chão, braços impulsionando.",
+   "Mantenha-se baixo por 3–5 passos e vá subindo aos poucos, por cerca de 5 jardas (4,5 m).",
+   "Volte caminhando e repita."
+  ],
+  "tips": [
+   "O objetivo é o tempo de reação e o primeiro passo, não correr longe.",
+   "Peso à frente na postura, como uma mola pronta.",
+   "Alterne o lado da mão de apoio para os dois lados ficarem rápidos."
+  ],
+  "mistakes": [
+   "Levantar o tronco no primeiro passo.",
+   "Antecipar a contagem (saiu antes, é falta).",
+   "Primeiro passo longo demais."
+  ],
+  "aliases": [
+   "get off",
+   "first step",
+   "largada da linha defensiva",
+   "explosão na saída"
+  ],
+  "variationOf": null,
+  "defaultSets": 4,
+  "defaultReps": 6,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "fa-dl-rip-swim-no-ar",
+  "name": "Rip e swim no ar (DL)",
+  "category": "DRILL",
+  "sport": "FUTEBOL_AMERICANO",
+  "positions": [
+   "DL"
+  ],
+  "primary": [
+   "DELTOIDE_ANTERIOR",
+   "OBLIQUOS"
+  ],
+  "secondary": [
+   "DORSAL",
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO",
+   "TRICEPS"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 6.0,
+  "unilateral": false,
+  "steps": [
+   "Fique em postura de 3 pontos ou em pé, imaginando um bloqueador à sua frente.",
+   "Swim: dê um passo curto para a direita, afaste com a mão esquerda o braço do bloqueador imaginário e passe o braço direito por cima, num movimento de nado, levando o ombro além dele.",
+   "Rip: dê um passo curto para a esquerda e suba o braço direito de baixo para cima, como um uppercut longo, passando rente ao corpo e rasgando por baixo da axila do bloqueador.",
+   "Em cada movimento, termine com dois passos de aceleração para a frente, quadril baixo.",
+   "Alterne swim e rip, e os dois lados."
+  ],
+  "tips": [
+   "Pés e mãos juntos: o passo e o braço acontecem ao mesmo tempo.",
+   "No rip, o ombro fica baixo e o cotovelo passa colado ao quadril.",
+   "No swim, o braço passa perto da orelha, não em um arco aberto."
+  ],
+  "mistakes": [
+   "Fazer os braços sem mover os pés.",
+   "Levantar o tronco no swim e ficar exposto.",
+   "Arco muito aberto, lento e fácil de parar."
+  ],
+  "aliases": [
+   "rip move",
+   "swim move",
+   "pass rush moves",
+   "golpes de pass rush"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "fa-dl-rip-swim-no-saco",
+  "name": "Rip, swim e club no saco de pancada (DL)",
+  "category": "DRILL",
+  "sport": "FUTEBOL_AMERICANO",
+  "positions": [
+   "DL"
+  ],
+  "primary": [
+   "DELTOIDE_ANTERIOR",
+   "OBLIQUOS"
+  ],
+  "secondary": [
+   "DORSAL",
+   "PEITORAL",
+   "QUADRICEPS",
+   "TRICEPS"
+  ],
+  "equipment": [
+   "SACO_PANCADA"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 7.0,
+  "unilateral": false,
+  "steps": [
+   "Fique em postura de 3 pontos a um passo de um saco de pancada pendurado, que faz o papel do bloqueador.",
+   "Club: saia, dê um golpe curto com a mão de fora no lado do saco para tirá-lo do caminho.",
+   "Emende um swim (braço passando por cima) ou um rip (braço subindo rente ao saco, de baixo para cima) para passar pelo lado.",
+   "Depois de passar do saco, dê dois ou três passos curvando em direção a onde estaria o QB.",
+   "Volte ao início e repita, alternando os lados e as combinações."
+  ],
+  "tips": [
+   "O saco dá resistência real: golpes curtos e firmes, sem se machucar.",
+   "O ombro de dentro deve passar abaixo do \"bloqueador\".",
+   "Se o saco balançar muito, espere parar antes da próxima."
+  ],
+  "mistakes": [
+   "Bater com o punho fechado no saco sem luva.",
+   "Parar de mexer os pés depois do golpe.",
+   "Ficar alto ao passar pelo saco."
+  ],
+  "aliases": [
+   "club rip",
+   "swim no saco",
+   "pass rush bag",
+   "hand fighting"
+  ],
+  "variationOf": "fa-dl-rip-swim-no-ar",
+  "defaultSets": 3,
+  "defaultReps": 8,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "fa-dl-bend-em-volta-do-cone",
+  "name": "Bend em volta do cone (DL)",
+  "category": "DRILL",
+  "sport": "FUTEBOL_AMERICANO",
+  "positions": [
+   "DL"
+  ],
+  "primary": [
+   "QUADRICEPS",
+   "PANTURRILHA"
+  ],
+  "secondary": [
+   "ADUTORES",
+   "GLUTEO_MEDIO",
+   "OBLIQUOS",
+   "TIBIAL"
+  ],
+  "equipment": [
+   "CONES"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 8.0,
+  "unilateral": false,
+  "steps": [
+   "Coloque um cone como \"ponto do tackle\" e marque a largada a uns 4 metros à frente e 2 metros para o lado.",
+   "Saia em velocidade em direção a um ponto ao lado do cone.",
+   "Ao chegar perto, incline o corpo para dentro (ombro de dentro baixo, em direção ao cone) e corra em volta dele em um círculo fechado, a cerca de 1 metro.",
+   "Mantenha o pé de fora empurrando o chão e a mão de dentro baixa, quase tocando o chão, como quem contorna o tackle.",
+   "Saia do círculo acelerando em direção ao \"QB\" e volte caminhando. Faça pelos dois lados."
+  ],
+  "tips": [
+   "O segredo é a inclinação do corpo e a flexibilidade do tornozelo.",
+   "Faça devagar no começo e aumente a velocidade.",
+   "Use tênis com boa tração; em piso escorregadio, reduza a velocidade."
+  ],
+  "mistakes": [
+   "Fazer a curva larga, longe do cone.",
+   "Ficar com o corpo reto na curva.",
+   "Olhar para o chão."
+  ],
+  "aliases": [
+   "bend drill",
+   "cone bend",
+   "edge bend",
+   "dip and rip no cone"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 6,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "fa-lb-drop-em-zona",
+  "name": "Drop em zona: backpedal e turn (LB)",
+  "category": "DRILL",
+  "sport": "FUTEBOL_AMERICANO",
+  "positions": [
+   "LB"
+  ],
+  "primary": [
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "POSTERIORES",
+   "PANTURRILHA",
+   "GLUTEO_MEDIO"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 7.5,
+  "unilateral": false,
+  "steps": [
+   "Comece em postura de linebacker: pés na largura dos ombros, joelhos flexionados, peso na parte da frente dos pés, mãos prontas à frente.",
+   "Na contagem, dê 3 passos de backpedal curtos e rápidos, mantendo o tronco à frente.",
+   "Abra o quadril a 45° para o lado da sua zona e corra de costas na diagonal mais 3 passos, virando a cabeça para ler o QB.",
+   "Plante o pé de trás, pare e volte à postura, pronto para reagir a um passe à sua frente.",
+   "Volte ao início e faça para o outro lado."
+  ],
+  "tips": [
+   "Os olhos ficam no QB (um ponto à frente) durante o drop.",
+   "Abra o quadril sem levantar o tronco.",
+   "Pare sob controle: o drop termina em postura, não caindo."
+  ],
+  "mistakes": [
+   "Correr de costas com o tronco para trás.",
+   "Perder o contato visual com o QB.",
+   "Passos largos que impedem a parada."
+  ],
+  "aliases": [
+   "zone drop",
+   "drop em zona",
+   "linebacker drop",
+   "backpedal and turn"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 8,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "fa-lb-shuffle-e-tackle",
+  "name": "Shuffle e form tackle no ar (LB)",
+  "category": "DRILL",
+  "sport": "FUTEBOL_AMERICANO",
+  "positions": [
+   "LB"
+  ],
+  "primary": [
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "ADUTORES",
+   "GLUTEO_MEDIO",
+   "DELTOIDE_ANTERIOR",
+   "LOMBAR"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 7.0,
+  "unilateral": false,
+  "steps": [
+   "Em postura de linebacker, marque dois pontos no chão a uns 3 metros um do outro.",
+   "Faça shuffle (passos laterais sem cruzar os pés) até o primeiro ponto, quadril baixo e ombros paralelos à linha.",
+   "Pare, faça breakdown (pés curtinhos e rápidos por 1 segundo) e dê um passo à frente na posição de tackle: cabeça para cima e para o lado, peito à frente, quadril baixo.",
+   "Simule o tackle: braços sobem de baixo para cima em volta de um adversário imaginário, quadril estende para a frente e os pés dão dois passos curtos.",
+   "Volte à postura e faça o shuffle para o outro ponto. Repita."
+  ],
+  "tips": [
+   "Cabeça sempre para cima (\"veja o que vai acertar\"): nunca abaixe a cabeça.",
+   "O tackle começa nas pernas e no quadril, não nos braços.",
+   "Sem parceiro: todo o contato é no ar."
+  ],
+  "mistakes": [
+   "Cruzar os pés no shuffle.",
+   "Abaixar a cabeça ao simular o tackle.",
+   "Chegar alto, com as pernas esticadas."
+  ],
+  "aliases": [
+   "form tackle",
+   "shuffle drill",
+   "tackle no ar",
+   "breakdown"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 8,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "fa-lb-tackle-no-saco",
+  "name": "Form tackle no saco de pancada (LB)",
+  "category": "DRILL",
+  "sport": "FUTEBOL_AMERICANO",
+  "positions": [
+   "LB"
+  ],
+  "primary": [
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "PEITORAL",
+   "BICEPS",
+   "LOMBAR",
+   "PANTURRILHA"
+  ],
+  "equipment": [
+   "SACO_PANCADA"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 7.0,
+  "unilateral": false,
+  "steps": [
+   "Pendure um saco de pancada pesado e fique a 2 passos dele, em postura de linebacker.",
+   "Dê dois passos curtos até o saco e faça o breakdown (pés rápidos, quadril baixo).",
+   "Encaixe: cabeça para cima e para o LADO do saco (nunca de frente), ombro na altura da cintura do saco, peito encostado.",
+   "Envolva o saco com os dois braços, segure atrás dele, estenda o quadril e empurre com passos curtos por 2 segundos, sem se jogar no chão.",
+   "Solte, deixe o saco parar e repita alternando o ombro de contato."
+  ],
+  "tips": [
+   "Técnica de tackle seguro: cabeça para cima e para o lado, contato com o ombro e o peito.",
+   "Use um saco firme e bem preso; nada de contra pessoas sem supervisão.",
+   "Velocidade moderada: é um drill de técnica."
+  ],
+  "mistakes": [
+   "Encostar com a cabeça de frente ou baixa.",
+   "Se jogar no saco com os pés parados.",
+   "Braços abertos sem envolver o saco."
+  ],
+  "aliases": [
+   "tackle bag",
+   "form tackle no saco",
+   "heavy bag tackle",
+   "hawk tackle"
+  ],
+  "variationOf": "fa-lb-shuffle-e-tackle",
+  "defaultSets": 3,
+  "defaultReps": 8,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "fa-lb-shuffle-cones-explosao",
+  "name": "Shuffle entre cones e explosão (LB)",
+  "category": "DRILL",
+  "sport": "FUTEBOL_AMERICANO",
+  "positions": [
+   "LB"
+  ],
+  "primary": [
+   "QUADRICEPS",
+   "GLUTEO_MEDIO"
+  ],
+  "secondary": [
+   "ADUTORES",
+   "PANTURRILHA",
+   "GLUTEO_MAXIMO"
+  ],
+  "equipment": [
+   "CONES"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 8.5,
+  "unilateral": false,
+  "steps": [
+   "Coloque 2 cones a uns 4 metros um do outro e um terceiro 5 metros à frente, no meio (formando um triângulo).",
+   "Em postura de linebacker no meio dos dois cones, faça shuffle até tocar perto de um cone e volte ao outro.",
+   "Chame uma contagem para você (ou use um aplicativo com sinal aleatório): no sinal, pare e exploda para a frente até o terceiro cone, como quem fecha um corredor.",
+   "Volte trotando ao meio e recomece o shuffle.",
+   "Trabalhe pelo tempo da série."
+  ],
+  "tips": [
+   "Quadril baixo durante todo o shuffle, sem subir e descer.",
+   "A troca de direção é feita com o pé de fora, sem passos extras.",
+   "A explosão tem que ser para a frente, baixa, braços fortes."
+  ],
+  "mistakes": [
+   "Cruzar os pés ou juntar os pés.",
+   "Virar o corpo de lado no shuffle.",
+   "Demorar para reagir ao sinal."
+  ],
+  "aliases": [
+   "shuffle and fill",
+   "lateral shuffle",
+   "agilidade de linebacker",
+   "run fit"
+  ],
+  "variationOf": null,
+  "defaultSets": 4,
+  "defaultReps": null,
+  "defaultSeconds": 20,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "fa-db-backpedal",
+  "name": "Backpedal (DB)",
+  "category": "DRILL",
+  "sport": "FUTEBOL_AMERICANO",
+  "positions": [
+   "DB"
+  ],
+  "primary": [
+   "QUADRICEPS",
+   "POSTERIORES"
+  ],
+  "secondary": [
+   "PANTURRILHA",
+   "GLUTEO_MAXIMO",
+   "FLEXORES_QUADRIL"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 7.5,
+  "unilateral": false,
+  "steps": [
+   "Comece em postura de defensive back: pés na largura do quadril, joelhos flexionados, peito sobre os joelhos e peso na parte da frente dos pés.",
+   "Empurre o chão com a ponta dos pés e dê passos curtos para trás, alcançando com o pé atrás do quadril.",
+   "Os braços balançam como na corrida, cotovelos a 90°, e o tronco continua à frente (\"nariz sobre os dedos dos pés\").",
+   "Depois de uns 10 metros, plante o pé de trás e saia correndo para a frente (come forward).",
+   "Volte caminhando e repita."
+  ],
+  "tips": [
+   "Se o calcanhar bater no chão, o peso está para trás demais.",
+   "A altura da cabeça não muda durante o backpedal.",
+   "Comece devagar e aumente a velocidade só com boa técnica."
+  ],
+  "mistakes": [
+   "Tronco para trás (risco de queda e não consegue reagir).",
+   "Passos longos.",
+   "Braços parados ou cruzando o corpo."
+  ],
+  "aliases": [
+   "backpedal",
+   "corrida de costas",
+   "DB footwork",
+   "pedal"
+  ],
+  "variationOf": null,
+  "defaultSets": 4,
+  "defaultReps": 5,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "fa-db-break-45",
+  "name": "Backpedal e break em 45° (DB)",
+  "category": "DRILL",
+  "sport": "FUTEBOL_AMERICANO",
+  "positions": [
+   "DB"
+  ],
+  "primary": [
+   "QUADRICEPS",
+   "POSTERIORES"
+  ],
+  "secondary": [
+   "PANTURRILHA",
+   "ADUTORES",
+   "GLUTEO_MAXIMO"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 8.0,
+  "unilateral": false,
+  "steps": [
+   "Marque no chão uma linha de largada e um ponto de quebra uns 5 metros atrás (fita ou giz).",
+   "Faça backpedal até o ponto de quebra em postura baixa.",
+   "No ponto, plante o pé de um lado e saia em diagonal para a frente a 45° para o outro lado, como quem ataca uma rota slant ou curl.",
+   "Acelere 3–5 passos na diagonal e levante as mãos para disputar a bola.",
+   "Volte e repita quebrando para o outro lado."
+  ],
+  "tips": [
+   "A quebra é feita com um só passo de plantar, sem passos de freio.",
+   "Baixe o quadril no passo da quebra e ataque com o ombro do lado da saída.",
+   "Olhos num ponto fixo, como se fosse o QB."
+  ],
+  "mistakes": [
+   "Levantar o corpo no momento da quebra.",
+   "Dar passos extras para parar.",
+   "Sair reto para a frente em vez de 45°."
+  ],
+  "aliases": [
+   "break 45",
+   "plant and drive",
+   "quebra em 45",
+   "45 break"
+  ],
+  "variationOf": "fa-db-backpedal",
+  "defaultSets": 3,
+  "defaultReps": 8,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "fa-db-break-45-cones",
+  "name": "Backpedal e break em 45° com cones (DB)",
+  "category": "DRILL",
+  "sport": "FUTEBOL_AMERICANO",
+  "positions": [
+   "DB"
+  ],
+  "primary": [
+   "QUADRICEPS",
+   "POSTERIORES"
+  ],
+  "secondary": [
+   "PANTURRILHA",
+   "ADUTORES",
+   "GLUTEO_MAXIMO"
+  ],
+  "equipment": [
+   "CONES"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 8.0,
+  "unilateral": false,
+  "steps": [
+   "Coloque um cone na largada, outro 5 metros atrás (ponto de quebra) e dois cones 4 metros à frente e para cada lado do ponto de quebra (os alvos a 45°).",
+   "Faça backpedal até o cone de quebra.",
+   "Plante e saia em diagonal para um dos cones-alvo, acelerando.",
+   "Passe pelo cone-alvo com as mãos para cima, como se fosse interceptar.",
+   "Volte e alterne o lado da quebra."
+  ],
+  "tips": [
+   "Os cones garantem o ângulo certo e a mesma distância em todas as repetições.",
+   "Cronometre a quebra até o cone para medir a evolução.",
+   "Aproxime-se do cone de quebra com passos menores."
+  ],
+  "mistakes": [
+   "Arredondar a quebra em vez de plantar.",
+   "Olhar para o cone durante o backpedal.",
+   "Tronco alto."
+  ],
+  "aliases": [
+   "break 45 com cones",
+   "cone break drill",
+   "plant and drive cones"
+  ],
+  "variationOf": "fa-db-break-45",
+  "defaultSets": 3,
+  "defaultReps": 8,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "fa-db-t-step",
+  "name": "T-step (DB)",
+  "category": "DRILL",
+  "sport": "FUTEBOL_AMERICANO",
+  "positions": [
+   "DB"
+  ],
+  "primary": [
+   "QUADRICEPS",
+   "ADUTORES"
+  ],
+  "secondary": [
+   "GLUTEO_MEDIO",
+   "PANTURRILHA",
+   "POSTERIORES"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 8.0,
+  "unilateral": false,
+  "steps": [
+   "Marque no chão um \"T\": um ponto de partida, um ponto 5 metros atrás e dois pontos 3 metros para cada lado deste.",
+   "Faça backpedal até o ponto de trás.",
+   "Plante e faça o T-step: abra o quadril e faça shuffle lateral, quadril baixo e ombros virados para a frente, até o ponto do lado.",
+   "Plante o pé de fora e acelere para a frente (come forward) até a altura da largada.",
+   "Volte e faça o T-step para o outro lado."
+  ],
+  "tips": [
+   "O shuffle é rápido e baixo, sem cruzar os pés.",
+   "Mudanças de direção com um só passo de plantar.",
+   "Ombros sempre virados para o \"QB\" à frente."
+  ],
+  "mistakes": [
+   "Cruzar os pés no shuffle.",
+   "Levantar o corpo a cada troca de direção.",
+   "Perder a postura no fim do backpedal."
+  ],
+  "aliases": [
+   "T step",
+   "T drill do DB",
+   "backpedal shuffle",
+   "pedal e shuffle"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 6,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "fa-db-w-drill-cones",
+  "name": "W drill com cones (DB)",
+  "category": "DRILL",
+  "sport": "FUTEBOL_AMERICANO",
+  "positions": [
+   "DB"
+  ],
+  "primary": [
+   "QUADRICEPS",
+   "POSTERIORES"
+  ],
+  "secondary": [
+   "ADUTORES",
+   "PANTURRILHA",
+   "GLUTEO_MEDIO"
+  ],
+  "equipment": [
+   "CONES"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 8.5,
+  "unilateral": false,
+  "steps": [
+   "Monte 5 cones em \"W\": alternando linha da frente e linha de trás, uns 4 metros entre a frente e o fundo e 3 metros de lado a lado.",
+   "Comece no primeiro cone da frente e faça backpedal na diagonal até o primeiro cone do fundo.",
+   "Plante e saia correndo para a frente na diagonal até o próximo cone da frente.",
+   "Repita backpedal e corrida até completar o W, sempre com os ombros virados para a frente.",
+   "Volte caminhando e faça no sentido contrário."
+  ],
+  "tips": [
+   "A transição backpedal → corrida é um passo só de plantar.",
+   "Mantenha o quadril baixo nas quebras.",
+   "Quando ficar fácil, diminua a distância entre os cones."
+  ],
+  "mistakes": [
+   "Virar o corpo de lado em vez de manter os ombros para a frente.",
+   "Arredondar os cantos do W.",
+   "Cansar e ficar alto: pare e descanse antes."
+  ],
+  "aliases": [
+   "W drill",
+   "zig zag backpedal",
+   "W pattern",
+   "cones em W"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 4,
+  "defaultSeconds": null,
+  "defaultRestSec": 75
+ },
+ {
+  "id": "fa-db-hip-turn",
+  "name": "Hip turn (flip) em cobertura (DB)",
+  "category": "DRILL",
+  "sport": "FUTEBOL_AMERICANO",
+  "positions": [
+   "DB"
+  ],
+  "primary": [
+   "GLUTEO_MEDIO",
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "ADUTORES",
+   "FLEXORES_QUADRIL",
+   "OBLIQUOS",
+   "PANTURRILHA"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 8.0,
+  "unilateral": false,
+  "steps": [
+   "Em postura de DB, faça backpedal de 3–4 passos.",
+   "Vire o quadril 90° para um lado (flip) sem parar: o pé do lado da virada abre para trás, o outro cruza, e os ombros acompanham.",
+   "Saia correndo em velocidade, de lado para a antiga direção, como quem acompanha um recebedor na rota profunda.",
+   "Depois de 5 passos, vire a cabeça para procurar a bola e levante as mãos.",
+   "Volte e repita para o outro lado; alterne também viradas de 180° (flip de um lado para o outro)."
+  ],
+  "tips": [
+   "Gire o quadril, não só os ombros.",
+   "Na virada, não perca profundidade: o primeiro passo vai para trás, não para o lado.",
+   "Braços ajudam a girar: leve o cotovelo do lado da virada para trás."
+  ],
+  "mistakes": [
+   "Parar para virar.",
+   "Subir o corpo na virada.",
+   "Dar um passo para a frente (false step) antes de virar."
+  ],
+  "aliases": [
+   "hip flip",
+   "hip turn",
+   "open hips",
+   "virada de quadril"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 8,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "fa-db-pegada-de-interceptacao",
+  "name": "Pegada de interceptação (DB)",
+  "category": "DRILL",
+  "sport": "FUTEBOL_AMERICANO",
+  "positions": [
+   "DB"
+  ],
+  "primary": [
+   "ANTEBRACO",
+   "DELTOIDE_ANTERIOR"
+  ],
+  "secondary": [
+   "BICEPS",
+   "QUADRICEPS",
+   "PANTURRILHA",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "BOLA_FUTEBOL_AMERICANO",
+   "PAREDE"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 6.0,
+  "unilateral": false,
+  "steps": [
+   "Fique a uns 3 metros de uma parede alta, com a bola.",
+   "Lance a bola com força contra a parede, alta, e faça 2 passos rápidos de backpedal.",
+   "Ataque a bola: dê um passo à frente e pegue-a no ponto mais alto, braços esticados e mãos em diamante.",
+   "Logo após a pegada, leve a bola ao braço (tuck) e dê 3 passos rápidos para a frente, como em um retorno.",
+   "Repita variando a altura e o lado do lançamento."
+  ],
+  "tips": [
+   "Pegue a bola com as mãos, à frente do corpo, nunca deixe ela chegar ao peito.",
+   "O primeiro pensamento depois da pegada é proteger a bola.",
+   "Para mais dificuldade, fique de costas para a parede e vire ao ouvir a bola bater."
+  ],
+  "mistakes": [
+   "Esperar a bola descer em vez de atacá-la.",
+   "Pegar com os braços dobrados contra o corpo.",
+   "Sair correndo sem fazer o tuck."
+  ],
+  "aliases": [
+   "interception drill",
+   "high point",
+   "pegada alta",
+   "ball skills"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "fa-st-aproximacao-chute-sem-bola",
+  "name": "Aproximação do chute sem bola (K)",
+  "category": "DRILL",
+  "sport": "FUTEBOL_AMERICANO",
+  "positions": [
+   "ST"
+  ],
+  "primary": [
+   "QUADRICEPS",
+   "FLEXORES_QUADRIL"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO",
+   "ADUTORES",
+   "OBLIQUOS",
+   "GLUTEO_MEDIO"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 5.0,
+  "unilateral": true,
+  "steps": [
+   "Marque o ponto da bola no chão (fita, giz) e meça a aproximação: 3 passos para trás e 2 para o lado (chutador destro, fica à esquerda da bola).",
+   "Na posição inicial, pé direito à frente, tronco relaxado, olhos no ponto.",
+   "Dê o passo de ajuste com o pé direito e o passo longo com o esquerdo, plantando-o ao lado do ponto, uns 15–20 cm para o lado, ponta voltada para o alvo.",
+   "Balance a perna direita de trás para a frente, travando o tornozelo, \"chutando\" o ponto com o peito do pé e seguindo o movimento para cima em direção ao alvo.",
+   "Aterrisse sobre a perna do chute, volte à marca inicial e repita."
+  ],
+  "tips": [
+   "Treinar sem bola grava o ritmo da aproximação.",
+   "O pé de apoio é que direciona o chute: ponta para o alvo.",
+   "Cabeça baixa e olhos no ponto até o fim do movimento."
+  ],
+  "mistakes": [
+   "Plantar o pé de apoio longe demais do ponto.",
+   "Levantar a cabeça antes de terminar o chute.",
+   "Aproximação sempre diferente (meça com os passos)."
+  ],
+  "aliases": [
+   "kicker approach",
+   "aproximação do kicker",
+   "chute sem bola",
+   "steps do chutador"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "fa-st-chute-com-bola",
+  "name": "Chute de campo com bola (K)",
+  "category": "DRILL",
+  "sport": "FUTEBOL_AMERICANO",
+  "positions": [
+   "ST"
+  ],
+  "primary": [
+   "QUADRICEPS",
+   "FLEXORES_QUADRIL"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO",
+   "ADUTORES",
+   "OBLIQUOS"
+  ],
+  "equipment": [
+   "BOLA_FUTEBOL_AMERICANO",
+   "GOL"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 5.0,
+  "unilateral": true,
+  "steps": [
+   "Em um campo com trave, coloque a bola em pé sobre um suporte (tee) ou apoiada no chão, inclinada levemente para o alvo.",
+   "Faça a mesma aproximação medida do drill sem bola: 3 passos para trás, 2 para o lado.",
+   "Plante o pé de apoio ao lado da bola, ponta para a trave.",
+   "Acerte a parte de baixo da bola (\"ponto doce\") com o peito do pé, tornozelo travado, e siga a perna para cima em direção à trave.",
+   "Busque a bola e repita, começando perto (10–15 jardas) e afastando aos poucos."
+  ],
+  "tips": [
+   "Comece perto e só afaste quando acertar a maioria.",
+   "Um chute bom sai com o pé de apoio firme e a cabeça baixa.",
+   "Aqueça antes: quadril, posterior e adutores."
+  ],
+  "mistakes": [
+   "Tentar chutar longe com força no começo.",
+   "Inclinar o tronco para trás demais.",
+   "Acertar a bola com a ponta do pé."
+  ],
+  "aliases": [
+   "field goal",
+   "place kick",
+   "chute de campo",
+   "field goal kick"
+  ],
+  "variationOf": "fa-st-aproximacao-chute-sem-bola",
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "fa-st-mobilidade-quadril",
+  "name": "Balanço de perna: mobilidade de quadril do chutador (K/P)",
+  "category": "DRILL",
+  "sport": "FUTEBOL_AMERICANO",
+  "positions": [
+   "ST"
+  ],
+  "primary": [
+   "FLEXORES_QUADRIL",
+   "POSTERIORES"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO",
+   "ADUTORES",
+   "ABDOMEN"
+  ],
+  "equipment": [
+   "PESO_CORPORAL",
+   "PAREDE"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 3.0,
+  "unilateral": true,
+  "steps": [
+   "Fique de lado para uma parede, com a mão esquerda apoiada nela na altura do ombro.",
+   "Fique sobre a perna esquerda, joelho levemente flexionado, tronco reto.",
+   "Balance a perna direita relaxada para a frente e para trás, como um pêndulo, aumentando a amplitude aos poucos.",
+   "Depois, fique de frente para a parede, as duas mãos nela, e balance a perna de um lado para o outro, cruzando à frente do corpo.",
+   "Faça as repetições e troque de perna."
+  ],
+  "tips": [
+   "É um aquecimento dinâmico: movimento controlado, nunca \"jogado\".",
+   "O tronco não acompanha a perna, fica alto e estável.",
+   "Faça antes de qualquer sessão de chutes."
+  ],
+  "mistakes": [
+   "Arquear a lombar para levantar mais a perna.",
+   "Começar com amplitude máxima sem aquecer.",
+   "Girar o quadril de apoio."
+  ],
+  "aliases": [
+   "leg swings",
+   "balanço de perna",
+   "mobilidade de quadril",
+   "kicker warm up"
+  ],
+  "variationOf": null,
+  "defaultSets": 2,
+  "defaultReps": 15,
+  "defaultSeconds": null,
+  "defaultRestSec": 30
+ },
+ {
+  "id": "fa-st-drop-do-punt",
+  "name": "Drop do punt (P)",
+  "category": "DRILL",
+  "sport": "FUTEBOL_AMERICANO",
+  "positions": [
+   "ST"
+  ],
+  "primary": [
+   "QUADRICEPS",
+   "FLEXORES_QUADRIL"
+  ],
+  "secondary": [
+   "POSTERIORES",
+   "GLUTEO_MAXIMO",
+   "ABDOMEN",
+   "PANTURRILHA"
+  ],
+  "equipment": [
+   "BOLA_FUTEBOL_AMERICANO"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 5.0,
+  "unilateral": true,
+  "steps": [
+   "Em um campo aberto, segure a bola com as duas mãos à frente da cintura, a mão direita por baixo e atrás (punter destro), ponta levemente para dentro e para baixo.",
+   "Dê um passo curto com o pé direito e um passo normal com o esquerdo, tronco à frente.",
+   "Durante o segundo passo, solte a bola com a mão direita (\"drop\"), sem jogar para cima, na altura da cintura e na linha da perna de chute.",
+   "Balance a perna direita esticada, acertando a bola com o peito do pé e seguindo para cima.",
+   "Busque a bola e repita. No começo, faça só o drop deixando a bola cair no chão para conferir se cai sempre igual."
+  ],
+  "tips": [
+   "Um drop consistente é 80% de um bom punt.",
+   "A bola deve cair com a ponta levemente voltada para dentro.",
+   "Mantenha a cabeça baixa até o contato."
+  ],
+  "mistakes": [
+   "Jogar a bola para cima em vez de soltá-la.",
+   "Soltar a bola longe da linha da perna.",
+   "Passos apressados."
+  ],
+  "aliases": [
+   "punt drop",
+   "drop do punter",
+   "punt",
+   "punting drill"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": 10,
+  "defaultSeconds": null,
+  "defaultRestSec": 45
+ },
+ {
+  "id": "fa-largada-40-jardas",
+  "name": "Largada de 40 jardas",
+  "category": "DRILL",
+  "sport": "FUTEBOL_AMERICANO",
+  "positions": [],
+  "primary": [
+   "QUADRICEPS",
+   "GLUTEO_MAXIMO"
+  ],
+  "secondary": [
+   "POSTERIORES",
+   "PANTURRILHA",
+   "FLEXORES_QUADRIL"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "DISTANCIA_TEMPO",
+  "met": 10.0,
+  "unilateral": false,
+  "steps": [
+   "Marque uma reta de 40 jardas (36,6 m) em lugar plano; se não tiver espaço, faça 10 ou 20 jardas.",
+   "Fique em postura de 3 pontos na linha: pé forte à frente, mão oposta no chão, quadril acima dos ombros.",
+   "Exploda com passos curtos e potentes, tronco bem inclinado nas primeiras 10 jardas, braços fortes.",
+   "Vá levantando o tronco aos poucos até correr em pé, relaxado, e passe a linha final em velocidade máxima.",
+   "Desacelere aos poucos depois da linha e descanse completamente antes da próxima (1–2 minutos)."
+  ],
+  "tips": [
+   "Aqueça bem: trote, skipping e acelerações progressivas antes.",
+   "As primeiras 10 jardas (o split) decidem boa parte do tempo.",
+   "Cronometre com o celular filmando para acompanhar a evolução."
+  ],
+  "mistakes": [
+   "Levantar o tronco de uma vez na saída.",
+   "Desacelerar antes da linha final.",
+   "Fazer muitas repetições cansado: perde a velocidade."
+  ],
+  "aliases": [
+   "40 yard dash",
+   "40 jardas",
+   "combine sprint",
+   "tiro de 40"
+  ],
+  "variationOf": null,
+  "defaultSets": 4,
+  "defaultReps": null,
+  "defaultSeconds": 6,
+  "defaultRestSec": 120
+ },
+ {
+  "id": "fa-pro-agility-5-10-5",
+  "name": "Pro agility (5-10-5)",
+  "category": "DRILL",
+  "sport": "FUTEBOL_AMERICANO",
+  "positions": [],
+  "primary": [
+   "QUADRICEPS",
+   "ADUTORES"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO",
+   "GLUTEO_MEDIO",
+   "PANTURRILHA",
+   "POSTERIORES"
+  ],
+  "equipment": [
+   "CONES"
+  ],
+  "level": "INTERMEDIARIO",
+  "mechanic": "COMPOSTO",
+  "tracking": "DISTANCIA_TEMPO",
+  "met": 9.0,
+  "unilateral": false,
+  "steps": [
+   "Coloque 3 cones em linha, 5 jardas (4,5 m) entre cada um; comece no cone do meio.",
+   "Em postura de 2 ou 3 pontos, de frente para a frente, sem inclinar para nenhum lado.",
+   "Saia para a direita, corra 5 jardas e toque a linha do cone com a mão direita.",
+   "Vire, corra 10 jardas até o cone da esquerda e toque com a mão esquerda.",
+   "Vire de novo e corra 5 jardas passando pelo cone do meio. Descanse e repita começando para o outro lado."
+  ],
+  "tips": [
+   "Nas viradas, baixe o quadril e use um só passo de plantar.",
+   "Toque a linha: isso garante que você baixe o corpo na virada.",
+   "Cronometre e anote o melhor tempo de cada lado."
+  ],
+  "mistakes": [
+   "Arredondar a virada em vez de plantar o pé.",
+   "Não tocar a linha.",
+   "Ficar alto nas mudanças de direção."
+  ],
+  "aliases": [
+   "5-10-5",
+   "pro agility",
+   "shuttle run",
+   "short shuttle"
+  ],
+  "variationOf": null,
+  "defaultSets": 4,
+  "defaultReps": null,
+  "defaultSeconds": 6,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "fa-l-drill-3-cones",
+  "name": "L drill (3 cones)",
+  "category": "DRILL",
+  "sport": "FUTEBOL_AMERICANO",
+  "positions": [],
+  "primary": [
+   "QUADRICEPS",
+   "ADUTORES"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO",
+   "GLUTEO_MEDIO",
+   "PANTURRILHA",
+   "OBLIQUOS"
+  ],
+  "equipment": [
+   "CONES"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "DISTANCIA_TEMPO",
+  "met": 9.0,
+  "unilateral": false,
+  "steps": [
+   "Monte 3 cones em \"L\": cone A na largada, cone B 5 jardas (4,5 m) à frente e cone C 5 jardas à direita de B.",
+   "Saia de A, corra até B e toque a linha com a mão; volte correndo até A e toque.",
+   "Corra de novo até B, contorne-o por dentro e siga até C, contornando C pelo lado de fora em um \"8\".",
+   "Volte contornando B e corra de volta até A.",
+   "Descanse completamente e repita; faça também o espelho (C à esquerda)."
+  ],
+  "tips": [
+   "Nos contornos, incline o corpo para dentro e mantenha os passos curtos.",
+   "Olhe para o próximo cone antes de chegar ao atual.",
+   "Cronometre: é um teste clássico de mudança de direção."
+  ],
+  "mistakes": [
+   "Fazer contornos muito largos.",
+   "Tocar a linha com o corpo alto.",
+   "Errar o caminho: ensaie devagar primeiro."
+  ],
+  "aliases": [
+   "3 cone drill",
+   "L drill",
+   "three cone",
+   "três cones"
+  ],
+  "variationOf": null,
+  "defaultSets": 4,
+  "defaultReps": null,
+  "defaultSeconds": 8,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "fa-bear-crawl-de-linha",
+  "name": "Bear crawl de linha",
+  "category": "DRILL",
+  "sport": "FUTEBOL_AMERICANO",
+  "positions": [],
+  "primary": [
+   "DELTOIDE_ANTERIOR",
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "TRANSVERSO",
+   "ABDOMEN",
+   "TRICEPS",
+   "FLEXORES_QUADRIL"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "DISTANCIA_TEMPO",
+  "met": 7.0,
+  "unilateral": false,
+  "steps": [
+   "Marque 10 jardas (9 m) no chão.",
+   "Apoie mãos e pés no chão, joelhos um pouco acima do chão, quadril na altura dos ombros e costas retas.",
+   "Ande para a frente movendo mão direita e pé esquerdo juntos, depois mão esquerda e pé direito.",
+   "Mantenha o quadril baixo e o abdômen firme durante todo o trajeto, olhando um pouco à frente.",
+   "Ao chegar, faça a volta andando para trás na mesma posição ou descanse e repita."
+  ],
+  "tips": [
+   "É o drill que todo lineman conhece: força de ombro, core e pernas em posição baixa.",
+   "Passos curtos mantêm o quadril estável.",
+   "Aumente a distância aos poucos."
+  ],
+  "mistakes": [
+   "Quadril alto demais (vira \"V\" invertido).",
+   "Joelhos encostando no chão.",
+   "Mãos e pés do mesmo lado se movendo juntos."
+  ],
+  "aliases": [
+   "bear crawl",
+   "andar de urso",
+   "lineman crawl",
+   "quadrupedia"
+  ],
+  "variationOf": null,
+  "defaultSets": 3,
+  "defaultReps": null,
+  "defaultSeconds": 20,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "fa-gassers",
+  "name": "Gassers (condicionamento)",
+  "category": "DRILL",
+  "sport": "FUTEBOL_AMERICANO",
+  "positions": [],
+  "primary": [
+   "QUADRICEPS",
+   "POSTERIORES"
+  ],
+  "secondary": [
+   "GLUTEO_MAXIMO",
+   "PANTURRILHA",
+   "ADUTORES"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "AVANCADO",
+  "mechanic": "COMPOSTO",
+  "tracking": "DISTANCIA_TEMPO",
+  "met": 11.0,
+  "unilateral": false,
+  "steps": [
+   "Marque duas linhas a 50 jardas (~46 m) uma da outra, ou use a largura de um campo de futebol americano (53 jardas).",
+   "Corra de uma linha à outra, toque a linha com o pé, vire e volte: isso é uma ida e volta.",
+   "Um gasser = duas idas e voltas completas (4 travessias) sem parar.",
+   "Tente fechar cada gasser em cerca de 35–45 segundos (ajuste ao seu nível) e descanse o dobro desse tempo.",
+   "Comece com 3–4 gassers e aumente com as semanas."
+  ],
+  "tips": [
+   "Nas viradas, baixe o quadril e plante o pé: é onde se gasta mais energia.",
+   "Mantenha um ritmo que permita fechar todas as repetições no mesmo tempo.",
+   "Hidrate-se e pare se sentir tontura."
+  ],
+  "mistakes": [
+   "Sair rápido demais e não completar as últimas.",
+   "Virar sem tocar a linha.",
+   "Fazer com pouco descanso logo no início."
+  ],
+  "aliases": [
+   "gassers",
+   "sideline to sideline",
+   "condicionamento de futebol americano",
+   "tiros de ida e volta"
+  ],
+  "variationOf": null,
+  "defaultSets": 4,
+  "defaultReps": null,
+  "defaultSeconds": 40,
+  "defaultRestSec": 90
+ },
+ {
+  "id": "fa-mini-barreiras-frequencia",
+  "name": "Frequência de passada nas mini barreiras",
+  "category": "DRILL",
+  "sport": "FUTEBOL_AMERICANO",
+  "positions": [],
+  "primary": [
+   "FLEXORES_QUADRIL",
+   "PANTURRILHA"
+  ],
+  "secondary": [
+   "QUADRICEPS",
+   "TIBIAL",
+   "GLUTEO_MAXIMO"
+  ],
+  "equipment": [
+   "MINI_BARREIRAS"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "REPS",
+  "met": 8.0,
+  "unilateral": false,
+  "steps": [
+   "Coloque 5 a 8 mini barreiras em linha, com cerca de 50–60 cm entre elas (um passo curto).",
+   "Fique de frente para a primeira, tronco reto e levemente à frente, braços dobrados a 90°.",
+   "Passe por cima das barreiras com um pé entre cada uma, levantando o joelho à frente e puxando o pé por baixo do quadril.",
+   "Pise na ponta do pé, com contato curto e rápido, e balance os braços no mesmo ritmo das pernas.",
+   "Ao sair da última, acelere 10 jardas e volte caminhando."
+  ],
+  "tips": [
+   "Altura do joelho primeiro, velocidade depois.",
+   "O pé cai embaixo do corpo, nunca lá na frente.",
+   "Afaste as barreiras aos poucos para treinar passadas mais longas."
+  ],
+  "mistakes": [
+   "Chutar as barreiras por não levantar o joelho.",
+   "Tronco inclinado para trás.",
+   "Olhar para os pés o tempo todo."
+  ],
+  "aliases": [
+   "mini hurdles",
+   "wicket drill",
+   "frequência de passada",
+   "mini barreiras"
+  ],
+  "variationOf": null,
+  "defaultSets": 4,
+  "defaultReps": 4,
+  "defaultSeconds": null,
+  "defaultRestSec": 60
+ },
+ {
+  "id": "fa-chop-feet",
+  "name": "Chop feet com giro (pés rápidos)",
+  "category": "DRILL",
+  "sport": "FUTEBOL_AMERICANO",
+  "positions": [],
+  "primary": [
+   "PANTURRILHA",
+   "QUADRICEPS"
+  ],
+  "secondary": [
+   "GLUTEO_MEDIO",
+   "GLUTEO_MAXIMO",
+   "TIBIAL"
+  ],
+  "equipment": [
+   "PESO_CORPORAL"
+  ],
+  "level": "INICIANTE",
+  "mechanic": "COMPOSTO",
+  "tracking": "TEMPO",
+  "met": 8.0,
+  "unilateral": false,
+  "steps": [
+   "Fique em postura atlética: pés além da largura dos ombros, joelhos flexionados, quadril baixo, peito à frente e mãos prontas.",
+   "Mexa os pés o mais rápido possível no lugar, com passos curtinhos na ponta dos pés (\"fire feet\").",
+   "A cada 3–4 segundos, dê um pequeno salto e vire 90° para um lado, continuando os pés rápidos; depois volte de frente.",
+   "Use um timer ou aplicativo com bipes aleatórios para decidir quando virar.",
+   "Mantenha a postura baixa durante toda a série."
+  ],
+  "tips": [
+   "Pés rápidos, mas sem subir o quadril.",
+   "Aterrisse do giro já em postura, pronto para sair em qualquer direção.",
+   "É um ótimo aquecimento para qualquer posição."
+  ],
+  "mistakes": [
+   "Ficar alto e com as pernas esticadas.",
+   "Passos altos e lentos.",
+   "Perder o equilíbrio no giro."
+  ],
+  "aliases": [
+   "chop feet",
+   "fire feet",
+   "quick feet",
+   "pés rápidos"
+  ],
+  "variationOf": null,
+  "defaultSets": 4,
+  "defaultReps": null,
+  "defaultSeconds": 20,
+  "defaultRestSec": 40
+ }
+]

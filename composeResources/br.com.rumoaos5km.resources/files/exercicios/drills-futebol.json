@@ -1,0 +1,2390 @@
+[
+  {
+    "id": "futebol-goleiro-base-e-passos-laterais",
+    "name": "Base do goleiro e passos laterais",
+    "category": "DRILL",
+    "sport": "FUTEBOL",
+    "positions": [
+      "GOLEIRO"
+    ],
+    "primary": [
+      "QUADRICEPS",
+      "GLUTEO_MEDIO"
+    ],
+    "secondary": [
+      "ADUTORES",
+      "PANTURRILHA",
+      "GLUTEO_MAXIMO"
+    ],
+    "equipment": [
+      "PESO_CORPORAL"
+    ],
+    "level": "INICIANTE",
+    "mechanic": "COMPOSTO",
+    "tracking": "TEMPO",
+    "met": 6.0,
+    "unilateral": false,
+    "steps": [
+      "Marque no chão duas referências a cerca de 3 m uma da outra (uma linha da quadra, um risco ou a largura de um tapete) para simular a largura de parte do gol.",
+      "Assuma a base: pés na largura dos ombros, joelhos flexionados, peso na ponta dos pés, tronco levemente à frente e mãos à frente do corpo na altura da cintura, palmas viradas para a frente.",
+      "Desloque-se lateralmente com passos curtos e rápidos até uma marca, sem cruzar nem juntar os pés.",
+      "Pare na marca já em base, com as mãos prontas, e volte para a outra marca.",
+      "Trabalhe o tempo da série indo e voltando, mantendo a mesma altura do quadril o tempo todo."
+    ],
+    "tips": [
+      "Imagine a bola à sua frente: o quadril acompanha a bola e os olhos não sobem e descem.",
+      "Passos curtos ganham tempo de reação; passos longos deixam você sem base na hora do chute.",
+      "Progrida aumentando a distância entre as marcas ou a duração da série."
+    ],
+    "mistakes": [
+      "Juntar os pés ou cruzar as pernas no passo lateral.",
+      "Ficar de pé (quadril alto) ao se deslocar.",
+      "Deixar as mãos caírem ao lado do corpo."
+    ],
+    "aliases": [
+      "set position",
+      "posição de expectativa",
+      "footwork goleiro",
+      "deslocamento lateral goleiro",
+      "goalkeeper shuffle"
+    ],
+    "variationOf": null,
+    "defaultSets": 4,
+    "defaultReps": null,
+    "defaultSeconds": 30,
+    "defaultRestSec": 45
+  },
+  {
+    "id": "futebol-goleiro-passo-cruzado",
+    "name": "Passo cruzado do goleiro",
+    "category": "DRILL",
+    "sport": "FUTEBOL",
+    "positions": [
+      "GOLEIRO"
+    ],
+    "primary": [
+      "QUADRICEPS",
+      "ADUTORES"
+    ],
+    "secondary": [
+      "GLUTEO_MEDIO",
+      "OBLIQUOS",
+      "PANTURRILHA"
+    ],
+    "equipment": [
+      "PESO_CORPORAL"
+    ],
+    "level": "INTERMEDIARIO",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 6.5,
+    "unilateral": false,
+    "steps": [
+      "Use duas marcas no chão a cerca de 4 m uma da outra e comece em base sobre uma delas.",
+      "Dê um passo lateral curto com a perna do lado para onde vai e cruze a outra perna pela FRENTE do corpo.",
+      "Mantenha o tronco e os ombros virados para a frente (para a 'bola') enquanto as pernas cruzam.",
+      "Termine com um passo lateral de ajuste e volte à base na marca, mãos prontas.",
+      "Faça o percurso para os dois lados; cada ida conta uma repetição."
+    ],
+    "tips": [
+      "O passo cruzado serve para cobrir distâncias maiores rápido, como ir de um poste ao outro.",
+      "Empurre o chão com a perna de apoio; o movimento nasce do quadril.",
+      "Finalize sempre em base: é dali que sai a defesa."
+    ],
+    "mistakes": [
+      "Cruzar a perna por trás e perder o equilíbrio.",
+      "Girar o tronco de lado e perder a bola de vista.",
+      "Chegar à marca com os pés cruzados."
+    ],
+    "aliases": [
+      "crossover step",
+      "passada cruzada",
+      "deslocamento cruzado goleiro"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": 10,
+    "defaultSeconds": null,
+    "defaultRestSec": 45
+  },
+  {
+    "id": "futebol-goleiro-reflexo-ao-sinal",
+    "name": "Reflexo do goleiro ao sinal (sem bola)",
+    "category": "DRILL",
+    "sport": "FUTEBOL",
+    "positions": [
+      "GOLEIRO"
+    ],
+    "primary": [
+      "QUADRICEPS",
+      "GLUTEO_MAXIMO"
+    ],
+    "secondary": [
+      "ADUTORES",
+      "DELTOIDE_ANTERIOR",
+      "PANTURRILHA"
+    ],
+    "equipment": [
+      "PESO_CORPORAL"
+    ],
+    "level": "INTERMEDIARIO",
+    "mechanic": "COMPOSTO",
+    "tracking": "TEMPO",
+    "met": 7.0,
+    "unilateral": false,
+    "steps": [
+      "Configure no celular um aplicativo de cronômetro com bipes em intervalos aleatórios (ou um vídeo de sinais de reação) e deixe-o à sua frente.",
+      "Fique em base de goleiro, peso na ponta dos pés e mãos à frente.",
+      "A cada bipe, dê um passo explosivo para um lado e estenda os braços como se fosse espalmar uma bola (alterne os lados ou siga a cor/seta do app).",
+      "Volte à base o mais rápido possível e espere o próximo sinal.",
+      "Faça séries curtas de 30 segundos para manter a reação rápida."
+    ],
+    "tips": [
+      "Um pequeno 'pulinho' de ajuste (split step) pouco antes do sinal acelera a primeira passada.",
+      "Leve as mãos juntas na direção da bola imaginária, não abra os braços para os lados.",
+      "Progrida diminuindo o intervalo entre os bipes."
+    ],
+    "mistakes": [
+      "Adivinhar o lado antes do sinal.",
+      "Ficar com o peso nos calcanhares.",
+      "Demorar para voltar à base."
+    ],
+    "aliases": [
+      "reaction drill",
+      "reação goleiro",
+      "reflexo sem bola",
+      "tempo de reação"
+    ],
+    "variationOf": null,
+    "defaultSets": 5,
+    "defaultReps": null,
+    "defaultSeconds": 30,
+    "defaultRestSec": 45
+  },
+  {
+    "id": "futebol-goleiro-queda-lateral-no-colchonete",
+    "name": "Queda lateral no colchonete",
+    "category": "DRILL",
+    "sport": "FUTEBOL",
+    "positions": [
+      "GOLEIRO"
+    ],
+    "primary": [
+      "OBLIQUOS",
+      "QUADRICEPS"
+    ],
+    "secondary": [
+      "DELTOIDE_ANTERIOR",
+      "GLUTEO_MAXIMO",
+      "ABDOMEN"
+    ],
+    "equipment": [
+      "PESO_CORPORAL",
+      "COLCHONETE"
+    ],
+    "level": "INICIANTE",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 5.0,
+    "unilateral": true,
+    "steps": [
+      "Coloque o colchonete no chão e ajoelhe-se ao lado dele, com o colchonete do lado para onde vai cair.",
+      "Das costas retas, estenda os braços juntos à frente, um pouco acima do ombro, como se fosse agarrar a bola.",
+      "Incline-se para o lado e deixe o corpo cair de lado no colchonete: toca primeiro a lateral da coxa, depois o quadril e por fim a lateral do tronco e o ombro.",
+      "Mantenha os braços à frente do rosto durante a queda, sem apoiar o cotovelo ou a mão para amortecer.",
+      "Levante-se, volte à posição e alterne os lados. Quando dominar de joelhos, faça a partir da base em pé, agachando bem antes de cair."
+    ],
+    "tips": [
+      "Caia 'rolando' pela lateral do corpo, nunca de frente nem de costas.",
+      "Solte o ar durante a queda e mantenha o queixo levemente recolhido.",
+      "Comece devagar e de joelhos; só passe para a queda em pé quando a técnica estiver segura."
+    ],
+    "mistakes": [
+      "Apoiar o cotovelo ou a mão no chão para amortecer (risco de lesão no ombro).",
+      "Cair de barriga ou de costas.",
+      "Treinar sem colchonete em piso duro."
+    ],
+    "aliases": [
+      "mergulho goleiro",
+      "queda do goleiro",
+      "goalkeeper diving",
+      "collapse dive",
+      "defesa rasteira"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": 8,
+    "defaultSeconds": null,
+    "defaultRestSec": 60
+  },
+  {
+    "id": "futebol-goleiro-pegada-em-w-na-parede",
+    "name": "Pegada em W com bola na parede",
+    "category": "DRILL",
+    "sport": "FUTEBOL",
+    "positions": [
+      "GOLEIRO"
+    ],
+    "primary": [
+      "ANTEBRACO",
+      "DELTOIDE_ANTERIOR"
+    ],
+    "secondary": [
+      "PEITORAL",
+      "TRICEPS",
+      "QUADRICEPS"
+    ],
+    "equipment": [
+      "BOLA_FUTEBOL",
+      "PAREDE"
+    ],
+    "level": "INICIANTE",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 4.5,
+    "unilateral": false,
+    "steps": [
+      "Fique a 2 ou 3 m de uma parede lisa, em base de goleiro, com a bola nas mãos.",
+      "Lance a bola com as duas mãos contra a parede na altura do peito ou do rosto.",
+      "Receba o rebote com as mãos formando um 'W': polegares quase se tocando atrás da bola, dedos abertos e firmes.",
+      "Ao pegar, recolha a bola para o peito dobrando os cotovelos, para amortecer.",
+      "Varie: bolas no peito, acima da cabeça e rasteiras (nesse caso, use a pegada em concha, com as mãos por baixo da bola e o corpo atrás dela)."
+    ],
+    "tips": [
+      "Vá ao encontro da bola com as mãos à frente do corpo, nunca espere ela chegar ao peito.",
+      "Aproxime-se da parede ou lance mais forte para progredir.",
+      "Mantenha os olhos na bola até ela estar segura."
+    ],
+    "mistakes": [
+      "Deixar os polegares afastados e a bola passar entre as mãos.",
+      "Pegar com os braços esticados e rígidos, sem amortecer.",
+      "Pegar bolas rasteiras só com as mãos, sem pôr o corpo atrás."
+    ],
+    "aliases": [
+      "pegada W",
+      "W catch",
+      "pegada em concha",
+      "scoop",
+      "bola na parede goleiro",
+      "handling"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": 20,
+    "defaultSeconds": null,
+    "defaultRestSec": 45
+  },
+  {
+    "id": "futebol-goleiro-reacao-bola-de-tenis",
+    "name": "Reação com bola de tênis na parede",
+    "category": "DRILL",
+    "sport": "FUTEBOL",
+    "positions": [
+      "GOLEIRO"
+    ],
+    "primary": [
+      "ANTEBRACO",
+      "DELTOIDE_ANTERIOR"
+    ],
+    "secondary": [
+      "OBLIQUOS",
+      "QUADRICEPS"
+    ],
+    "equipment": [
+      "BOLA_TENIS",
+      "PAREDE"
+    ],
+    "level": "INTERMEDIARIO",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 4.5,
+    "unilateral": false,
+    "steps": [
+      "Fique a 2 m de uma parede, em base baixa, com uma bola de tênis na mão.",
+      "Arremesse a bola contra a parede com uma mão, de forma que ela volte para o lado oposto ou quique antes de chegar a você.",
+      "Reaja e pegue com a mão mais próxima, com o corpo indo junto na direção da bola.",
+      "Alterne a mão que arremessa e a que pega; use também as duas mãos para pegar.",
+      "Conte as pegadas limpas na série."
+    ],
+    "tips": [
+      "A bola pequena e rápida treina a reação e a coordenação olho-mão.",
+      "Mantenha as mãos à frente do corpo e os cotovelos soltos.",
+      "Progrida chegando mais perto da parede ou usando duas bolas."
+    ],
+    "mistakes": [
+      "Ficar em pé e com os joelhos estendidos.",
+      "Tirar os olhos da bola no quique.",
+      "Arremessar sempre no mesmo lugar (fica previsível)."
+    ],
+    "aliases": [
+      "tennis ball drill",
+      "reação goleiro",
+      "reflexo com bola de tênis",
+      "parede goleiro"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": 20,
+    "defaultSeconds": null,
+    "defaultRestSec": 45
+  },
+  {
+    "id": "futebol-goleiro-salto-para-cruzamento",
+    "name": "Salto para cruzamento (joelho alto)",
+    "category": "DRILL",
+    "sport": "FUTEBOL",
+    "positions": [
+      "GOLEIRO"
+    ],
+    "primary": [
+      "QUADRICEPS",
+      "GLUTEO_MAXIMO"
+    ],
+    "secondary": [
+      "PANTURRILHA",
+      "DELTOIDE_ANTERIOR",
+      "FLEXORES_QUADRIL"
+    ],
+    "equipment": [
+      "PESO_CORPORAL"
+    ],
+    "level": "INTERMEDIARIO",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 7.0,
+    "unilateral": true,
+    "steps": [
+      "Comece em base, dois passos atrás de uma marca no chão que representa o ponto do cruzamento.",
+      "Dê dois passos de aproximação e salte com UMA perna, subindo o joelho da outra perna à frente (joelho de proteção).",
+      "Leve os dois braços para cima e à frente, mãos em W, como se agarrasse a bola no ponto mais alto.",
+      "Puxe a 'bola' para o peito ainda no ar e aterrisse com os dois pés, joelhos flexionados.",
+      "Alterne a perna de impulsão a cada repetição."
+    ],
+    "tips": [
+      "Agarre a bola à frente da cabeça, no ponto mais alto possível: é ali que você ganha do atacante.",
+      "O joelho alto protege o corpo no choque; mantenha-o firme, não como um chute.",
+      "Aterrisse macio, sem deixar os joelhos caírem para dentro."
+    ],
+    "mistakes": [
+      "Saltar com as duas pernas, parado.",
+      "Esticar os braços atrás da cabeça.",
+      "Aterrissar com as pernas estendidas."
+    ],
+    "aliases": [
+      "saída do gol",
+      "saída alta",
+      "cruzamento goleiro",
+      "high catch",
+      "knee up jump"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": 8,
+    "defaultSeconds": null,
+    "defaultRestSec": 60
+  },
+  {
+    "id": "futebol-goleiro-reposicao-com-a-mao",
+    "name": "Reposição com a mão (lançamento por cima)",
+    "category": "DRILL",
+    "sport": "FUTEBOL",
+    "positions": [
+      "GOLEIRO"
+    ],
+    "primary": [
+      "DELTOIDE_ANTERIOR",
+      "PEITORAL"
+    ],
+    "secondary": [
+      "TRICEPS",
+      "DORSAL",
+      "OBLIQUOS",
+      "MANGUITO_ROTADOR"
+    ],
+    "equipment": [
+      "BOLA_FUTEBOL",
+      "PAREDE"
+    ],
+    "level": "INICIANTE",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 4.0,
+    "unilateral": true,
+    "steps": [
+      "Fique a 8 a 10 m de uma parede alta (ou num campo aberto), com a bola na mão forte.",
+      "Dê um passo à frente com a perna oposta à mão da bola, com o braço livre apontando para o alvo.",
+      "Gire o quadril e o tronco e leve o braço da bola por cima, quase estendido, como um lançador.",
+      "Solte a bola no alto, à frente da cabeça, mirando um ponto na parede ou um alvo no chão.",
+      "Busque a bola, volte à marca e repita; faça também a reposição rasteira (rolando a bola baixa, com o joelho quase no chão)."
+    ],
+    "tips": [
+      "A força vem da perna e do giro do tronco, não só do ombro.",
+      "Aqueça bem o ombro antes e comece com lançamentos leves.",
+      "Procure precisão primeiro; a distância vem com o tempo."
+    ],
+    "mistakes": [
+      "Lançar só com o braço, sem girar o corpo.",
+      "Dar o passo com a perna do mesmo lado da mão.",
+      "Soltar a bola atrás da cabeça (ela sobe demais)."
+    ],
+    "aliases": [
+      "lançamento com a mão",
+      "reposição de bola",
+      "overarm throw",
+      "javelin throw goleiro",
+      "saída com as mãos"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": 10,
+    "defaultSeconds": null,
+    "defaultRestSec": 60
+  },
+  {
+    "id": "futebol-goleiro-tiro-de-meta",
+    "name": "Tiro de meta / chute de reposição",
+    "category": "DRILL",
+    "sport": "FUTEBOL",
+    "positions": [
+      "GOLEIRO"
+    ],
+    "primary": [
+      "QUADRICEPS",
+      "FLEXORES_QUADRIL"
+    ],
+    "secondary": [
+      "GLUTEO_MAXIMO",
+      "ADUTORES",
+      "ABDOMEN"
+    ],
+    "equipment": [
+      "BOLA_FUTEBOL"
+    ],
+    "level": "INTERMEDIARIO",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 4.5,
+    "unilateral": true,
+    "steps": [
+      "Coloque a bola parada no chão num espaço aberto e afaste-se três ou quatro passos para trás, em leve diagonal.",
+      "Corra até a bola e apoie o pé de apoio ao lado e um pouco atrás dela.",
+      "Balance a perna de chute e acerte a parte de baixo da bola com o peito do pé, tornozelo firme.",
+      "Incline o tronco levemente para trás e acompanhe o movimento com a perna para cima.",
+      "Busque a bola e repita, mirando sempre o mesmo alvo (uma árvore, um poste, uma marca)."
+    ],
+    "tips": [
+      "Bater 'por baixo' da bola dá altura; bater no meio dá uma bola mais tensa e rasteira.",
+      "O braço do lado oposto se abre para dar equilíbrio.",
+      "Treine também com a perna não dominante."
+    ],
+    "mistakes": [
+      "Apoiar o pé muito atrás da bola e bater de bico.",
+      "Deixar o tornozelo mole.",
+      "Parar a perna logo após o contato."
+    ],
+    "aliases": [
+      "goal kick",
+      "chute longo",
+      "reposição com o pé",
+      "tiro de meta"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": 10,
+    "defaultSeconds": null,
+    "defaultRestSec": 60
+  },
+  {
+    "id": "futebol-zagueiro-cabeceio-com-salto",
+    "name": "Cabeceio com salto (bola na parede)",
+    "category": "DRILL",
+    "sport": "FUTEBOL",
+    "positions": [
+      "ZAGUEIRO"
+    ],
+    "primary": [
+      "QUADRICEPS",
+      "PESCOCO"
+    ],
+    "secondary": [
+      "GLUTEO_MAXIMO",
+      "PANTURRILHA",
+      "ABDOMEN"
+    ],
+    "equipment": [
+      "BOLA_FUTEBOL",
+      "PAREDE"
+    ],
+    "level": "INTERMEDIARIO",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 6.5,
+    "unilateral": false,
+    "steps": [
+      "Fique a 3 m de uma parede com a bola nas mãos.",
+      "Lance a bola para o alto contra a parede de forma que ela volte acima da sua cabeça.",
+      "Dê um passo, salte com impulso e ataque a bola com a testa, olhos abertos e pescoço firme.",
+      "Use os braços para ganhar altura e proteger o espaço, sem abrir os cotovelos na altura do rosto.",
+      "Mire um ponto alto na parede (afastar a bola para longe e para cima é o papel do zagueiro). Recupere a bola e repita."
+    ],
+    "tips": [
+      "Bata com a testa, na linha dos cabelos, nunca com o topo da cabeça.",
+      "O movimento vem do tronco: arqueie levemente para trás no ar e 'feche' para a frente no contato.",
+      "Comece com bolas fáceis e aumente a altura do salto aos poucos."
+    ],
+    "mistakes": [
+      "Fechar os olhos na hora do contato.",
+      "Deixar a bola bater na cabeça em vez de atacá-la.",
+      "Usar o topo da cabeça."
+    ],
+    "aliases": [
+      "jogo aéreo",
+      "cabeceio defensivo",
+      "header",
+      "bola aérea zagueiro"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": 10,
+    "defaultSeconds": null,
+    "defaultRestSec": 60
+  },
+  {
+    "id": "futebol-zagueiro-salto-de-cabeceio-sem-bola",
+    "name": "Salto de cabeceio sem bola",
+    "category": "DRILL",
+    "sport": "FUTEBOL",
+    "positions": [
+      "ZAGUEIRO"
+    ],
+    "primary": [
+      "QUADRICEPS",
+      "GLUTEO_MAXIMO"
+    ],
+    "secondary": [
+      "PANTURRILHA",
+      "ABDOMEN",
+      "PESCOCO"
+    ],
+    "equipment": [
+      "PESO_CORPORAL"
+    ],
+    "level": "INICIANTE",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 6.0,
+    "unilateral": false,
+    "steps": [
+      "Marque um ponto imaginário no alto, à frente (um galho, uma marca na parede, o batente de uma porta).",
+      "Dê dois passos de aproximação e salte com um pé só ou com os dois, levando os braços para cima.",
+      "No alto, arqueie o tronco para trás e 'feche' para a frente, fazendo o gesto do cabeceio no ponto mais alto.",
+      "Aterrisse com os dois pés, joelhos flexionados, e volte à posição.",
+      "Alterne saltos com um e com dois pés."
+    ],
+    "tips": [
+      "Treina o tempo de salto e o gesto de cabeceio sem impacto de bola.",
+      "Procure atingir o ponto mais alto possível com a testa.",
+      "Aterrisse sempre macio e equilibrado."
+    ],
+    "mistakes": [
+      "Cabecear com o pescoço solto, sem usar o tronco.",
+      "Aterrissar com as pernas rígidas.",
+      "Saltar para trás em vez de para cima."
+    ],
+    "aliases": [
+      "cabeceio sem bola",
+      "salto vertical zagueiro",
+      "header jump"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": 10,
+    "defaultSeconds": null,
+    "defaultRestSec": 45
+  },
+  {
+    "id": "futebol-zagueiro-giro-de-quadril-e-recuperacao",
+    "name": "Giro de quadril e recuperação",
+    "category": "DRILL",
+    "sport": "FUTEBOL",
+    "positions": [
+      "ZAGUEIRO"
+    ],
+    "primary": [
+      "QUADRICEPS",
+      "GLUTEO_MEDIO"
+    ],
+    "secondary": [
+      "GLUTEO_MAXIMO",
+      "POSTERIORES",
+      "OBLIQUOS",
+      "PANTURRILHA"
+    ],
+    "equipment": [
+      "PESO_CORPORAL"
+    ],
+    "level": "INTERMEDIARIO",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 8.0,
+    "unilateral": false,
+    "steps": [
+      "Marque um ponto de partida e outro 10 m atrás de você, em diagonal (pode usar linhas do chão).",
+      "Comece em postura de marcação, de frente para o 'atacante', e dê 3 ou 4 passos de costas curtos.",
+      "Abra o quadril para o lado da diagonal: recue o pé desse lado e gire o quadril 90° (drop step), sem cruzar as pernas.",
+      "Acelere em corrida até a marca atrás, como quem recupera uma bola lançada às costas.",
+      "Volte andando e repita abrindo para o outro lado."
+    ],
+    "tips": [
+      "O giro é com o quadril, não com os ombros primeiro.",
+      "Mantenha o centro de gravidade baixo no momento do giro para sair rápido.",
+      "Olhe por cima do ombro durante a corrida, como se acompanhasse a bola."
+    ],
+    "mistakes": [
+      "Virar de frente para trás com um salto (perde tempo).",
+      "Cruzar as pernas no giro e tropeçar.",
+      "Ficar em pé durante o recuo."
+    ],
+    "aliases": [
+      "drop step",
+      "hip turn",
+      "abrir o quadril",
+      "recuperação defensiva",
+      "giro do zagueiro"
+    ],
+    "variationOf": null,
+    "defaultSets": 4,
+    "defaultReps": 6,
+    "defaultSeconds": null,
+    "defaultRestSec": 60
+  },
+  {
+    "id": "futebol-zagueiro-postura-de-desarme",
+    "name": "Postura de marcação e bote",
+    "category": "DRILL",
+    "sport": "FUTEBOL",
+    "positions": [
+      "ZAGUEIRO"
+    ],
+    "primary": [
+      "QUADRICEPS",
+      "GLUTEO_MEDIO"
+    ],
+    "secondary": [
+      "ADUTORES",
+      "GLUTEO_MAXIMO",
+      "PANTURRILHA"
+    ],
+    "equipment": [
+      "PESO_CORPORAL"
+    ],
+    "level": "INICIANTE",
+    "mechanic": "COMPOSTO",
+    "tracking": "TEMPO",
+    "met": 6.5,
+    "unilateral": false,
+    "steps": [
+      "Imagine um atacante com a bola à sua frente e use marcas no chão para limitar um corredor de 3 m.",
+      "Assuma a postura de marcação: corpo de lado (cerca de 45°), um pé à frente do outro, joelhos flexionados, peso na ponta dos pés.",
+      "Acompanhe o 'atacante' com passos curtos para os lados e para trás, sem cruzar as pernas.",
+      "A cada 5 segundos, dê o bote: um passo curto e rápido à frente com a perna da frente, estendendo o pé como se tocasse a bola, e volte imediatamente à postura.",
+      "Troque o pé da frente na metade da série."
+    ],
+    "tips": [
+      "Tempo do bote: imagine o atacante tocando a bola longe do pé; é aí que você ataca.",
+      "Fique a um braço de distância: perto o bastante para pressionar, longe o bastante para não ser driblado.",
+      "Direcione o atacante para a linha lateral pela posição do corpo."
+    ],
+    "mistakes": [
+      "Ficar de frente e com os pés paralelos.",
+      "Dar o bote com o corpo todo e não conseguir voltar.",
+      "Pular nos pés do atacante."
+    ],
+    "aliases": [
+      "jockeying",
+      "marcação",
+      "desarme",
+      "tackle timing",
+      "postura defensiva"
+    ],
+    "variationOf": null,
+    "defaultSets": 4,
+    "defaultReps": null,
+    "defaultSeconds": 30,
+    "defaultRestSec": 45
+  },
+  {
+    "id": "futebol-zagueiro-lancamento-na-parede",
+    "name": "Lançamento longo contra a parede",
+    "category": "DRILL",
+    "sport": "FUTEBOL",
+    "positions": [
+      "ZAGUEIRO"
+    ],
+    "primary": [
+      "QUADRICEPS",
+      "FLEXORES_QUADRIL"
+    ],
+    "secondary": [
+      "ADUTORES",
+      "GLUTEO_MAXIMO",
+      "ABDOMEN"
+    ],
+    "equipment": [
+      "BOLA_FUTEBOL",
+      "PAREDE"
+    ],
+    "level": "INTERMEDIARIO",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 4.5,
+    "unilateral": true,
+    "steps": [
+      "Encontre uma parede alta e firme e afaste-se 15 a 20 m dela (um muro de quadra ou de campo serve).",
+      "Marque um alvo alto na parede (uma faixa ou um tijolo diferente).",
+      "Dê três passos de aproximação em leve diagonal e apoie o pé ao lado da bola.",
+      "Bata na parte de baixo/meio da bola com o peito do pé, tornozelo firme e corpo levemente inclinado para trás.",
+      "Domine o rebote, ajeite e repita com as duas pernas."
+    ],
+    "tips": [
+      "No lançamento a bola deve ir alta e tensa; acompanhe com a perna em direção ao alvo.",
+      "O braço oposto abre para equilibrar.",
+      "Conte quantas bolas acertam a faixa do alvo em cada série."
+    ],
+    "mistakes": [
+      "Bater de bico.",
+      "Tronco muito para trás (bola sobe demais e perde distância).",
+      "Treinar só com a perna boa."
+    ],
+    "aliases": [
+      "passe longo",
+      "lançamento",
+      "long ball",
+      "long pass",
+      "inversão de jogo"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": 10,
+    "defaultSeconds": null,
+    "defaultRestSec": 60
+  },
+  {
+    "id": "futebol-zagueiro-backpedal-e-sprint",
+    "name": "Corrida de costas e sprint",
+    "category": "DRILL",
+    "sport": "FUTEBOL",
+    "positions": [
+      "ZAGUEIRO"
+    ],
+    "primary": [
+      "QUADRICEPS",
+      "POSTERIORES"
+    ],
+    "secondary": [
+      "GLUTEO_MAXIMO",
+      "PANTURRILHA",
+      "FLEXORES_QUADRIL"
+    ],
+    "equipment": [
+      "PESO_CORPORAL"
+    ],
+    "level": "INTERMEDIARIO",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 8.5,
+    "unilateral": false,
+    "steps": [
+      "Marque três pontos em linha: partida, 5 m e 15 m (linhas do chão ou passos contados).",
+      "Da partida, corra de costas até os 5 m com passos curtos, corpo levemente inclinado à frente e braços ativos.",
+      "Na marca dos 5 m, plante o pé, gire e acelere de frente até os 15 m.",
+      "Desacelere em 3 ou 4 passos e volte caminhando.",
+      "Descanse o suficiente para que cada tiro seja em velocidade máxima."
+    ],
+    "tips": [
+      "Na corrida de costas, fique na ponta dos pés e com o peso à frente para não cair para trás.",
+      "A troca de direção deve ser rápida e baixa.",
+      "Faça em piso plano e sem obstáculos atrás de você."
+    ],
+    "mistakes": [
+      "Correr de costas com o tronco para trás.",
+      "Passos longos demais na ré.",
+      "Parar para virar em vez de girar em movimento."
+    ],
+    "aliases": [
+      "backpedal",
+      "corrida de ré",
+      "recuo e sprint",
+      "transição defensiva"
+    ],
+    "variationOf": null,
+    "defaultSets": 4,
+    "defaultReps": 6,
+    "defaultSeconds": null,
+    "defaultRestSec": 75
+  },
+  {
+    "id": "futebol-volante-passe-de-primeira-na-parede",
+    "name": "Passe de primeira na parede",
+    "category": "DRILL",
+    "sport": "FUTEBOL",
+    "positions": [
+      "VOLANTE"
+    ],
+    "primary": [
+      "QUADRICEPS",
+      "ADUTORES"
+    ],
+    "secondary": [
+      "FLEXORES_QUADRIL",
+      "PANTURRILHA",
+      "GLUTEO_MEDIO"
+    ],
+    "equipment": [
+      "BOLA_FUTEBOL",
+      "PAREDE"
+    ],
+    "level": "INICIANTE",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 5.0,
+    "unilateral": false,
+    "steps": [
+      "Fique de frente para uma parede lisa a 3 a 5 m, com a bola no chão.",
+      "Passe a bola contra a parede com a parte interna do pé, pé de apoio ao lado da bola apontando para o alvo.",
+      "Devolva o rebote de primeira, sem dominar, alternando pé direito e pé esquerdo.",
+      "Mantenha-se na ponta dos pés, ajustando a posição com passinhos entre um toque e outro.",
+      "Conte os passes seguidos sem errar; na variação de dois toques, domine com um pé e passe com o outro."
+    ],
+    "tips": [
+      "Tornozelo firme e pé 'em L' para a bola sair reta.",
+      "Passe no chão e com força média; aproxime-se da parede para ficar mais rápido.",
+      "Olhe rapidamente ao redor entre um passe e outro, como no jogo."
+    ],
+    "mistakes": [
+      "Bater com o bico.",
+      "Ficar parado esperando a bola chegar.",
+      "Usar só a perna dominante."
+    ],
+    "aliases": [
+      "one touch pass",
+      "passe de um toque",
+      "wall pass",
+      "tabela na parede",
+      "dois toques"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": 30,
+    "defaultSeconds": null,
+    "defaultRestSec": 45
+  },
+  {
+    "id": "futebol-volante-dominio-orientado-e-giro",
+    "name": "Domínio orientado e giro com a bola",
+    "category": "DRILL",
+    "sport": "FUTEBOL",
+    "positions": [
+      "VOLANTE"
+    ],
+    "primary": [
+      "ADUTORES",
+      "QUADRICEPS"
+    ],
+    "secondary": [
+      "GLUTEO_MEDIO",
+      "OBLIQUOS",
+      "PANTURRILHA"
+    ],
+    "equipment": [
+      "BOLA_FUTEBOL",
+      "PAREDE"
+    ],
+    "level": "INTERMEDIARIO",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 5.5,
+    "unilateral": false,
+    "steps": [
+      "Fique de frente para a parede a 5 m e coloque duas marcas no chão 2 m à sua esquerda e à sua direita, um pouco atrás.",
+      "Passe a bola na parede e, ao receber, domine com a parte interna do pé de trás já levando a bola em diagonal para uma das marcas (domínio orientado).",
+      "Com o segundo toque, gire o corpo em direção à marca e conduza dois passos.",
+      "Volte à posição inicial com a bola e faça para o outro lado.",
+      "Varie o giro: com a parte interna, com a externa e por trás da perna de apoio."
+    ],
+    "tips": [
+      "Antes da bola chegar, abra o corpo (posição 'de lado'), como quem já enxerga o campo.",
+      "O primeiro toque deve tirar a bola da frente do corpo, para o espaço livre.",
+      "Alterne os pés e os lados a cada repetição."
+    ],
+    "mistakes": [
+      "Dominar a bola parada embaixo do corpo e só depois virar.",
+      "Receber de frente, com os pés paralelos.",
+      "Dominar longe demais e perder a bola."
+    ],
+    "aliases": [
+      "domínio orientado",
+      "receber e girar",
+      "first touch",
+      "half turn",
+      "giro com bola"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": 12,
+    "defaultSeconds": null,
+    "defaultRestSec": 45
+  },
+  {
+    "id": "futebol-volante-conducao-curta-com-mudanca-de-direcao",
+    "name": "Condução curta com mudança de direção",
+    "category": "DRILL",
+    "sport": "FUTEBOL",
+    "positions": [
+      "VOLANTE"
+    ],
+    "primary": [
+      "QUADRICEPS",
+      "ADUTORES"
+    ],
+    "secondary": [
+      "GLUTEO_MEDIO",
+      "PANTURRILHA",
+      "OBLIQUOS"
+    ],
+    "equipment": [
+      "BOLA_FUTEBOL",
+      "CONES"
+    ],
+    "level": "INTERMEDIARIO",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 7.0,
+    "unilateral": false,
+    "steps": [
+      "Monte um quadrado de 5 × 5 m com quatro cones.",
+      "Conduza a bola em velocidade de um cone a outro, com toques curtos e a bola sempre perto do pé.",
+      "Ao chegar ao cone, mude de direção com a parte interna, externa ou sola do pé e acelere para o próximo.",
+      "Faça uma volta completa no sentido horário e outra no anti-horário.",
+      "Cada volta conta uma repetição."
+    ],
+    "tips": [
+      "Diminua a velocidade um passo antes da mudança e acelere depois dela.",
+      "Cabeça levantada entre os toques: olhe a bola, olhe o campo.",
+      "Use as duas pernas nas mudanças."
+    ],
+    "mistakes": [
+      "Toques longos que deixam a bola escapar.",
+      "Fazer a curva larga em vez de mudar de direção.",
+      "Cabeça baixa o tempo todo."
+    ],
+    "aliases": [
+      "condução com mudança de direção",
+      "dribbling box",
+      "cut",
+      "condução curta"
+    ],
+    "variationOf": null,
+    "defaultSets": 4,
+    "defaultReps": 4,
+    "defaultSeconds": null,
+    "defaultRestSec": 45
+  },
+  {
+    "id": "futebol-volante-corrida-intermitente",
+    "name": "Corrida intermitente 15/15",
+    "category": "DRILL",
+    "sport": "FUTEBOL",
+    "positions": [
+      "VOLANTE"
+    ],
+    "primary": [
+      "QUADRICEPS",
+      "PANTURRILHA"
+    ],
+    "secondary": [
+      "POSTERIORES",
+      "GLUTEO_MAXIMO",
+      "FLEXORES_QUADRIL"
+    ],
+    "equipment": [
+      "PESO_CORPORAL"
+    ],
+    "level": "INTERMEDIARIO",
+    "mechanic": "COMPOSTO",
+    "tracking": "TEMPO",
+    "met": 9.0,
+    "unilateral": false,
+    "steps": [
+      "Escolha um espaço plano (campo, quadra ou rua segura) e marque um percurso de ida e volta de cerca de 20 m.",
+      "Corra forte por 15 segundos (cerca de 80–90% do seu máximo).",
+      "Nos 15 segundos seguintes, trote ou caminhe para recuperar.",
+      "Repita o bloco 15/15 pelo tempo da série (ex.: 6 minutos), use um cronômetro com bipes.",
+      "Descanse e faça a próxima série; termine com 5 minutos de trote leve."
+    ],
+    "tips": [
+      "Simula o esforço do volante, que alterna arrancadas e recuperações o jogo todo.",
+      "Mantenha a mesma distância em todos os tiros: se cair muito, a intensidade está alta demais.",
+      "Progrida aumentando o tempo da série ou passando para 20/10."
+    ],
+    "mistakes": [
+      "Começar rápido demais e não aguentar a série.",
+      "Parar totalmente na pausa.",
+      "Pular o aquecimento."
+    ],
+    "aliases": [
+      "intermitente",
+      "interval running",
+      "15/15",
+      "resistência volante",
+      "HIIT de campo"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": null,
+    "defaultSeconds": 360,
+    "defaultRestSec": 120
+  },
+  {
+    "id": "futebol-volante-cobertura-shuffle-e-sprint",
+    "name": "Cobertura: deslocamento lateral e sprint",
+    "category": "DRILL",
+    "sport": "FUTEBOL",
+    "positions": [
+      "VOLANTE"
+    ],
+    "primary": [
+      "QUADRICEPS",
+      "GLUTEO_MEDIO"
+    ],
+    "secondary": [
+      "ADUTORES",
+      "PANTURRILHA",
+      "GLUTEO_MAXIMO"
+    ],
+    "equipment": [
+      "PESO_CORPORAL"
+    ],
+    "level": "INTERMEDIARIO",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 8.0,
+    "unilateral": false,
+    "steps": [
+      "Marque dois pontos laterais a 4 m um do outro e um terceiro 8 m à frente, no meio (pode usar linhas).",
+      "Em postura atlética, faça deslocamento lateral (shuffle) de um ponto lateral ao outro e volte.",
+      "Ao tocar o primeiro ponto de novo, gire e acelere em sprint até o ponto da frente, como quem fecha o espaço.",
+      "Desacelere com passos curtos e baixos e termine em postura de marcação.",
+      "Volte caminhando e repita começando para o outro lado."
+    ],
+    "tips": [
+      "No shuffle, os pés não se cruzam nem se tocam.",
+      "Mantenha o quadril baixo na mudança para sprint.",
+      "A frenagem controlada faz parte do drill: pare em posição de marcar."
+    ],
+    "mistakes": [
+      "Cruzar as pernas no deslocamento lateral.",
+      "Ficar em pé na hora de acelerar.",
+      "Chegar ao ponto final desequilibrado."
+    ],
+    "aliases": [
+      "cobertura",
+      "shuffle e sprint",
+      "lateral shuffle",
+      "fechar espaço"
+    ],
+    "variationOf": null,
+    "defaultSets": 4,
+    "defaultReps": 6,
+    "defaultSeconds": null,
+    "defaultRestSec": 60
+  },
+  {
+    "id": "futebol-meia-slalom-com-cones",
+    "name": "Condução em slalom com cones",
+    "category": "DRILL",
+    "sport": "FUTEBOL",
+    "positions": [
+      "MEIA"
+    ],
+    "primary": [
+      "QUADRICEPS",
+      "ADUTORES"
+    ],
+    "secondary": [
+      "GLUTEO_MEDIO",
+      "PANTURRILHA",
+      "OBLIQUOS"
+    ],
+    "equipment": [
+      "BOLA_FUTEBOL",
+      "CONES"
+    ],
+    "level": "INICIANTE",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 7.0,
+    "unilateral": false,
+    "steps": [
+      "Coloque 6 a 8 cones em linha reta, com 1 m entre eles.",
+      "Conduza a bola em zigue-zague entre os cones, usando a parte interna e a externa do mesmo pé.",
+      "Na volta, faça o percurso com o outro pé; depois, alternando os pés.",
+      "Mantenha a bola a no máximo um passo de distância do corpo.",
+      "Cada ida e volta conta uma repetição; cronometre para ver a evolução."
+    ],
+    "tips": [
+      "Toques curtos e frequentes valem mais do que velocidade no começo.",
+      "Braços abertos ajudam no equilíbrio nas mudanças.",
+      "Progrida aproximando os cones ou acelerando."
+    ],
+    "mistakes": [
+      "Derrubar cones por dar toques longos.",
+      "Olhar só para a bola.",
+      "Usar sempre o mesmo pé."
+    ],
+    "aliases": [
+      "slalom",
+      "zigue-zague",
+      "dribbling cones",
+      "condução entre cones"
+    ],
+    "variationOf": null,
+    "defaultSets": 4,
+    "defaultReps": 4,
+    "defaultSeconds": null,
+    "defaultRestSec": 45
+  },
+  {
+    "id": "futebol-meia-passe-com-as-duas-pernas-na-parede",
+    "name": "Passe com as duas pernas na parede",
+    "category": "DRILL",
+    "sport": "FUTEBOL",
+    "positions": [
+      "MEIA"
+    ],
+    "primary": [
+      "ADUTORES",
+      "QUADRICEPS"
+    ],
+    "secondary": [
+      "FLEXORES_QUADRIL",
+      "PANTURRILHA"
+    ],
+    "equipment": [
+      "BOLA_FUTEBOL",
+      "PAREDE"
+    ],
+    "level": "INICIANTE",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 5.0,
+    "unilateral": false,
+    "steps": [
+      "Fique a 5 a 8 m de uma parede e marque nela dois alvos a cerca de 1 m um do outro.",
+      "Passe a bola com o pé direito no alvo da esquerda.",
+      "Domine o rebote com o pé esquerdo e passe com ele no alvo da direita.",
+      "Continue alternando pernas e alvos, com passes rasteiros e firmes.",
+      "Conte os passes que acertam o alvo."
+    ],
+    "tips": [
+      "O meia precisa passar bem com as duas pernas: dê mais repetições à perna mais fraca.",
+      "Pé de apoio aponta para onde você quer passar.",
+      "Varie o tipo de passe: parte interna, peito do pé e parte externa."
+    ],
+    "mistakes": [
+      "Puxar a bola para a perna boa.",
+      "Passes altos e sem direção.",
+      "Ficar parado longe da bola."
+    ],
+    "aliases": [
+      "passe com as duas pernas",
+      "ambidestria",
+      "wall passing",
+      "passe na parede"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": 30,
+    "defaultSeconds": null,
+    "defaultRestSec": 45
+  },
+  {
+    "id": "futebol-meia-scanning-e-dominio-com-giro",
+    "name": "Olhar por cima do ombro, dominar e girar",
+    "category": "DRILL",
+    "sport": "FUTEBOL",
+    "positions": [
+      "MEIA"
+    ],
+    "primary": [
+      "ADUTORES",
+      "QUADRICEPS"
+    ],
+    "secondary": [
+      "OBLIQUOS",
+      "GLUTEO_MEDIO",
+      "PESCOCO"
+    ],
+    "equipment": [
+      "BOLA_FUTEBOL",
+      "PAREDE"
+    ],
+    "level": "INTERMEDIARIO",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 5.5,
+    "unilateral": false,
+    "steps": [
+      "Fique de costas para o 'campo' e de frente para a parede, a 5 m, com dois alvos atrás de você (cones imaginários ou marcas à esquerda e à direita).",
+      "Passe a bola na parede e, enquanto ela vai e volta, olhe rapidamente por cima de cada ombro (scanning).",
+      "Escolha o lado 'livre' e domine de lado, virando o corpo para ele no primeiro toque.",
+      "Conduza dois passos para a marca desse lado e volte.",
+      "Varie o lado; se tiver o app de sinais, deixe ele indicar o lado livre."
+    ],
+    "tips": [
+      "Olhe ANTES de a bola chegar: quem recebe já sabendo o que fazer ganha tempo.",
+      "Duas olhadas por passe é um bom número para começar.",
+      "Receba com o pé mais longe da parede para proteger a bola."
+    ],
+    "mistakes": [
+      "Olhar só depois de dominar.",
+      "Dominar de frente para a parede e girar parado.",
+      "Dar o primeiro toque para trás."
+    ],
+    "aliases": [
+      "scanning",
+      "check shoulder",
+      "visão de jogo",
+      "domínio e giro",
+      "receive and turn"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": 12,
+    "defaultSeconds": null,
+    "defaultRestSec": 45
+  },
+  {
+    "id": "futebol-meia-scanning-sem-bola",
+    "name": "Scanning e giro sem bola",
+    "category": "DRILL",
+    "sport": "FUTEBOL",
+    "positions": [
+      "MEIA"
+    ],
+    "primary": [
+      "GLUTEO_MEDIO",
+      "QUADRICEPS"
+    ],
+    "secondary": [
+      "OBLIQUOS",
+      "PESCOCO",
+      "PANTURRILHA"
+    ],
+    "equipment": [
+      "PESO_CORPORAL"
+    ],
+    "level": "INICIANTE",
+    "mechanic": "COMPOSTO",
+    "tracking": "TEMPO",
+    "met": 5.0,
+    "unilateral": false,
+    "steps": [
+      "Marque um ponto à sua frente (a 'bola') e dois pontos atrás de você, um de cada lado.",
+      "Em postura atlética, faça passinhos curtos no lugar e olhe por cima do ombro esquerdo e depois do direito, a cada 2 segundos.",
+      "Ao sinal do app (ou a cada 4 olhadas), abra o quadril e gire para um dos pontos de trás, dando três passos rápidos.",
+      "Volte à posição e repita pelo tempo da série, alternando os lados.",
+      "Diga em voz alta o que 'viu' (esquerda ou direita livre) para treinar a decisão."
+    ],
+    "tips": [
+      "Gire a cabeça, não o corpo todo, ao olhar.",
+      "Mantenha-se na ponta dos pés para sair rápido após a olhada.",
+      "Faça séries curtas com foco total."
+    ],
+    "mistakes": [
+      "Ficar parado com os pés 'plantados'.",
+      "Olhar sempre para o mesmo lado.",
+      "Virar o corpo inteiro ao olhar e perder a posição."
+    ],
+    "aliases": [
+      "scanning sem bola",
+      "check shoulder",
+      "percepção",
+      "visão periférica"
+    ],
+    "variationOf": null,
+    "defaultSets": 4,
+    "defaultReps": null,
+    "defaultSeconds": 30,
+    "defaultRestSec": 30
+  },
+  {
+    "id": "futebol-meia-finta-de-corpo-sem-bola",
+    "name": "Finta de corpo e corte (sem bola)",
+    "category": "DRILL",
+    "sport": "FUTEBOL",
+    "positions": [
+      "MEIA"
+    ],
+    "primary": [
+      "QUADRICEPS",
+      "ADUTORES"
+    ],
+    "secondary": [
+      "GLUTEO_MEDIO",
+      "OBLIQUOS",
+      "PANTURRILHA"
+    ],
+    "equipment": [
+      "PESO_CORPORAL"
+    ],
+    "level": "INICIANTE",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 7.0,
+    "unilateral": false,
+    "steps": [
+      "Marque um ponto de partida e um ponto 5 m à frente que representa o marcador.",
+      "Corra em direção ao marcador em velocidade moderada.",
+      "A um passo dele, baixe o ombro e dê um passo largo para um lado (finta).",
+      "Empurre o chão com essa perna e saia rápido para o lado oposto (corte), acelerando três passos.",
+      "Volte e repita alternando o lado da finta."
+    ],
+    "tips": [
+      "A finta tem que convencer: ombro, cabeça e quadril vão juntos para o lado falso.",
+      "Baixe o centro de gravidade na hora do corte.",
+      "Depois de dominar o gesto, faça com bola."
+    ],
+    "mistakes": [
+      "Fintar só com a cabeça, sem mover o corpo.",
+      "Cortar com as pernas estendidas.",
+      "Não acelerar após a finta."
+    ],
+    "aliases": [
+      "body feint",
+      "finta",
+      "corte",
+      "drible sem bola",
+      "ginga"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": 10,
+    "defaultSeconds": null,
+    "defaultRestSec": 45
+  },
+  {
+    "id": "futebol-meia-pedalada",
+    "name": "Pedalada com a bola",
+    "category": "DRILL",
+    "sport": "FUTEBOL",
+    "positions": [
+      "MEIA"
+    ],
+    "primary": [
+      "ADUTORES",
+      "FLEXORES_QUADRIL"
+    ],
+    "secondary": [
+      "QUADRICEPS",
+      "GLUTEO_MEDIO",
+      "OBLIQUOS"
+    ],
+    "equipment": [
+      "BOLA_FUTEBOL"
+    ],
+    "level": "INTERMEDIARIO",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 6.0,
+    "unilateral": true,
+    "steps": [
+      "Coloque a bola à sua frente, a meio passo, e fique em postura atlética.",
+      "Passe o pé direito por cima e pela frente da bola, de dentro para fora, sem tocá-la, baixando o ombro para a direita.",
+      "Apoie o pé direito do lado de fora da bola e, com a parte externa do pé esquerdo, toque a bola para a esquerda.",
+      "Acelere dois passos com a bola e volte à posição.",
+      "Repita começando com o pé esquerdo; depois, faça pedaladas duplas (um pé e depois o outro) antes de sair."
+    ],
+    "tips": [
+      "Faça devagar até o movimento ficar natural, depois acelere.",
+      "O que engana o marcador é o ombro e o quadril, não só o pé.",
+      "Mantenha a bola perto: ela não deve se mover durante a pedalada."
+    ],
+    "mistakes": [
+      "Tocar a bola com o pé que pedala.",
+      "Ficar em pé e sem balanço de corpo.",
+      "Sair lento depois da finta."
+    ],
+    "aliases": [
+      "step over",
+      "pedalada",
+      "bicicleta",
+      "finta com bola"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": 10,
+    "defaultSeconds": null,
+    "defaultRestSec": 45
+  },
+  {
+    "id": "futebol-meia-chute-de-media-distancia",
+    "name": "Chute de média distância",
+    "category": "DRILL",
+    "sport": "FUTEBOL",
+    "positions": [
+      "MEIA"
+    ],
+    "primary": [
+      "QUADRICEPS",
+      "FLEXORES_QUADRIL"
+    ],
+    "secondary": [
+      "GLUTEO_MAXIMO",
+      "ADUTORES",
+      "ABDOMEN"
+    ],
+    "equipment": [
+      "BOLA_FUTEBOL",
+      "GOL"
+    ],
+    "level": "INTERMEDIARIO",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 5.5,
+    "unilateral": true,
+    "steps": [
+      "Coloque a bola a cerca de 18 a 20 m do gol (ou de um gol pequeno a 10–12 m para começar).",
+      "Dê um toque curto para a frente, como se conduzisse, e aproxime-se em leve diagonal.",
+      "Apoie o pé ao lado da bola, tronco por cima dela, e bata com o peito do pé no meio da bola.",
+      "Acompanhe o chute com a perna em direção ao alvo e aterrisse sobre a perna do chute.",
+      "Busque a bola e repita, mirando os cantos."
+    ],
+    "tips": [
+      "Tronco por cima da bola mantém o chute baixo e forte.",
+      "Precisão antes de força: escolha um canto antes de chutar.",
+      "Alterne as pernas."
+    ],
+    "mistakes": [
+      "Inclinar o tronco para trás (bola por cima do gol).",
+      "Olhar para o gol na hora do contato em vez de olhar a bola.",
+      "Parar a perna no contato."
+    ],
+    "aliases": [
+      "chute de fora da área",
+      "finalização de média distância",
+      "long shot",
+      "chute de longe"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": 10,
+    "defaultSeconds": null,
+    "defaultRestSec": 60
+  },
+  {
+    "id": "futebol-atacante-finalizacao-de-primeira",
+    "name": "Finalização de primeira",
+    "category": "DRILL",
+    "sport": "FUTEBOL",
+    "positions": [
+      "ATACANTE"
+    ],
+    "primary": [
+      "QUADRICEPS",
+      "ADUTORES"
+    ],
+    "secondary": [
+      "FLEXORES_QUADRIL",
+      "GLUTEO_MEDIO",
+      "ABDOMEN"
+    ],
+    "equipment": [
+      "BOLA_FUTEBOL",
+      "PAREDE",
+      "GOL"
+    ],
+    "level": "INTERMEDIARIO",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 6.0,
+    "unilateral": true,
+    "steps": [
+      "Posicione-se perto de uma parede que fique ao lado do gol (ou de um gol pequeno encostado nela, em ângulo).",
+      "Passe a bola na parede em ângulo, de modo que ela volte em direção à frente do gol.",
+      "Ataque a bola e finalize de primeira, sem dominar, com a parte interna (colocada) ou o peito do pé.",
+      "Volte ao ponto de partida e repita alternando as pernas.",
+      "Varie o ângulo e a força do passe para a parede."
+    ],
+    "tips": [
+      "Ajuste os passos antes da bola chegar para bater com o pé de apoio ao lado dela.",
+      "Na finalização de primeira, a precisão vale mais que a força.",
+      "Olhe para o gol antes do passe e para a bola no contato."
+    ],
+    "mistakes": [
+      "Esperar a bola parado.",
+      "Chegar atrasado e bater com o corpo para trás.",
+      "Querer chutar forte demais e perder a direção."
+    ],
+    "aliases": [
+      "one touch finish",
+      "finalização de primeira",
+      "bater de primeira",
+      "first time shot"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": 12,
+    "defaultSeconds": null,
+    "defaultRestSec": 45
+  },
+  {
+    "id": "futebol-atacante-chute-com-peito-do-pe",
+    "name": "Chute com o peito do pé",
+    "category": "DRILL",
+    "sport": "FUTEBOL",
+    "positions": [
+      "ATACANTE"
+    ],
+    "primary": [
+      "QUADRICEPS",
+      "FLEXORES_QUADRIL"
+    ],
+    "secondary": [
+      "GLUTEO_MAXIMO",
+      "ADUTORES",
+      "TIBIAL"
+    ],
+    "equipment": [
+      "BOLA_FUTEBOL",
+      "GOL"
+    ],
+    "level": "INICIANTE",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 5.5,
+    "unilateral": true,
+    "steps": [
+      "Coloque a bola parada a 10–16 m do gol.",
+      "Afaste-se dois ou três passos em leve diagonal.",
+      "Corra, apoie o pé ao lado da bola apontando para o gol e leve a perna de chute para trás com o joelho dobrado.",
+      "Bata com o peito do pé (cadarço), ponta do pé estendida para baixo e tornozelo firme, no meio da bola.",
+      "Acompanhe com a perna e aterrisse sobre ela. Busque a bola e repita."
+    ],
+    "tips": [
+      "Joelho por cima da bola no contato deixa o chute baixo.",
+      "Braços abertos para equilíbrio.",
+      "Comece com 60% da força e aumente conforme a técnica se mantém."
+    ],
+    "mistakes": [
+      "Chutar com a ponta do pé (bico).",
+      "Tornozelo solto.",
+      "Pé de apoio muito longe da bola."
+    ],
+    "aliases": [
+      "instep shot",
+      "chute de peito de pé",
+      "chute de cadarço",
+      "finalização forte"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": 10,
+    "defaultSeconds": null,
+    "defaultRestSec": 60
+  },
+  {
+    "id": "futebol-atacante-finalizacao-apos-drible",
+    "name": "Finalização após drible no cone",
+    "category": "DRILL",
+    "sport": "FUTEBOL",
+    "positions": [
+      "ATACANTE"
+    ],
+    "primary": [
+      "QUADRICEPS",
+      "ADUTORES"
+    ],
+    "secondary": [
+      "GLUTEO_MEDIO",
+      "OBLIQUOS",
+      "FLEXORES_QUADRIL"
+    ],
+    "equipment": [
+      "BOLA_FUTEBOL",
+      "CONES",
+      "GOL"
+    ],
+    "level": "INTERMEDIARIO",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 7.0,
+    "unilateral": false,
+    "steps": [
+      "Coloque um cone a cerca de 14 m do gol (o 'zagueiro') e comece com a bola 8 m antes dele.",
+      "Conduza em direção ao cone em velocidade.",
+      "Perto do cone, faça um drible (corte para dentro, pedalada ou puxada com a sola).",
+      "Tire a bola do cone com um toque lateral e finalize em seguida, no máximo com mais um toque.",
+      "Alterne o lado do drible e a perna da finalização."
+    ],
+    "tips": [
+      "O último toque do drible já deve deixar a bola pronta para o chute.",
+      "Levante a cabeça depois do drible para escolher o canto.",
+      "Cronometre do início até o chute para colocar pressão de tempo."
+    ],
+    "mistakes": [
+      "Driblar longe demais do cone.",
+      "Dar toques a mais antes de finalizar.",
+      "Finalizar com o corpo desequilibrado."
+    ],
+    "aliases": [
+      "drible e finalização",
+      "dribble and shoot",
+      "corte e chute"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": 8,
+    "defaultSeconds": null,
+    "defaultRestSec": 60
+  },
+  {
+    "id": "futebol-atacante-cabeceio-para-o-gol",
+    "name": "Cabeceio para o gol",
+    "category": "DRILL",
+    "sport": "FUTEBOL",
+    "positions": [
+      "ATACANTE"
+    ],
+    "primary": [
+      "PESCOCO",
+      "ABDOMEN"
+    ],
+    "secondary": [
+      "QUADRICEPS",
+      "GLUTEO_MAXIMO",
+      "PANTURRILHA"
+    ],
+    "equipment": [
+      "BOLA_FUTEBOL",
+      "GOL"
+    ],
+    "level": "INTERMEDIARIO",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 5.5,
+    "unilateral": false,
+    "steps": [
+      "Fique a 5 a 6 m de um gol, de frente para ele, com a bola nas mãos.",
+      "Jogue a bola para cima, um pouco à sua frente, numa altura pouco acima da cabeça.",
+      "Ataque a bola com a testa, de cima para baixo, mirando o chão perto da linha do gol (o cabeceio para baixo é mais difícil de defender).",
+      "Use o tronco: arqueie para trás e 'feche' para a frente no contato, olhos abertos.",
+      "Evolua para o cabeceio com salto e para os cantos."
+    ],
+    "tips": [
+      "O atacante cabeceia para baixo; o zagueiro, para cima e longe.",
+      "Pescoço firme e queixo levemente recolhido no contato.",
+      "Comece com bolas leves e poucas repetições."
+    ],
+    "mistakes": [
+      "Fechar os olhos.",
+      "Cabecear com o topo da cabeça.",
+      "Deixar a bola bater em vez de ir nela."
+    ],
+    "aliases": [
+      "header",
+      "cabeçada",
+      "cabeceio de ataque",
+      "finalização de cabeça"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": 10,
+    "defaultSeconds": null,
+    "defaultRestSec": 60
+  },
+  {
+    "id": "futebol-atacante-aceleracao-curta",
+    "name": "Aceleração curta de 5 m",
+    "category": "DRILL",
+    "sport": "FUTEBOL",
+    "positions": [
+      "ATACANTE"
+    ],
+    "primary": [
+      "QUADRICEPS",
+      "GLUTEO_MAXIMO"
+    ],
+    "secondary": [
+      "PANTURRILHA",
+      "POSTERIORES",
+      "FLEXORES_QUADRIL"
+    ],
+    "equipment": [
+      "PESO_CORPORAL"
+    ],
+    "level": "INICIANTE",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 9.0,
+    "unilateral": false,
+    "steps": [
+      "Marque uma linha de partida e outra a 5 m.",
+      "Comece em posições diferentes: parado de frente, de lado, de costas, ou trotando.",
+      "Saia explosivamente com o corpo inclinado à frente, passos curtos e potentes e braços fortes.",
+      "Passe a linha dos 5 m em velocidade e desacelere com segurança.",
+      "Descanse 30 a 45 segundos entre as saídas para manter a qualidade."
+    ],
+    "tips": [
+      "Os primeiros três passos decidem a jogada do atacante: empurre o chão para trás.",
+      "Inclinação do corpo inteiro, do tornozelo à cabeça, não só do tronco.",
+      "Varie as posições de saída para simular o jogo."
+    ],
+    "mistakes": [
+      "Levantar o tronco logo no primeiro passo.",
+      "Passos longos demais na saída.",
+      "Fazer muitas repetições cansado, sem velocidade."
+    ],
+    "aliases": [
+      "arranque",
+      "explosão",
+      "acceleration",
+      "first step",
+      "saída rápida"
+    ],
+    "variationOf": null,
+    "defaultSets": 4,
+    "defaultReps": 6,
+    "defaultSeconds": null,
+    "defaultRestSec": 45
+  },
+  {
+    "id": "futebol-atacante-desmarque-de-ruptura",
+    "name": "Desmarque de ruptura (sem bola)",
+    "category": "DRILL",
+    "sport": "FUTEBOL",
+    "positions": [
+      "ATACANTE"
+    ],
+    "primary": [
+      "QUADRICEPS",
+      "GLUTEO_MAXIMO"
+    ],
+    "secondary": [
+      "PANTURRILHA",
+      "OBLIQUOS",
+      "POSTERIORES"
+    ],
+    "equipment": [
+      "PESO_CORPORAL"
+    ],
+    "level": "INTERMEDIARIO",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 8.5,
+    "unilateral": false,
+    "steps": [
+      "Marque uma linha que representa a última linha da defesa e fique 2 m antes dela.",
+      "Faça um movimento de aproximação: dois ou três passos em direção à 'bola' (para trás) ou para o lado, como quem pede no pé.",
+      "De repente, plante o pé, gire e ataque o espaço às costas da defesa em sprint diagonal por 10 a 15 m.",
+      "Olhe por cima do ombro durante a corrida, como quem espera o lançamento.",
+      "Volte trotando e repita variando o lado."
+    ],
+    "tips": [
+      "O contramovimento engana o marcador; a mudança de ritmo é que cria o espaço.",
+      "Corra em curva para se manter em condição de jogo (atrás da linha até o 'passe').",
+      "Cada ruptura em velocidade máxima; descanse entre elas."
+    ],
+    "mistakes": [
+      "Correr sempre em linha reta e no mesmo ritmo.",
+      "Começar o sprint sem o contramovimento.",
+      "Não olhar para a bola durante a corrida."
+    ],
+    "aliases": [
+      "ruptura",
+      "desmarque",
+      "corrida em profundidade",
+      "run in behind",
+      "movimentação do atacante"
+    ],
+    "variationOf": null,
+    "defaultSets": 4,
+    "defaultReps": 6,
+    "defaultSeconds": null,
+    "defaultRestSec": 60
+  },
+  {
+    "id": "futebol-atacante-drible-1x1-no-cone",
+    "name": "Drible 1x1 no cone",
+    "category": "DRILL",
+    "sport": "FUTEBOL",
+    "positions": [
+      "ATACANTE"
+    ],
+    "primary": [
+      "ADUTORES",
+      "QUADRICEPS"
+    ],
+    "secondary": [
+      "GLUTEO_MEDIO",
+      "OBLIQUOS",
+      "PANTURRILHA"
+    ],
+    "equipment": [
+      "BOLA_FUTEBOL",
+      "CONES"
+    ],
+    "level": "INTERMEDIARIO",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 7.0,
+    "unilateral": false,
+    "steps": [
+      "Coloque um cone (o marcador) e, 2 m atrás dele, dois cones formando 'portões' à esquerda e à direita.",
+      "Conduza em direção ao cone do marcador com toques curtos.",
+      "A um passo dele, faça uma finta (corpo, pedalada ou elástico) para um lado.",
+      "Saia com a bola para o outro lado e passe pelo portão em velocidade.",
+      "Volte e repita variando a finta e o lado."
+    ],
+    "tips": [
+      "Reduza a velocidade antes da finta e exploda depois.",
+      "Proteja a bola com o corpo entre ela e o 'marcador'.",
+      "Treine duas ou três fintas até elas saírem sem pensar."
+    ],
+    "mistakes": [
+      "Fintar longe demais do marcador.",
+      "Sair com a bola para o mesmo lado da finta.",
+      "Não acelerar após o drible."
+    ],
+    "aliases": [
+      "1v1",
+      "um contra um",
+      "drible",
+      "dribbling"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": 10,
+    "defaultSeconds": null,
+    "defaultRestSec": 45
+  },
+  {
+    "id": "futebol-embaixadinhas",
+    "name": "Embaixadinhas",
+    "category": "DRILL",
+    "sport": "FUTEBOL",
+    "positions": [],
+    "primary": [
+      "QUADRICEPS",
+      "FLEXORES_QUADRIL"
+    ],
+    "secondary": [
+      "TIBIAL",
+      "PANTURRILHA",
+      "ABDOMEN"
+    ],
+    "equipment": [
+      "BOLA_FUTEBOL"
+    ],
+    "level": "INICIANTE",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 4.5,
+    "unilateral": false,
+    "steps": [
+      "Segure a bola na altura da cintura e solte-a sobre o peito do pé.",
+      "Toque a bola para cima com o peito do pé, tornozelo firme, até a altura do joelho ou da cintura.",
+      "Deixe-a cair e toque de novo, alternando pé direito e pé esquerdo.",
+      "Quando dominar, inclua coxas e cabeça.",
+      "Conte quantos toques seguidos consegue e tente bater o recorde a cada série."
+    ],
+    "tips": [
+      "Toques suaves e baixos são mais fáceis de controlar.",
+      "Fique na ponta do pé de apoio e ajuste com passinhos.",
+      "Iniciantes podem deixar a bola quicar uma vez entre os toques."
+    ],
+    "mistakes": [
+      "Chutar a bola alto demais.",
+      "Tocar com o bico (a bola sai para a frente).",
+      "Ficar com o pé de apoio rígido."
+    ],
+    "aliases": [
+      "juggling",
+      "embaixadinha",
+      "controle de bola",
+      "keepy uppy"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": 30,
+    "defaultSeconds": null,
+    "defaultRestSec": 45
+  },
+  {
+    "id": "futebol-conducao-em-linha",
+    "name": "Condução em linha reta",
+    "category": "DRILL",
+    "sport": "FUTEBOL",
+    "positions": [],
+    "primary": [
+      "QUADRICEPS",
+      "PANTURRILHA"
+    ],
+    "secondary": [
+      "ADUTORES",
+      "POSTERIORES",
+      "FLEXORES_QUADRIL"
+    ],
+    "equipment": [
+      "BOLA_FUTEBOL"
+    ],
+    "level": "INICIANTE",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 7.0,
+    "unilateral": false,
+    "steps": [
+      "Marque um percurso reto de 20 m (linhas do chão ou passos contados).",
+      "Conduza a bola em velocidade moderada tocando a cada passada com o peito do pé (parte de fora do cadarço), bola perto do pé.",
+      "Na volta, conduza com a parte externa do outro pé.",
+      "Aumente a velocidade a cada série mantendo o controle.",
+      "Cada ida e volta conta uma repetição."
+    ],
+    "tips": [
+      "Em velocidade, toques mais longos; em espaço curto, toques mais curtos.",
+      "Cabeça levantada entre os toques.",
+      "Cronometre para ver a evolução."
+    ],
+    "mistakes": [
+      "Bola longe demais do pé.",
+      "Correr com o corpo para trás.",
+      "Olhar só para a bola."
+    ],
+    "aliases": [
+      "condução",
+      "dribbling em linha",
+      "ball carrying",
+      "condução de bola"
+    ],
+    "variationOf": null,
+    "defaultSets": 4,
+    "defaultReps": 4,
+    "defaultSeconds": null,
+    "defaultRestSec": 45
+  },
+  {
+    "id": "futebol-toques-na-sola",
+    "name": "Toques na sola (sole taps)",
+    "category": "DRILL",
+    "sport": "FUTEBOL",
+    "positions": [],
+    "primary": [
+      "PANTURRILHA",
+      "FLEXORES_QUADRIL"
+    ],
+    "secondary": [
+      "QUADRICEPS",
+      "TIBIAL"
+    ],
+    "equipment": [
+      "BOLA_FUTEBOL"
+    ],
+    "level": "INICIANTE",
+    "mechanic": "COMPOSTO",
+    "tracking": "TEMPO",
+    "met": 6.0,
+    "unilateral": false,
+    "steps": [
+      "Coloque a bola parada à sua frente.",
+      "Fique na ponta dos pés e toque levemente o topo da bola com a sola de um pé.",
+      "Troque os pés num pequeno salto, tocando a bola com a sola do outro pé, num ritmo rápido.",
+      "A bola deve ficar parada; só a ponta da sola encosta nela.",
+      "Faça pelo tempo da série; varie andando em volta da bola."
+    ],
+    "tips": [
+      "Ótimo aquecimento de coordenação e ritmo de pés.",
+      "Braços soltos acompanhando o ritmo, como na corrida.",
+      "Aumente a velocidade gradualmente."
+    ],
+    "mistakes": [
+      "Pisar na bola com força (ela rola).",
+      "Ficar com o peso nos calcanhares.",
+      "Olhar para longe da bola no começo."
+    ],
+    "aliases": [
+      "sole taps",
+      "toque de sola",
+      "toe taps",
+      "fast feet com bola"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": null,
+    "defaultSeconds": 30,
+    "defaultRestSec": 30
+  },
+  {
+    "id": "futebol-tic-tac",
+    "name": "Tic-tac (toques com a parte interna)",
+    "category": "DRILL",
+    "sport": "FUTEBOL",
+    "positions": [],
+    "primary": [
+      "ADUTORES",
+      "PANTURRILHA"
+    ],
+    "secondary": [
+      "QUADRICEPS",
+      "GLUTEO_MEDIO"
+    ],
+    "equipment": [
+      "BOLA_FUTEBOL"
+    ],
+    "level": "INICIANTE",
+    "mechanic": "COMPOSTO",
+    "tracking": "TEMPO",
+    "met": 6.0,
+    "unilateral": false,
+    "steps": [
+      "Coloque a bola entre os pés, afastados um pouco mais que a largura da bola.",
+      "Fique na ponta dos pés, joelhos levemente flexionados.",
+      "Passe a bola de um pé para o outro com a parte interna, toques curtos e rápidos.",
+      "Mantenha a bola entre os pés, sem se afastar do lugar; depois, avance devagar tocando.",
+      "Faça pelo tempo da série."
+    ],
+    "tips": [
+      "Use a parte interna perto do dedão, tornozelo firme.",
+      "Pequenos saltinhos de um pé para o outro dão ritmo.",
+      "Levante a cabeça depois de pegar o ritmo."
+    ],
+    "mistakes": [
+      "Toques fortes que jogam a bola longe.",
+      "Ficar com os pés plantados.",
+      "Tronco muito curvado sobre a bola."
+    ],
+    "aliases": [
+      "tic-tac",
+      "toques internos",
+      "inside taps",
+      "bell touches"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": null,
+    "defaultSeconds": 30,
+    "defaultRestSec": 30
+  },
+  {
+    "id": "futebol-aceleracao-10-a-20-m",
+    "name": "Tiros de aceleração de 10 a 20 m",
+    "category": "DRILL",
+    "sport": "FUTEBOL",
+    "positions": [],
+    "primary": [
+      "QUADRICEPS",
+      "GLUTEO_MAXIMO"
+    ],
+    "secondary": [
+      "POSTERIORES",
+      "PANTURRILHA",
+      "FLEXORES_QUADRIL"
+    ],
+    "equipment": [
+      "PESO_CORPORAL"
+    ],
+    "level": "INICIANTE",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 9.5,
+    "unilateral": false,
+    "steps": [
+      "Marque linhas a 10 m e a 20 m da partida em piso plano.",
+      "Fique em posição de saída: um pé à frente, tronco inclinado, braços prontos.",
+      "Saia forte, empurrando o chão, e acelere até a marca escolhida (alterne 10 m e 20 m).",
+      "Desacelere aos poucos depois da marca e volte caminhando.",
+      "Descanse o suficiente (60–90 s) para todo tiro ser em velocidade máxima."
+    ],
+    "tips": [
+      "Inclinação à frente nos primeiros passos, tronco subindo aos poucos.",
+      "Braços fortes e ritmados, cotovelos a cerca de 90°.",
+      "Aqueça bem antes com trote e skippings."
+    ],
+    "mistakes": [
+      "Fazer com pouco descanso (vira resistência, não velocidade).",
+      "Passos arrastados e curtos demais após a saída.",
+      "Pular o aquecimento."
+    ],
+    "aliases": [
+      "sprint",
+      "tiro curto",
+      "aceleração",
+      "acceleration drill"
+    ],
+    "variationOf": null,
+    "defaultSets": 5,
+    "defaultReps": 6,
+    "defaultSeconds": null,
+    "defaultRestSec": 75
+  },
+  {
+    "id": "futebol-escada-de-agilidade",
+    "name": "Agilidade na escada",
+    "category": "DRILL",
+    "sport": "FUTEBOL",
+    "positions": [],
+    "primary": [
+      "PANTURRILHA",
+      "QUADRICEPS"
+    ],
+    "secondary": [
+      "FLEXORES_QUADRIL",
+      "GLUTEO_MEDIO",
+      "ADUTORES"
+    ],
+    "equipment": [
+      "ESCADA_AGILIDADE"
+    ],
+    "level": "INICIANTE",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 8.0,
+    "unilateral": false,
+    "steps": [
+      "Estenda a escada de agilidade no chão, num piso plano.",
+      "Padrão 1 (dois pés em cada quadrado): corra para a frente pisando duas vezes em cada espaço.",
+      "Padrão 2 (lateral dentro e fora): de lado para a escada, pise dentro com um pé e o outro, depois fora com os dois, avançando um quadrado por vez.",
+      "Padrão 3 (icky shuffle): dentro, dentro, fora, alternando o lado por onde sai.",
+      "Cada passagem pela escada conta uma repetição; volte caminhando."
+    ],
+    "tips": [
+      "Precisão antes de velocidade: não pise nas fitas.",
+      "Fique na ponta dos pés e use os braços.",
+      "Depois da escada, faça um sprint curto de 5 m para transferir para o jogo."
+    ],
+    "mistakes": [
+      "Olhar só para os pés o tempo todo.",
+      "Pisar nas fitas ou pular quadrados.",
+      "Ficar com o tronco rígido e os braços parados."
+    ],
+    "aliases": [
+      "agility ladder",
+      "escada de coordenação",
+      "footwork",
+      "icky shuffle"
+    ],
+    "variationOf": null,
+    "defaultSets": 4,
+    "defaultReps": 6,
+    "defaultSeconds": null,
+    "defaultRestSec": 45
+  },
+  {
+    "id": "futebol-agilidade-em-marcas-no-chao",
+    "name": "Agilidade em marcas no chão (sem escada)",
+    "category": "DRILL",
+    "sport": "FUTEBOL",
+    "positions": [],
+    "primary": [
+      "PANTURRILHA",
+      "QUADRICEPS"
+    ],
+    "secondary": [
+      "FLEXORES_QUADRIL",
+      "GLUTEO_MEDIO",
+      "ADUTORES"
+    ],
+    "equipment": [
+      "PESO_CORPORAL"
+    ],
+    "level": "INICIANTE",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 8.0,
+    "unilateral": false,
+    "steps": [
+      "Use linhas do piso, juntas de azulejo ou risque com giz uma 'escada' de 8 quadrados de cerca de 40 cm.",
+      "Corra para a frente pisando uma vez em cada quadrado, depois duas vezes em cada quadrado.",
+      "Faça a passagem lateral: de lado, entre com um pé e depois o outro e saia, avançando um quadrado por vez.",
+      "Finalize cada passagem com três passos rápidos de aceleração.",
+      "Volte caminhando e repita alternando os padrões."
+    ],
+    "tips": [
+      "Mesma técnica da escada de agilidade, sem precisar do equipamento.",
+      "Pés rápidos e leves, contato curto com o chão.",
+      "Aumente a velocidade só quando errar pouco."
+    ],
+    "mistakes": [
+      "Passos pesados e barulhentos.",
+      "Pular marcas.",
+      "Perder a postura (tronco muito curvado)."
+    ],
+    "aliases": [
+      "fast feet",
+      "agilidade sem escada",
+      "footwork sem equipamento",
+      "quadrados no chão"
+    ],
+    "variationOf": "futebol-escada-de-agilidade",
+    "defaultSets": 4,
+    "defaultReps": 6,
+    "defaultSeconds": null,
+    "defaultRestSec": 45
+  },
+  {
+    "id": "futebol-pliometria-com-mini-barreiras",
+    "name": "Saltos com mini barreiras",
+    "category": "DRILL",
+    "sport": "FUTEBOL",
+    "positions": [],
+    "primary": [
+      "QUADRICEPS",
+      "PANTURRILHA"
+    ],
+    "secondary": [
+      "GLUTEO_MAXIMO",
+      "POSTERIORES",
+      "ABDOMEN"
+    ],
+    "equipment": [
+      "MINI_BARREIRAS"
+    ],
+    "level": "INTERMEDIARIO",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 8.0,
+    "unilateral": false,
+    "steps": [
+      "Coloque 5 ou 6 mini barreiras em linha, a cerca de 80 cm uma da outra.",
+      "Salte com os dois pés juntos por cima de cada barreira, com contato curto no chão entre elas.",
+      "Use os braços para ganhar impulso e mantenha o tronco estável.",
+      "Na volta, salte com um pé só (barreiras mais próximas) ou de lado.",
+      "Cada passagem conta uma repetição; descanse entre as séries."
+    ],
+    "tips": [
+      "Aterrisse na ponta dos pés e saia rápido: o chão está 'quente'.",
+      "Joelhos alinhados com os pés, sem cair para dentro.",
+      "Qualidade antes de quantidade: pare se o salto perder altura."
+    ],
+    "mistakes": [
+      "Pausas longas entre os saltos.",
+      "Joelhos para dentro na aterrissagem.",
+      "Barreiras altas demais para o seu nível."
+    ],
+    "aliases": [
+      "mini hurdles",
+      "pliometria",
+      "saltos sobre barreiras",
+      "hurdle hops"
+    ],
+    "variationOf": null,
+    "defaultSets": 4,
+    "defaultReps": 6,
+    "defaultSeconds": null,
+    "defaultRestSec": 75
+  },
+  {
+    "id": "futebol-pliometria-saltos-laterais",
+    "name": "Saltos laterais e verticais (sem equipamento)",
+    "category": "DRILL",
+    "sport": "FUTEBOL",
+    "positions": [],
+    "primary": [
+      "QUADRICEPS",
+      "PANTURRILHA"
+    ],
+    "secondary": [
+      "GLUTEO_MEDIO",
+      "GLUTEO_MAXIMO",
+      "ADUTORES"
+    ],
+    "equipment": [
+      "PESO_CORPORAL"
+    ],
+    "level": "INICIANTE",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 8.0,
+    "unilateral": false,
+    "steps": [
+      "Marque uma linha no chão (ou use uma junta do piso).",
+      "Salte lateralmente por cima da linha com os dois pés juntos, ida e volta, com contato curto no chão.",
+      "A cada 4 saltos laterais, faça um salto vertical máximo, como se fosse disputar uma bola de cabeça.",
+      "Aterrisse macio, joelhos flexionados e alinhados.",
+      "Conte os saltos laterais como repetições."
+    ],
+    "tips": [
+      "Use os braços ativamente.",
+      "Mantenha o tronco de frente e os olhos à frente.",
+      "Progrida para saltos com uma perna."
+    ],
+    "mistakes": [
+      "Aterrissar com as pernas estendidas.",
+      "Joelhos caindo para dentro.",
+      "Ritmo lento, parando entre os saltos."
+    ],
+    "aliases": [
+      "saltos laterais",
+      "lateral hops",
+      "pliometria sem equipamento",
+      "saltos sobre a linha"
+    ],
+    "variationOf": "futebol-pliometria-com-mini-barreiras",
+    "defaultSets": 4,
+    "defaultReps": 16,
+    "defaultSeconds": null,
+    "defaultRestSec": 60
+  },
+  {
+    "id": "futebol-corrida-de-ida-e-volta",
+    "name": "Corrida de ida e volta (resistência)",
+    "category": "DRILL",
+    "sport": "FUTEBOL",
+    "positions": [],
+    "primary": [
+      "QUADRICEPS",
+      "PANTURRILHA"
+    ],
+    "secondary": [
+      "GLUTEO_MAXIMO",
+      "POSTERIORES",
+      "ADUTORES"
+    ],
+    "equipment": [
+      "PESO_CORPORAL"
+    ],
+    "level": "INTERMEDIARIO",
+    "mechanic": "COMPOSTO",
+    "tracking": "REPS",
+    "met": 10.0,
+    "unilateral": false,
+    "steps": [
+      "Marque duas linhas a 20 m uma da outra.",
+      "Corra de uma linha à outra e volte (40 m) em ritmo forte, tocando a linha com o pé na virada.",
+      "Ao final de cada ida e volta, trote 10 segundos para recuperar e siga.",
+      "Conte quantas idas e voltas completa; o objetivo é manter o tempo de cada uma parecido.",
+      "Termine com 5 minutos de trote leve e alongamento."
+    ],
+    "tips": [
+      "Treina a resistência a esforços repetidos, a base física do futebol.",
+      "Vire baixo e com passos curtos para proteger os joelhos.",
+      "Progrida aumentando o número de idas e voltas ou reduzindo o descanso."
+    ],
+    "mistakes": [
+      "Virar com a perna estendida.",
+      "Sair rápido demais e não conseguir manter o ritmo.",
+      "Pular o aquecimento."
+    ],
+    "aliases": [
+      "shuttle run",
+      "vai e vem",
+      "yo-yo",
+      "resistência de campo",
+      "intermitente"
+    ],
+    "variationOf": null,
+    "defaultSets": 3,
+    "defaultReps": 10,
+    "defaultSeconds": null,
+    "defaultRestSec": 120
+  }
+]
