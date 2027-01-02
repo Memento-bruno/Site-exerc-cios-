@@ -63,6 +63,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
+import androidx.compose.foundation.clickable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
@@ -82,6 +83,8 @@ import br.com.rumoaos5km.domain.plan.Goal
 import br.com.rumoaos5km.ui.components.EmptyState
 import br.com.rumoaos5km.ui.components.PrimaryButton
 import br.com.rumoaos5km.ui.components.ScreenHeader
+import br.com.rumoaos5km.ui.photos.ProfileAvatar
+import br.com.rumoaos5km.data.store.PhotoRepository
 import br.com.rumoaos5km.ui.components.SecondaryButton
 import br.com.rumoaos5km.ui.components.SectionTitle
 import br.com.rumoaos5km.ui.components.Tag
@@ -125,7 +128,10 @@ fun HomeScreen(
     onCreateWorkout: (() -> Unit)? = null,
     // "Treino sob medida": abre o questionário (com o objetivo já escolhido, se a pessoa tocou num).
     onTailoredPlan: (goal: Goal?) -> Unit = {},
+    // Toque na foto do perfil, ao lado da saudação.
+    onOpenProfile: () -> Unit = {},
 ) {
+    val photoId by PhotoRepository.profilePhotoId.collectAsStateWithLifecycle()
     val profile by AppRepository.profile.collectAsStateWithLifecycle()
     val workouts by AppRepository.workouts.collectAsStateWithLifecycle()
     val sessions by AppRepository.sessions.collectAsStateWithLifecycle()
@@ -150,9 +156,22 @@ fun HomeScreen(
     ) {
         item(key = "header") {
             val (dim, strong) = greetingParts(profile, now)
-            Column(Modifier.padding(start = Spacing.screen, end = Spacing.screen, top = Spacing.lg, bottom = Spacing.md)) {
-                BracketLabel(capitalized(today.format(HeaderDate)), modifier = Modifier.padding(bottom = Spacing.sm))
-                TwoToneTitle(dim, strong)
+            Row(
+                Modifier.padding(start = Spacing.screen, end = Spacing.screen, top = Spacing.lg, bottom = Spacing.md),
+                verticalAlignment = Alignment.CenterVertically,
+            ) {
+                Column(Modifier.weight(1f)) {
+                    BracketLabel(capitalized(today.format(HeaderDate)), modifier = Modifier.padding(bottom = Spacing.sm))
+                    TwoToneTitle(dim, strong)
+                }
+                if (photoId != null) {
+                    ProfileAvatar(
+                        name = profile.name,
+                        photoId = photoId,
+                        size = 48.dp,
+                        modifier = Modifier.padding(start = Spacing.md).clickable(onClickLabel = "Abrir perfil", onClick = onOpenProfile),
+                    )
+                }
             }
         }
 

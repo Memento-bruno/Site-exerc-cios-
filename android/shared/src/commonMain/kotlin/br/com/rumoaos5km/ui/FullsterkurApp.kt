@@ -74,6 +74,7 @@ import br.com.rumoaos5km.ui.session.ActiveSessionBar
 import br.com.rumoaos5km.ui.session.SessionScreen
 import br.com.rumoaos5km.ui.session.SetTimerStore
 import br.com.rumoaos5km.ui.settings.SettingsScreen
+import br.com.rumoaos5km.ui.photos.ProgressPhotosScreen
 import br.com.rumoaos5km.ui.theme.BrandBlue
 import br.com.rumoaos5km.ui.theme.BrandBlueLight
 import br.com.rumoaos5km.ui.theme.Danger
@@ -110,6 +111,7 @@ object Routes {
     const val DRILLS = "drills"
     const val DRILL_SPORT = "drills/{sport}"
     const val RUN_PLAN = "corrida-plano"
+    const val PROGRESS_PHOTOS = "fotos-progresso"
     fun drillSport(s: Sport) = "drills/${s.name}"
     fun exercise(id: String) = "exercicio/$id"
     fun builder(id: String?) = if (id == null) "montar" else "montar?id=$id"
@@ -226,6 +228,7 @@ fun FullsterkurApp(openSessionRequest: Int = 0) {
                     onOpenReport = { nav.navigate(Routes.report(it)) },
                     onCreateWorkout = { nav.navigate(Routes.builder(null)) },
                     onTailoredPlan = { nav.navigate(Routes.plan(it)) },
+                    onOpenProfile = { nav.goToTab(Tab.Perfil) },
                 )
             }
             composable(Tab.Treinos.route) {
@@ -249,7 +252,8 @@ fun FullsterkurApp(openSessionRequest: Int = 0) {
                     onStartWorkout = { nav.goToTab(Tab.Treinos) },
                 )
             }
-            composable(Tab.Perfil.route) { SettingsScreen() }
+            composable(Tab.Perfil.route) { SettingsScreen(onOpenProgressPhotos = { nav.navigate(Routes.PROGRESS_PHOTOS) }) }
+            composable(Routes.PROGRESS_PHOTOS) { ProgressPhotosScreen(onBack = { nav.popBackStack() }) }
 
             composable(Routes.EXERCISE) { entry ->
                 ExerciseDetailScreen(
