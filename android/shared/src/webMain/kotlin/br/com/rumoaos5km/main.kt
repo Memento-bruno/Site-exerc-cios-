@@ -27,7 +27,6 @@ import br.com.rumoaos5km.platform.Platform
 import br.com.rumoaos5km.platform.WebHooks
 import br.com.rumoaos5km.platform.WebToast
 import br.com.rumoaos5km.platform.webUnlockAudio
-import br.com.rumoaos5km.resources.Res
 import br.com.rumoaos5km.ui.FullsterkurApp
 import br.com.rumoaos5km.ui.splash.SplashScreen
 import br.com.rumoaos5km.ui.theme.FullsterkurTheme
@@ -65,7 +64,7 @@ fun main() {
 private suspend fun start() = coroutineScope {
     run {
         val fonts = FONT_FILES.map { name ->
-            async { name to runCatching { Res.readBytes("font/$name.ttf") }.getOrNull() }
+            async { name to runCatching { AppStartup.readResource("font/$name.ttf", attempts = 3) }.getOrNull() }
         }
         val exercises = async { AppStartup.loadBundledExercises() }
         WebFonts.files = fonts.awaitAll().mapNotNull { (n, b) -> b?.let { n to it } }.toMap()

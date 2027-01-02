@@ -2,7 +2,8 @@ import org.jetbrains.kotlin.gradle.ExperimentalWasmDsl
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 
 // Código comum do Fullsterkur: telas, dados, treinos e o boneco 3D.
-// Roda no app Android (módulo :app) e no navegador (versão web para iPhone, alvo wasmJs).
+// Roda no app Android (módulo :app) e no navegador (versão web para iPhone: alvo wasmJs e,
+// para iPhones mais antigos, alvo js). O código só da web fica em src/webMain.
 plugins {
     alias(libs.plugins.kotlin.multiplatform)
     alias(libs.plugins.android.library)
@@ -20,6 +21,19 @@ kotlin {
         outputModuleName.set("fullsterkur")
         browser {
             commonWebpackConfig { outputFileName = "fullsterkur.js" }
+        }
+        binaries.executable()
+    }
+
+    // Reserva para iPhones sem WebAssembly novo (iOS antes do 18.2): o mesmo app em JavaScript.
+    js {
+        outputModuleName.set("fullsterkur-js")
+        browser {
+            commonWebpackConfig {
+                outputFileName = "fullsterkur-js.js"
+                // Sem mapas de código: o pacote em JS é grande e o webpack levava meia hora com eles.
+                sourceMaps = false
+            }
         }
         binaries.executable()
     }
@@ -63,10 +77,12 @@ compose.resources {
     packageOfResClass = "br.com.rumoaos5km.resources"
     publicResClass = false
     // As fontes do Android (res/font) também servem o site, sem duplicar os arquivos.
-    customDirectory(
-        sourceSetName = "wasmJsMain",
-        directoryProvider = provider { layout.projectDirectory.dir("src/androidMain/res") },
-    )
+    for (web in listOf("wasmJsMain", "jsMain")) {
+        customDirectory(
+            sourceSetName = web,
+            directoryProvider = provider { layout.projectDirectory.dir("src/androidMain/res") },
+        )
+    }
 }
 
 android {

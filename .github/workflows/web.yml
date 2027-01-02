@@ -1,6 +1,7 @@
 name: Versão web (iPhone)
 
-# O mesmo app do Android, compilado para o navegador (Kotlin/Wasm).
+# O mesmo app do Android, compilado para o navegador: Kotlin/Wasm (principal, iOS 18.2+) e
+# Kotlin/JS na pasta js/ (reserva para iPhones mais antigos; a página escolhe sozinha).
 # Cada push publica o site na branch "gh-pages", servida pelo GitHub Pages em
 # https://<dono>.github.io/<repo>/ (link fixo, igual ao do APK).
 on:
@@ -36,13 +37,22 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
       - name: Gerar o site
         run: ./gradlew --no-daemon :shared:wasmJsBrowserDistribution
+      - name: Gerar a reserva em JavaScript (iPhones antigos)
+        # Se falhar, o site principal sai do mesmo jeito (a página só manda para js/ quem não tem WasmGC).
+        continue-on-error: true
+        timeout-minutes: 40
+        run: ./gradlew --no-daemon :shared:jsBrowserDistribution
       - name: Marcar a versão
         run: |
           DIST=shared/build/dist/wasmJs/productionExecutable
+          if [ -f shared/build/dist/js/productionExecutable/fullsterkur-js.js ]; then
+            rm -rf "$DIST/js" && cp -r shared/build/dist/js/productionExecutable "$DIST/js"
+            sed -i "s/fullsterkur-v1/fullsterkur-js-${GITHUB_RUN_NUMBER}/" "$DIST/js/sw.js"
+          fi
           # O service worker troca de cache a cada build (o iPhone pega a versão nova ao abrir).
           sed -i "s/fullsterkur-v1/fullsterkur-${GITHUB_RUN_NUMBER}/" "$DIST/sw.js"
           touch "$DIST/.nojekyll"
-          ls -la "$DIST"
+          ls -la "$DIST"; ls -la "$DIST/js" || echo "sem reserva js neste build"
       - uses: actions/upload-artifact@v4
         with:
           name: fullsterkur-web
