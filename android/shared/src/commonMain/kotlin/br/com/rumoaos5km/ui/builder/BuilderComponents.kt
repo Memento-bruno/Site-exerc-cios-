@@ -386,6 +386,10 @@ internal fun ExerciseItemCard(
                             }
                         }
                     }
+                    // Remover à vista, sem precisar abrir o card e rolar até o fim (o aviso tem "Desfazer").
+                    IconButton(onClick = onRemove) {
+                        Icon(Icons.Filled.Delete, contentDescription = "Remover $name do treino", tint = Danger)
+                    }
                     Icon(
                         if (expanded) Icons.Filled.ExpandLess else Icons.Filled.ExpandMore,
                         contentDescription = null,
@@ -527,7 +531,7 @@ internal fun ExerciseItemCard(
                             } else if (!isLast) {
                                 ActionChip("Agrupar com o próximo", Icons.Filled.Link, onToggleGroup)
                             }
-                            ActionChip("Remover", Icons.Filled.Delete, onRemove, color = Danger)
+                            ActionChip("Remover do treino", Icons.Filled.Delete, onRemove, color = Danger)
                         }
                     }
                 }
