@@ -13,6 +13,9 @@ import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.windowInsetsPadding
+import androidx.compose.foundation.layout.safeDrawing
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
@@ -381,9 +384,16 @@ fun WorkoutBuilderScreen(workoutId: String?, onBack: () -> Unit, onOpenExercise:
     if (pick != null) {
         Dialog(
             onDismissRequest = { picker = null },
-            properties = DialogProperties(usePlatformDefaultWidth = false),
+            // A janela do diálogo vai de borda a borda (no Android 15+ ela já vai, queira ou não):
+            // o conteúdo se afasta sozinho da barra de status, dos botões do celular e do teclado,
+            // senão o "Adicionar" do seletor fica escondido embaixo dos botões de navegação.
+            properties = DialogProperties(usePlatformDefaultWidth = false, decorFitsSystemWindows = false),
         ) {
-            Surface(modifier = Modifier.fillMaxSize(), color = MaterialTheme.colorScheme.background) {
+            Surface(
+                modifier = Modifier.fillMaxSize(),
+                color = MaterialTheme.colorScheme.background,
+            ) {
+                Box(Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.safeDrawing)) {
                 ExercisePicker(
                     onDone = { ids ->
                         picker = null
@@ -397,6 +407,7 @@ fun WorkoutBuilderScreen(workoutId: String?, onBack: () -> Unit, onOpenExercise:
                     title = if (pick.startsWith(PICK_SWAP)) "Trocar exercício" else "Adicionar exercícios",
                     singleSelect = pick.startsWith(PICK_SWAP),
                 )
+                }
             }
         }
     }
