@@ -85,14 +85,27 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import br.com.rumoaos5km.kmp.JSONObject
 import br.com.rumoaos5km.kmp.LocalDate
+import br.com.rumoaos5km.kmp.DateTimeFormatter
+import br.com.rumoaos5km.kmp.Locale
+import br.com.rumoaos5km.data.store.PhotoRepository
+import br.com.rumoaos5km.platform.PhotoPicker
+import br.com.rumoaos5km.platform.rememberPhotoPicker
+import br.com.rumoaos5km.ui.photos.ProfileAvatar
+import androidx.compose.material.icons.filled.Delete
+import androidx.compose.material.icons.filled.PhotoCamera
+import androidx.compose.material.icons.filled.PhotoLibrary
+import androidx.compose.material3.DropdownMenu
+import androidx.compose.material3.DropdownMenuItem
 
 /** Backup lido e validado, esperando a confirmação da pessoa. */
 private data class PendingImport(val text: String, val workouts: Int, val sessions: Int)
 
 /** Aba Perfil: dados da pessoa, preferências do treino e backup. */
 @Composable
-fun SettingsScreen() {
+fun SettingsScreen(onOpenProgressPhotos: () -> Unit = {}) {
     val profile by AppRepository.profile.collectAsStateWithLifecycle()
+    val photoId by PhotoRepository.profilePhotoId.collectAsStateWithLifecycle()
+    val progressPhotos by PhotoRepository.progress.collectAsStateWithLifecycle()
     val scope = rememberCoroutineScope()
     val snackbar = remember { SnackbarHostState() }
 
@@ -133,6 +146,15 @@ fun SettingsScreen() {
 
     val version = remember { appVersion() }
 
+    val photoPicker = rememberPhotoPicker(
+        onPicked = { picked ->
+            scope.launch {
+                if (!PhotoRepository.setProfilePhoto(picked)) message("Não foi possível usar esta foto. Tente outra.")
+            }
+        },
+        onError = ::message,
+    )
+
     Box(Modifier.fillMaxSize()) {
         LazyColumn(
             modifier = Modifier.fillMaxSize(),
@@ -144,7 +166,34 @@ fun SettingsScreen() {
             }
 
             item(key = "card") {
-                ProfileCard(profile, Modifier.padding(horizontal = Spacing.screen).padding(bottom = Spacing.lg))
+                ProfileCard(
+                    profile = profile,
+                    photoId = photoId,
+                    picker = photoPicker,
+                    modifier = Modifier.padding(horizontal = Spacing.screen).padding(bottom = Spacing.lg),
+                )
+            }
+
+            if (photoPicker.available) {
+                item(key = "photos") {
+                    Box(Modifier.padding(horizontal = Spacing.screen)) {
+                        Section("Fotos do progresso") {
+                            SectionRow(
+                                icon = Icons.Filled.PhotoLibrary,
+                                title = "Fotos do corpo",
+                                subtitle = when (progressPhotos.size) {
+                                    0 -> "Tire fotos com data e compare o antes e depois"
+                                    1 -> "1 foto · ${progressPhotos.first().date.format(PhotoDate)}"
+                                    else -> "${progressPhotos.size} fotos · ${progressPhotos.last().date.format(PhotoDate)} a ${progressPhotos.first().date.format(PhotoDate)}"
+                                },
+                                onClick = onOpenProgressPhotos,
+                                trailing = {
+                                    Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, contentDescription = null, tint = TextSecondary)
+                                },
+                            )
+                        }
+                    }
+                }
             }
 
             item(key = "you") {
@@ -529,14 +578,19 @@ private fun humanImportError(e: Throwable): String {
     }
 }
 
-/** Cartão do topo: iniciais grandes e três números (treinos feitos, treinos salvos, peso). */
+private val PhotoDate: DateTimeFormatter = DateTimeFormatter.ofPattern("d MMM yyyy", Locale.forLanguageTag("pt-BR"))
+
+/** Cartão do topo: foto (ou iniciais) e três números (treinos feitos, treinos salvos, peso). */
 @Composable
-private fun ProfileCard(profile: br.com.rumoaos5km.data.model.UserProfile, modifier: Modifier = Modifier) {
+private fun ProfileCard(
+    profile: UserProfile,
+    photoId: String?,
+    picker: PhotoPicker,
+    modifier: Modifier = Modifier,
+) {
     val sessions by AppRepository.sessions.collectAsStateWithLifecycle()
     val workouts by AppRepository.workouts.collectAsStateWithLifecycle()
-    val initials = profile.name.trim().split(Regex("\\s+")).filter { it.isNotEmpty() }
-        .let { parts -> (parts.take(1) + parts.drop(1).takeLast(1)).joinToString("") { it.take(1).uppercase() } }
-        .ifEmpty { "?" }
+    var menu by remember { mutableStateOf(false) }
     Column(
         modifier
             .fillMaxWidth()
@@ -545,15 +599,41 @@ private fun ProfileCard(profile: br.com.rumoaos5km.data.model.UserProfile, modif
         verticalArrangement = Arrangement.spacedBy(Spacing.lg),
     ) {
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Spacing.md)) {
-            Box(
-                Modifier.size(64.dp).clip(CircleShape).background(BrandBlue),
-                contentAlignment = Alignment.Center,
-            ) {
-                Text(initials, style = MaterialTheme.typography.headlineSmall, color = Black)
+            Box {
+                ProfileAvatar(
+                    name = profile.name,
+                    photoId = photoId,
+                    size = 72.dp,
+                    onClick = if (picker.available) ({ menu = true }) else null,
+                    clickLabel = if (photoId == null) "Adicionar foto do perfil" else "Trocar foto do perfil",
+                )
+                DropdownMenu(expanded = menu, onDismissRequest = { menu = false }) {
+                    DropdownMenuItem(
+                        text = { Text("Tirar foto") },
+                        leadingIcon = { Icon(Icons.Filled.PhotoCamera, contentDescription = null) },
+                        onClick = { menu = false; picker.camera() },
+                    )
+                    DropdownMenuItem(
+                        text = { Text("Escolher da galeria") },
+                        leadingIcon = { Icon(Icons.Filled.PhotoLibrary, contentDescription = null) },
+                        onClick = { menu = false; picker.gallery() },
+                    )
+                    if (photoId != null) {
+                        DropdownMenuItem(
+                            text = { Text("Remover foto") },
+                            leadingIcon = { Icon(Icons.Filled.Delete, contentDescription = null) },
+                            onClick = { menu = false; PhotoRepository.removeProfilePhoto() },
+                        )
+                    }
+                }
             }
             Column {
                 Text(profile.name.ifBlank { "Seu nome" }, style = MaterialTheme.typography.headlineSmall, color = TextPrimary)
-                Text("Fullsterkur", style = MaterialTheme.typography.bodySmall, color = TextSecondary)
+                Text(
+                    if (picker.available && photoId == null) "Toque no círculo para pôr sua foto" else "Fullsterkur",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = TextSecondary,
+                )
             }
         }
         Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {

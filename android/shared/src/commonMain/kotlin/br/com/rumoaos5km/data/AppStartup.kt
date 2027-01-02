@@ -2,6 +2,7 @@ package br.com.rumoaos5km.data
 
 import br.com.rumoaos5km.data.catalog.ExerciseCatalog
 import br.com.rumoaos5km.data.store.AppRepository
+import br.com.rumoaos5km.data.store.PhotoRepository
 import br.com.rumoaos5km.data.store.RunPlanStore
 import br.com.rumoaos5km.resources.Res
 
@@ -32,5 +33,6 @@ object AppStartup {
         ExerciseCatalog.init(exerciseJson)
         AppRepository.init()
         RunPlanStore.init()
+        PhotoRepository.init()
     }
 }
