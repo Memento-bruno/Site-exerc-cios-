@@ -57,8 +57,6 @@ import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.input.KeyboardCapitalization
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
-import androidx.compose.ui.window.Dialog
-import androidx.compose.ui.window.DialogProperties
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import br.com.rumoaos5km.data.catalog.Exercise
 import br.com.rumoaos5km.data.catalog.ExerciseCatalog
@@ -379,25 +377,23 @@ fun WorkoutBuilderScreen(workoutId: String?, onBack: () -> Unit, onOpenExercise:
     // ------------------------------------------------ Picker em tela cheia
     val pick = picker
     if (pick != null) {
-        Dialog(
-            onDismissRequest = { picker = null },
-            properties = DialogProperties(usePlatformDefaultWidth = false),
-        ) {
-            Surface(modifier = Modifier.fillMaxSize(), color = MaterialTheme.colorScheme.background) {
-                ExercisePicker(
-                    onDone = { ids ->
-                        picker = null
-                        if (pick.startsWith(PICK_SWAP)) {
-                            ids.firstOrNull()?.let { swapTo(pick.removePrefix(PICK_SWAP), it) }
-                        } else {
-                            addExercises(ids)
-                        }
-                    },
-                    onCancel = { picker = null },
-                    title = if (pick.startsWith(PICK_SWAP)) "Trocar exercício" else "Adicionar exercícios",
-                    singleSelect = pick.startsWith(PICK_SWAP),
-                )
-            }
+        // Por cima do construtor, na mesma janela (não num Dialog): a tela principal já deixa o espaço
+        // dos botões do celular, então o "Adicionar" do seletor nunca fica escondido atrás deles.
+        // Num Dialog em tela cheia o Android 15+ desenha por baixo da barra de navegação.
+        Surface(modifier = Modifier.fillMaxSize(), color = MaterialTheme.colorScheme.background) {
+            ExercisePicker(
+                onDone = { ids ->
+                    picker = null
+                    if (pick.startsWith(PICK_SWAP)) {
+                        ids.firstOrNull()?.let { swapTo(pick.removePrefix(PICK_SWAP), it) }
+                    } else {
+                        addExercises(ids)
+                    }
+                },
+                onCancel = { picker = null },
+                title = if (pick.startsWith(PICK_SWAP)) "Trocar exercício" else "Adicionar exercícios",
+                singleSelect = pick.startsWith(PICK_SWAP),
+            )
         }
     }
 
